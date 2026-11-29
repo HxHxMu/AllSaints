@@ -149,8 +149,16 @@
   "at": "2026-11-29T12:30:00-05:00",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/teaser-story.mp4",
   "facebook_video": true,
-  "status": "pending",
-  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand. Reposted 2026-11-29 12:30 ET: the first file (120 Mbps) was rejected by Instagram, re-encoded to 16 Mbps."
+  "status": "posted",
+  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand. Reposted 2026-11-29 12:30 ET: the first file (120 Mbps) was rejected by Instagram, re-encoded to 16 Mbps.",
+  "posted": {
+   "media_id": "17884107690547102",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4041240591542543837"
+  },
+  "posted_at": "2026-11-29T12:30-05:00",
+  "facebook": {
+   "id": "1902985374395717"
+  }
  },
  {
   "id": "lots-margaret-tomorrow-story",
