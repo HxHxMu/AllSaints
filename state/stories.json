@@ -151,8 +151,8 @@
   "facebook_video": true,
   "status": "pending",
   "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand.",
-  "attempts": 2,
-  "error": "Story container failed: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18128215402932611'}"
+  "attempts": 3,
+  "error": "Story container failed: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18128215924932611'}"
  },
  {
   "id": "lots-margaret-tomorrow-story",
