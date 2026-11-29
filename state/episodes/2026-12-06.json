@@ -1,0 +1,374 @@
+{
+ "id": "2026-12-06",
+ "date": "2026-12-06",
+ "status": "review",
+ "updated": "2026-11-29T10:24:35+00:00",
+ "saint": {
+  "qid": "Q3880587",
+  "name": "Saint Obitius",
+  "display_name": "St. Obitius",
+  "dates": "c. 1150 – 1204",
+  "region": "Niardo, Italy",
+  "feast": "December 6",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q3880587",
+  "name": "Obitius",
+  "links": 6,
+  "enwiki": "Obitius",
+  "images": [
+   "Museo%20di%20Santa%20Giulia%20chiesa%20San%20Salvatore%20San%20Obizio%20e%20Risorto%20Romanino%20Brescia.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Saint Obitius",
+  "birth": 1150,
+  "death": 1204,
+  "lon": 10.220280555,
+  "lat": 45.538888888,
+  "selection_reason": "Obitius is a Lombard knight who left a military career, a wife and four children for a life of penance, and he has a vivid story with Santi e Beati, Nominis and Ökumenisches Heiligenlexikon entries behind it; Peter Pascual's very existence is disputed, and the other candidates have no Catholic sources.",
+  "catholic_veneration": "Venerated as a saint with a December 6 feast in the Catholic Church, especially in the Diocese of Brescia and Valcamonica (Niardo); the Santi e Beati and Nominis entries should be checked for the exact status of his cult before publication.",
+  "major_feast": "the feast of Saint Nicholas",
+  "feast_link": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Obitius",
+   "display_name": "St. Obitius",
+   "dates": "c. 1150 – 1204",
+   "region": "Niardo, Italy",
+   "feast": "December 6",
+   "martyr": false
+  },
+  "portrait": "A Lombard knight turned Benedictine oblate, shown standing in a plain dark monastic habit, one hand raised in blessing and the other resting on a small shield painted with the image of Saint Margaret. Behind him, the rounded arches of a twelfth-century Romanesque cloister.",
+  "feast_line": "On his feast day, December sixth, meet a knight the world forgot.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A bridge collapsed beneath a knight, and he walked away from war.",
+    "visual": "art",
+    "scene": "A twelfth-century Lombard knight in chain mail plunges toward a swollen river as a wooden bridge breaks apart above him. Armored men and horses fall around him, and green hills rise in the distance."
+   },
+   {
+    "role": "who",
+    "text": "Obitius, a knight of the twelfth century, from Niardo, in northern Italy.",
+    "visual": "map",
+    "lat": 45.9457,
+    "lon": 10.3436,
+    "place": "Niardo · Italy"
+   },
+   {
+    "role": "story",
+    "text": "He was a decorated knight, married to a countess, and father of four.",
+    "visual": "art",
+    "scene": "A mounted knight in mail carries a shield painted with the image of Saint Margaret. Beside a Lombard stone castle hall, a noblewoman in a long medieval gown stands with four children."
+   },
+   {
+    "role": "story",
+    "text": "In July of eleven ninety-one, a wooden bridge collapsed beneath armored men, and Obitius plunged into the Oglio River.",
+    "visual": "art",
+    "scene": "A broken wooden bridge over a wide river. Knights, horses and timbers tumble into the cold water, and Obitius struggles among them, weighed down by his armor."
+   },
+   {
+    "role": "story",
+    "text": "Someone he knew pulled him ashore. Tradition holds that he saw a vision of hell.",
+    "visual": "art",
+    "scene": "Obitius lies unconscious on the riverbank in his armor while a man in plain tunic kneels beside him. Above, a dark and troubled sky, painted in the solemn manner of an icon."
+   },
+   {
+    "role": "story",
+    "text": "He decided then to give his life to God. His wife and children resisted at first. Through patient prayer, he won them over.",
+    "visual": "art",
+    "scene": "Inside a Lombard stone hall, Obitius sits with hands folded in prayer, his helmet and sword set aside on the floor. His wife and children gather close around him, listening."
+   },
+   {
+    "role": "turn",
+    "text": "In eleven ninety-seven he became an oblate at Santa Giulia in Brescia, living in poverty, prayer, and charity. Sometimes a fall is where a new life begins.",
+    "visual": "art",
+    "scene": "Obitius in a plain dark habit stands at the gate of a Romanesque Benedictine monastery in Brescia, giving bread to poor men and women. The church's rounded arches rise behind him."
+   },
+   {
+    "role": "close",
+    "text": "Saint Obitius, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Obitius": "Oh-BIT-ee-us",
+   "Niardo": "nee-AR-doh",
+   "Oglio": "OH-lyo",
+   "Giulia": "JOO-lee-ah",
+   "Brescia": "BRESH-ah"
+  },
+  "caption_hook": "He rode into battle a knight. He came out of the river a different man.",
+  "summary": "Obitius was a twelfth-century Lombard knight who, after a bridge collapsed beneath him in battle, left the sword for a life of poverty, prayer and charity.",
+  "youtube_title": "St. Obitius: The Knight Who Left War After a Bridge Fell",
+  "hashtags": [
+   "#saintobitius",
+   "#niardo",
+   "#brescia",
+   "#valcamonica",
+   "#santobizio",
+   "#lombardy",
+   "#medievalsaints",
+   "#knightsaint",
+   "#benedictine",
+   "#conversion",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#allsaints"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "Obitius was born around 1150 in Niardo, in the province of Brescia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Tradition gives February 4 as his birthday; no document records the exact date.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "His father Gratiadeus was governor of Valcamonica.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was devoted to Saint Margaret, whose image appeared on his shield.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "An uncle founded two monasteries, and the family was closely related to Saint Constantius, the other patron of Niardo.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He became a knight and had a successful military career, earning several military honors.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He fought in the wars between Cremona and Brescia.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He married the countess Inglissenda Porro and they had four children: Jacopo, Berta, Margherita and Maffeo.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On July 7, 1191, on the Oglio River, he fought the Bergamese in what was his last battle.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A wooden bridge collapsed under the weight of the armored men and horses, and Obitius fell into the river.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "An acquaintance pulled him ashore, and he collapsed unconscious.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to his legend, he had a vision of hell.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He decided to leave arms and dedicate his life to God.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His family at first opposed him, then came to support him through his patient persuasion and prayer.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His children Margherita and Maffeo became a nun and a monk.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "For years he lived with his family in complete poverty, prayer and works of charity.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1197 he was admitted as an oblate at the monastery of Santa Giulia in Brescia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He spent the rest of his life there serving the needy, and miracles were attributed to him.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Roman Martyrology says he distributed his goods for the good of all.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He died on December 6, 1204, after bidding his family farewell, and was buried with great solemnity in the monastery church.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1498 water was reported to flow from the urn holding his relics, and again in 1553.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "His cult was approved in the jubilee year 1600.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Romanino painted frescoes of his life in San Salvatore in Brescia in 1526–7.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "After Santa Giulia was suppressed in 1797, Niardo obtained his relics, now kept in the main altar of its parish church.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Niardo",
+   "Brescia",
+   "Valcamonica",
+   "Santa Giulia"
+  ],
+  "story": [
+   "Obitius was born around 1150 in Niardo, a village in the province of Brescia, in the valley of Valcamonica. No document records his birthday, but local tradition says it was February 4. His father, Gratiadeus, was the governor of the valley, and the family was comfortable and respected.",
+   "Faith was not absent from his world. An uncle had founded two monasteries, and the family was closely related to Saint Constantius, the other patron of Niardo. Obitius himself was devoted to Saint Margaret, and her image appeared on his shield. Yet as a young man he did not choose the Church. Like his father, he became a knight.",
+   "He was strong, quick and able, and he earned several honors for his courage. He took part in the wars between Cremona and Brescia. He also married the countess Inglissenda Porro, and together they had four children: Jacopo, Berta, Margherita and Maffeo. A brilliant career seemed to lie ahead of him.",
+   "It ended on July 7, 1191, on the Oglio River in the territory of Brescia. Obitius was leading his men against the Bergamese, who were falling back. A wooden bridge could not bear the weight of so many armored men and horses, and it gave way. Men and horses fell together into the cold water, and Obitius fell with them. Weighed down by his armor, he came close to drowning.",
+   "A man he knew pulled him to the bank, and there he collapsed, unconscious. According to his legend, he then had a vision of hell. What we know is what it changed: Obitius decided, then and there, to leave the life of arms and give himself wholly to God.",
+   "That road was not quick. His wife and children could not understand the sudden change and tried to turn him back to his comfortable life. Obitius did not argue them down. He kept patiently praying and speaking with them, until their opposition turned to support. Two of his children, Margherita and Maffeo, followed him into religious life, one as a nun and one as a monk.",
+   "For several years he stayed with his family, but lived in complete poverty, in prayer and in works of mercy. In 1197, with the necessary consents at last given, he was admitted as an oblate at the Benedictine monastery of Santa Giulia in Brescia. There he spent the rest of his life, serving God and the poorest, and word spread of his charity and of miracles. The Roman Martyrology remembers him as a knight who turned to God, took up penance, and shared his goods for the good of all.",
+   "Obitius died on December 6, 1204, after saying farewell to his family. He was buried with great solemnity in the monastery church. Centuries later, in 1498, water was reported to flow from the urn that held his relics, and the same was reported again in 1553. His cult was approved in the jubilee year of 1600. Around 1526 and 1527 the painter Romanino told his life in frescoes in the church of San Salvatore in Brescia.",
+   "When Santa Giulia was suppressed in 1797, Niardo asked for its saint to be returned. His relics now rest in the main altar of the parish church there, in the village where he was born."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "feast_line: the link to Saint Nicholas is not in the sources. Reworded to use only the sourced feast date, December 6.",
+   "Story paragraph 5: it says 'the sources describe' the vision of hell as a vision, but Wikipedia calls it 'according to his legend' and the Italian source gives it as fact. It also adds a claim about what the Church asks of us that no source supports. Replaced with plain 'According to his legend' wording.",
+   "Spoken beats checked and left unchanged: word count is about 126, hook is under 14 words, and the vision of hell is correctly marked as tradition. The turn beat merges the meaning line into 'turn' and keeps the close short, which is acceptable.",
+   "Map location for Niardo (about 45.95 N, 10.34 E) is correct. Titles (Saint, oblate, not a martyr) are correct."
+  ],
+  "confidence": 86,
+  "reviewer_note": "Beats are otherwise faithful to the sources. Double-check that the feast_line rewording suits the series style, and note that the meaning line sits in the turn beat while the close beat is only the prayer."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 3099,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1338,
+   "thinking": 1114
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2163,
+   "cache_write": 6603,
+   "cache_read": 0,
+   "out": 7683,
+   "thinking": 3926
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4541,
+   "cache_write": 0,
+   "cache_read": 6603,
+   "out": 6188,
+   "thinking": 3206
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1468,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2391,
+   "thinking": 832
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Obitius",
+   "url": "https://en.wikipedia.org/wiki/Obitius"
+  },
+  {
+   "title": "Santi e Beati: Obitius",
+   "url": "https://www.santiebeati.it/dettaglio/90064"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Obitius",
+   "url": "https://nominis.cef.fr/contenus/saint/11242/Saint-Obice.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Obitius",
+   "url": "https://www.heiligenlexikon.de/BiographienO/Obitius_von_Brescia.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.9,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Obizio",
+  "display_name": "San Obizio",
+  "region": "Niardo, Italia",
+  "dates": "c. 1150 – 1204",
+  "hook": "Entró en la batalla como caballero. Salió del río como un hombre distinto.",
+  "summary": "Obizio fue un caballero lombardo del siglo XII que, después de que un puente se derrumbara bajo sus pies durante una batalla, dejó la espada por una vida de pobreza, oración y caridad.",
+  "story": [
+   "Obizio nació hacia 1150 en Niardo, una aldea de la provincia de Brescia, en el valle de Valcamónica. Ningún documento registra su fecha de nacimiento, pero según la tradición fue el 4 de febrero. Su padre, Gratiadeo, era el gobernador del valle, y la familia vivía con holgura y gozaba de respeto.",
+   "La fe no estaba ausente de su mundo. Un tío suyo había fundado dos monasterios, y la familia estaba estrechamente emparentada con san Constancio, el otro patrono de Niardo. El propio Obizio era devoto de santa Margarita, y su imagen aparecía en su escudo. Sin embargo, de joven no eligió la Iglesia. Como su padre, se hizo caballero.",
+   "Era fuerte, ágil y hábil, y se ganó varios honores por su valentía. Participó en las guerras entre Cremona y Brescia. También se casó con la condesa Inglissenda Porro, y juntos tuvieron cuatro hijos: Jacopo, Berta, Margarita y Maffeo. Parecía que le esperaba una carrera brillante.",
+   "Esta carrera terminó el 7 de julio de 1191, en el río Oglio, en el territorio de Brescia. Obizio dirigía a sus hombres contra los bergamascos, que se replegaban. Un puente de madera no pudo soportar el peso de tantos hombres y caballos blindados, y cedió. Hombres y caballos cayeron juntos en el agua fría, y Obizio cayó con ellos. Con el peso de su armadura, estuvo a punto de ahogarse.",
+   "Un hombre que lo conocía lo sacó a la orilla, y allí se desplomó inconsciente. Según su leyenda, tuvo entonces una visión del infierno. Lo que sabemos es lo que esto cambió: Obizio decidió, en ese mismo instante, abandonar la vida de las armas y entregarse por completo a Dios.",
+   "Ese camino no fue rápido. Su esposa y sus hijos no comprendían el cambio repentino e intentaron devolverlo a su vida cómoda. Obizio no discutió para convencerlos. Siguió orando y hablando con ellos con paciencia, hasta que su oposición se convirtió en apoyo. Dos de sus hijos, Margarita y Maffeo, siguieron su vida religiosa, ella como monja y él como monje.",
+   "Durante varios años permaneció con su familia, pero vivió en absoluta pobreza, en oración y en obras de misericordia. En 1197, cuando por fin se dieron los consentimientos necesarios, fue admitido como oblato en el monasterio benedictino de Santa Julia de Brescia. Allí pasó el resto de su vida, sirviendo a Dios y a los más pobres, y se extendió la fama de su caridad y de los milagros. El Martirologio Romano lo recuerda como a un caballero que se volvió a Dios, abrazó la penitencia y compartió sus bienes para el bien de todos.",
+   "Obizio murió el 6 de diciembre de 1204, después de despedirse de su familia. Fue sepultado con gran solemnidad en la iglesia del monasterio. Siglos después, en 1498, se informó que el agua fluía de la urna que contenía sus reliquias, y lo mismo se informó de nuevo en 1553. Su culto fue aprobado en el año jubilar de 1600. Hacia 1526 y 1527, el pintor Romanino narró su vida en frescos de la iglesia de San Salvador de Brescia.",
+   "Cuando Santa Julia fue suprimida en 1797, Niardo pidió que se devolviera su santo. Sus reliquias descansan hoy en el altar mayor de la iglesia parroquial de esa localidad, en el pueblo donde nació."
+  ],
+  "prayer": "San Obizio, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Niardo",
+   "Brescia",
+   "Valcamónica",
+   "Santa Julia"
+  ]
+ },
+ "books": [],
+ "caption": "He rode into battle a knight. He came out of the river a different man.\n✝ A forgotten saint, every morning. Follow along.\n\nOn his feast day, December sixth, meet a knight the world forgot.\n\nSaint Obitius · Feast day: December 6\nObitius was a twelfth-century Lombard knight who, after a bridge collapsed beneath him in battle, left the sword for a life of poverty, prayer and charity.\n\nSaint Obitius, pray for us. 🕯\n\nSave this to pray with again next December 6.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintobitius #niardo",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-06/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-06/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-06/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-06/art.jpg"
+ },
+ "review_message_id": 331
+}
