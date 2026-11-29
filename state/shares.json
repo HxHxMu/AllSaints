@@ -21,7 +21,12 @@
   "platform": "facebook",
   "message": "Advent begins today. St. Ambrose wrote this hymn for his people in Milan sixteen centuries ago: all eight of his stanzas, in Latin, with English on screen. Veni, redemptor gentium. 🕯",
   "link": "https://youtu.be/GDp51tse34g",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "1467770969743786_122116769655533211",
+   "url": "https://www.facebook.com/122099914461533211/posts/122116769655533211"
+  },
+  "posted_at": "2026-11-29T12:50+00:00"
  },
  {
   "id": "veni-redemptor-gentium-instagram",
@@ -31,7 +36,13 @@
   "link": "https://youtu.be/GDp51tse34g",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/sung-veni-redemptor-gentium/teaser.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/sung-veni-redemptor-gentium/teaser-cover.jpg",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "media_id": "18134062954877734",
+   "permalink": "https://www.instagram.com/reel/DgU3ruxBXgm/",
+   "location_id": null
+  },
+  "posted_at": "2026-11-29T12:50+00:00"
  },
  {
   "id": "the-virgin-today-facebook",
