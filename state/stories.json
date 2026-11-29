@@ -215,5 +215,11 @@
   "facebook_video": true,
   "status": "pending",
   "note": "Reminder: Lives of the Saints begins tomorrow evening."
+ },
+ {
+  "id": "music-2026-11-29",
+  "at": "2026-11-29T15:00-05:00",
+  "status": "skipped",
+  "reason": "another post (lots-margaret-teaser-story)"
  }
 ]
