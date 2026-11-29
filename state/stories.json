@@ -146,13 +146,11 @@
  },
  {
   "id": "lots-margaret-teaser-story",
-  "at": "2026-11-28T19:30:00-05:00",
+  "at": "2026-11-29T12:30:00-05:00",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/teaser-story.mp4",
   "facebook_video": true,
   "status": "pending",
-  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand.",
-  "attempts": 3,
-  "error": "Story container failed: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18128215924932611'}"
+  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand. Reposted 2026-11-29 12:30 ET: the first file (120 Mbps) was rejected by Instagram, re-encoded to 16 Mbps."
  },
  {
   "id": "lots-margaret-tomorrow-story",
