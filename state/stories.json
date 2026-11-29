@@ -150,7 +150,9 @@
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/teaser-story.mp4",
   "facebook_video": true,
   "status": "pending",
-  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand."
+  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Nov 30, 7:30 PM) by hand.",
+  "attempts": 1,
+  "error": "Story container failed: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18128214856932611'}"
  },
  {
   "id": "lots-margaret-tomorrow-story",
