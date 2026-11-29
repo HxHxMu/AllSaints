@@ -2,7 +2,7 @@
 
 Track 9 of [Blue Chant, Volume II](chants.md): Ambrose's evening hymn, sung at the lighting of the lamps. New melody (Suno or Gemini), not the chant. Not committed.
 
-Audio: none yet.
+Audio: `work/sung/bc2/09/audio.wav`, 4:35 (Suno, downloaded 2026-11-28). All 8 stanzas in order; Whisper hears *te vox canora concrepet* repeated ~1:46–2:26. Luis: "it's ok" (Nov 28), kept as is.
 
 | | |
 |---|---|

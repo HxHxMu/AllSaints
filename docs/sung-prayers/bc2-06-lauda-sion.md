@@ -2,7 +2,7 @@
 
 Track 6 of [Blue Chant, Volume II](chants.md): the Sequence of Corpus Christi, sung at Mass before the Gospel. New melody (Suno), not the chant. Not committed.
 
-Audio: none yet.
+Audio: `work/sung/bc2/06/audio.wav`, 6:34 (Suno, downloaded 2026-11-28). Whisper (small) hears strophes in order from 0:30 to the closing Amen at 6:22; flagged for listening: a repeated "Quod non capis" ~3:02–3:16, and 6a/6b possibly skipped at the Part 1/2 join (~3:21–3:31). Luis: "it's ok" (Nov 28), kept as is.
 
 | | |
 |---|---|

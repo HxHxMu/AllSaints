@@ -1,5 +1,7 @@
 # C01 · Te Deum laudamus — test sheet
 
+**Update 2026-11-28:** the Suno take (new melody) now sings both parts: Part 1 from `55c6003d` (to *Spiritum*, 3:09), Part 2 (*Tu Rex gloriae* … *numerari*, from take B `4163e77a`, syllable-split lyrics because the plain ones were flagged) joined as `081865ea`, 5:40, at `work/sung/bc2/10/audio.wav`. Whisper hears Part 2 at 3:21–4:45, then a stray repeat of the *Tu devicto* strophe at ~5:15, and Part 1 loops *Pleni sunt coeli* around 2:13–2:44. Part 3 (*Salvum fac* …) is not sung: end the track at *numerari* or add it later.
+
 **Test** of the sung-chants idea ([chants.md](chants.md)): does Suno follow the real chant melody? Planned release **Thursday, Dec 31, 2026** (year's end) if the test works. Not committed.
 
 | | |

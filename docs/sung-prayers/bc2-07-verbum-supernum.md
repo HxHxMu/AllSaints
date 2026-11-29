@@ -2,7 +2,7 @@
 
 Track 7 of [Blue Chant, Volume II](chants.md): the Lauds hymn of Corpus Christi, whose last two stanzas are *O salutaris hostia*. New melody (Suno or Gemini), not the chant. Not committed.
 
-Audio: none yet.
+Audio: `work/sung/bc2/07/audio.wav`, 5:05 (Suno, downloaded 2026-11-28). All stanzas in order; Whisper hears the last two lines of stanza 1 repeated ~2:30–3:11, and an extra Amen (4:21) with *O salutaris* returning at ~4:51. Luis: "it's ok" (Nov 28), kept as is.
 
 | | |
 |---|---|
