@@ -165,8 +165,16 @@
   "at": "2026-11-29T20:30:00-05:00",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/tomorrow-story.mp4",
   "facebook_video": true,
-  "status": "pending",
-  "note": "Advent Sunday reminder: Lives of the Saints begins tomorrow evening."
+  "status": "posted",
+  "note": "Advent Sunday reminder: Lives of the Saints begins tomorrow evening.",
+  "posted": {
+   "media_id": "18126092338965979",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4041482425082506144"
+  },
+  "posted_at": "2026-11-29T20:30-05:00",
+  "facebook": {
+   "id": "3523754977804550"
+  }
  },
  {
   "id": "lots-john-teaser-story",
