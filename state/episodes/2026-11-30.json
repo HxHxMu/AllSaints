@@ -1,8 +1,8 @@
 {
  "id": "2026-11-30",
  "date": "2026-11-30",
- "status": "approved",
- "updated": "2026-11-24T15:14:44+00:00",
+ "status": "published",
+ "updated": "2026-11-30T12:34:06+00:00",
  "saint": {
   "qid": "Q251060",
   "name": "Saint Frumentius",
@@ -349,7 +349,8 @@
    "Tiro",
    "Alejandría",
    "mar Rojo"
-  ]
+  ],
+  "slug": "frumencio"
  },
  "books": [],
  "caption": "He reached Ethiopia as a captive. He came back as its first bishop.\n✝ A forgotten saint, every morning. Follow along.\n\nOn his feast, meet a captive boy who became the first bishop of Ethiopia.\n\nSaint Frumentius · Feast day: November 30\nSaint Frumentius, a boy from Tyre taken into service at the court of Aksum, later returned from Alexandria as the first bishop of Ethiopia.\n\nGod can bring light even out of captivity. Saint Frumentius, pray for us. 🕯\n\nSend this to a merchant who could use a patron today.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintfrumentius #aksum",
@@ -360,5 +361,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-11-30/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-11-30/art.jpg"
  },
- "review_message_id": 272
+ "review_message_id": 272,
+ "slug": "frumentius",
+ "published": {
+  "media_id": "18064512464799314",
+  "permalink": "https://www.instagram.com/reel/DgXaLAYBme3/",
+  "location_id": null
+ },
+ "published_at": "2026-11-30T07:30-05:00",
+ "facebook": {
+  "id": "1186612423714372",
+  "url": "https://www.facebook.com/reel/1186612423714372/",
+  "published_at": "2026-11-30T07:32-05:00"
+ },
+ "threads": {
+  "id": "17911288023599586",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgXaX6ph-Hh",
+  "published_at": "2026-11-30T07:33-05:00"
+ },
+ "youtube": {
+  "id": "2SxLr-chIAU",
+  "url": "https://youtube.com/shorts/2SxLr-chIAU",
+  "privacy": "public",
+  "published_at": "2026-11-30T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of November",
+   "Saints of Africa"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Africa",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7713941563495467038",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-11-30T07:34-05:00"
+ }
 }
