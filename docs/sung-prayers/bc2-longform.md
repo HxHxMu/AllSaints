@@ -10,7 +10,7 @@ Built 2026-11-29 (all under `work/blue-chant/vol2/`, gitignored; rebuild with th
 
 **Choices to know about:**
 - 06 *Lauda Sion*: the audio skips stanza 6 (*Sub diversis speciebus*), so no card for it.
-- 02 *Splendor*: Luis's fixed take (2026-11-30: 0.14 s off the start, the reprise of stanzas 1–2 cut, 4:28; old one kept as `bc2/02/audio-full-with-reprise.wav`). The doxology (*Deo Patri sit gloria*, our English) is added as a card.
+- 02 *Splendor*: Luis's fixed take (2026-11-30: reprise of stanzas 1–2 cut, cropped to 4:25.6 with a fade out, same start as the original; old one kept as `bc2/02/audio-full-with-reprise.wav`). The doxology (*Deo Patri sit gloria*, our English) is added as a card.
 - 10 *Te Deum*: English is Lasance (1911), 8 cards.
 - Open audio issues: Te Deum stray repeat ~5:15 and no Part 3; repeats flagged in 06/07/09 (Luis: ok).
 
