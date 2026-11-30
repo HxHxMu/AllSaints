@@ -33,4 +33,4 @@ Spare: *Ubi caritas* (attr. St. Paulinus of Aquileia), *O virtus Sapientiae* (Hi
 
 Latin checked against a public-domain edition · PD English (Neale, Chambers, Caswall, Bigg…) or ours, labelled · attribution wording · style prompt + lyrics (≤3 min for Lyria; longer hymns in parts or selected stanzas, said on screen) · phonetic fallback · credit.
 
-Then the long-form video (~45–60 min) and per-track clips, as with Volume I.
+Long-form video built (album twice, 1:53): [bc2-longform.md](bc2-longform.md). Per-track clips still to do, as with Volume I.
