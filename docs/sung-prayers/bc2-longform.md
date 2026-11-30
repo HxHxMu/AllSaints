@@ -1,16 +1,16 @@
 # Blue Chant II · long-form video (album played twice)
 
-Built 2026-11-29 (all under `work/blue-chant/vol2/`, gitignored; rebuild with the scripts there). 1:53:06, 1920×1080, 24 fps: the album twice, back to back. Not uploaded yet.
+Built 2026-11-29 (all under `work/blue-chant/vol2/`, gitignored; rebuild with the scripts there). 1:50:26, 1920×1080, 24 fps: the album twice, back to back. Not uploaded yet.
 
 **Look:** Meta AI loop of the friar at the double bass (`loop-meta-half.mp4`, 39.8 s, half speed), cover art `art.jpg`. Each track opens with a 4 s lead-in and a title card (numeral, title, saint). Latin large and English below in the open area to the right; one card per stanza.
 
 **Timings:** exact, from Suno's lyric alignment of each clip (`timings.json`; clip ids in the Suno playlist "Blue Chant Vol II"; 08 = `f690ca87`, 10 = `081865ea`). Text from the sheets via `parse_text.py` → `texts.json`.
 
-**Pipeline:** `build.py all` renders one segment per track (crf 18, ~6 GB per pass), `build.py concat` joins them twice + a 14 s credits card. Track X is padded so the album is a whole number of loops (the second pass starts on the same frame). `out/blue-chant-vol2-longform.mp4` is 11.9 GB; `…-small.mp4` (6 Mbps cap) is the one to upload.
+**Pipeline:** `build.py all` renders one segment per track (crf 18, ~6 GB per pass), `build.py concat` joins them twice + a 14 s credits card. Track X is padded so the album is a whole number of loops (the second pass starts on the same frame). `out/blue-chant-vol2-longform.mp4` is 11.7 GB (too big to upload; make a 6 Mbps re-encode first).
 
 **Choices to know about:**
 - 06 *Lauda Sion*: the audio skips stanza 6 (*Sub diversis speciebus*), so no card for it.
-- 02 *Splendor*: the doxology (*Deo Patri sit gloria*, our English) is added as a card; stanzas 1–2 return at the end of the audio and the cards repeat.
+- 02 *Splendor*: Luis's fixed take (2026-11-30: 0.14 s off the start, the reprise of stanzas 1–2 cut, 4:28; old one kept as `bc2/02/audio-full-with-reprise.wav`). The doxology (*Deo Patri sit gloria*, our English) is added as a card.
 - 10 *Te Deum*: English is Lasance (1911), 8 cards.
 - Open audio issues: Te Deum stray repeat ~5:15 and no Part 3; repeats flagged in 06/07/09 (Luis: ok).
 

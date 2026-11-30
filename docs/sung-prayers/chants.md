@@ -17,7 +17,7 @@ The guides and scores stay in `work/sung/bc2/guides/` in case that changes.
 | # | Hymn | Words by | Notes | Status (Nov 18) |
 |---|---|---|---|---|
 | 01 | *Aeterne rerum conditor* (at cockcrow) | St. Ambrose; Augustine names it as his | Ambrose's original text, not the 1632 Roman revision | **audio** 6:00 (`work/sung/bc2/01/`) |
-| 02 | *Splendor paternae gloriae* (morning) | St. Ambrose | | **audio** 5:56 (`bc2/02/`, Suno `40989572`) |
+| 02 | *Splendor paternae gloriae* (morning) | St. Ambrose | | **audio** 4:28 (`bc2/02/`, fixed take of Suno `40989572`, reprise cut) |
 | 03 | *Vexilla regis prodeunt* | St. Venantius Fortunatus (569) | | **audio** 5:54 (`bc2/03/`), Amen kept |
 | 04 | *Pange lingua gloriosi proelium* | St. Venantius Fortunatus | not Aquinas's *Pange lingua* | **audio** 5:32 (`bc2/04/`) |
 | 05 | *Adoro te devote* | **attributed** to St. Thomas Aquinas (debated) | replaces Aquinas's *Pange lingua*, which is already sung prayer 06 | **audio** 5:20 (`bc2/05/`) |
@@ -33,4 +33,4 @@ Spare: *Ubi caritas* (attr. St. Paulinus of Aquileia), *O virtus Sapientiae* (Hi
 
 Latin checked against a public-domain edition · PD English (Neale, Chambers, Caswall, Bigg…) or ours, labelled · attribution wording · style prompt + lyrics (≤3 min for Lyria; longer hymns in parts or selected stanzas, said on screen) · phonetic fallback · credit.
 
-Long-form video built (album twice, 1:53): [bc2-longform.md](bc2-longform.md). Per-track clips still to do, as with Volume I.
+Long-form video built (album twice, 1:50): [bc2-longform.md](bc2-longform.md). Per-track clips still to do, as with Volume I.
