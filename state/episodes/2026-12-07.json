@@ -1,0 +1,380 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "status": "review",
+ "updated": "2026-11-30T10:24:27+00:00",
+ "saint": {
+  "qid": "Q1627230",
+  "name": "Saint Burgundofara",
+  "display_name": "St. Burgundofara",
+  "dates": "c. 595 – c. 657",
+  "region": "Faremoutiers, France",
+  "feast": "December 7",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q1627230",
+  "name": "Burgundofara",
+  "links": 11,
+  "enwiki": "Burgundofara",
+  "images": [
+   "Champeaux%20%2877%29%20Coll%C3%A9giale%20Saint-Martin%20Statue%20de%20Sainte-Fare.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Saint Fara",
+  "birth": 595,
+  "death": 656,
+  "lon": 2.996111111,
+  "lat": 48.800277777,
+  "selection_reason": "Burgundofara has the most vivid, well-sourced story: consecrated as a child by Columbanus, she defied her father's threats of marriage and founded the great double monastery of Faremoutiers. She also gives a change from Italy after Obitius, and her cult is attested by Santi e Beati, Nominis and the Ökumenisches Heiligenlexikon.",
+  "catholic_veneration": "Canonized by long-standing cult (pre-congregation) and listed in the Roman Martyrology as Saint Burgundofara (Fare), virgin and abbess, on April 3. December 7 is her commemoration in local French tradition (Meaux and Faremoutiers), so the editor should confirm this before posting."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Burgundofara",
+   "display_name": "St. Burgundofara",
+   "dates": "c. 595 – c. 657",
+   "region": "Faremoutiers, France",
+   "feast": "December 7",
+   "martyr": false
+  },
+  "portrait": "A Frankish abbess of the seventh century in a plain dark habit with a white veil, holding in one hand a small model of the monastery church and in the other a closed book of the rule. Behind her stands a simple stone Merovingian church with a round-arched doorway, set against gentle green hills of the Brie countryside.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A girl consecrated to God refused the husband her father chose.",
+    "visual": "art",
+    "scene": "A young Frankish noblewoman in a long veiled tunic and mantle stands firmly at the door of a small stone church, her hands folded in prayer. Behind her in a timber-and-stone hall, her father in a Merovingian nobleman's tunic and cloak gestures toward a waiting suitor."
+   },
+   {
+    "role": "who",
+    "text": "Saint Burgundofara, called Fare, lived in the seventh century near Meaux, France.",
+    "visual": "map",
+    "lat": 48.78,
+    "lon": 3.0,
+    "place": "Faremoutiers · France"
+   },
+   {
+    "role": "story",
+    "text": "In her youth, the Irish monk Columbanus visited her family. Her biographer says he consecrated her to God.",
+    "visual": "art",
+    "scene": "In the hall of a Frankish noble house, an Irish monk in a rough hooded habit rests his hand in blessing on the head of a kneeling young girl. Her parents and brothers stand around them in seventh-century Frankish dress."
+   },
+   {
+    "role": "story",
+    "text": "Jonas tells of a grave illness, and a promise of freedom her father broke.",
+    "visual": "art",
+    "scene": "The young woman lies pale on a simple bed in a Frankish house, while a monk prays beside her with folded hands. Her father stands at the foot of the bed, troubled, in a nobleman's tunic."
+   },
+   {
+    "role": "story",
+    "text": "When pressure returned, she sought refuge in a church. Abbot Eustasius and the bishop persuaded her father to relent.",
+    "visual": "art",
+    "scene": "Inside a small Merovingian stone church with round arches and oil lamps, the young woman kneels near the altar. A monastic abbot and a bishop in vestments speak gently with her father, who lowers his head."
+   },
+   {
+    "role": "story",
+    "text": "She then founded Faremoutiers on family land, a monastery for women and men. Noble women came to join her.",
+    "visual": "art",
+    "scene": "On a green hillside in the Brie, a young abbess in a dark habit and white veil stands before a new stone church and timber monastic buildings. Veiled women of noble families arrive on the path, while a few laborers in plain tunics work nearby."
+   },
+   {
+    "role": "turn",
+    "text": "For forty years she was abbess, guiding her nuns and their lands. She gave nearly all she owned to the monastery. Holiness begins with a free yes to God.",
+    "visual": "art",
+    "scene": "The abbess sits at a wooden table in the monastery, a parchment before her, as a scribe writes and nuns in dark habits and white veils stand quietly around her. Through an arched window the church and fields of the monastery can be seen."
+   },
+   {
+    "role": "close",
+    "text": "Saint Burgundofara, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Burgundofara": "Bur-GUN-doh-FAH-rah",
+   "Fare": "FAHR",
+   "Meaux": "MOH",
+   "Faremoutiers": "FAHR-moo-tee-AY",
+   "Columbanus": "Col-um-BAY-nus",
+   "Eustasius": "yoo-STAY-shus",
+   "Jonas": "JOH-nus"
+  },
+  "caption_hook": "Consecrated to God in her youth, she held to her vocation when her family wanted her married.",
+  "summary": "Burgundofara, a Frankish noblewoman of the seventh century, kept her vocation against her family's marriage plans and founded the monastery of Faremoutiers, which she led for forty years.",
+  "youtube_title": "St. Burgundofara: She Refused Marriage and Founded an Abbey",
+  "hashtags": [
+   "#saintburgundofara",
+   "#faremoutiers",
+   "#saintfare",
+   "#meaux",
+   "#columbanus",
+   "#abbess",
+   "#eyeailments",
+   "#cinisi",
+   "#merovingian",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Fare? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Burgundofara, also called Fara or Fare, was a Frankish abbess of the seventh century from the region of Meaux.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was born around 595 into a noble family near Meaux.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her father, Chagneric (Agneric), was close to the court of Theodebert II, king of Austrasia; her mother was Leodegund.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her brothers included Chagnoald, a monk in the circle of Luxeuil, and Burgundofaro, later bishop of Meaux and known as Saint Faro.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Columbanus, expelled from Luxeuil in 610, was received by her family, and Jonas of Bobbio links this visit to her religious calling.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to Jonas, Columbanus blessed and consecrated her as a child or young woman.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Jonas of Bobbio stayed at the community and knew her personally.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In Jonas's account she wished for religious life while her father intended marriage; a grave illness, the prayer of Eustasius and a later-broken paternal promise are part of the story.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "When pressure for marriage resumed, she took refuge in a church at Meaux and resisted threats from her family.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Abbot Eustasius and Bishop Gondoald of Meaux persuaded her father to let her choose her vocation, and she was consecrated.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Scholars caution that the dramatic episodes of this account depend on hagiographic elaboration.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She founded a monastery at Eboriac on lands tied to her family; the place was later named Faremoutiers.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Faremoutiers was a double monastery for women and men, and women of eminent families joined it.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her brothers Chagnoald and Waldebert were named by Jonas as instructing the community.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She served as abbess for forty years.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Anglo-Saxon royal women, including Earcongotha, daughter of Eorcenberht of Kent, were among those drawn to the monastery.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "A testament attributed to her survives in medieval copies, often dated around 633; she left nearly all her property to the monastery, except a share in a villa at Louvres given to her siblings in exchange for not interfering.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "According to Jonas, she refused to accept the position of the monk Agrestius, who contested Luxeuil practices, and sent him away.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She died after a long illness, in 657 according to the Roman Martyrology; modern scholars do not agree on the date, which Wikipedia places between 643 and 675.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was buried near the altar of a nearby church; decades later Abbot Majolus exposed her relics for public veneration.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1622, according to tradition, a blind nun of the monastery touched her eyes with a relic of Burgundofara and regained her sight; the bishop of Meaux took affidavits.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She is invoked for eye ailments and the blind.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "She is patron saint of Cinisi, Sicily; her relics were brought from Cinisi to Sterling Heights, Michigan, in 2024 for a centenary celebration.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The abbey was suppressed during the French Revolution; Benedictine nuns re-established it around 1930.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "The Roman Martyrology commemorates her on December 7 at Faremoutiers.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "Burgundofara, known in France as Fare, was born around the year 595 into a noble Frankish family near Meaux, east of Paris. Her father, called Chagneric in the sources, stood close to the court of Theodebert II, king of Austrasia. Her mother was named Leodegund. Two of her brothers became well known: Chagnoald, who belonged to the circle of monks around Luxeuil, and Burgundofaro, later bishop of Meaux and venerated as Saint Faro. In Frankish aristocratic life, land, marriage alliances and church careers were tightly bound together, so her family's choices were never only private ones.",
+   "Into this world came the Irish monk Columbanus. Expelled from Luxeuil in 610, he travelled through lands where powerful families offered him hospitality, and Jonas of Bobbio reports that he was received in the house of Burgundofara's father. Jonas, who wrote the life of Columbanus and of his disciples, later stayed at her monastery and knew her personally, which is rare for a woman of the early Middle Ages. According to his account, Columbanus blessed the family and consecrated the young Burgundofara to God. Scholars read this scene carefully: it likely reflects a real bond between her family and the followers of Columbanus, while also expressing, in the manner of saints' lives, a sense of spiritual destiny.",
+   "The most famous part of her story is the conflict over marriage. In Jonas's telling, Burgundofara wished to give her life to God, while her father meant her to marry. She fell gravely ill. Through the prayer of the abbot Eustasius, Columbanus's successor, she was relieved, and her father promised to release her from the match, but tradition holds that he did not keep his word. When the pressure returned, she sought refuge in a church at Meaux and held firm against threats from her family. At last Eustasius and Bishop Gondoald of Meaux persuaded her father to let her follow her vocation, and she was consecrated. Historians remind us that such accounts were shaped by the tastes of monastic writers, and that a noble daughter's marriage also carried real questions of property and power. Still, the heart of the story stands: a young woman chose her calling and stayed with it.",
+   "On lands connected with her family, Burgundofara founded a monastery at a place called Eboriac, which later took the name Faremoutiers, meaning Fare's monastery. Modern scholars do not agree on the exact date, though it belongs to the early decades of the seventh century. It followed the way of life of Luxeuil and Columbanus. It became a double monastery, with women at its center and men serving the community. Jonas names Chagnoald and Waldebert among those who helped instruct the nuns. Women of leading families were drawn there, including, according to later writers, Anglo-Saxon royal women such as Earcongotha, daughter of King Eorcenberht of Kent. For forty years Burgundofara was its abbess.",
+   "Her holiness had a practical side. A testament attributed to her survives in medieval copies, usually dated around 633. In it she gave nearly all her property to the monastery, keeping only a share in a villa at Louvres, which she handed to her siblings in return for their promise not to interfere with her gift. Jonas also tells that when the monk Agrestius contested certain practices of Luxeuil and sought support in other communities, she refused his position and sent him away, standing as guardian of the way she had received. Her authority was real, though always exercised alongside bishops, abbots and her own family.",
+   "The Roman Martyrology places her death in 657, though scholars do not agree on the year; one modern source says only that it fell between 643 and 675. She died after a long illness and was buried near the altar of a church close to the monastery. A few decades later Abbot Majolus brought her relics out for public veneration. In 1622, tradition holds, a nun of Faremoutiers who had lost her sight touched her eyes with a bone of Burgundofara, and after the bone was applied a third time she saw again. The bishop of Meaux gathered sworn statements about the cure. Burgundofara is invoked for the blind and for eye ailments.",
+   "Her memory has travelled far. She is patron saint of Cinisi in Sicily, and in 2024 her relics were carried from Cinisi to Sterling Heights, Michigan, for the hundredth anniversary of a society devoted to her. At Faremoutiers the old abbey was suppressed in the French Revolution. Benedictine nuns settled there again around 1930, and a small community still prays on the hill where she once led her sisters. The Church remembers her on December 7."
+  ],
+  "patronages": [
+   "Cinisi",
+   "eye ailments",
+   "the blind"
+  ],
+  "places": [
+   "Faremoutiers",
+   "Meaux",
+   "Champeaux",
+   "Cinisi"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story paragraph 6 says the nun regained sight 'after repeated prayer'. The source says she applied the bone to her eyes three times and her sight was restored after the third. Fixed to match.",
+   "Story paragraph 6 says 'This is why Burgundofara is invoked for the blind and for eye ailments.' No source states this causal link. Her patronage of eye ailments is attested, but its origin is not. Fixed by dropping the causal claim.",
+   "Spoken beats checked: they run about 127 words, the hook is 11 words, and the who line is 12. Facts, dates and titles are supported, and the map pin at Faremoutiers is correct. Legend is attributed to Jonas in beat 2, and beat 3 continues that account. No change needed."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Beat 3 states the refuge in a church and the intervention of Eustasius and the bishop without 'Jonas says' or 'tradition holds'. It leans on the Jonas attribution in beat 2 (Santi e Beati uses 'avrebbe'). Wikipedia says the church was at Soissons and Columbanus healed her, while the Catholic sources say Meaux and Eustasius. The script follows the Catholic sources and keeps the church unnamed."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1495,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 725,
+   "thinking": 477
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2069,
+   "cache_write": 11527,
+   "cache_read": 0,
+   "out": 12923,
+   "thinking": 8173
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5548,
+   "cache_write": 0,
+   "cache_read": 11527,
+   "out": 6344,
+   "thinking": 5800
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 2022,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3297,
+   "thinking": 926
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Burgundofara",
+   "url": "https://en.wikipedia.org/wiki/Burgundofara"
+  },
+  {
+   "title": "Santi e Beati: Burgundofara",
+   "url": "https://www.santiebeati.it/dettaglio/90270"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Burgundofara",
+   "url": "https://nominis.cef.fr/contenus/saint/9507/Sainte-Fare.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Burgundofara",
+   "url": "https://www.heiligenlexikon.de/BiographienF/Fara_Burgundofara.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 62.3,
+ "narrator": "gemini:Riko",
+ "es": {
+  "display_name": "Santa Burgundofara",
+  "name": "Santa Burgundofara",
+  "region": "Faremoutiers, Francia",
+  "dates": "c. 595 – c. 657",
+  "hook": "Consagrada a Dios en su juventud, se mantuvo firme en su vocación cuando su familia quería verla casada.",
+  "summary": "Burgundofara, noble franca del siglo VII, conservó su vocación frente a los planes de matrimonio de su familia y fundó el monasterio de Faremoutiers, que dirigió durante cuarenta años.",
+  "story": [
+   "Burgundofara, conocida en Francia como Fare, nació hacia el año 595 en una noble familia franca cercana a Meaux, al este de París. Su padre, llamado Chagneric en las fuentes, estaba muy cerca de la corte de Teodeberto II, rey de Austrasia. Su madre se llamaba Leodegunda. Dos de sus hermanos alcanzaron renombre: Chagnoaldo, que formó parte del círculo de monjes en torno a Luxeuil, y Burgundofaro, después obispo de Meaux y venerado como San Faro. En la vida aristocrática franca, la tierra, las alianzas matrimoniales y las carreras eclesiásticas estaban estrechamente unidas, así que las decisiones de su familia nunca fueron solo asuntos privados.",
+   "A este mundo llegó el monje irlandés Columbano. Expulsado de Luxeuil en el año 610, viajó por tierras donde familias poderosas le ofrecían hospitalidad, y Jonás de Bobbio relata que fue acogido en la casa del padre de Burgundofara. Jonás, que escribió la vida de Columbano y la de sus discípulos, estuvo más tarde en su monasterio y la conoció personalmente, algo poco común en una mujer de la alta Edad Media. Según su relato, Columbano bendijo a la familia y consagró a la joven Burgundofara a Dios. Los estudiosos leen esta escena con cuidado: probablemente refleja un vínculo real entre su familia y los seguidores de Columbano, al tiempo que expresa, como es propio de las vidas de santos, un sentido de destino espiritual.",
+   "La parte más conocida de su historia es el conflicto por el matrimonio. En el relato de Jonás, Burgundofara deseaba entregar su vida a Dios, mientras que su padre quería casarla. Ella cayó gravemente enferma. Gracias a la oración del abad Eustasio, sucesor de Columbano, recuperó la salud, y su padre prometió liberarla del compromiso; sin embargo, según la tradición, no cumplió su palabra. Cuando volvió la presión, ella buscó refugio en una iglesia de Meaux y se mantuvo firme ante las amenazas de su familia. Finalmente, Eustasio y el obispo Gondoaldo de Meaux persuadieron a su padre de permitirle seguir su vocación, y ella fue consagrada. Los historiadores recuerdan que estos relatos estaban moldeados por los gustos de los escritores monásticos, y que el matrimonio de una hija noble también entrañaba cuestiones reales de patrimonio y poder. Aun así, el núcleo de la historia permanece: una joven eligió su llamada y perseveró en ella.",
+   "En tierras vinculadas a su familia, Burgundofara fundó un monasterio en un lugar llamado Eboriaco, que más tarde tomó el nombre de Faremoutiers, es decir, el monasterio de Fare. Los estudiosos modernos no coinciden en la fecha exacta, aunque corresponde a las primeras décadas del siglo VII. Siguió el modo de vida de Luxeuil y de Columbano. Llegó a ser un monasterio doble, con las mujeres en el centro y hombres que servían a la comunidad. Jonás menciona a Chagnoaldo y a Waldeberto entre quienes ayudaron a instruir a las monjas. Mujeres de familias destacadas se sintieron atraídas por el lugar, entre ellas, según escritores posteriores, mujeres de la realeza anglosajona, como Earcongota, hija del rey Eorcenberto de Kent. Durante cuarenta años Burgundofara fue su abadesa.",
+   "Su santidad tuvo también un lado práctico. Se conserva en copias medievales un testamento atribuido a ella, fechado habitualmente hacia el año 633. En él entregó casi todos sus bienes al monasterio, reservando solo una parte de una villa en Louvres, que cedió a sus hermanos a cambio de que prometieran no interferir en su donación. Jonás narra también que, cuando el monje Agresio cuestionó ciertas prácticas de Luxeuil y buscó apoyo en otras comunidades, ella rechazó su postura y lo despidió, como guardiana del camino que había recibido. Su autoridad fue real, aunque siempre ejercida junto a obispos, abades y su propia familia.",
+   "El Martirologio Romano sitúa su muerte en el año 657, aunque los estudiosos no coinciden en la fecha; una fuente moderna solo afirma que ocurrió entre 643 y 675. Murió tras una larga enfermedad y fue sepultada cerca del altar de una iglesia próxima al monasterio. Unas décadas después, el abad Majolo trasladó sus reliquias para la veneración pública. Según la tradición, en 1622 una monja de Faremoutiers que había perdido la vista tocó sus ojos con un hueso de Burgundofara, y tras aplicarlo por tercera vez recuperó la visión. El obispo de Meaux reunió declaraciones juradas sobre la curación. Burgundofara es invocada por los ciegos y por las enfermedades de los ojos.",
+   "Su memoria ha viajado lejos. Es patrona de Cinisi, en Sicilia, y en 2024 sus reliquias fueron llevadas de Cinisi a Sterling Heights, en Míchigan, con motivo del centenario de una sociedad dedicada a ella. En Faremoutiers, la antigua abadía fue suprimida durante la Revolución Francesa. Hacia 1930 volvieron a establecerse allí monjas benedictinas, y una pequeña comunidad sigue orando en la colina donde ella condujo en otro tiempo a sus hermanas. La Iglesia la recuerda el 7 de diciembre."
+  ],
+  "prayer": "Santa Burgundofara, ruega por nosotros.",
+  "patronages": [
+   "Cinisi",
+   "enfermedades de los ojos",
+   "los ciegos"
+  ],
+  "places": [
+   "Faremoutiers",
+   "Meaux",
+   "Champeaux",
+   "Cinisi"
+  ]
+ },
+ "books": [],
+ "caption": "Consecrated to God in her youth, she held to her vocation when her family wanted her married.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Burgundofara · Feast day: December 7\nBurgundofara, a Frankish noblewoman of the seventh century, kept her vocation against her family's marriage plans and founded the monastery of Faremoutiers, which she led for forty years.\n\nSaint Burgundofara, pray for us. 🕯\n\nSave this to pray with again next December 7.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintburgundofara #faremoutiers",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-07/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-07/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-07/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-07/art.jpg"
+ },
+ "review_message_id": 343
+}
