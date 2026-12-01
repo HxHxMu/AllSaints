@@ -164,7 +164,11 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part1.mp4",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "cG-5kiuZ1S8"
+  },
+  "posted_at": "2026-12-01T00:30+00:00"
  },
  {
   "id": "lots-margaret-part2-youtube",
@@ -598,8 +602,14 @@
   "message": "One evening a hound came home alone. Her life turned on it.\n\nLives of the Saints · St. Margaret of Cortona · Part I of VI: The Hound\nNext part tomorrow, 7:30 PM ET. Follow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part1.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part1-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18136459519685933",
+   "permalink": "https://www.instagram.com/reel/DgYsloIgxI3/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-01T00:30+00:00"
  },
  {
   "id": "lots-margaret-part2-instagram",
