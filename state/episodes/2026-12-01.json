@@ -1,8 +1,8 @@
 {
  "id": "2026-12-01",
  "date": "2026-12-01",
- "status": "approved",
- "updated": "2026-11-24T15:16:18+00:00",
+ "status": "published",
+ "updated": "2026-12-01T12:35:01+00:00",
  "saint": {
   "qid": "Q961817",
   "name": "Saint Alexander Briant",
@@ -325,7 +325,8 @@
    "Torre de Londres",
    "Somerset",
    "Oxford"
-  ]
+  ],
+  "slug": "alejandro-briant"
  },
  "books": [],
  "caption": "A beautiful young scholar, a secret priest, and a letter written from the Tower of London.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Alexander Briant · Feast day: December 1\nAlexander Briant, a young Somerset priest, was tortured in the Tower of London, asked from prison to join the Jesuits, and was martyred at Tyburn in 1581 beside Edmund Campion and Ralph Sherwin.\n\nSaint Alexander Briant, pray for us. 🕯\n\nSave this to pray with again next December 1.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintalexanderbriant #somerset",
@@ -336,5 +337,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-01/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-01/art.jpg"
  },
- "review_message_id": 281
+ "review_message_id": 281,
+ "slug": "alexander-briant",
+ "published": {
+  "media_id": "18343304365261119",
+  "permalink": "https://www.instagram.com/reel/DgZ_E5RI5yC/",
+  "location_id": null
+ },
+ "published_at": "2026-12-01T07:30-05:00",
+ "facebook": {
+  "id": "1810948423297363",
+  "url": "https://www.facebook.com/reel/1810948423297363/",
+  "published_at": "2026-12-01T07:33-05:00"
+ },
+ "threads": {
+  "id": "17947032006366485",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgZ_RXooPgs",
+  "published_at": "2026-12-01T07:34-05:00"
+ },
+ "youtube": {
+  "id": "K2xv4dwEY2k",
+  "url": "https://youtube.com/shorts/K2xv4dwEY2k",
+  "privacy": "public",
+  "published_at": "2026-12-01T07:34-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7714312921320589325",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-01T07:35-05:00"
+ }
 }
