@@ -1,0 +1,327 @@
+{
+ "id": "2026-12-08",
+ "date": "2026-12-08",
+ "status": "review",
+ "updated": "2026-12-01T10:25:12+00:00",
+ "saint": {
+  "qid": "Q262832",
+  "name": "Saint Narcisa de Jesús",
+  "display_name": "St. Narcisa de Jesús",
+  "dates": "1832 – 1869",
+  "region": "Guayaquil, Ecuador",
+  "feast": "December 8",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q262832",
+  "name": "Narcisa de Jesús",
+  "links": 17,
+  "enwiki": "Narcisa_de_Jes%C3%BAs",
+  "images": [
+   "Narcisa.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Saint Narcisa de Jesús",
+  "birth": 1832,
+  "death": 1869,
+  "lon": -77.0375,
+  "lat": -12.06,
+  "selection_reason": "Narcisa de Jesús is a canonized Ecuadorian lay mystic (canonized 2008) with a vivid, well-documented life of penance and service, backed by four Catholic references. She also died in Lima on 8 December 1869, so she fits the date. Eucharius, by contrast, has a sparse and largely legendary record.",
+  "catholic_veneration": "Canonized by Pope Benedict XVI on 12 October 2008; venerated as a saint in the Roman Catholic Church, with a particular cult in Ecuador and Peru.",
+  "major_feast": "the Solemnity of the Immaculate Conception",
+  "feast_link": "She died in Lima on 8 December 1869, the day of the Solemnity of the Immaculate Conception, which had been defined as dogma 15 years earlier in 1854."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Narcisa de Jesús",
+   "display_name": "St. Narcisa de Jesús",
+   "dates": "1832 – 1869",
+   "region": "Guayaquil, Ecuador",
+   "feast": "December 8",
+   "martyr": false
+  },
+  "portrait": "A young Ecuadorian laywoman of the nineteenth century in a plain long dark dress and a simple shawl, her fair hair loosely covered. She holds a small guitar in one hand and a wooden cross in the other. Behind her are a guava tree and the whitewashed walls of a colonial Ecuadorian town.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Hours before she died, she told the sisters she was going far away.",
+    "visual": "art",
+    "scene": "A young woman in a plain white dress stands in a candlelit corridor of a nineteenth-century Peruvian convent. She is bidding farewell to a small group of Dominican sisters in white habits and black veils. Whitewashed arches and a wooden door are behind them."
+   },
+   {
+    "role": "who",
+    "text": "Saint Narcisa de Jesús, a seamstress of nineteenth-century Guayaquil, Ecuador.",
+    "visual": "map",
+    "lat": -2.17,
+    "lon": -79.92,
+    "place": "Guayaquil · Ecuador"
+   },
+   {
+    "role": "story",
+    "text": "She was born to farming parents in Nobol, and lost her mother at six. She prayed beside a guava tree, and her prayers often became songs.",
+    "visual": "art",
+    "scene": "A young girl in a simple cotton dress kneels in prayer beneath a guava tree on a farm in coastal Ecuador. A small thatched farmhouse stands behind her, and green fields stretch to the horizon. Her hands are folded and her face is lifted in song."
+   },
+   {
+    "role": "story",
+    "text": "When her father died, she moved to Guayaquil and lived by sewing. She helped the poor, the sick, and the orphans.",
+    "visual": "art",
+    "scene": "A young woman sits by a window of a colonial townhouse in Guayaquil, sewing a garment by hand. Beside her, a few poor children and an elderly sick woman receive bread. Tiled roofs and a cathedral tower show outside."
+   },
+   {
+    "role": "story",
+    "text": "In eighteen sixty-eight she went to Lima, to a Dominican convent.",
+    "visual": "art",
+    "scene": "A young woman in a plain dress with a small bundle crosses the cloister garden of a Spanish colonial convent in Lima. Dominican sisters in white habits and black veils welcome her at an arched doorway. Whitewashed walls, a stone fountain and flowering shrubs fill the courtyard."
+   },
+   {
+    "role": "story",
+    "text": "The sisters thought she was joking. That night, tradition holds, a nun noticed a light and fragrance in her cell. Narcisa had died, at thirty-seven.",
+    "visual": "art",
+    "scene": "A small whitewashed convent cell holds a simple bed where a young woman in white lies peacefully at rest, a soft golden light around her. A Dominican nun in a white habit stands at the open doorway holding a candle and a small vessel for blessing the cells. Other sisters gather in the corridor behind her."
+   },
+   {
+    "role": "turn",
+    "text": "Her holiness was hidden in needle, song, prayer and fasting. Heaven notices quiet faithfulness.",
+    "visual": "art",
+    "scene": "A young woman in a plain dress sits in a small chapel-room with an altar, a crucifix and a candle. A guitar rests beside her and sewing lies in her lap. She prays with her eyes lifted, and light falls through a narrow window."
+   },
+   {
+    "role": "close",
+    "text": "Saint Narcisa, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Narcisa": "nar-SEE-sah",
+   "Jesús": "hay-SOOS",
+   "Guayaquil": "gwy-ah-KEEL",
+   "Nobol": "no-BOHL"
+  },
+  "caption_hook": "A seamstress, a guitar, and a goodbye the sisters took for a joke.",
+  "summary": "Narcisa de Jesús was an Ecuadorian seamstress who lived a hidden life of prayer, fasting and service to the poor, and who died in Lima in 1869 at thirty-seven.",
+  "feast_line": "On the Solemnity of the Immaculate Conception, meet a seamstress who received Communion on this very feast in 1869 and died that night.",
+  "youtube_title": "St. Narcisa de Jesús: The Seamstress Who Sang Her Prayers",
+  "hashtags": [
+   "#saintnarcisa",
+   "#guayaquil",
+   "#ecuador",
+   "#narcisadejesus",
+   "#lima",
+   "#immaculateconception",
+   "#laysaint",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#allsaints",
+   "#saintoftheday",
+   "#catholicreels"
+  ],
+  "share_cta": "Know someone named Narcisa? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Narcisa de Jesús Martillo Morán was born in 1832 in Nobol, in Daule, Ecuador, to farming parents.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her mother died in 1838, when she was six.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She prayed near a guava tree close to her home, and her prayer often became song.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her father died in January 1852, when she was nineteen, and she moved to Guayaquil.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In Guayaquil she lived by working as a seamstress.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She helped the poor and the sick.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She helped her friend, Blessed Mercedes Molina, at an orphanage, with the children's Christian formation and with making clothes.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She had made a private vow of fasting on bread and water, along with prayer and mortification.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1868 she went to Lima and lived in a Dominican convent.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On the evening of December 8, 1869, she told the sisters she was going on a very long journey, and they took it as a joke.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A nun blessing the cells noticed a splendor and a special fragrance in her cell, and the community found she had died.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She died at age thirty-seven.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She received Communion dressed in white on the Solemnity of the Immaculate Conception, December 8, 1869.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Saint John Paul II beatified her on October 25, 1992, and Pope Benedict XVI canonized her on October 12, 2008.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She declined the bishop's invitation to enter a Carmelite monastery and returned to Guayaquil.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her body was reported to have been found intact when it was brought back to Ecuador in 1955.",
+    "source": 3,
+    "kind": "tradition"
+   }
+  ],
+  "story": [
+   "Narcisa de Jesús Martillo Morán was born in 1832 in Nobol, a small village in the Daule region of Ecuador. She was the sixth of nine children of Pedro Martillo and Josefina Morán, landowning farmers of simple and deep faith. Her father was a hard worker with a lively mind, and he was devoted to Saint Hyacinth of Poland, who is venerated with great fervor across the province of Guayas.",
+   "When Narcisa was six, her mother died. A teacher and her older sister taught her to read and write, to sing and play the guitar, and to cook, weave and embroider. She learned sewing so well that she became a true master of it. Music came to her naturally, and her prayer often turned into song. She received confirmation at the age of seven, on September 16, 1839, and the sources say she sensed a call to holiness from that time. She would slip away to a small grove near the house to pray beside a guava tree, which is still a place of pilgrimage today. She turned a small room of the house into a chapel, helped with the housework and the fieldwork, and taught the faith to her family and the neighborhood children. Those who knew her called her gentle, cheerful and kind, and she was loved by her neighbors.",
+   "Her father died in January 1852, when she was nineteen. Narcisa moved to Guayaquil, to a well-known family who lived near the cathedral, and she stayed in that city until 1868, apart from a few months in Cuenca. She lived by sewing, and she changed lodgings several times to protect the quiet she needed for prayer. Her model was Saint Marianna of Jesus, who had offered her life for her own city. Narcisa made private vows of perpetual virginity, poverty and obedience, along with a promise to fast on bread and water. The sources describe severe bodily penances. Through all of it she helped the poor and the sick.",
+   "In 1865 she went to Cuenca with her spiritual director, who was gravely ill. He died two years later. The bishop invited her to enter a Carmelite monastery, but she declined and went back to Guayaquil. She felt called to a life of devotion lived in the midst of the world. There she met again her friend Mercedes Molina, now venerated as a Blessed, who was running an orphanage. Narcisa helped her with the Christian formation of the children and with making their clothes. The two women lived together and went to Mass every day. Witnesses remembered that Narcisa was warm and cheerful, and that she sometimes sang while a friend played the guitar.",
+   "In 1868, on the advice of a Franciscan priest, Father Pedro Gual, she sailed to Lima, in Peru. She was welcomed into the Dominican convent of the Patrocinio, founded in 1688, and lived there as a lay woman among the sisters. Her penances had left her weaker than her strong build would suggest.",
+   "Toward the end of September 1869, a high fever came upon her. Medicines did little, but she kept to her usual life, finished her novena, and on December 8, the Solemnity of the Immaculate Conception, received the Eucharist dressed in white. That same day, in Rome, Pope Pius IX opened the First Vatican Council. In the evening she bade the sisters goodnight and said she was going on a very long journey. They took it as a joke. Later a nun who was blessing the cells noticed a strange splendor and a special fragrance in Narcisa's cell. Tradition holds that this was how the sisters learned she had died. She was thirty-seven.",
+   "She was first buried in the convent crypt. Her reputation for holiness spread quickly and spontaneously among ordinary people. Pope Saint John Paul II beatified her on October 25, 1992, and Pope Benedict XVI canonized her in Saint Peter's Square on October 12, 2008, together with three other new saints. Her body was later brought back to Ecuador. A Carmelite source reports that it was found intact when it returned in 1955. Today she rests in a shrine dedicated to her in her native town. The Church keeps her memory on December 8, the day she died."
+  ],
+  "patronages": [],
+  "places": [
+   "Guayaquil",
+   "Nobol",
+   "Lima",
+   "Ecuador"
+  ]
+ },
+ "factcheck": {
+  "verdict": "pass",
+  "issues": [],
+  "confidence": 91,
+  "reviewer_note": "Every beat and story paragraph traces to the sources, and the spoken beats come to about 125 words. The sources conflict on when her parents died: the Heiligenlexikon and Santi e Beati differ from the Dicastery, and I followed the Dicastery (mother 1838, father January 1852). The nighttime light and fragrance are hedged as 'tradition holds', and the incorrupt-body claim is attributed to a Carmelite source. The display_name and youtube_title use 'St.', which is fine in metadata but must not be spoken. The map pin (Guayaquil) is correct."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1067,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 940,
+   "thinking": 681
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2206,
+   "cache_write": 10924,
+   "cache_read": 0,
+   "out": 12924,
+   "thinking": 8984
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4656,
+   "cache_write": 0,
+   "cache_read": 10924,
+   "out": 5197,
+   "thinking": 4957
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1825,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3203,
+   "thinking": 1181
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Narcisa de Jesús",
+   "url": "https://en.wikipedia.org/wiki/Narcisa_de_Jes%C3%BAs"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Narcisa de Jesús",
+   "url": "https://www.causesanti.va/it/santi-e-beati/narcisa-de-jesus-martillo-moran.html"
+  },
+  {
+   "title": "Santi e Beati: Narcisa de Jesús",
+   "url": "https://www.santiebeati.it/dettaglio/92254"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Narcisa de Jesús",
+   "url": "https://nominis.cef.fr/contenus/saint/10163/Sainte-Narcisse-de-Jesus-Martillo-Moran.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Narcisa de Jesús",
+   "url": "https://www.heiligenlexikon.de/BiographienN/Narcisa_Martillo_Moran.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 62.2,
+ "narrator": "gemini:Riko",
+ "es": {
+  "display_name": "Santa Narcisa",
+  "name": "Santa Narcisa de Jesús",
+  "region": "Guayaquil, Ecuador",
+  "dates": "1832 – 1869",
+  "hook": "Una costurera, una guitarra y una despedida que las hermanas tomaron como una broma.",
+  "summary": "Narcisa de Jesús fue una costurera ecuatoriana que vivió una vida oculta de oración, ayuno y servicio a los pobres, y que murió en Lima en 1869, a los treinta y siete años.",
+  "story": [
+   "Narcisa de Jesús Martillo Morán nació en 1832 en Nobol, un pequeño pueblo de la región de Daule, en Ecuador. Fue la sexta de nueve hijos de Pedro Martillo y Josefina Morán, agricultores propietarios de tierras de fe sencilla y profunda. Su padre era un hombre trabajador de mente viva, y tenía una gran devoción por San Jacinto de Polonia, venerado con gran fervor en toda la provincia del Guayas.",
+   "Cuando Narcisa tenía seis años, murió su madre. Una maestra y su hermana mayor le enseñaron a leer y escribir, a cantar y a tocar la guitarra, y a cocinar, tejer y bordar. Aprendió a coser tan bien que llegó a ser una verdadera maestra en ese arte. La música le resultaba natural, y su oración con frecuencia se convertía en canto. Recibió la confirmación a los siete años, el 16 de septiembre de 1839, y las fuentes dicen que desde entonces sintió el llamado a la santidad. Solía escaparse a un pequeño bosquecillo cerca de la casa para orar junto a un guayabo, que hoy sigue siendo lugar de peregrinación. Convirtió una pequeña habitación de la casa en capilla, ayudaba en las tareas domésticas y en el trabajo del campo, y enseñaba la fe a su familia y a los niños del vecindario. Quienes la conocieron la recordaban como una persona dulce, alegre y bondadosa, y sus vecinos la querían.",
+   "Su padre murió en enero de 1852, cuando ella tenía diecinueve años. Narcisa se trasladó a Guayaquil, a casa de una conocida familia que vivía cerca de la catedral, y permaneció en esa ciudad hasta 1868, salvo por algunos meses en Cuenca. Vivía de la costura y cambió de alojamiento varias veces para proteger el silencio que necesitaba para orar. Su modelo era Santa Mariana de Jesús, que había ofrecido su vida por su propia ciudad. Narcisa hizo votos privados de virginidad perpetua, pobreza y obediencia, junto con la promesa de ayunar a pan y agua. Las fuentes describen penitencias corporales severas. A lo largo de todo ello, ayudó a los pobres y a los enfermos.",
+   "En 1865 viajó a Cuenca con su director espiritual, que estaba gravemente enfermo. Él murió dos años después. El obispo la invitó a ingresar en un monasterio carmelita, pero ella lo rechazó y regresó a Guayaquil. Sentía el llamado a una vida de devoción vivida en medio del mundo. Allí volvió a encontrarse con su amiga Mercedes Molina, hoy venerada como Beata, que dirigía un orfanato. Narcisa la ayudó en la formación cristiana de los niños y en la confección de su ropa. Las dos mujeres vivían juntas y asistían a Misa todos los días. Testigos recordaban que Narcisa era cálida y alegre, y que a veces cantaba mientras una amiga tocaba la guitarra.",
+   "En 1868, por consejo del padre Pedro Gual, sacerdote franciscano, zarpó hacia Lima, en el Perú. Fue acogida en el convento dominico del Patrocinio, fundado en 1688, y vivió allí como laica entre las hermanas. Sus penitencias la habían debilitado más de lo que su complexión robusta hacía suponer.",
+   "Hacia finales de septiembre de 1869, le sobrevino una fiebre alta. Los remedios le aliviaron poco, pero ella mantuvo su vida habitual, terminó su novena y, el 8 de diciembre, solemnidad de la Inmaculada Concepción, recibió la Eucaristía vestida de blanco. Ese mismo día, en Roma, el papa Pío IX inauguró el Primer Concilio Vaticano. Por la noche se despidió de las hermanas y dijo que emprendería un viaje muy largo. Ellas lo tomaron como una broma. Más tarde, una monja que bendecía las celdas notó un extraño resplandor y una fragancia especial en la celda de Narcisa. Según la tradición, así supieron las hermanas que había muerto. Tenía treinta y siete años.",
+   "Fue sepultada por primera vez en la cripta del convento. Su fama de santidad se extendió con rapidez y de forma espontánea entre la gente sencilla. El papa San Juan Pablo II la benefició el 25 de octubre de 1992, y el papa Benedicto XVI la canonizó en la Plaza de San Pedro el 12 de octubre de 2008, junto con otros tres nuevos santos. Su cuerpo fue trasladado después a Ecuador. Una fuente carmelita informa que fue hallado intacto cuando regresó en 1955. Hoy descansa en un santuario dedicado a ella en su pueblo natal. La Iglesia conserva su memoria el 8 de diciembre, el día de su muerte."
+  ],
+  "prayer": "Santa Narcisa, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Guayaquil",
+   "Nobol",
+   "Lima",
+   "Ecuador"
+  ]
+ },
+ "books": [],
+ "caption": "A seamstress, a guitar, and a goodbye the sisters took for a joke.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the Solemnity of the Immaculate Conception, meet a seamstress who received Communion on this very feast in 1869 and died that night.\n\nSaint Narcisa de Jesús · Feast day: December 8\nNarcisa de Jesús was an Ecuadorian seamstress who lived a hidden life of prayer, fasting and service to the poor, and who died in Lima in 1869 at thirty-seven.\n\nSaint Narcisa, pray for us. 🕯\n\nHad you ever heard of St. Narcisa de Jesús before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintnarcisa #guayaquil",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/art.jpg"
+ },
+ "review_message_id": 357
+}
