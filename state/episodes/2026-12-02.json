@@ -1,8 +1,8 @@
 {
  "id": "2026-12-02",
  "date": "2026-12-02",
- "status": "approved",
- "updated": "2026-11-25T13:00:51+00:00",
+ "status": "published",
+ "updated": "2026-12-02T12:34:37+00:00",
  "saint": {
   "qid": "Q774567",
   "name": "Saint Chromatius",
@@ -330,7 +330,8 @@
    "Aquileya",
    "Grado",
    "Friuli"
-  ]
+  ],
+  "slug": "cromacio"
  },
  "books": [],
  "caption": "Jerome and Rufinus fought bitterly. Chromatius stayed a friend to both.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Chromatius · Feast day: December 2\nSaint Chromatius, fourth-century bishop of Aquileia, supported Jerome's Bible translation, welcomed Rufinus, and tried to make peace between them.\n\nPeace is patient work, done one friend at a time. Saint Chromatius, pray for us. 🕯\n\nSave this to pray with again next December 2.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintchromatius #aquileia",
@@ -341,5 +342,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-02/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-02/art.jpg"
  },
- "review_message_id": 289
+ "review_message_id": 289,
+ "slug": "chromatius",
+ "published": {
+  "media_id": "18491031100117207",
+  "permalink": "https://www.instagram.com/reel/Dgcjw_YhNXt/",
+  "location_id": null
+ },
+ "published_at": "2026-12-02T07:30-05:00",
+ "facebook": {
+  "id": "1806512833906787",
+  "url": "https://www.facebook.com/reel/1806512833906787/",
+  "published_at": "2026-12-02T07:32-05:00"
+ },
+ "threads": {
+  "id": "18091000130313365",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgckAdJiSGM",
+  "published_at": "2026-12-02T07:33-05:00"
+ },
+ "youtube": {
+  "id": "3JD5q9px_0g",
+  "url": "https://youtube.com/shorts/3JD5q9px_0g",
+  "privacy": "public",
+  "published_at": "2026-12-02T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7714683832523442189",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-02T07:34-05:00"
+ }
 }
