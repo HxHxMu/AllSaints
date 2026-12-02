@@ -46,7 +46,7 @@ def playlist_titles(ep):
             pl.get("region", "Saints of {name}").format(name=continent(ep))]
 
 
-def _playlist_id(token, title, ep=None):
+def _playlist_id(token, title, ep=None, desc=None):
     """The channel's playlist with this exact title, created (public) if missing."""
     h = {"Authorization": f"Bearer {token}"}
     params = {"part": "snippet", "mine": "true", "maxResults": 50}
@@ -60,9 +60,10 @@ def _playlist_id(token, title, ep=None):
         if not data.get("nextPageToken"):
             break
         params["pageToken"] = data["nextPageToken"]
-    desc = BRAND.get("youtube", {}).get("playlists", {}).get("description", "")
+    if desc is None:
+        desc = BRAND.get("youtube", {}).get("playlists", {}).get("description", "").format(title=title)
     r = session.post(f"{API}/playlists", params={"part": "snippet,status"}, headers=h, timeout=30,
-                     json={"snippet": {"title": title, "description": desc.format(title=title), "defaultLanguage": "en"},
+                     json={"snippet": {"title": title, "description": desc, "defaultLanguage": "en"},
                            "status": {"privacyStatus": "public"}})
     if r.status_code != 200:
         raise RuntimeError(f"Creating playlist {title!r} failed {r.status_code}: {r.text[:300]}")
@@ -136,3 +137,25 @@ def add_to_playlists(ep, done=()):
             raise RuntimeError(f"Adding to playlist {title!r} failed {r.status_code}: {r.text[:300]}")
         added.append(title)
     return added
+
+
+def add_to_series_playlist(key, video_id):
+    """Append a video to a series playlist (brand.json → youtube.series_playlists[key]: title + description), created public
+    on first use. Already there → nothing. Raises on failure; callers log and move on."""
+    cfg = BRAND["youtube"]["series_playlists"][key]
+    token = _access_token()
+    _check_channel(token)
+    pid, h = _playlist_id(token, cfg["title"], desc=cfg["description"]), {"Authorization": f"Bearer {token}"}
+    have = session.get(f"{API}/playlistItems", params={"part": "id", "playlistId": pid, "videoId": video_id},
+                       headers=h, timeout=30)
+    if have.status_code == 200 and have.json().get("items"):
+        return
+    for wait in (0, 5, 15, 30):  # a just-created playlist answers 409 for a few seconds
+        time.sleep(wait)
+        r = session.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=h, timeout=30,
+                         json={"snippet": {"playlistId": pid,
+                                           "resourceId": {"kind": "youtube#video", "videoId": video_id}}})
+        if r.status_code not in (409, 500, 503):
+            break
+    if r.status_code != 200:
+        raise RuntimeError(f"Adding to playlist {cfg['title']!r} failed {r.status_code}: {r.text[:300]}")

@@ -61,6 +61,12 @@ def _post(s):
             path = Path(tmp) / "video.mp4"
             path.write_bytes(r.content)
             vid = youtube.upload_video(meta, path, "snippet,status")
+        if s.get("playlist"):   # extras never undo a posted video
+            try:
+                import yt_playlists
+                yt_playlists.add_to_series_playlist(s["playlist"], vid["id"])
+            except Exception as e:
+                log("Series playlist skipped:", s["id"], str(e)[:200])
         return "YouTube", {"id": vid["id"]}, f"https://youtu.be/{vid['id']}"
     if s["platform"] == "tiktok":
         import tempfile, tiktok

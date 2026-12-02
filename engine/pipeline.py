@@ -9,7 +9,7 @@
   python engine/pipeline.py build-calendar
 """
 import argparse, traceback
-from common import WORK, load_episodes, load_episode
+from common import WORK, load_episodes, load_episode, load_json, log
 from generate import cmd_backfill_story, cmd_generate
 from costs import cmd_cost
 from publish import publish_due, publish_episode, publish_facebook, publish_threads, publish_tiktok, publish_youtube, youtube_cover, youtube_playlists, cmd_post
@@ -93,6 +93,8 @@ def main():
     yc.add_argument("episodes", nargs="+")
     yp = sub.add_parser("yt-playlists", help="add published Shorts to their playlists (backfill / retry)")
     yp.add_argument("episode", nargs="?", default="all")
+    sp = sub.add_parser("yt-series-playlist", help="put a series' posted YouTube videos in its playlist (shares with that playlist key)")
+    sp.add_argument("key")
     lp = sub.add_parser("yt-localize", help="add the Spanish title/description to uploaded Shorts")
     lp.add_argument("episode", nargs="?", default="all")
     bp = sub.add_parser("books", help="look up books about the saint for the website (backfill / redo)")
@@ -144,6 +146,12 @@ def main():
             if ep and (ep.get("youtube") or {}).get("id"):
                 ep["youtube"].pop("playlist_attempts", None)
                 youtube_playlists(ep)
+    elif a.cmd == "yt-series-playlist":
+        import yt_playlists
+        for sh in load_json("shares.json", []):
+            if sh.get("playlist") == a.key and sh["platform"] == "youtube" and (sh.get("posted") or {}).get("id"):
+                yt_playlists.add_to_series_playlist(a.key, sh["posted"]["id"])
+                log("In playlist:", sh["id"])
     elif a.cmd == "yt-localize":
         import youtube
         for ep in _episodes(a.episode):

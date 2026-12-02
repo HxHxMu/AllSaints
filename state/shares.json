@@ -168,7 +168,8 @@
   "posted": {
    "id": "cG-5kiuZ1S8"
   },
-  "posted_at": "2026-12-01T00:30+00:00"
+  "posted_at": "2026-12-01T00:30+00:00",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-margaret-part2-youtube",
@@ -190,7 +191,8 @@
   "posted": {
    "id": "SZ3soEnnrJ0"
   },
-  "posted_at": "2026-12-02T00:30+00:00"
+  "posted_at": "2026-12-02T00:30+00:00",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-margaret-part3-youtube",
@@ -208,7 +210,8 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part3.mp4",
-  "status": "pending"
+  "status": "pending",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-margaret-part4-youtube",
@@ -226,7 +229,8 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part4.mp4",
-  "status": "pending"
+  "status": "pending",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-margaret-part5-youtube",
@@ -244,7 +248,8 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part5.mp4",
-  "status": "pending"
+  "status": "pending",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-margaret-part6-youtube",
@@ -262,7 +267,8 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part6.mp4",
-  "status": "pending"
+  "status": "pending",
+  "playlist": "margaret-of-cortona"
  },
  {
   "id": "lots-john-teaser-youtube",

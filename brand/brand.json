@@ -95,6 +95,12 @@
       "month": "Saints of {name}",
       "region": "Saints of {name}",
       "description": "{title}. Lesser-known Catholic saints, one short story each, posted on their feast day."
+    },
+    "series_playlists": {
+      "margaret-of-cortona": {
+        "title": "Lives of the Saints · St. Margaret of Cortona",
+        "description": "Lives of the Saints: St. Margaret of Cortona (c. 1247–1297), in six short silent-film chapters. From a nobleman's mistress to the penitent of Cortona, told from the documented record, with legend labelled as tradition. Watch in order: Part I The Hound, II The Closed Door, III The Rope, IV The Habit, V The House of Mercy, VI The Hermitage. Scenes are AI-generated.\n\nSaint Margaret of Cortona, pray for us."
+      }
     }
   },
   "angles": {
