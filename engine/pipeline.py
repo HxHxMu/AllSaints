@@ -95,6 +95,8 @@ def main():
     yp.add_argument("episode", nargs="?", default="all")
     sp = sub.add_parser("yt-series-playlist", help="put a series' posted YouTube videos in its playlist (shares with that playlist key)")
     sp.add_argument("key")
+    hp = sub.add_parser("yt-home", help="list (or `apply`) the channel Home tab shelves")
+    hp.add_argument("mode", nargs="?", default="list")
     lp = sub.add_parser("yt-localize", help="add the Spanish title/description to uploaded Shorts")
     lp.add_argument("episode", nargs="?", default="all")
     bp = sub.add_parser("books", help="look up books about the saint for the website (backfill / redo)")
@@ -152,6 +154,9 @@ def main():
             if sh.get("playlist") == a.key and sh["platform"] == "youtube" and (sh.get("posted") or {}).get("id"):
                 yt_playlists.add_to_series_playlist(a.key, sh["posted"]["id"])
                 log("In playlist:", sh["id"])
+    elif a.cmd == "yt-home":
+        import yt_home
+        yt_home.show()
     elif a.cmd == "yt-localize":
         import youtube
         for ep in _episodes(a.episode):
