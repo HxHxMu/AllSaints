@@ -186,7 +186,11 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part2.mp4",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "SZ3soEnnrJ0"
+  },
+  "posted_at": "2026-12-02T00:30+00:00"
  },
  {
   "id": "lots-margaret-part3-youtube",
@@ -618,8 +622,14 @@
   "message": "She came home with her little son. Her own father turned her away.\n\nLives of the Saints · St. Margaret of Cortona · Part II of VI: The Closed Door\nNext part tomorrow, 7:30 PM ET. Follow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part2.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part2-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18164989672493107",
+   "permalink": "https://www.instagram.com/reel/DgbRYedx4zU/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-02T00:30+00:00"
  },
  {
   "id": "lots-margaret-part3-instagram",
