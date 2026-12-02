@@ -156,7 +156,7 @@ def main():
                 log("In playlist:", sh["id"])
     elif a.cmd == "yt-home":
         import yt_home
-        yt_home.show()
+        yt_home.apply() if a.mode == "apply" else yt_home.show()
     elif a.cmd == "yt-localize":
         import youtube
         for ep in _episodes(a.episode):
