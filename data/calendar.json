@@ -44,19 +44,6 @@
 "death": 362
 },
 {
-"qid": "Q16198541",
-"name": "Fanchea",
-"links": 6,
-"enwiki": "Fanchea",
-"images": [
-"Enniskillen%20St.%20Michael%27s%20Church%20East%20Aisle%20Window%2006%20Local%20Saints%20Detail%20Saint%20Fanchea%202012%2009%2017.jpg"
-],
-"religions": [],
-"commonscat": "Fuinche Gharbh of Rossory",
-"birth": 550,
-"death": 585
-},
-{
 "qid": "Q3771735",
 "name": "Justin of Chieti",
 "links": 6,
@@ -70,6 +57,19 @@
 "commonscat": "Justin of Chieti",
 "birth": 401,
 "death": null
+},
+{
+"qid": "Q16198541",
+"name": "Fanchea",
+"links": 6,
+"enwiki": "Fanchea",
+"images": [
+"Enniskillen%20St.%20Michael%27s%20Church%20East%20Aisle%20Window%2006%20Local%20Saints%20Detail%20Saint%20Fanchea%202012%2009%2017.jpg"
+],
+"religions": [],
+"commonscat": "Fuinche Gharbh of Rossory",
+"birth": 550,
+"death": 585
 },
 {
 "qid": "Q8962871",
@@ -486,21 +486,6 @@
 "lat": 50.323888888
 },
 {
-"qid": "Q1088014",
-"name": "Tewdrig",
-"links": 10,
-"enwiki": "Tewdrig",
-"images": [
-"Tewdrig%20Sant.JPG"
-],
-"religions": [],
-"commonscat": "Tewdrig",
-"birth": 550,
-"death": null,
-"lon": -2.6917,
-"lat": 51.6182
-},
-{
 "qid": "Q504380",
 "name": "Clarus of Vienne",
 "links": 10,
@@ -516,6 +501,21 @@
 "death": 660,
 "lon": 4.874722222,
 "lat": 45.525555555
+},
+{
+"qid": "Q1088014",
+"name": "Tewdrig",
+"links": 10,
+"enwiki": "Tewdrig",
+"images": [
+"Tewdrig%20Sant.JPG"
+],
+"religions": [],
+"commonscat": "Tewdrig",
+"birth": 550,
+"death": null,
+"lon": -2.6917,
+"lat": 51.6182
 },
 {
 "qid": "Q2577177",
@@ -770,7 +770,7 @@
 },
 {
 "qid": "Q459032",
-"name": "Elizabeth Ann Seton",
+"name": "Q459032",
 "links": 36,
 "enwiki": "Elizabeth_Ann_Seton",
 "images": [
@@ -1202,8 +1202,8 @@
 "commonscat": "Canute of Denmark, Duke of Schleswig",
 "birth": 1096,
 "death": 1131,
-"lon": 11.781446246,
-"lat": 55.49424864
+"lon": 11.7936,
+"lat": 55.4406
 },
 {
 "qid": "Q318980",
@@ -1235,18 +1235,6 @@
 "death": 678
 },
 {
-"qid": "Q4276099",
-"name": "Maximus of Pavia",
-"links": 5,
-"enwiki": "Maximus_of_Pavia",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 450,
-"death": 511
-},
-{
 "qid": "Q3459650",
 "name": "Wulfsige III",
 "links": 5,
@@ -1257,6 +1245,18 @@
 ],
 "birth": 1000,
 "death": 1002
+},
+{
+"qid": "Q4276099",
+"name": "Maximus of Pavia",
+"links": 5,
+"enwiki": "Maximus_of_Pavia",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 450,
+"death": 511
 },
 {
 "qid": "Q1798943",
@@ -1596,7 +1596,7 @@
 {
 "qid": "Q15410608",
 "name": "Domitian of Melitene",
-"links": 12,
+"links": 13,
 "enwiki": "Domitian_of_Melitene",
 "images": [
 "Menologion%20of%20Basil%20032.jpg"
@@ -1692,7 +1692,7 @@
 },
 {
 "qid": "Q11710058",
-"name": "Honorata de Pavia",
+"name": "Honorata of Pavia",
 "links": 4,
 "enwiki": "Honorata_of_Pavia",
 "images": [],
@@ -1753,7 +1753,7 @@
 {
 "qid": "Q1284807",
 "name": "Vitalis of Gaza",
-"links": 13,
+"links": 14,
 "enwiki": "Vitalis_of_Gaza",
 "images": [
 "Vitalis%20of%20Alexandria.jpg"
@@ -2039,18 +2039,6 @@
 "lat": 52.35
 },
 {
-"qid": "Q4411544",
-"name": "Elian",
-"links": 4,
-"enwiki": "Elian_(Welsh_saint)",
-"images": [
-"Sant%20Trillo%20St%20Trillo%20Betws%20yn%20Rhos%20Conwy%20Gogledd%20Cymru%20North%20Wales%2016.JPG"
-],
-"religions": [],
-"birth": 600,
-"death": null
-},
-{
 "qid": "Q3463768",
 "name": "Saint Enogat",
 "links": 4,
@@ -2062,6 +2050,18 @@
 "commonscat": "Saint Enogat",
 "birth": null,
 "death": 631
+},
+{
+"qid": "Q4411544",
+"name": "Elian",
+"links": 4,
+"enwiki": "Elian_(Welsh_saint)",
+"images": [
+"Sant%20Trillo%20St%20Trillo%20Betws%20yn%20Rhos%20Conwy%20Gogledd%20Cymru%20North%20Wales%2016.JPG"
+],
+"religions": [],
+"birth": 600,
+"death": null
 },
 {
 "qid": "Q3731162",
@@ -2513,7 +2513,7 @@
 {
 "qid": "Q1959875",
 "name": "John Calybite",
-"links": 14,
+"links": 15,
 "enwiki": "John_Calybite",
 "images": [
 "Mosaic%20of%20Saint%20John%20Calabytes%20from%20Hosios%20Loukas.jpg"
@@ -2960,7 +2960,7 @@
 {
 "qid": "Q46696",
 "name": "Theodosius I",
-"links": 94,
+"links": 95,
 "enwiki": "Theodosius_I",
 "images": [
 "Theodosius1cng11100822obverse.jpg"
@@ -3068,18 +3068,6 @@
 "lat": 38.41273
 },
 {
-"qid": "Q25207550",
-"name": "Lomer",
-"links": 5,
-"enwiki": "Lomer_(saint)",
-"images": [
-"Moutiers-au-Perche%20%2861%29%20%C3%89glise%20Notre-Dame-du-Mont-Harou%20-%20Int%C3%A9rieur%20-%20Retable%20du%20ma%C3%AEtre-autel%20-%2003.jpg"
-],
-"religions": [],
-"birth": 430,
-"death": 593
-},
-{
 "qid": "Q2995623",
 "name": "Saint Contest",
 "links": 5,
@@ -3093,6 +3081,18 @@
 "commonscat": "Saint Contestus",
 "birth": null,
 "death": 513
+},
+{
+"qid": "Q25207550",
+"name": "Lomer",
+"links": 5,
+"enwiki": "Lomer_(saint)",
+"images": [
+"Moutiers-au-Perche%20%2861%29%20%C3%89glise%20Notre-Dame-du-Mont-Harou%20-%20Int%C3%A9rieur%20-%20Retable%20du%20ma%C3%AEtre-autel%20-%2003.jpg"
+],
+"religions": [],
+"birth": 430,
+"death": 593
 },
 {
 "qid": "Q436439",
@@ -3156,23 +3156,6 @@
 "death": null
 },
 {
-"qid": "Q1289858",
-"name": "Saint Bassian",
-"links": 16,
-"enwiki": "Bassianus_of_Lodi",
-"images": [
-"San%20Bassiano%20-%20litografia.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint Bassian",
-"birth": 319,
-"death": 409,
-"lon": 9.5,
-"lat": 45.316666666
-},
-{
 "qid": "Q680178",
 "name": "Józef Sebastian Pelczar",
 "links": 16,
@@ -3188,6 +3171,23 @@
 "death": 1924,
 "lon": 22.78424,
 "lat": 49.78345
+},
+{
+"qid": "Q1289858",
+"name": "Saint Bassian",
+"links": 16,
+"enwiki": "Bassianus_of_Lodi",
+"images": [
+"San%20Bassiano%20-%20litografia.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Bassian",
+"birth": 319,
+"death": 409,
+"lon": 9.5,
+"lat": 45.316666666
 },
 {
 "qid": "Q267660",
@@ -3311,23 +3311,6 @@
 "lat": 56.488611111
 },
 {
-"qid": "Q3847227",
-"name": "Maria Cristina Brando",
-"links": 14,
-"enwiki": "Maria_Cristina_of_the_Immaculate_Conception_Brando",
-"images": [
-"Maria%20Cristina%20Brando.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Maria Cristina Brando",
-"birth": 1856,
-"death": 1906,
-"lon": 14.3,
-"lat": 40.9
-},
-{
 "qid": "Q2345308",
 "name": "Richard Rolle",
 "links": 14,
@@ -3343,6 +3326,23 @@
 "death": 1349,
 "lon": -1.233333333,
 "lat": 53.586111111
+},
+{
+"qid": "Q3847227",
+"name": "Maria Cristina Brando",
+"links": 14,
+"enwiki": "Maria_Cristina_of_the_Immaculate_Conception_Brando",
+"images": [
+"Maria%20Cristina%20Brando.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Maria Cristina Brando",
+"birth": 1856,
+"death": 1906,
+"lon": 14.3,
+"lat": 40.9
 },
 {
 "qid": "Q1272586",
@@ -3364,7 +3364,7 @@
 {
 "qid": "Q183332",
 "name": "Saint Sebastian",
-"links": 68,
+"links": 69,
 "enwiki": "Saint_Sebastian",
 "images": [
 "Marco%20Palmezzano%20-%20Saint%20Sebastian.jpg",
@@ -3542,7 +3542,7 @@
 {
 "qid": "Q210096",
 "name": "Agnes of Rome",
-"links": 64,
+"links": 65,
 "enwiki": "Agnes_of_Rome",
 "images": [
 "Santa%20Agnese%20-%20mosaico%20Santa%20Agnese%20fuori%20le%20mura.jpg"
@@ -3586,6 +3586,18 @@
 "lat": 44.0925
 },
 {
+"qid": "Q457835",
+"name": "Blaesilla",
+"links": 11,
+"enwiki": "Blaesilla",
+"images": [],
+"religions": [],
+"birth": 364,
+"death": 384,
+"lon": 12.482777777,
+"lat": 41.893055555
+},
+{
 "qid": "Q1284483",
 "name": "Bernard of Vienne",
 "links": 11,
@@ -3601,18 +3613,6 @@
 "death": 842,
 "lon": 5.050833333,
 "lat": 45.045555555
-},
-{
-"qid": "Q457835",
-"name": "Blaesilla",
-"links": 11,
-"enwiki": "Blaesilla",
-"images": [],
-"religions": [],
-"birth": 364,
-"death": 384,
-"lon": 12.482777777,
-"lat": 41.893055555
 },
 {
 "qid": "Q1976199",
@@ -4085,24 +4085,6 @@
 "lat": 31.776679
 },
 {
-"qid": "Q1340790",
-"name": "Alberic of Cîteaux",
-"links": 19,
-"enwiki": "Alberic_of_C%C3%AEteaux",
-"images": [
-"Alberic%20receives%20habit%2001.jpg",
-"Holy%20Abbots%20of%20Citeaux.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint Alberic of Citeaux",
-"birth": 1001,
-"death": 1109,
-"lon": 5.093333333,
-"lat": 47.128055555
-},
-{
 "qid": "Q329794",
 "name": "Eysteinn Erlendsson",
 "links": 20,
@@ -4118,6 +4100,24 @@
 "death": 1189,
 "lon": 10.4,
 "lat": 63.44
+},
+{
+"qid": "Q1340790",
+"name": "Alberic of Cîteaux",
+"links": 20,
+"enwiki": "Alberic_of_C%C3%AEteaux",
+"images": [
+"Alberic%20receives%20habit%2001.jpg",
+"Holy%20Abbots%20of%20Citeaux.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Alberic of Citeaux",
+"birth": 1001,
+"death": 1109,
+"lon": 5.093333333,
+"lat": 47.128055555
 },
 {
 "qid": "Q237824",
@@ -4352,9 +4352,26 @@
 "lat": 35.4
 },
 {
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"links": 62,
+"enwiki": "Ephrem_the_Syrian",
+"images": [
+"Ephrem%20the%20Syrian%20%28mosaic%20in%20Nea%20Moni%29.jpg"
+],
+"religions": [
+"Syriac Christianity"
+],
+"commonscat": "Ephrem the Syrian",
+"birth": 306,
+"death": 373,
+"lon": 38.7825,
+"lat": 37.15
+},
+{
 "qid": "Q9438",
 "name": "Thomas Aquinas",
-"links": 208,
+"links": 209,
 "enwiki": "Thomas_Aquinas",
 "images": [
 "St-thomas-aquinasFXD.jpg"
@@ -4759,6 +4776,18 @@
 "death": 491
 },
 {
+"qid": "Q4253474",
+"name": "Martin of Soure",
+"links": 4,
+"enwiki": "Martin_of_Soure",
+"images": [],
+"religions": [],
+"birth": 1050,
+"death": 1146,
+"lon": -4.78,
+"lat": 37.89
+},
+{
 "qid": "Q3464574",
 "name": "Ulphia",
 "links": 4,
@@ -4772,18 +4801,6 @@
 "death": 800,
 "lon": 2.407777777,
 "lat": 49.825
-},
-{
-"qid": "Q4253474",
-"name": "Martin of Soure",
-"links": 4,
-"enwiki": "Martin_of_Soure",
-"images": [],
-"religions": [],
-"birth": 1050,
-"death": 1146,
-"lon": -4.78,
-"lat": 37.89
 },
 {
 "qid": "Q17509334",
@@ -4932,6 +4949,16 @@
 ],
 "02-01": [
 {
+"qid": "Q2925492",
+"name": "Bridget of Fiesole",
+"links": 2,
+"enwiki": "Bridget_of_Fiesole",
+"images": [],
+"religions": [],
+"birth": 850,
+"death": null
+},
+{
 "qid": "Q4420370",
 "name": "St. Cinnia",
 "links": 2,
@@ -4949,16 +4976,6 @@
 "images": [],
 "religions": [],
 "birth": null,
-"death": null
-},
-{
-"qid": "Q2925492",
-"name": "Bridget of Fiesole",
-"links": 2,
-"enwiki": "Bridget_of_Fiesole",
-"images": [],
-"religions": [],
-"birth": 850,
 "death": null
 },
 {
@@ -5002,21 +5019,22 @@
 "lat": 48.649444444
 },
 {
-"qid": "Q3949268",
-"name": "Viridiana",
-"links": 9,
-"enwiki": "Verdiana",
+"qid": "Q437183",
+"name": "Caecilius of Elvira",
+"links": 8,
+"enwiki": "Caecilius_of_Elvira",
 "images": [
-"S.Verdiana%2C%20Museo%20di%20Santa%20Verdiana.jpg"
+"Abad%C3%ADa%20del%20Sacromonte%20III.JPG",
+"Martirio%20de%20san%20Cecilio.Heylan.png"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Saint Verdiana",
-"birth": 1182,
-"death": 1242,
-"lon": 10.97,
-"lat": 43.610833333
+"commonscat": "Saint Cecilio",
+"birth": 100,
+"death": 100,
+"lon": -3.6,
+"lat": 37.175
 },
 {
 "qid": "Q8776192",
@@ -5034,6 +5052,40 @@
 "death": 1645,
 "lon": -0.164,
 "lat": 51.512861111
+},
+{
+"qid": "Q3949268",
+"name": "Viridiana",
+"links": 9,
+"enwiki": "Verdiana",
+"images": [
+"S.Verdiana%2C%20Museo%20di%20Santa%20Verdiana.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Verdiana",
+"birth": 1182,
+"death": 1242,
+"lon": 10.97,
+"lat": 43.610833333
+},
+{
+"qid": "Q384364",
+"name": "Ursus of Aosta",
+"links": 10,
+"enwiki": "Ursus_of_Aosta",
+"images": [
+"UrsusofAosta.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Ursus of Aosta",
+"birth": 550,
+"death": 600,
+"lon": 7.320555555,
+"lat": 45.737222222
 },
 {
 "qid": "Q3099596",
@@ -5092,7 +5144,9 @@
 "images": [
 "Solidus%20de%20Sigebert%20III%20frapp%C3%A9%20%C3%A0%20Marseille.jpeg"
 ],
-"religions": [],
+"religions": [
+"Catholic Church"
+],
 "commonscat": "Sigebert III",
 "birth": 630,
 "death": 656
@@ -5159,6 +5213,23 @@
 "lat": 41.893055555
 },
 {
+"qid": "Q108332",
+"name": "Maria Katharina Kasper",
+"links": 18,
+"enwiki": "Maria_Katharina_Kasper",
+"images": [
+"Katharina%20Kasper%20%281820%20-%201898%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Maria Katharina Kasper",
+"birth": 1820,
+"death": 1898,
+"lon": 7.787222222,
+"lat": 50.458611111
+},
+{
 "qid": "Q288825",
 "name": "Jeanne de Lestonnac",
 "links": 18,
@@ -5176,21 +5247,22 @@
 "lat": 44.837777777
 },
 {
-"qid": "Q108332",
-"name": "Maria Katharina Kasper",
-"links": 18,
-"enwiki": "Maria_Katharina_Kasper",
+"qid": "Q256455",
+"name": "Catherine of Ricci",
+"links": 19,
+"enwiki": "Catherine_de%27_Ricci",
 "images": [
-"Katharina%20Kasper%20%281820%20-%201898%29.jpg"
+"Catherine-de-ricci.jpg",
+"Ticciati%2C%20S.%20Caterina%20abbracciata%20dal%20Crocifisso%2C%20basilica%20di%20s.%20caterina%20prato.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Maria Katharina Kasper",
-"birth": 1820,
-"death": 1898,
-"lon": 7.787222222,
-"lat": 50.458611111
+"commonscat": "Caterina de' Ricci",
+"birth": 1522,
+"death": 1590,
+"lon": 11.096561111,
+"lat": 43.880813888
 },
 {
 "qid": "Q345205",
@@ -5259,6 +5331,21 @@
 "death": 690
 },
 {
+"qid": "Q465431",
+"name": "Ia of Cornwall",
+"links": 8,
+"enwiki": "Ia_of_Cornwall",
+"images": [
+"St.%20Ia%20of%20Cornwall2.png"
+],
+"religions": [],
+"commonscat": "Ia of Cornwall",
+"birth": null,
+"death": 500,
+"lon": -5.48,
+"lat": 50.21
+},
+{
 "qid": "Q920511",
 "name": "Berlinda of Meerbeke",
 "links": 8,
@@ -5274,21 +5361,6 @@
 "death": 702,
 "lon": 4.0403,
 "lat": 50.8244
-},
-{
-"qid": "Q465431",
-"name": "Ia of Cornwall",
-"links": 8,
-"enwiki": "Ia_of_Cornwall",
-"images": [
-"St.%20Ia%20of%20Cornwall2.png"
-],
-"religions": [],
-"commonscat": "Ia of Cornwall",
-"birth": null,
-"death": 500,
-"lon": -5.48,
-"lat": 50.21
 },
 {
 "qid": "Q71103",
@@ -5389,18 +5461,6 @@
 ],
 "02-04": [
 {
-"qid": "Q18671342",
-"name": "Gilbert of Limerick",
-"links": 3,
-"enwiki": "Bishop_Gillebert",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1070,
-"death": 1145
-},
-{
 "qid": "Q3796619",
 "name": "Himerius of Bosto",
 "links": 3,
@@ -5411,6 +5471,18 @@
 "religions": [],
 "birth": null,
 "death": null
+},
+{
+"qid": "Q18671342",
+"name": "Gilbert of Limerick",
+"links": 3,
+"enwiki": "Bishop_Gillebert",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1070,
+"death": 1145
 },
 {
 "qid": "Q1271395",
@@ -5562,7 +5634,7 @@
 {
 "qid": "Q196653",
 "name": "Saint Veronica",
-"links": 46,
+"links": 47,
 "enwiki": "Saint_Veronica",
 "images": [
 "Hans%20Memling%20026.jpg",
@@ -5572,8 +5644,8 @@
 "Catholic Church"
 ],
 "commonscat": "Saint Veronica",
-"birth": 1,
-"death": 1
+"birth": null,
+"death": null
 }
 ],
 "02-05": [
@@ -5720,6 +5792,20 @@
 "lat": 50.289166666
 },
 {
+"qid": "Q2853866",
+"name": "Antoine Deynan",
+"links": 5,
+"enwiki": "Antony_Dainan",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1584,
+"death": 1597,
+"lon": 129.879638888,
+"lat": 32.749527777
+},
+{
 "qid": "Q3854232",
 "name": "Mél of Ardagh",
 "links": 7,
@@ -5830,23 +5916,6 @@
 "lat": 58.384245305
 },
 {
-"qid": "Q3750691",
-"name": "Francesco Spinelli",
-"links": 13,
-"enwiki": "Francesco_Spinelli",
-"images": [
-"Francesco%20Spinelli%20%281853%E2%80%931913%29.png"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Francesco Spinelli",
-"birth": 1853,
-"death": 1913,
-"lon": 9.516666666,
-"lat": 45.466666666
-},
-{
 "qid": "Q1440029",
 "name": "Alfonso Maria Fusco",
 "links": 13,
@@ -5864,6 +5933,23 @@
 "lat": 40.743055555
 },
 {
+"qid": "Q3750691",
+"name": "Francesco Spinelli",
+"links": 13,
+"enwiki": "Francesco_Spinelli",
+"images": [
+"Francesco%20Spinelli%20%281853%E2%80%931913%29.png"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Francesco Spinelli",
+"birth": 1853,
+"death": 1913,
+"lon": 9.516666666,
+"lat": 45.466666666
+},
+{
 "qid": "Q4221957",
 "name": "James Kisai",
 "links": 13,
@@ -5876,6 +5962,40 @@
 ],
 "commonscat": "Diogo Kisai",
 "birth": 1533,
+"death": 1597,
+"lon": 129.879638888,
+"lat": 32.749527777
+},
+{
+"qid": "Q1380169",
+"name": "Gonsalo Garcia",
+"links": 15,
+"enwiki": "Gonsalo_Garcia",
+"images": [
+"Goncalo%20Garcia.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Gonsalo Garcia",
+"birth": 1556,
+"death": 1597,
+"lon": 129.879638888,
+"lat": 32.749527777
+},
+{
+"qid": "Q2671480",
+"name": "Philip of Jesus",
+"links": 15,
+"enwiki": "Philip_of_Jesus",
+"images": [
+"FelipeJesusVirreinato.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Philip of Jesus",
+"birth": 1572,
 "death": 1597,
 "lon": 129.879638888,
 "lat": 32.749527777
@@ -5947,7 +6067,7 @@
 {
 "qid": "Q578963",
 "name": "Twenty-six Martyrs of Japan",
-"links": 28,
+"links": 29,
 "enwiki": "26_Martyrs_of_Japan",
 "images": [],
 "religions": [],
@@ -6203,23 +6323,6 @@
 "lat": 45.81107
 },
 {
-"qid": "Q729105",
-"name": "Severus of Antioch",
-"links": 29,
-"enwiki": "Severus_of_Antioch",
-"images": [
-"Severus%20of%20Antioch%20%28Coptic%20icon%29.jpg"
-],
-"religions": [
-"Miaphysitism"
-],
-"commonscat": "Severus of Antioch",
-"birth": 465,
-"death": 538,
-"lon": 30.945555555,
-"lat": 31.088055555
-},
-{
 "qid": "Q242044",
 "name": "Catherine Labouré",
 "links": 34,
@@ -6285,21 +6388,6 @@
 "lat": 43.11128406
 },
 {
-"qid": "Q324729",
-"name": "Alto of Altomünster",
-"links": 9,
-"enwiki": "Alto_of_Altom%C3%BCnster",
-"images": [
-"St-Alto.jpg"
-],
-"religions": [],
-"commonscat": "Alto of Altomünster",
-"birth": 701,
-"death": 760,
-"lon": 11.2565,
-"lat": 48.3886
-},
-{
 "qid": "Q788806",
 "name": "Conrad of Bavaria",
 "links": 9,
@@ -6315,6 +6403,21 @@
 "death": 1154,
 "lon": 16.783333333,
 "lat": 41.083333333
+},
+{
+"qid": "Q324729",
+"name": "Alto of Altomünster",
+"links": 9,
+"enwiki": "Alto_of_Altom%C3%BCnster",
+"images": [
+"St-Alto.jpg"
+],
+"religions": [],
+"commonscat": "Alto of Altomünster",
+"birth": 701,
+"death": 760,
+"lon": 11.2565,
+"lat": 48.3886
 },
 {
 "qid": "Q3460530",
@@ -6347,6 +6450,22 @@
 "death": 695,
 "lon": 3.924444444,
 "lat": 50.248055555
+},
+{
+"qid": "Q1358473",
+"name": "Miguel Febres Cordero",
+"links": 13,
+"enwiki": "Miguel_Febres_Cordero",
+"images": [
+"Febrescordero.jpg"
+],
+"religions": [
+"Catholicism"
+],
+"birth": 1854,
+"death": 1910,
+"lon": 2.3620172,
+"lat": 41.4920085
 },
 {
 "qid": "Q3740324",
@@ -6579,18 +6698,6 @@
 "death": null
 },
 {
-"qid": "Q3949254",
-"name": "Soteris",
-"links": 5,
-"enwiki": "Soteris",
-"images": [],
-"religions": [],
-"birth": 250,
-"death": 304,
-"lon": 12.482777777,
-"lat": 41.893055555
-},
-{
 "qid": "Q15697863",
 "name": "Odo I of Beauvais",
 "links": 5,
@@ -6603,6 +6710,18 @@
 "death": 881,
 "lon": 2.0875,
 "lat": 49.434166666
+},
+{
+"qid": "Q3949254",
+"name": "Soteris",
+"links": 5,
+"enwiki": "Soteris",
+"images": [],
+"religions": [],
+"birth": 250,
+"death": 304,
+"lon": 12.482777777,
+"lat": 41.893055555
 },
 {
 "qid": "Q11698650",
@@ -6652,7 +6771,7 @@
 {
 "qid": "Q103308",
 "name": "Paschal I",
-"links": 78,
+"links": 79,
 "enwiki": "Pope_Paschal_I",
 "images": [
 "Pope%20Paschalis%20I.%20in%20apsis%20mosaic%20of%20Santa%20Prassede%20in%20Rome.gif"
@@ -6771,7 +6890,7 @@
 "qid": "Q1314431",
 "name": "Fritheswith",
 "links": 11,
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "images": [
 "St%20Frideswide%2014th-century%20window%20at%20Christ%20Church%20Oxford.jpg"
 ],
@@ -6827,7 +6946,7 @@
 {
 "qid": "Q712214",
 "name": "Benedict of Aniane",
-"links": 28,
+"links": 29,
 "enwiki": "Benedict_of_Aniane",
 "images": [
 "Benedict%20of%20Aniane%2C%20Sant-Guilhem-1-Benet%20%28cropped%29.jpg"
@@ -6903,23 +7022,6 @@
 "death": 700
 },
 {
-"qid": "Q331411",
-"name": "Fulcran",
-"links": 12,
-"enwiki": "Fulcran",
-"images": [
-"Miraclefulcran.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Fulcran",
-"birth": 919,
-"death": 1006,
-"lon": 3.319444444,
-"lat": 43.731666666
-},
-{
 "qid": "Q918573",
 "name": "Castor of Karden",
 "links": 12,
@@ -6936,6 +7038,23 @@
 "death": 400,
 "lon": 7.302222222,
 "lat": 50.178055555
+},
+{
+"qid": "Q331411",
+"name": "Fulcran",
+"links": 12,
+"enwiki": "Fulcran",
+"images": [
+"Miraclefulcran.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Fulcran",
+"birth": 919,
+"death": 1006,
+"lon": 3.319444444,
+"lat": 43.731666666
 },
 {
 "qid": "Q335114",
@@ -7019,6 +7138,24 @@
 "death": 473
 },
 {
+"qid": "Q470621",
+"name": "Methodius of Thessaloniki",
+"links": 31,
+"enwiki": "Methodius_of_Thessaloniki",
+"images": [
+"Icon%20of%20Saint%20Methodius%2C%20The%20Holy%20Mount%20of%20Grabarka.png"
+],
+"religions": [
+"Christianity",
+"Slavic liturgy"
+],
+"commonscat": "Saint Methodius",
+"birth": 815,
+"death": 885,
+"lon": 17.394271564,
+"lat": 49.105436846
+},
+{
 "qid": "Q239925",
 "name": "Saints Cyril and Methodius",
 "links": 64,
@@ -7063,18 +7200,6 @@
 "lat": 43.183333333
 },
 {
-"qid": "Q7272232",
-"name": "Quinidius",
-"links": 5,
-"enwiki": "Quinidius",
-"images": [
-"2020%2001%2026%20Chapelle%20Saint%20Quinis.jpg"
-],
-"religions": [],
-"birth": 500,
-"death": 579
-},
-{
 "qid": "Q16230642",
 "name": "Georgia of Clermont",
 "links": 5,
@@ -7085,6 +7210,18 @@
 ],
 "birth": null,
 "death": 500
+},
+{
+"qid": "Q7272232",
+"name": "Quinidius",
+"links": 5,
+"enwiki": "Quinidius",
+"images": [
+"2020%2001%2026%20Chapelle%20Saint%20Quinis.jpg"
+],
+"religions": [],
+"birth": 500,
+"death": 579
 },
 {
 "qid": "Q11921622",
@@ -7293,6 +7430,24 @@
 "death": 304
 },
 {
+"qid": "Q660723",
+"name": "Amadeus of the Amidei",
+"links": 8,
+"enwiki": "Amadio_degli_Amidei",
+"images": [
+"Amadio%2012.JPG"
+],
+"religions": [
+"Catholic Church",
+"Catholicism"
+],
+"commonscat": "Amadeus of the Amidei",
+"birth": 1200,
+"death": 1266,
+"lon": 11.254166666,
+"lat": 43.771388888
+},
+{
 "qid": "Q1382089",
 "name": "Evermode of Ratzeburg",
 "links": 8,
@@ -7454,6 +7609,23 @@
 "lat": 40.211111111
 },
 {
+"qid": "Q459561",
+"name": "Geltrude Comensoli",
+"links": 14,
+"enwiki": "Geltrude_Comensoli",
+"images": [
+"Geltrude%20Comensoli%20-%20Ordensgr%C3%BCnderin.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Geltrude Comensoli",
+"birth": 1847,
+"death": 1903,
+"lon": 9.67,
+"lat": 45.695
+},
+{
 "qid": "Q1110134",
 "name": "Colmán of Lindisfarne",
 "links": 14,
@@ -7470,23 +7642,6 @@
 "death": 676,
 "lon": -9.25,
 "lat": 53.9
-},
-{
-"qid": "Q459561",
-"name": "Geltrude Comensoli",
-"links": 14,
-"enwiki": "Geltrude_Comensoli",
-"images": [
-"Geltrude%20Comensoli%20-%20Ordensgr%C3%BCnderin.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Geltrude Comensoli",
-"birth": 1847,
-"death": 1903,
-"lon": 9.67,
-"lat": 45.695
 },
 {
 "qid": "Q1448655",
@@ -7562,6 +7717,20 @@
 "death": 452
 },
 {
+"qid": "Q740907",
+"name": "Barbatus of Benevento",
+"links": 8,
+"enwiki": "Barbatus_of_Benevento",
+"images": [],
+"religions": [
+"Catholicism"
+],
+"birth": 610,
+"death": 682,
+"lon": 14.783333333,
+"lat": 41.133333333
+},
+{
 "qid": "Q4068319",
 "name": "Apphia",
 "links": 8,
@@ -7590,20 +7759,6 @@
 "death": 1862,
 "lon": 106.833333333,
 "lat": 26.833333333
-},
-{
-"qid": "Q740907",
-"name": "Barbatus of Benevento",
-"links": 8,
-"enwiki": "Barbatus_of_Benevento",
-"images": [],
-"religions": [
-"Catholicism"
-],
-"birth": 610,
-"death": 682,
-"lon": 14.783333333,
-"lat": 41.133333333
 },
 {
 "qid": "Q892522",
@@ -7674,7 +7829,7 @@
 {
 "qid": "Q553113",
 "name": "Beatus of Liébana",
-"links": 20,
+"links": 21,
 "enwiki": "Beatus_of_Li%C3%A9bana",
 "images": [
 "El%20Beato%2C%20con%20su%20pluma%20y%20su%20mente%20%28Jes%C3%BAs%20Otero%29.jpg"
@@ -7838,8 +7993,8 @@
 "commonscat": "Jacinta Marto",
 "birth": 1910,
 "death": 1920,
-"lon": -9.139016,
-"lat": 38.708042
+"lon": -9.139299,
+"lat": 38.728568
 },
 {
 "qid": "Q104467",
@@ -7869,6 +8024,18 @@
 "religions": [],
 "birth": null,
 "death": 676
+},
+{
+"qid": "Q2130704",
+"name": "Randoald",
+"links": 4,
+"enwiki": "Randoald_of_Grandval",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 700,
+"death": 675
 },
 {
 "qid": "Q7177914",
@@ -8261,7 +8428,7 @@
 {
 "qid": "Q44020",
 "name": "Matthias the Apostle",
-"links": 67,
+"links": 68,
 "enwiki": "Matthias_the_Apostle",
 "images": [
 "Saint%20Matthias.PNG"
@@ -8320,8 +8487,8 @@
 "commonscat": "Gerland of Agrigento",
 "birth": 1040,
 "death": 1100,
-"lon": 13.57661,
-"lat": 37.31065
+"lon": 13.57465,
+"lat": 37.3122991
 },
 {
 "qid": "Q355579",
@@ -8454,16 +8621,6 @@
 ],
 "02-26": [
 {
-"qid": "Q108169603",
-"name": "Victor of Arcis",
-"links": 2,
-"enwiki": "Victor_of_Arcis",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q13132101",
 "name": "Tyfaelog",
 "links": 2,
@@ -8471,6 +8628,16 @@
 "images": [
 "St%20Tyfaelog%27s%20Church%2C%20Pontlottyn%20-%20geograph.org.uk%20-%201152586.jpg"
 ],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
+"qid": "Q108169603",
+"name": "Victor of Arcis",
+"links": 2,
+"enwiki": "Victor_of_Arcis",
+"images": [],
 "religions": [],
 "birth": null,
 "death": null
@@ -8904,8 +9071,8 @@
 "commonscat": "Suitbert of Kaiserswerth",
 "birth": 637,
 "death": 713,
-"lon": 6.776666666,
-"lat": 51.225555555
+"lon": 6.739166666,
+"lat": 51.3
 },
 {
 "qid": "Q2659457",
@@ -8976,20 +9143,20 @@
 ],
 "03-02": [
 {
-"qid": "Q56063012",
-"name": "Gwrthwl",
+"qid": "Q24952110",
+"name": "Martyrs of Caesarea",
 "links": 1,
-"enwiki": "Gwrthwl",
+"enwiki": "Martyrs_of_Caesarea",
 "images": [],
 "religions": [],
 "birth": null,
 "death": null
 },
 {
-"qid": "Q24952110",
-"name": "Martyrs of Caesarea",
+"qid": "Q56063012",
+"name": "Gwrthwl",
 "links": 1,
-"enwiki": "Martyrs_of_Caesarea",
+"enwiki": "Gwrthwl",
 "images": [],
 "religions": [],
 "birth": null,
@@ -9045,7 +9212,7 @@
 {
 "qid": "Q1292207",
 "name": "John Maron",
-"links": 17,
+"links": 18,
 "enwiki": "John_Maron",
 "images": [
 "Johnmaron2.jpg",
@@ -9097,7 +9264,7 @@
 {
 "qid": "Q394727",
 "name": "Agnes of Bohemia",
-"links": 32,
+"links": 33,
 "enwiki": "Agnes_of_Bohemia",
 "images": [
 "AnezkaPremyslovna.jpg"
@@ -9198,20 +9365,6 @@
 "lat": 48.0
 },
 {
-"qid": "Q4104472",
-"name": "Basiliscus",
-"links": 11,
-"enwiki": "Basiliscus_of_Comana",
-"images": [
-"%D0%96%D0%B8%D1%82%D0%B8%D1%8F%20%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D1%85%20%281903-1911%29%20-%20%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0%2007033%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%81%D0%BA.png"
-],
-"religions": [],
-"birth": 250,
-"death": 308,
-"lon": 36.6385916,
-"lat": 40.3573694
-},
-{
 "qid": "Q2361972",
 "name": "Winwaloe",
 "links": 11,
@@ -9225,6 +9378,20 @@
 "death": 532,
 "lon": -4.26656,
 "lat": 48.290632
+},
+{
+"qid": "Q4104472",
+"name": "Basiliscus",
+"links": 11,
+"enwiki": "Basiliscus_of_Comana",
+"images": [
+"%D0%96%D0%B8%D1%82%D0%B8%D1%8F%20%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D1%85%20%281903-1911%29%20-%20%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0%2007033%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%81%D0%BA.png"
+],
+"religions": [],
+"birth": 250,
+"death": 308,
+"lon": 36.6385916,
+"lat": 40.3573694
 },
 {
 "qid": "Q456969",
@@ -9408,7 +9575,7 @@
 {
 "qid": "Q5047307",
 "name": "Carthage the Elder",
-"links": 4,
+"links": 5,
 "enwiki": "Carthage_the_Elder",
 "images": [
 "28%20St%20Carthage%20detail%2C%20Ethel%20Rhind%2C%20Honan%20Chapel%20Stained%20Glass.jpg"
@@ -9493,6 +9660,20 @@
 "lat": 37.0
 },
 {
+"qid": "Q2092277",
+"name": "Theophilus of Caesarea",
+"links": 12,
+"enwiki": "Theophilus,_bishop_of_Caesarea",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 200,
+"death": 195,
+"lon": 34.8923,
+"lat": 32.5011
+},
+{
 "qid": "Q943937",
 "name": "Phocas of Sinope",
 "links": 12,
@@ -9506,20 +9687,6 @@
 "death": 303,
 "lon": 35.143,
 "lat": 42.025
-},
-{
-"qid": "Q2092277",
-"name": "Theophilus of Caesarea",
-"links": 12,
-"enwiki": "Theophilus,_bishop_of_Caesarea",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 200,
-"death": 195,
-"lon": 34.8923,
-"lat": 32.5011
 },
 {
 "qid": "Q1093725",
@@ -9677,23 +9844,6 @@
 "lat": 42.418611111
 },
 {
-"qid": "Q861511",
-"name": "Chrodegang",
-"links": 21,
-"enwiki": "Chrodegang",
-"images": [
-"Chrodegang.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Chrodegang of Metz",
-"birth": 715,
-"death": 766,
-"lon": 6.176944444,
-"lat": 49.119722222
-},
-{
 "qid": "Q722563",
 "name": "Julian of Toledo",
 "links": 21,
@@ -9709,6 +9859,23 @@
 "death": 690,
 "lon": -4.033333333,
 "lat": 39.866666666
+},
+{
+"qid": "Q861511",
+"name": "Chrodegang",
+"links": 21,
+"enwiki": "Chrodegang",
+"images": [
+"Chrodegang.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Chrodegang of Metz",
+"birth": 715,
+"death": 766,
+"lon": 6.176944444,
+"lat": 49.119722222
 }
 ],
 "03-07": [
@@ -9805,23 +9972,6 @@
 "lat": 43.771388888
 },
 {
-"qid": "Q1071801",
-"name": "Siméon-François Berneux",
-"links": 15,
-"enwiki": "Sim%C3%A9on-Fran%C3%A7ois_Berneux",
-"images": [
-"St-Berneux.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Simon Berneux",
-"birth": 1814,
-"death": 1866,
-"lon": 126.956892,
-"lat": 37.5249626
-},
-{
 "qid": "Q6003369",
 "name": "María Antonia de Paz y Figueroa",
 "links": 15,
@@ -9837,6 +9987,23 @@
 "death": 1799,
 "lon": -58.381944444,
 "lat": -34.599722222
+},
+{
+"qid": "Q1071801",
+"name": "Siméon-François Berneux",
+"links": 15,
+"enwiki": "Sim%C3%A9on-Fran%C3%A7ois_Berneux",
+"images": [
+"St-Berneux.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Simon Berneux",
+"birth": 1814,
+"death": 1866,
+"lon": 126.956892,
+"lat": 37.5249626
 },
 {
 "qid": "Q771956",
@@ -9857,7 +10024,7 @@
 {
 "qid": "Q9438",
 "name": "Thomas Aquinas",
-"links": 208,
+"links": 209,
 "enwiki": "Thomas_Aquinas",
 "images": [
 "St-thomas-aquinasFXD.jpg"
@@ -9892,6 +10059,18 @@
 "religions": [],
 "birth": null,
 "death": 690
+},
+{
+"qid": "Q7183028",
+"name": "Philemon the actor",
+"links": 4,
+"enwiki": "Philemon_the_actor",
+"images": [
+"Philemon%20and%20Apollonius%20of%20Antinoe%20%28Menologion%20of%20Basil%20II%29.jpg"
+],
+"religions": [],
+"birth": null,
+"death": 305
 },
 {
 "qid": "Q7401172",
@@ -9933,6 +10112,20 @@
 "death": 1159,
 "lon": 1.67,
 "lat": 45.174166666
+},
+{
+"qid": "Q961838",
+"name": "Theophylact of Nicomedia",
+"links": 10,
+"enwiki": "Theophylact_of_Nicomedia",
+"images": [
+"Archangels%20Chapel%20in%20Rila%20Monastery%20Saint%20Theophilactus%20Fresco%20in%20the%20altar%20-%201835.jpg"
+],
+"religions": [],
+"birth": 765,
+"death": 845,
+"lon": 28.976018,
+"lat": 41.01224
 },
 {
 "qid": "Q1357293",
@@ -10003,6 +10196,19 @@
 }
 ],
 "03-09": [
+{
+"qid": "Q28124117",
+"name": "Acacius of Sebaste",
+"links": 7,
+"enwiki": "Acacius_of_Sebaste",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Acacius and Irenarchus",
+"birth": 201,
+"death": 320
+},
 {
 "qid": "Q256212",
 "name": "Caesarius of Nazianzus",
@@ -10148,6 +10354,19 @@
 "commonscat": "Saint Himelin",
 "birth": null,
 "death": 750
+},
+{
+"qid": "Q28124117",
+"name": "Acacius of Sebaste",
+"links": 7,
+"enwiki": "Acacius_of_Sebaste",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Acacius and Irenarchus",
+"birth": 201,
+"death": 320
 },
 {
 "qid": "Q593475",
@@ -10512,7 +10731,7 @@
 {
 "qid": "Q2258317",
 "name": "Gerald of Mayo",
-"links": 3,
+"links": 4,
 "enwiki": "Gerald_of_Mayo",
 "images": [],
 "religions": [],
@@ -10640,9 +10859,38 @@
 "death": 600,
 "lon": -5.995,
 "lat": 37.388611111
+},
+{
+"qid": "Q116639",
+"name": "Nikephoros I of Constantinople",
+"links": 39,
+"enwiki": "Nikephoros_I_of_Constantinople",
+"images": [
+"Chludov%20Nikephoros%20I%20of%20Constantinople.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Nikephoros I of Constantinople",
+"birth": 750,
+"death": 828,
+"lon": 28.976018,
+"lat": 41.01224
 }
 ],
 "03-14": [
+{
+"qid": "Q95008691",
+"name": "Paulina of Thuringia",
+"links": 2,
+"enwiki": "Paulina_of_Thuringia",
+"images": [],
+"religions": [],
+"birth": 1067,
+"death": 1122,
+"lon": 10.23219,
+"lat": 49.80513
+},
 {
 "qid": "Q3828269",
 "name": "Lazarus",
@@ -10898,7 +11146,7 @@
 {
 "qid": "Q660370",
 "name": "Heribert of Cologne",
-"links": 16,
+"links": 17,
 "enwiki": "Heribert_of_Cologne",
 "images": [
 "Kreuzau%20St.%20Heribert5736%20%28detail1%29.jpg",
@@ -11028,7 +11276,7 @@
 {
 "qid": "Q165479",
 "name": "Saint Patrick",
-"links": 76,
+"links": 75,
 "enwiki": "Saint_Patrick",
 "images": [
 "Saint%20Patrick%20Catholic%20Church%20%28Junction%20City%2C%20Ohio%29%20-%20stained%20glass%2C%20Saint%20Patrick%20-%20detail.jpg"
@@ -11239,7 +11487,7 @@
 {
 "qid": "Q276575",
 "name": "Archippus",
-"links": 8,
+"links": 9,
 "enwiki": "Archippus_(poet)",
 "images": [],
 "religions": [],
@@ -11332,7 +11580,7 @@
 {
 "qid": "Q221522",
 "name": "John of Nepomuk",
-"links": 48,
+"links": 47,
 "enwiki": "John_of_Nepomuk",
 "images": [
 "2023%20Figura%20%C5%9Bw.%20Jana%20Nepomucena%20w%20Stroniu%20%C5%9Al%C4%85skim%20%281%29.jpg",
@@ -11350,6 +11598,18 @@
 }
 ],
 "03-21": [
+{
+"qid": "Q3955787",
+"name": "Serapion the Sindonite",
+"links": 5,
+"enwiki": "Serapion_the_Sindonite",
+"images": [
+"%D0%96%D0%B8%D1%82%D0%B8%D1%8F%20%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D1%85%20%281903-1911%29%20-%20%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0%2009142%20%D0%A1%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D0%BE%D0%BD.png"
+],
+"religions": [],
+"birth": null,
+"death": 356
+},
 {
 "qid": "Q1877602",
 "name": "Lupicinus of Condat",
@@ -11454,6 +11714,19 @@
 }
 ],
 "03-22": [
+{
+"qid": "Q14110381",
+"name": "Basil of Ancyra",
+"links": 5,
+"enwiki": "Basil_of_Ancyra_(martyr)",
+"images": [
+"Menologion%20of%20Basil%20II%20-%20Basil%20of%20Ancyra%20%28martyr%29.jpg",
+"MonumentumAncyranum28Nov2004.jpg"
+],
+"religions": [],
+"birth": null,
+"death": 362
+},
 {
 "qid": "Q3016039",
 "name": "Darerca of Ireland",
@@ -11588,7 +11861,7 @@
 "Catholic Church"
 ],
 "birth": null,
-"death": 484
+"death": null
 },
 {
 "qid": "Q520413",
@@ -11770,6 +12043,23 @@
 "lat": 41.893055555
 },
 {
+"qid": "Q2467982",
+"name": "Josaphata Hordashevska",
+"links": 13,
+"enwiki": "Josaphata_Hordashevska",
+"images": [
+"%D0%99%D0%BE%D1%81%D0%B0%D1%84%D0%B0%D1%82%D0%B0%20%28%D0%93%D0%BE%D1%80%D0%B4%D0%B0%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Josaphata Hordashevska",
+"birth": 1869,
+"death": 1919,
+"lon": 24.0315921,
+"lat": 49.841952
+},
+{
 "qid": "Q450999",
 "name": "Lucy Filippini",
 "links": 15,
@@ -11806,7 +12096,7 @@
 {
 "qid": "Q444239",
 "name": "Marie-Alphonsine Danil Ghattas",
-"links": 22,
+"links": 23,
 "enwiki": "Marie-Alphonsine_Danil_Ghattas",
 "images": [
 "Marie-Alphonsine-Danil-Ghattas.jpg"
@@ -11822,7 +12112,7 @@
 },
 {
 "qid": "Q355121",
-"name": "Penitent Thief",
+"name": "Penitent  thief",
 "links": 40,
 "enwiki": "Penitent_thief",
 "images": [
@@ -11928,7 +12218,7 @@
 {
 "qid": "Q719683",
 "name": "Ludger",
-"links": 23,
+"links": 22,
 "enwiki": "Ludger",
 "images": [
 "Saintliudger.jpg"
@@ -11945,7 +12235,7 @@
 {
 "qid": "Q81989",
 "name": "Gabriel",
-"links": 115,
+"links": 114,
 "enwiki": "Gabriel",
 "images": [
 "Georgia%20Kintsvisi%20fresco.jpg"
@@ -12003,7 +12293,7 @@
 {
 "qid": "Q3125328",
 "name": "Abibus of Edessa",
-"links": 12,
+"links": 13,
 "enwiki": "Abibus_of_Edessa",
 "images": [
 "Abibus%20of%20Edessa%20%28Menologion%20of%20Basil%20II%29.jpg"
@@ -12013,6 +12303,19 @@
 "death": 322,
 "lon": 38.7825,
 "lat": 37.15
+},
+{
+"qid": "Q2749467",
+"name": "John of Egypt",
+"links": 15,
+"enwiki": "John_of_Egypt",
+"images": [
+"Joan%20ermit%C3%A0%20b.jpg"
+],
+"religions": [],
+"commonscat": "John of Egypt",
+"birth": 305,
+"death": 394
 },
 {
 "qid": "Q44947",
@@ -12080,7 +12383,9 @@
 "links": 15,
 "enwiki": "Tuotilo",
 "images": [],
-"religions": [],
+"religions": [
+"Catholic Church"
+],
 "commonscat": "Tuotilo",
 "birth": 850,
 "death": 1000,
@@ -12152,6 +12457,18 @@
 }
 ],
 "03-29": [
+{
+"qid": "Q107720413",
+"name": "Armogastes",
+"links": 4,
+"enwiki": "Armogastes",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 463,
+"lon": 10.312944,
+"lat": 36.847009
+},
 {
 "qid": "Q2449206",
 "name": "Gwladys",
@@ -12231,6 +12548,20 @@
 }
 ],
 "03-30": [
+{
+"qid": "Q7794090",
+"name": "Thomas Son Chasuhn",
+"links": 7,
+"enwiki": "Thomas_Son_Chasuhn",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1838,
+"death": 1866,
+"lon": 127.124722222,
+"lat": 36.455555555
+},
 {
 "qid": "Q3431871",
 "name": "Rieul of Senlis",
@@ -12441,6 +12772,21 @@
 "lat": 52.341361
 },
 {
+"qid": "Q1972421",
+"name": "Walric, abbot of Leuconay",
+"links": 10,
+"enwiki": "Walaric",
+"images": [
+"Apparition%20of%20Saint%20Valery%20to%20Hugh%20Capet%202.jpg"
+],
+"religions": [],
+"commonscat": "Walaric",
+"birth": 565,
+"death": 622,
+"lon": 1.629444444,
+"lat": 50.188333333
+},
+{
 "qid": "Q183194",
 "name": "Lodovico Pavoni",
 "links": 14,
@@ -12551,18 +12897,6 @@
 "lat": 32.5011
 },
 {
-"qid": "Q7926487",
-"name": "Victor of Capua",
-"links": 8,
-"enwiki": "Victor_of_Capua",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 401,
-"death": 554
-},
-{
 "qid": "Q324700",
 "name": "Urban of Langres",
 "links": 8,
@@ -12574,6 +12908,18 @@
 "commonscat": "Urban of Langres",
 "birth": 327,
 "death": 390
+},
+{
+"qid": "Q7926487",
+"name": "Victor of Capua",
+"links": 8,
+"enwiki": "Victor_of_Capua",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 401,
+"death": 554
 },
 {
 "qid": "Q9356894",
@@ -12693,7 +13039,7 @@
 {
 "qid": "Q315640",
 "name": "Francisco",
-"links": 39,
+"links": 38,
 "enwiki": "Francis_of_Paola",
 "images": [
 "San%20Francisco%20de%20Paula%2C%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Museo%20del%20Prado%29.jpg"
@@ -12788,20 +13134,6 @@
 ],
 "04-04": [
 {
-"qid": "Q2840712",
-"name": "Alèthe",
-"links": 3,
-"enwiki": "Al%C3%A8the_de_Montbard",
-"images": [
-"Bernard%20Aleidis%20Tescelin.jpg"
-],
-"religions": [],
-"birth": 1070,
-"death": 1107,
-"lon": 5.041944444,
-"lat": 47.323055555
-},
-{
 "qid": "Q7801559",
 "name": "Tigernach of Clones",
 "links": 3,
@@ -12815,6 +13147,20 @@
 "death": 549,
 "lon": -7.2325,
 "lat": 54.180555555
+},
+{
+"qid": "Q2840712",
+"name": "Alèthe",
+"links": 3,
+"enwiki": "Al%C3%A8the_de_Montbard",
+"images": [
+"Bernard%20Aleidis%20Tescelin.jpg"
+],
+"religions": [],
+"birth": 1070,
+"death": 1107,
+"lon": 5.041944444,
+"lat": 47.323055555
 },
 {
 "qid": "Q967112",
@@ -12851,7 +13197,7 @@
 {
 "qid": "Q559356",
 "name": "Benedict the Moor",
-"links": 22,
+"links": 21,
 "enwiki": "Benedict_the_Moor",
 "images": [
 "Capela%20do%20Divino%20Esp%C3%ADrito%20Santo%20em%20Porto%20Alegre%20011-aa.JPG",
@@ -12988,7 +13334,7 @@
 {
 "qid": "Q317131",
 "name": "Vincent Ferrer",
-"links": 44,
+"links": 43,
 "enwiki": "Vincent_Ferrer",
 "images": [
 "San%20Vincenzo%20Ferrer%20polyptych%20by%20Giovanni%20Bellini.jpg"
@@ -13066,7 +13412,7 @@
 {
 "qid": "Q8413",
 "name": "Constantine the Great",
-"links": 158,
+"links": 160,
 "enwiki": "Constantine_the_Great",
 "images": [
 "0%20Constantinus%20I%20-%20Palazzo%20dei%20Conservatori%20%282%29.JPG",
@@ -13172,7 +13518,7 @@
 {
 "qid": "Q503230",
 "name": "Hegesippus",
-"links": 27,
+"links": 28,
 "enwiki": "Hegesippus_(chronicler)",
 "images": [
 "Hegesippus%20Egesippus%20Nuremberg%20Chronicle%20cropped.png"
@@ -13228,6 +13574,18 @@
 "death": null
 },
 {
+"qid": "Q679837",
+"name": "Dionysius of Corinth",
+"links": 15,
+"enwiki": "Dionysius_of_Corinth",
+"images": [],
+"religions": [],
+"birth": 150,
+"death": 171,
+"lon": 22.927222222,
+"lat": 37.938611111
+},
+{
 "qid": "Q752778",
 "name": "Asyncritus of Hyrcania",
 "links": 15,
@@ -13241,18 +13599,6 @@
 "death": 100,
 "lon": 27.667099,
 "lat": 38.667539
-},
-{
-"qid": "Q679837",
-"name": "Dionysius of Corinth",
-"links": 15,
-"enwiki": "Dionysius_of_Corinth",
-"images": [],
-"religions": [],
-"birth": 150,
-"death": 171,
-"lon": 22.927222222,
-"lat": 37.938611111
 },
 {
 "qid": "Q984386",
@@ -13493,6 +13839,23 @@
 "death": 306,
 "lon": 19.610555555,
 "lat": 44.966111111
+},
+{
+"qid": "Q328736",
+"name": "Pope Dionysius of Alexandria",
+"links": 40,
+"enwiki": "Dionysius_of_Alexandria",
+"images": [
+"Dionisii%20alek.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Dionysius of Alexandria",
+"birth": 190,
+"death": 264,
+"lon": 29.8925,
+"lat": 31.1975
 }
 ],
 "04-10": [
@@ -13891,6 +14254,16 @@
 "lat": 42.56077083
 },
 {
+"qid": "Q4276097",
+"name": "Maximus of Rome",
+"links": 3,
+"enwiki": "Maximus_of_Rome",
+"images": [],
+"religions": [],
+"birth": 249,
+"death": 260
+},
+{
 "qid": "Q4056481",
 "name": "Abundius the Sacristan",
 "links": 7,
@@ -14008,7 +14381,7 @@
 {
 "qid": "Q3817824",
 "name": "Saint Potenciana",
-"links": 3,
+"links": 4,
 "enwiki": "Potenciana",
 "images": [
 "Sta.Potenciana.Vva%20de%20la%20Reina.JPG"
@@ -14018,6 +14391,18 @@
 "death": 1501,
 "lon": -3.9145513,
 "lat": 38.0051245
+},
+{
+"qid": "Q7402061",
+"name": "Saint Pausilypus",
+"links": 4,
+"enwiki": "Pausilypus",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 140,
+"lon": 23.250111,
+"lat": 41.433395
 },
 {
 "qid": "Q2902184",
@@ -14152,7 +14537,7 @@
 {
 "qid": "Q1284098",
 "name": "Turibius of Astorga",
-"links": 16,
+"links": 17,
 "enwiki": "Turibius_of_Astorga",
 "images": [
 "Toribio%20de%20Astorga%20%28cropped%29.jpg"
@@ -14233,6 +14618,18 @@
 ],
 "04-17": [
 {
+"qid": "Q3036184",
+"name": "Donnán of Eigg",
+"links": 5,
+"enwiki": "Donn%C3%A1n_of_Eigg",
+"images": [],
+"religions": [],
+"birth": 550,
+"death": 617,
+"lon": -6.166666666,
+"lat": 56.9
+},
+{
 "qid": "Q3217111",
 "name": "Landry of Soignies",
 "links": 5,
@@ -14249,18 +14646,6 @@
 "death": null,
 "lon": 4.066666666,
 "lat": 50.566666666
-},
-{
-"qid": "Q3036184",
-"name": "Donnán of Eigg",
-"links": 5,
-"enwiki": "Donn%C3%A1n_of_Eigg",
-"images": [],
-"religions": [],
-"birth": 550,
-"death": 617,
-"lon": -6.166666666,
-"lat": 56.9
 },
 {
 "qid": "Q7129224",
@@ -14314,6 +14699,18 @@
 ],
 "04-18": [
 {
+"qid": "Q6644303",
+"name": "Pusai",
+"links": 3,
+"enwiki": "Pusai",
+"images": [],
+"religions": [],
+"birth": 300,
+"death": 344,
+"lon": 53.0,
+"lat": 33.0
+},
+{
 "qid": "Q3066480",
 "name": "Molaise of Leighlin",
 "links": 5,
@@ -14336,6 +14733,21 @@
 "death": 832
 },
 {
+"qid": "Q2077971",
+"name": "Idesbald",
+"links": 7,
+"enwiki": "Idesbald",
+"images": [
+"Idesbald%2C%20Abb%C3%A9%20de%20l%27abbaye%20des%20Dunes.jpg"
+],
+"religions": [],
+"commonscat": "Saint Idesbald",
+"birth": 1100,
+"death": 1167,
+"lon": 2.65,
+"lat": 51.1
+},
+{
 "qid": "Q1027390",
 "name": "Calocerus",
 "links": 7,
@@ -14351,21 +14763,6 @@
 "death": 121,
 "lon": 8.213016666,
 "lat": 44.049113888
-},
-{
-"qid": "Q2077971",
-"name": "Idesbald",
-"links": 7,
-"enwiki": "Idesbald",
-"images": [
-"Idesbald%2C%20Abb%C3%A9%20de%20l%27abbaye%20des%20Dunes.jpg"
-],
-"religions": [],
-"commonscat": "Saint Idesbald",
-"birth": 1100,
-"death": 1167,
-"lon": 2.65,
-"lat": 51.1
 },
 {
 "qid": "Q2154013",
@@ -14480,9 +14877,38 @@
 "death": 305,
 "lon": 34.9,
 "lat": 36.916666666
+},
+{
+"qid": "Q2166439",
+"name": "Shemon Bar Sabbae",
+"links": 21,
+"enwiki": "Shemon_bar_Sabbae",
+"images": [
+"Simeon%20Barsabae.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Shemon Bar Sabbae",
+"birth": 300,
+"death": 341,
+"lon": 44.580556,
+"lat": 33.093611
 }
 ],
 "04-19": [
+{
+"qid": "Q6644303",
+"name": "Pusai",
+"links": 3,
+"enwiki": "Pusai",
+"images": [],
+"religions": [],
+"birth": 300,
+"death": 344,
+"lon": 53.0,
+"lat": 33.0
+},
 {
 "qid": "Q4535374",
 "name": "Justinian of Ramsey Island",
@@ -14589,16 +15015,6 @@
 "lat": 49.978055555
 },
 {
-"qid": "Q10381056",
-"name": "Theotimus of Tomis",
-"links": 6,
-"enwiki": "Theotimos_(bishop_of_Tomi)",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q3289613",
 "name": "Marcellinus of Gaul",
 "links": 6,
@@ -14612,6 +15028,33 @@
 "commonscat": "Marcellinus of Gaul",
 "birth": 300,
 "death": 374
+},
+{
+"qid": "Q10381056",
+"name": "Theotimus of Tomis",
+"links": 6,
+"enwiki": "Theotimos_(bishop_of_Tomi)",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
+"qid": "Q4344069",
+"name": "Anastazy Pankiewicz",
+"links": 9,
+"enwiki": "Anastazy_Jakub_Pankiewicz",
+"images": [
+"Anastazy%20Pankiewicz.png"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Anastazy Pankiewicz",
+"birth": 1882,
+"death": 1942,
+"lon": 11.4683,
+"lat": 48.2699
 },
 {
 "qid": "Q612390",
@@ -14628,6 +15071,18 @@
 "death": 640,
 "lon": -4.3647,
 "lat": 53.0209
+},
+{
+"qid": "Q486816",
+"name": "Anastasius II of Antioch",
+"links": 15,
+"enwiki": "Anastasius_II_of_Antioch",
+"images": [],
+"religions": [],
+"birth": 600,
+"death": 609,
+"lon": 36.15,
+"lat": 36.2
 },
 {
 "qid": "Q546590",
@@ -14657,6 +15112,18 @@
 "religions": [],
 "birth": null,
 "death": null
+},
+{
+"qid": "Q4286288",
+"name": "Máel Ruba",
+"links": 7,
+"enwiki": "M%C3%A1el_Ruba",
+"images": [],
+"religions": [],
+"birth": 642,
+"death": 722,
+"lon": -5.80958,
+"lat": 57.433
 },
 {
 "qid": "Q287308",
@@ -14724,7 +15191,7 @@
 {
 "qid": "Q43939",
 "name": "Anselm of Canterbury",
-"links": 92,
+"links": 93,
 "enwiki": "Anselm_of_Canterbury",
 "images": [
 "Anselm-CanterburyVit.jpg"
@@ -14741,16 +15208,6 @@
 ],
 "04-22": [
 {
-"qid": "Q95180997",
-"name": "Julien",
-"links": 2,
-"enwiki": "Julian_of_Vienne",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q19602726",
 "name": "Abdiesus",
 "links": 2,
@@ -14759,6 +15216,16 @@
 "religions": [],
 "birth": null,
 "death": 342
+},
+{
+"qid": "Q95180997",
+"name": "Julien",
+"links": 2,
+"enwiki": "Julian_of_Vienne",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
 },
 {
 "qid": "Q2385662",
@@ -14944,10 +15411,10 @@
 {
 "qid": "Q43982",
 "name": "Bartholomew the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Bartholomew_the_Apostle",
 "images": [
-"Matteo%20di%20Giovanni%20003.jpg"
+"Circle%20of%20Jusepe%20de%20Ribera%20-%20Saint%20Bartholomew%2C%201961.1.52%2C%201643.jpg"
 ],
 "religions": [
 "Christianity"
@@ -15051,8 +15518,8 @@
 "commonscat": "Adalbert of Prague",
 "birth": 956,
 "death": 997,
-"lon": 19.767777777,
-"lat": 54.476388888
+"lon": 18.6540233,
+"lat": 54.3482907
 }
 ],
 "04-24": [
@@ -15176,6 +15643,24 @@
 "lat": 46.990277777
 },
 {
+"qid": "Q719721",
+"name": "Wilfrid",
+"links": 24,
+"enwiki": "Wilfrid",
+"images": [
+"Chichester%20Cathedral%20Wilfrid%20window.jpg",
+"StWilfrid.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Wilfrid",
+"birth": 634,
+"death": 709,
+"lon": -0.472,
+"lat": 52.48
+},
+{
 "qid": "Q366198",
 "name": "Mellitus",
 "links": 25,
@@ -15212,7 +15697,7 @@
 {
 "qid": "Q235377",
 "name": "Mary of Clopas",
-"links": 32,
+"links": 33,
 "enwiki": "Mary_of_Clopas",
 "images": [
 "Tarascon%20Sainte-Marthe%20682.JPG"
@@ -15254,6 +15739,21 @@
 }
 ],
 "04-25": [
+{
+"qid": "Q41321451",
+"name": "Stephen II of Antioch",
+"links": 6,
+"enwiki": "Stephen_II_of_Antioch",
+"images": [],
+"religions": [
+"Catholic Church",
+"Church of Antioch"
+],
+"birth": null,
+"death": 479,
+"lon": 36.15,
+"lat": 36.2
+},
 {
 "qid": "Q5478244",
 "name": "Franca Visalta",
@@ -15298,6 +15798,24 @@
 "death": 1913,
 "lon": 10.372777777,
 "lat": 45.279166666
+},
+{
+"qid": "Q382012",
+"name": "Anianus of Alexandria",
+"links": 28,
+"enwiki": "Pope_Anianus_of_Alexandria",
+"images": [
+"Bassa-marcG.jpg",
+"Scoleta%20dei%20calegheri%20%28Venice%29%20-%20rilievo%20di%20Pietro%20Lombardo%2C%201478.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Saint Anianus of Alexandria",
+"birth": 100,
+"death": 85,
+"lon": 29.8925,
+"lat": 31.1975
 },
 {
 "qid": "Q31966",
@@ -15458,6 +15976,16 @@
 "lat": 54.235
 },
 {
+"qid": "Q1260150",
+"name": "John of Constantinople",
+"links": 5,
+"enwiki": "John_of_Constantinople",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 832
+},
+{
 "qid": "Q4071235",
 "name": "Assicus",
 "links": 5,
@@ -15469,16 +15997,6 @@
 "commonscat": "Saint Asicus",
 "birth": null,
 "death": 490
-},
-{
-"qid": "Q4370322",
-"name": "Pollio of Cybalae",
-"links": 7,
-"enwiki": "Pollio_of_Cybalae",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 300
 },
 {
 "qid": "Q2912909",
@@ -15493,6 +16011,16 @@
 ],
 "birth": null,
 "death": 488
+},
+{
+"qid": "Q4370322",
+"name": "Pollio of Cybalae",
+"links": 7,
+"enwiki": "Pollio_of_Cybalae",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 300
 },
 {
 "qid": "Q3940575",
@@ -15510,6 +16038,21 @@
 "death": 390,
 "lon": 12.4545,
 "lat": 45.5089
+},
+{
+"qid": "Q1931293",
+"name": "Petrus Armengol",
+"links": 12,
+"enwiki": "Pedro_Armengol",
+"images": [
+"Pedro%20Armengol.jpg"
+],
+"religions": [],
+"commonscat": "Pere Ermengol",
+"birth": 1238,
+"death": 1304,
+"lon": 1.17095,
+"lat": 41.397075
 },
 {
 "qid": "Q770191",
@@ -15548,7 +16091,7 @@
 "links": 22,
 "enwiki": "Virgin_of_Montserrat",
 "images": [
-"Verge.jpg"
+"51%20Bas%C3%ADlica%20de%20Santa%20Maria%20de%20Montserrat%2C%20cambril%20de%20la%20Mare%20de%20D%C3%A9u%2C%20amb%20relleus%20de%20Ramon%20Sunyer.jpg"
 ],
 "religions": [
 "Christianity"
@@ -15828,20 +16371,6 @@
 "lat": 50.3
 },
 {
-"qid": "Q348132",
-"name": "Adalgar",
-"links": 6,
-"enwiki": "Adalgar",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 900,
-"death": 909,
-"lon": 8.807222222,
-"lat": 53.075833333
-},
-{
 "qid": "Q707833",
 "name": "Wilfrid II",
 "links": 6,
@@ -15854,6 +16383,20 @@
 "death": 800,
 "lon": -1.523611111,
 "lat": 54.138055555
+},
+{
+"qid": "Q348132",
+"name": "Adalgar",
+"links": 6,
+"enwiki": "Adalgar",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 900,
+"death": 909,
+"lon": 8.807222222,
+"lat": 53.075833333
 },
 {
 "qid": "Q1054025",
@@ -15916,7 +16459,7 @@
 {
 "qid": "Q229190",
 "name": "Catherine of Siena",
-"links": 83,
+"links": 84,
 "enwiki": "Catherine_of_Siena",
 "images": [
 "Santa%20Catalina%20de%20Siena%2C%20Pedro%20de%20Villegas%20Marmolejo.jpg"
@@ -16139,7 +16682,7 @@
 "birth": 1027,
 "death": 1111,
 "lon": 4.356944444,
-"lat": 47.935
+"lat": 47.934166666
 },
 {
 "qid": "Q131945",
@@ -16160,8 +16703,8 @@
 },
 {
 "qid": "Q43999",
-"name": "St. James the Elder",
-"links": 98,
+"name": "Saint James the Elder",
+"links": 99,
 "enwiki": "James_the_Great",
 "images": [
 "Dijon%20fine%20arts%20museum%20mg%201626.jpg"
@@ -16216,6 +16759,19 @@
 "death": 307
 },
 {
+"qid": "Q938387",
+"name": "Hesychius of Cazorla",
+"links": 6,
+"enwiki": "Hesychius_of_Cazorla",
+"images": [
+"2006.05.14%2004521%20San%20Isicio.jpg"
+],
+"religions": [],
+"commonscat": "Hesychius of Cazorla",
+"birth": 100,
+"death": 100
+},
+{
 "qid": "Q543034",
 "name": "Tamanend",
 "links": 7,
@@ -16231,6 +16787,21 @@
 "lat": 47.0
 },
 {
+"qid": "Q965979",
+"name": "Indaletius",
+"links": 7,
+"enwiki": "Indaletius",
+"images": [
+"20210322%20170512ind.jpg"
+],
+"religions": [],
+"commonscat": "Indaletius (apostle)",
+"birth": 100,
+"death": 100,
+"lon": -2.452156,
+"lat": 36.913113
+},
+{
 "qid": "Q2979601",
 "name": "Bertha of Val d'Or",
 "links": 7,
@@ -16244,6 +16815,24 @@
 "death": 690,
 "lon": 2.0,
 "lat": 47.0
+},
+{
+"qid": "Q437183",
+"name": "Caecilius of Elvira",
+"links": 8,
+"enwiki": "Caecilius_of_Elvira",
+"images": [
+"Abad%C3%ADa%20del%20Sacromonte%20III.JPG",
+"Martirio%20de%20san%20Cecilio.Heylan.png"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Cecilio",
+"birth": 100,
+"death": 100,
+"lon": -3.6,
+"lat": 37.175
 },
 {
 "qid": "Q4099574",
@@ -16335,6 +16924,21 @@
 "lat": 21.133333333
 },
 {
+"qid": "Q721005",
+"name": "Asaph",
+"links": 12,
+"enwiki": "Saint_Asaph",
+"images": [
+"Eglwys%20Sant%20Dogfan%2C%20Church%20of%20St%20Dogfan%2C%20Llanrhaeadr-ym-Mochnant%2C%20Powys%2021.JPG"
+],
+"religions": [],
+"commonscat": "Saint Asaph",
+"birth": 600,
+"death": 596,
+"lon": -3.4416,
+"lat": 53.2577
+},
+{
 "qid": "Q1281101",
 "name": "Theodard",
 "links": 12,
@@ -16349,21 +16953,6 @@
 "death": 893,
 "lon": 1.355,
 "lat": 44.017222222
-},
-{
-"qid": "Q721005",
-"name": "Asaph",
-"links": 12,
-"enwiki": "Saint_Asaph",
-"images": [
-"Eglwys%20Sant%20Dogfan%2C%20Church%20of%20St%20Dogfan%2C%20Llanrhaeadr-ym-Mochnant%2C%20Powys%2021.JPG"
-],
-"religions": [],
-"commonscat": "Saint Asaph",
-"birth": 600,
-"death": 596,
-"lon": -3.4416,
-"lat": 53.2577
 },
 {
 "qid": "Q2670157",
@@ -16449,23 +17038,6 @@
 "lat": 43.645277777
 },
 {
-"qid": "Q272212",
-"name": "Æthelred of Mercia",
-"links": 27,
-"enwiki": "%C3%86thelred_of_Mercia",
-"images": [
-"St%20John%27s%20Church%2C%20Chester%20-%20Westfenster%202.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Æthelred of Mercia",
-"birth": 601,
-"death": 716,
-"lon": -0.3336,
-"lat": 53.2204
-},
-{
 "qid": "Q534814",
 "name": "Theodulf of Orléans",
 "links": 27,
@@ -16481,6 +17053,23 @@
 "death": 821,
 "lon": -0.551944444,
 "lat": 47.471111111
+},
+{
+"qid": "Q272212",
+"name": "Æthelred of Mercia",
+"links": 27,
+"enwiki": "%C3%86thelred_of_Mercia",
+"images": [
+"St%20John%27s%20Church%2C%20Chester%20-%20Westfenster%202.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Æthelred of Mercia",
+"birth": 601,
+"death": 716,
+"lon": -0.3336,
+"lat": 53.2204
 },
 {
 "qid": "Q238352",
@@ -16502,7 +17091,7 @@
 {
 "qid": "Q318347",
 "name": "Sigismund of Burgundy",
-"links": 31,
+"links": 32,
 "enwiki": "Sigismund_of_Burgundy",
 "images": [
 "KN%20DFK%20Fresko%20N%20Sigismund.JPG",
@@ -16520,7 +17109,7 @@
 {
 "qid": "Q43675",
 "name": "Philip the Apostle",
-"links": 79,
+"links": 80,
 "enwiki": "Philip_the_Apostle",
 "images": [
 "Georges%20de%20La%20Tour%20053.jpg"
@@ -16690,6 +17279,20 @@
 "lat": 41.8
 },
 {
+"qid": "Q7401937",
+"name": "Saint Moura",
+"links": 5,
+"enwiki": "Saint_Moura",
+"images": [
+"Martmoura-13-04-2007.jpg"
+],
+"religions": [],
+"birth": 201,
+"death": 283,
+"lon": 30.872777777,
+"lat": 27.8075
+},
+{
 "qid": "Q12872183",
 "name": "Peter the Wonderworker",
 "links": 6,
@@ -16776,7 +17379,7 @@
 {
 "qid": "Q3245490",
 "name": "James the Less",
-"links": 37,
+"links": 38,
 "enwiki": "James_the_Less",
 "images": [
 "Rubens%20apostel%20jakobus%20mindere%20grt.jpg"
@@ -16791,7 +17394,7 @@
 {
 "qid": "Q26925",
 "name": "James the Just",
-"links": 60,
+"links": 61,
 "enwiki": "James,_brother_of_Jesus",
 "images": [
 "Saint%20James%20the%20Just.jpg"
@@ -16809,7 +17412,7 @@
 {
 "qid": "Q43675",
 "name": "Philip the Apostle",
-"links": 79,
+"links": 80,
 "enwiki": "Philip_the_Apostle",
 "images": [
 "Georges%20de%20La%20Tour%20053.jpg"
@@ -16829,7 +17432,7 @@
 {
 "qid": "Q654525",
 "name": "Richard Reynolds",
-"links": 10,
+"links": 11,
 "enwiki": "Richard_Reynolds_(martyr)",
 "images": [],
 "religions": [
@@ -17031,21 +17634,6 @@
 "lat": 49.75565
 },
 {
-"qid": "Q4828162",
-"name": "Aventinus of Tours",
-"links": 6,
-"enwiki": "Aventinus_of_Tours",
-"images": [
-"W1511-Crach%20StThuriau%201809%20StAvertin%2081110.JPG"
-],
-"religions": [],
-"commonscat": "Aventinus of Tours",
-"birth": null,
-"death": 1180,
-"lon": 0.726666666,
-"lat": 47.366666666
-},
-{
 "qid": "Q273705",
 "name": "Jutta of Kulmsee",
 "links": 7,
@@ -17063,6 +17651,21 @@
 "lat": 53.2
 },
 {
+"qid": "Q4828162",
+"name": "Aventinus of Tours",
+"links": 7,
+"enwiki": "Aventinus_of_Tours",
+"images": [
+"W1511-Crach%20StThuriau%201809%20StAvertin%2081110.JPG"
+],
+"religions": [],
+"commonscat": "Aventinus of Tours",
+"birth": null,
+"death": 1180,
+"lon": 0.726666666,
+"lat": 47.366666666
+},
+{
 "qid": "Q3300230",
 "name": "Maurontius of Douai",
 "links": 8,
@@ -17073,7 +17676,7 @@
 "religions": [],
 "commonscat": "Maurontius van Dowaai",
 "birth": 634,
-"death": null,
+"death": 701,
 "lon": 2.640277777,
 "lat": 50.643888888
 },
@@ -17230,6 +17833,18 @@
 "death": null,
 "lon": 1.613888888,
 "lat": 50.725555555
+},
+{
+"qid": "Q1276693",
+"name": "Eadberht of Lindisfarne",
+"links": 6,
+"enwiki": "Eadberht_of_Lindisfarne",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 650,
+"death": 698
 },
 {
 "qid": "Q1164641",
@@ -17515,7 +18130,9 @@
 "images": [],
 "religions": [],
 "birth": null,
-"death": 710
+"death": 710,
+"lon": -2.7175,
+"lat": 51.1475
 },
 {
 "qid": "Q3105370",
@@ -17580,6 +18197,23 @@
 "death": 1174,
 "lon": 6.1203,
 "lat": 47.4044
+},
+{
+"qid": "Q3392202",
+"name": "Plechelm",
+"links": 10,
+"enwiki": "Plechelm",
+"images": [
+"Zegel%20Plechelmuskapittel%20anno%201244.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Plechelm",
+"birth": 601,
+"death": 730,
+"lon": 6.0017,
+"lat": 51.1425
 },
 {
 "qid": "Q1268108",
@@ -17679,7 +18313,7 @@
 {
 "qid": "Q328804",
 "name": "John the Evangelist",
-"links": 62,
+"links": 63,
 "enwiki": "John_the_Evangelist",
 "images": [
 "Grandes%20Heures%20Anne%20de%20Bretagne%20Saint%20Jean.jpg"
@@ -17729,6 +18363,18 @@
 }
 ],
 "05-09": [
+{
+"qid": "Q1227021",
+"name": "Dionysius of Vienne",
+"links": 4,
+"enwiki": "Dionysius_of_Vienne",
+"images": [],
+"religions": [],
+"birth": 200,
+"death": 193,
+"lon": 4.874722222,
+"lat": 45.525555555
+},
 {
 "qid": "Q3922154",
 "name": "Priscus of Nocera",
@@ -17806,9 +18452,22 @@
 "lat": 53.0914
 },
 {
+"qid": "Q1799472",
+"name": "Hermas",
+"links": 21,
+"enwiki": "Hermas_(freedman)",
+"images": [],
+"religions": [
+"Christianity"
+],
+"commonscat": "Hermas (freedman)",
+"birth": 150,
+"death": 150
+},
+{
 "qid": "Q242072",
 "name": "Louise Marillac",
-"links": 24,
+"links": 25,
 "enwiki": "Louise_de_Marillac",
 "images": [
 "Lima%20Miraflores%20Cathedral%20Stained%20Glass%20Santa%20Luisa.jpg",
@@ -17991,7 +18650,7 @@
 {
 "qid": "Q232785",
 "name": "Father Damien",
-"links": 48,
+"links": 49,
 "enwiki": "Father_Damien",
 "images": [
 "Father%20Damien%2C%20photograph%20by%20William%20Brigham.jpg"
@@ -18002,13 +18661,13 @@
 "commonscat": "Father Damien",
 "birth": 1840,
 "death": 1889,
-"lon": -156.923888888,
-"lat": 21.1525
+"lon": -157.01,
+"lat": 21.135
 },
 {
 "qid": "Q12871",
 "name": "Simon the Zealot",
-"links": 80,
+"links": 81,
 "enwiki": "Simon_the_Zealot",
 "images": [
 "Ribera-san%20simon.jpg"
@@ -18135,23 +18794,6 @@
 "lat": 47.49
 },
 {
-"qid": "Q42107",
-"name": "Majolus of Cluny",
-"links": 17,
-"enwiki": "Maiolus_of_Cluny",
-"images": [
-"StatueMayeul.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Majolus of Cluny",
-"birth": 910,
-"death": null,
-"lon": 3.19333,
-"lat": 46.535
-},
-{
 "qid": "Q1335921",
 "name": "Mamertus",
 "links": 18,
@@ -18167,6 +18809,23 @@
 "death": 475,
 "lon": 4.874722222,
 "lat": 45.525555555
+},
+{
+"qid": "Q42107",
+"name": "Majolus of Cluny",
+"links": 18,
+"enwiki": "Maiolus_of_Cluny",
+"images": [
+"StatueMayeul.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Majolus of Cluny",
+"birth": 910,
+"death": null,
+"lon": 3.19333,
+"lat": 46.535
 },
 {
 "qid": "Q978409",
@@ -18345,7 +19004,7 @@
 {
 "qid": "Q336731",
 "name": "Pancras of Rome",
-"links": 33,
+"links": 34,
 "enwiki": "Pancras_of_Rome",
 "images": [
 "Barcelona%20Cathedral%20Interior%20-%20Statue%20of%20Saint%20Pancrace%20of%20Rome.jpg"
@@ -18360,16 +19019,6 @@
 ],
 "05-13": [
 {
-"qid": "Q4334902",
-"name": "Onesimus of Soissons",
-"links": 2,
-"enwiki": "Onesimus_of_Soissons",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 361
-},
-{
 "qid": "Q16201060",
 "name": "Mærwynn",
 "links": 2,
@@ -18378,6 +19027,16 @@
 "religions": [],
 "birth": null,
 "death": 970
+},
+{
+"qid": "Q4334902",
+"name": "Onesimus of Soissons",
+"links": 2,
+"enwiki": "Onesimus_of_Soissons",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 361
 },
 {
 "qid": "Q2255023",
@@ -18532,20 +19191,16 @@
 "death": null
 },
 {
-"qid": "Q3590934",
-"name": "Eremberto di Tolosa",
-"links": 6,
-"enwiki": "Erembert_of_Toulouse",
+"qid": "Q3955787",
+"name": "Serapion the Sindonite",
+"links": 5,
+"enwiki": "Serapion_the_Sindonite",
 "images": [
-"Poissy%20Coll%C3%A9giale%20Notre-Dame57595.JPG",
-"Saint-Wandrille-Ran%C3%A7on%20%C3%A9glise%20St-Michel%202.jpg"
+"%D0%96%D0%B8%D1%82%D0%B8%D1%8F%20%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D1%85%20%281903-1911%29%20-%20%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0%2009142%20%D0%A1%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D0%BE%D0%BD.png"
 ],
 "religions": [],
-"commonscat": "Erembert of Toulouse",
-"birth": 615,
-"death": 672,
-"lon": 0.76655,
-"lat": 49.529561111
+"birth": null,
+"death": 356
 },
 {
 "qid": "Q3414082",
@@ -18562,6 +19217,22 @@
 "death": 700,
 "lon": 14.240277777,
 "lat": 40.555555555
+},
+{
+"qid": "Q3590934",
+"name": "Eremberto di Tolosa",
+"links": 6,
+"enwiki": "Erembert_of_Toulouse",
+"images": [
+"Poissy%20Coll%C3%A9giale%20Notre-Dame57595.JPG",
+"Saint-Wandrille-Ran%C3%A7on%20%C3%A9glise%20St-Michel%202.jpg"
+],
+"religions": [],
+"commonscat": "Erembert of Toulouse",
+"birth": 615,
+"death": 672,
+"lon": 0.76655,
+"lat": 49.529561111
 },
 {
 "qid": "Q6886198",
@@ -18612,19 +19283,19 @@
 "lat": 43.7175
 },
 {
-"qid": "Q1342994",
-"name": "Isidore of Chios",
-"links": 16,
-"enwiki": "Isidore_of_Chios",
+"qid": "Q457948",
+"name": "Victor and Corona",
+"links": 17,
+"enwiki": "Victor_and_Corona",
 "images": [
-"Byzantine%20-%20Pilgrim%20Stamp%20of%20Saint%20Isidore%20-%20Walters%2054230.jpg"
+"SaintsVictor%20and%20Corona.JPG"
 ],
 "religions": [],
-"commonscat": "Isidore of Chios",
-"birth": 250,
-"death": 251,
-"lon": 26.016666666,
-"lat": 38.4
+"commonscat": "Victor of Damask",
+"birth": null,
+"death": null,
+"lon": 36.173333333,
+"lat": 36.587222222
 },
 {
 "qid": "Q892536",
@@ -18642,24 +19313,24 @@
 "lat": 36.916666666
 },
 {
-"qid": "Q457948",
-"name": "Victor and Corona",
+"qid": "Q1342994",
+"name": "Isidore of Chios",
 "links": 17,
-"enwiki": "Victor_and_Corona",
+"enwiki": "Isidore_of_Chios",
 "images": [
-"SaintsVictor%20and%20Corona.JPG"
+"Byzantine%20-%20Pilgrim%20Stamp%20of%20Saint%20Isidore%20-%20Walters%2054230.jpg"
 ],
 "religions": [],
-"commonscat": "Victor of Damask",
-"birth": null,
-"death": null,
-"lon": 36.173333333,
-"lat": 36.587222222
+"commonscat": "Isidore of Chios",
+"birth": 250,
+"death": 251,
+"lon": 26.016666666,
+"lat": 38.4
 },
 {
 "qid": "Q44020",
 "name": "Matthias the Apostle",
-"links": 67,
+"links": 68,
 "enwiki": "Matthias_the_Apostle",
 "images": [
 "Saint%20Matthias.PNG"
@@ -18742,6 +19413,19 @@
 "lat": 43.23592
 },
 {
+"qid": "Q938387",
+"name": "Hesychius of Cazorla",
+"links": 6,
+"enwiki": "Hesychius_of_Cazorla",
+"images": [
+"2006.05.14%2004521%20San%20Isicio.jpg"
+],
+"religions": [],
+"commonscat": "Hesychius of Cazorla",
+"birth": 100,
+"death": 100
+},
+{
 "qid": "Q965979",
 "name": "Indaletius",
 "links": 7,
@@ -18752,19 +19436,9 @@
 "religions": [],
 "commonscat": "Indaletius (apostle)",
 "birth": 100,
-"death": 100
-},
-{
-"qid": "Q3429935",
-"name": "Reticius",
-"links": 10,
-"enwiki": "Reticius",
-"images": [],
-"religions": [],
-"birth": 250,
-"death": 334,
-"lon": 4.298611111,
-"lat": 46.951111111
+"death": 100,
+"lon": -2.452156,
+"lat": 36.913113
 },
 {
 "qid": "Q632383",
@@ -18782,10 +19456,22 @@
 "lat": 49.966944444
 },
 {
+"qid": "Q3429935",
+"name": "Reticius",
+"links": 10,
+"enwiki": "Reticius",
+"images": [],
+"religions": [],
+"birth": 250,
+"death": 334,
+"lon": 4.298611111,
+"lat": 46.951111111
+},
+{
 "qid": "Q1314431",
 "name": "Fritheswith",
 "links": 11,
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "images": [
 "St%20Frideswide%2014th-century%20window%20at%20Christ%20Church%20Oxford.jpg"
 ],
@@ -18795,6 +19481,24 @@
 "death": 727,
 "lon": -1.257777777,
 "lat": 51.751944444
+},
+{
+"qid": "Q386801",
+"name": "Achillius of Larissa",
+"links": 15,
+"enwiki": "Achillius_of_Larissa",
+"images": [
+"Hosios%20Loukas%20%28diakonikon%2C%20arch%29%20-%20Achillios.jpg"
+],
+"religions": [
+"Early Christianity",
+"Nicene Christianity"
+],
+"commonscat": "Saint Achillius",
+"birth": 150,
+"death": 330,
+"lon": 22.413061,
+"lat": 39.638493
 },
 {
 "qid": "Q1364981",
@@ -18864,8 +19568,8 @@
 ],
 "religions": [],
 "commonscat": "Germerius",
-"birth": null,
-"death": null
+"birth": 700,
+"death": 700
 },
 {
 "qid": "Q2758802",
@@ -18910,6 +19614,20 @@
 "death": 600
 },
 {
+"qid": "Q307724",
+"name": "Abdas of Susa",
+"links": 15,
+"enwiki": "Abdas_of_Susa",
+"images": [
+"Abdias%20%28Abidas%20or%20Obadiah%29%20of%20Persia%20%28Menologion%20of%20Basil%20II%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 400,
+"death": 418
+},
+{
 "qid": "Q1261459",
 "name": "Ubald",
 "links": 15,
@@ -18925,20 +19643,6 @@
 "death": 1160,
 "lon": 12.57928848,
 "lat": 43.35300701
-},
-{
-"qid": "Q307724",
-"name": "Abdas of Susa",
-"links": 15,
-"enwiki": "Abdas_of_Susa",
-"images": [
-"Abdias%20%28Abidas%20or%20Obadiah%29%20of%20Persia%20%28Menologion%20of%20Basil%20II%29.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"birth": 400,
-"death": 418
 },
 {
 "qid": "Q718003",
@@ -19037,14 +19741,18 @@
 "death": null
 },
 {
-"qid": "Q106950956",
-"name": "Peter Lieou",
-"links": 4,
+"qid": "Q4271304",
+"name": "Peter Liu",
+"links": 8,
 "enwiki": "Peter_Lieou",
 "images": [],
-"religions": [],
+"religions": [
+"Catholic Church"
+],
 "birth": 1760,
-"death": 1834
+"death": 1834,
+"lon": 106.707777777,
+"lat": 26.579444444
 },
 {
 "qid": "Q1407613",
@@ -19211,6 +19919,21 @@
 ],
 "05-19": [
 {
+"qid": "Q7401982",
+"name": "Saint Parthenius",
+"links": 6,
+"enwiki": "Saint_Parthenius",
+"images": [
+"St.%20Parthenius.jpg"
+],
+"religions": [],
+"commonscat": "Saint Parthenius",
+"birth": null,
+"death": 250,
+"lon": 12.482777777,
+"lat": 41.893055555
+},
+{
 "qid": "Q7401025",
 "name": "Saint Bashnouna",
 "links": 7,
@@ -19276,7 +19999,7 @@
 },
 {
 "qid": "Q288442",
-"name": "Joaquina Vedruna",
+"name": "Joaquina de Vedruna",
 "links": 16,
 "enwiki": "Joaquina_Vedruna_de_Mas",
 "images": [
@@ -19286,7 +20009,7 @@
 "religions": [
 "Catholicism"
 ],
-"commonscat": "Joaquima de Vedruna",
+"commonscat": "Joaquima de Marco",
 "birth": 1783,
 "death": 1854,
 "lon": 2.176944444,
@@ -19392,8 +20115,8 @@
 "commonscat": "Caelestinus V",
 "birth": 1215,
 "death": 1296,
-"lon": 13.291111111,
-"lat": 41.725
+"lon": 13.25,
+"lat": 41.683333333
 }
 ],
 "05-20": [
@@ -19566,6 +20289,20 @@
 ],
 "05-21": [
 {
+"qid": "Q16588065",
+"name": "Pedro Esqueda Ramírez",
+"links": 4,
+"enwiki": "Pedro_Esqueda_Ram%C3%ADrez",
+"images": [
+"Pedro%20Esqueda%20Ram%C3%ADrez.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1887,
+"death": 1927
+},
+{
 "qid": "Q6699740",
 "name": "Pietro Parenzo",
 "links": 5,
@@ -19598,6 +20335,32 @@
 "lat": 22.1
 },
 {
+"qid": "Q525268",
+"name": "Jenaro Sánchez Delgadillo",
+"links": 5,
+"enwiki": "Jenaro_S%C3%A1nchez_Delgadillo",
+"images": [
+"Jenaro%20S%C3%A1nchez%20Delgadillo.jpg"
+],
+"religions": [],
+"birth": 1886,
+"death": 1927
+},
+{
+"qid": "Q1895207",
+"name": "Margarito Flores García",
+"links": 5,
+"enwiki": "Margarito_Flores_Garc%C3%ADa",
+"images": [
+"Margarito%20Flores%20Garc%C3%ADa.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1899,
+"death": 1927
+},
+{
 "qid": "Q12967680",
 "name": "Manuel Morales",
 "links": 6,
@@ -19608,6 +20371,70 @@
 "death": 1926,
 "lon": -103.89696,
 "lat": 23.4425
+},
+{
+"qid": "Q3944219",
+"name": "Sabas Reyes Salazar",
+"links": 6,
+"enwiki": "Sab%C3%A1s_Reyes_Salazar",
+"images": [
+"Santosabasreyes01.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Sabas Reyes Salazar",
+"birth": 1883,
+"death": 1927,
+"lon": -102.75,
+"lat": 20.533333333
+},
+{
+"qid": "Q17362081",
+"name": "David Roldán Lara",
+"links": 6,
+"enwiki": "David_Rold%C3%A1n_Lara",
+"images": [
+"Dawid%20Rold%C3%A1n%20Lara.jpg"
+],
+"religions": [],
+"birth": 1902,
+"death": 1926,
+"lon": -103.89696,
+"lat": 23.4425
+},
+{
+"qid": "Q5799997",
+"name": "David Galván Bermúdez",
+"links": 7,
+"enwiki": "David_Galv%C3%A1n_Berm%C3%BAdez",
+"images": [
+"David%20Galv%C3%A1n%20Berm%C3%BAdez.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1881,
+"death": 1915,
+"lon": -103.342222222,
+"lat": 20.676388888
+},
+{
+"qid": "Q11698650",
+"name": "Pedro de Jesús Maldonado",
+"links": 7,
+"enwiki": "Peter_of_Jesus_Maldonado",
+"images": [
+"St%20Peter%20of%20Jesus%20Maldonado.gif"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Pedro de Jesús Maldonado",
+"birth": 1892,
+"death": 1937,
+"lon": -106.076944444,
+"lat": 28.636944444
 },
 {
 "qid": "Q4280505",
@@ -19622,6 +20449,56 @@
 "commonscat": "Mantius of Évora",
 "birth": 100,
 "death": 100
+},
+{
+"qid": "Q1408965",
+"name": "Toribio Romo González",
+"links": 8,
+"enwiki": "Toribio_Romo",
+"images": [
+"Toribio%20Romo%20Gonz%C3%A1lez.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Toribio Romo González",
+"birth": 1900,
+"death": 1928,
+"lon": -103.835646666,
+"lat": 20.879439444
+},
+{
+"qid": "Q3852114",
+"name": "Mateo Correa Magallanes",
+"links": 8,
+"enwiki": "Mateo_Correa_Magallanes",
+"images": [
+"Mateo%20Correa%20Magallanes.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1867,
+"death": 1927,
+"lon": -104.654444444,
+"lat": 24.022777777
+},
+{
+"qid": "Q1152723",
+"name": "Cristóbal Magallanes Jara",
+"links": 12,
+"enwiki": "Crist%C3%B3bal_Magallanes",
+"images": [
+"Cristobal.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Cristóbal Magallanes Jara",
+"birth": 1869,
+"death": 1927,
+"lon": -103.264722222,
+"lat": 22.117222222
 },
 {
 "qid": "Q1779020",
@@ -19725,7 +20602,7 @@
 {
 "qid": "Q8413",
 "name": "Constantine the Great",
-"links": 158,
+"links": 160,
 "enwiki": "Constantine_the_Great",
 "images": [
 "0%20Constantinus%20I%20-%20Palazzo%20dei%20Conservatori%20%282%29.JPG",
@@ -19788,6 +20665,20 @@
 "lat": 44.9925
 },
 {
+"qid": "Q1327859",
+"name": "Elen",
+"links": 10,
+"enwiki": "Saint_Elen",
+"images": [],
+"religions": [
+"Celtic Christianity"
+],
+"birth": 340,
+"death": 420,
+"lon": -4.27,
+"lat": 53.14
+},
+{
 "qid": "Q1171057",
 "name": "Saint Humility",
 "links": 10,
@@ -19806,23 +20697,9 @@
 "lat": 43.771388888
 },
 {
-"qid": "Q1327859",
-"name": "Elen",
-"links": 10,
-"enwiki": "Saint_Elen",
-"images": [],
-"religions": [
-"Celtic Christianity"
-],
-"birth": 340,
-"death": 420,
-"lon": -4.27,
-"lat": 53.14
-},
-{
 "qid": "Q2044436",
 "name": "Michael Hồ Đình Hy",
-"links": 10,
+"links": 11,
 "enwiki": "Michael_H%E1%BB%93_%C4%90%C3%ACnh_Hy",
 "images": [
 "St%20Michael%20HDHy.jpg"
@@ -19840,7 +20717,6 @@
 "links": 16,
 "enwiki": "Quiteria",
 "images": [
-"Quiter-higuer.jpg",
 "Quiter-sorih.jpg"
 ],
 "religions": [],
@@ -19868,7 +20744,7 @@
 },
 {
 "qid": "Q153024",
-"name": "Q153024",
+"name": "Rita of Cascia",
 "links": 46,
 "enwiki": "Rita_of_Cascia",
 "images": [
@@ -19886,7 +20762,7 @@
 {
 "qid": "Q193507",
 "name": "Saint Christopher",
-"links": 60,
+"links": 59,
 "enwiki": "Saint_Christopher",
 "images": [
 "2025%20Ko%C5%9Bci%C3%B3%C5%82%20MBR%20w%20K%C5%82odzku%2C%20figura%20%C5%9Bw.%20Krzysztofa%20%281%29.jpg",
@@ -19996,7 +20872,7 @@
 {
 "qid": "Q235377",
 "name": "Mary of Clopas",
-"links": 32,
+"links": 33,
 "enwiki": "Mary_of_Clopas",
 "images": [
 "Tarascon%20Sainte-Marthe%20682.JPG"
@@ -20111,6 +20987,20 @@
 "lat": 50.685
 },
 {
+"qid": "Q269889",
+"name": "Joanna",
+"links": 21,
+"enwiki": "Joanna,_wife_of_Chuza",
+"images": [
+"Saint%20Joanna%20and%20the%20Head%20of%20Saint%20John%20the%20Baptist.jpg"
+],
+"religions": [],
+"birth": 1,
+"death": 100,
+"lon": 35.3,
+"lat": 33.0
+},
+{
 "qid": "Q644057",
 "name": "Vincent of Lérins",
 "links": 31,
@@ -20187,6 +21077,21 @@
 "death": null
 },
 {
+"qid": "Q4503651",
+"name": "Mykola Tsehelskyi",
+"links": 6,
+"enwiki": "Mykola_Tsehelskyi",
+"images": [],
+"religions": [
+"Catholicism"
+],
+"commonscat": "Mykola Tsehelskyi",
+"birth": 1896,
+"death": 1951,
+"lon": 42.85,
+"lat": 54.416666666
+},
+{
 "qid": "Q3708520",
 "name": "Dionysius",
 "links": 9,
@@ -20200,6 +21105,20 @@
 "death": 360,
 "lon": 34.839167,
 "lat": 38.670556
+},
+{
+"qid": "Q8963713",
+"name": "Gennadius of Astorga",
+"links": 10,
+"enwiki": "Genadio_of_Astorga",
+"images": [
+"Genadio%20de%20Astorga.jpg"
+],
+"religions": [],
+"birth": 850,
+"death": 936,
+"lon": -6.590833333,
+"lat": 42.546111111
 },
 {
 "qid": "Q1152723",
@@ -20424,7 +21343,7 @@
 {
 "qid": "Q32520",
 "name": "Augustine of Canterbury",
-"links": 50,
+"links": 51,
 "enwiki": "Augustine_of_Canterbury",
 "images": [
 "Augustinus%20von%20Canterbury.jpg"
@@ -20522,7 +21441,7 @@
 {
 "qid": "Q32520",
 "name": "Augustine of Canterbury",
-"links": 50,
+"links": 51,
 "enwiki": "Augustine_of_Canterbury",
 "images": [
 "Augustinus%20von%20Canterbury.jpg"
@@ -20556,6 +21475,22 @@
 "lat": 53.251234
 },
 {
+"qid": "Q2499961",
+"name": "Justus of Urgell",
+"links": 11,
+"enwiki": "Justus_of_Urgell",
+"images": [
+"Saint%20Justus.PNG"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 450,
+"death": 527,
+"lon": 1.085833333,
+"lat": 41.662222222
+},
+{
 "qid": "Q4002438",
 "name": "Ubaldesca Taccini",
 "links": 11,
@@ -20571,22 +21506,6 @@
 "death": 1205,
 "lon": 10.4,
 "lat": 43.716666666
-},
-{
-"qid": "Q2499961",
-"name": "Justus of Urgell",
-"links": 11,
-"enwiki": "Justus_of_Urgell",
-"images": [
-"Saint%20Justus.PNG"
-],
-"religions": [
-"Catholic Church"
-],
-"birth": 450,
-"death": 527,
-"lon": 1.085833333,
-"lat": 41.662222222
 },
 {
 "qid": "Q1094337",
@@ -20638,7 +21557,7 @@
 {
 "qid": "Q32520",
 "name": "Augustine of Canterbury",
-"links": 50,
+"links": 51,
 "enwiki": "Augustine_of_Canterbury",
 "images": [
 "Augustinus%20von%20Canterbury.jpg"
@@ -20734,23 +21653,6 @@
 "lat": 43.716666666
 },
 {
-"qid": "Q345992",
-"name": "Joseph Gérard",
-"links": 14,
-"enwiki": "Joseph_G%C3%A9rard",
-"images": [
-"JozefGerard.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Joseph Gérard",
-"birth": 1831,
-"death": 1914,
-"lon": 27.70805556,
-"lat": -29.44666667
-},
-{
 "qid": "Q660678",
 "name": "Maximin of Trier",
 "links": 14,
@@ -20766,6 +21668,23 @@
 "death": 346,
 "lon": 0.335277777,
 "lat": 46.581111111
+},
+{
+"qid": "Q345992",
+"name": "Joseph Gérard",
+"links": 14,
+"enwiki": "Joseph_G%C3%A9rard",
+"images": [
+"JozefGerard.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Joseph Gérard",
+"birth": 1831,
+"death": 1914,
+"lon": 27.70805556,
+"lat": -29.44666667
 },
 {
 "qid": "Q78649",
@@ -20843,6 +21762,20 @@
 "lat": 45.185280555
 },
 {
+"qid": "Q6787626",
+"name": "Matiya Mulumba",
+"links": 5,
+"enwiki": "Matiya_Mulumba",
+"images": [
+"Karoli%20Lwanga%20and%20his%20followers.jpg"
+],
+"religions": [],
+"birth": 1836,
+"death": 1886,
+"lon": 32.56861111,
+"lat": 0.31527778
+},
+{
 "qid": "Q7963876",
 "name": "Walstan",
 "links": 6,
@@ -20855,6 +21788,33 @@
 "commonscat": "Saint Walstan",
 "birth": 975,
 "death": 1016
+},
+{
+"qid": "Q1881976",
+"name": "Basil the Elder",
+"links": 7,
+"enwiki": "Basil_the_Elder",
+"images": [],
+"religions": [],
+"birth": 300,
+"death": 350
+},
+{
+"qid": "Q1327697",
+"name": "Gavinus",
+"links": 10,
+"enwiki": "Gavinus",
+"images": [
+"San%20gavino%2C%20int.%2C%20bottega%20romana%2C%20san%20gavino%20a%20cavallo%2C%20XVII%20sec.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Gavinus",
+"birth": 200,
+"death": 303,
+"lon": 8.401388888,
+"lat": 40.836944444
 },
 {
 "qid": "Q3046840",
@@ -20893,7 +21853,7 @@
 {
 "qid": "Q243122",
 "name": "Ferdinand III of Castille",
-"links": 54,
+"links": 53,
 "enwiki": "Ferdinand_III_of_Castile",
 "images": [
 "Fernando%20III%20de%20Castilla%2002.jpg"
@@ -20910,7 +21870,7 @@
 {
 "qid": "Q7226",
 "name": "Joan of Arc",
-"links": 195,
+"links": 198,
 "enwiki": "Joan_of_Arc",
 "images": [
 "Contemporaine%20afb%20jeanne%20d%20arc.png"
@@ -21026,6 +21986,16 @@
 "death": 250
 },
 {
+"qid": "Q85976763",
+"name": "Ischyrion",
+"links": 3,
+"enwiki": "Saint_Ischyrion",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 250
+},
+{
 "qid": "Q11914040",
 "name": "Claudi de Viena",
 "links": 4,
@@ -21036,19 +22006,16 @@
 "death": 350
 },
 {
-"qid": "Q2913272",
-"name": "Reverianus",
-"links": 6,
-"enwiki": "Reverianus",
+"qid": "Q5472848",
+"name": "Fortunatus of Spoleto",
+"links": 4,
+"enwiki": "Fortunatus_of_Spoleto",
 "images": [
-"FR-58-Saint-R%C3%A9v%C3%A9rien5.JPG"
+"Sfortunato%20z57.jpg"
 ],
 "religions": [],
-"commonscat": "Reverianus",
-"birth": 250,
-"death": 273,
-"lon": 3.5,
-"lat": 47.210277777
+"birth": 350,
+"death": 400
 },
 {
 "qid": "Q5736391",
@@ -21066,6 +22033,21 @@
 "death": 1451,
 "lon": 10.405555555,
 "lat": 44.121944444
+},
+{
+"qid": "Q2913272",
+"name": "Reverianus",
+"links": 6,
+"enwiki": "Reverianus",
+"images": [
+"FR-58-Saint-R%C3%A9v%C3%A9rien5.JPG"
+],
+"religions": [],
+"commonscat": "Reverianus",
+"birth": 250,
+"death": 273,
+"lon": 3.5,
+"lat": 47.210277777
 },
 {
 "qid": "Q3074419",
@@ -21239,6 +22221,18 @@
 "lat": 45.7675
 },
 {
+"qid": "Q7402115",
+"name": "Saint Ponticus",
+"links": 3,
+"enwiki": "Ponticus_(saint)",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 177,
+"lon": 4.835,
+"lat": 45.7675
+},
+{
 "qid": "Q4090033",
 "name": "Bodfan",
 "links": 3,
@@ -21357,6 +22351,23 @@
 "lat": 40.8
 },
 {
+"qid": "Q116639",
+"name": "Nikephoros I of Constantinople",
+"links": 39,
+"enwiki": "Nikephoros_I_of_Constantinople",
+"images": [
+"Chludov%20Nikephoros%20I%20of%20Constantinople.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Nikephoros I of Constantinople",
+"birth": 750,
+"death": 828,
+"lon": 28.976018,
+"lat": 41.01224
+},
+{
 "qid": "Q199498",
 "name": "Eugene I",
 "links": 71,
@@ -21375,6 +22386,20 @@
 }
 ],
 "06-03": [
+{
+"qid": "Q6787626",
+"name": "Matiya Mulumba",
+"links": 5,
+"enwiki": "Matiya_Mulumba",
+"images": [
+"Karoli%20Lwanga%20and%20his%20followers.jpg"
+],
+"religions": [],
+"birth": 1836,
+"death": 1886,
+"lon": 32.56861111,
+"lat": 0.31527778
+},
 {
 "qid": "Q4741909",
 "name": "Ambrosio Kibuuka",
@@ -21424,6 +22449,21 @@
 "lat": 45.611111111
 },
 {
+"qid": "Q1978722",
+"name": "Liphardus",
+"links": 7,
+"enwiki": "Liphardus",
+"images": [
+"Fol.%20185v%20-%20Saint-Lifard.jpg"
+],
+"religions": [],
+"commonscat": "Saint Liphard",
+"birth": 500,
+"death": 550,
+"lon": 1.698333333,
+"lat": 47.828611111
+},
+{
 "qid": "Q4680182",
 "name": "Adamo Abate",
 "links": 7,
@@ -21439,21 +22479,6 @@
 "death": 1060,
 "lon": 14.866666666,
 "lat": 42.016666666
-},
-{
-"qid": "Q1978722",
-"name": "Liphardus",
-"links": 7,
-"enwiki": "Liphardus",
-"images": [
-"Fol.%20185v%20-%20Saint-Lifard.jpg"
-],
-"religions": [],
-"commonscat": "Saint Liphard",
-"birth": 500,
-"death": 550,
-"lon": 1.698333333,
-"lat": 47.828611111
 },
 {
 "qid": "Q3810254",
@@ -21487,20 +22512,6 @@
 "lat": 41.883333333
 },
 {
-"qid": "Q4673765",
-"name": "Achilleus Kewanuka",
-"links": 9,
-"enwiki": "Achilleus_Kewanuka",
-"images": [
-"Karoli%20Lwanga%20and%20his%20followers.jpg"
-],
-"religions": [],
-"birth": 1869,
-"death": 1886,
-"lon": 32.65138889,
-"lat": 0.38527778
-},
-{
 "qid": "Q2666814",
 "name": "Saint Ovidius",
 "links": 9,
@@ -21518,11 +22529,27 @@
 "lat": 38.7
 },
 {
+"qid": "Q4673765",
+"name": "Achilleus Kewanuka",
+"links": 9,
+"enwiki": "Achilleus_Kewanuka",
+"images": [
+"Karoli%20Lwanga%20and%20his%20followers.jpg"
+],
+"religions": [],
+"birth": 1869,
+"death": 1886,
+"lon": 32.65138889,
+"lat": 0.38527778
+},
+{
 "qid": "Q4757568",
 "name": "Andrew Kaggwa",
 "links": 10,
 "enwiki": "Andrew_Kaggwa",
-"images": [],
+"images": [
+"St.%20Andrew%20Kaggwa%20Monument.jpg"
+],
 "religions": [],
 "commonscat": "Andrew Kaggwa",
 "birth": 1856,
@@ -21644,16 +22671,6 @@
 ],
 "06-04": [
 {
-"qid": "Q7272585",
-"name": "Quirinus of Tivoli",
-"links": 2,
-"enwiki": "Quirinus_of_Tivoli",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q7966539",
 "name": "Walter of Serviliano",
 "links": 2,
@@ -21664,6 +22681,16 @@
 ],
 "birth": null,
 "death": 1250
+},
+{
+"qid": "Q7272585",
+"name": "Quirinus of Tivoli",
+"links": 2,
+"enwiki": "Quirinus_of_Tivoli",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
 },
 {
 "qid": "Q673715",
@@ -21693,18 +22720,6 @@
 "lat": 47.735833333
 },
 {
-"qid": "Q1096207",
-"name": "Clateus",
-"links": 7,
-"enwiki": "Clateus",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 64,
-"lon": 10.220280555,
-"lat": 45.538888888
-},
-{
 "qid": "Q685494",
 "name": "Antoni Zawistowski",
 "links": 7,
@@ -21720,6 +22735,18 @@
 "death": 1942,
 "lon": 11.434166666,
 "lat": 48.260277777
+},
+{
+"qid": "Q1096207",
+"name": "Clateus",
+"links": 7,
+"enwiki": "Clateus",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 64,
+"lon": 10.220280555,
+"lat": 45.538888888
 },
 {
 "qid": "Q4099574",
@@ -21820,7 +22847,7 @@
 {
 "qid": "Q465993",
 "name": "Rhipsime",
-"links": 21,
+"links": 22,
 "enwiki": "Hripsime",
 "images": [
 "Tombstone%20of%20Saint%20Hripsime.jpg"
@@ -21923,20 +22950,6 @@
 "death": null
 },
 {
-"qid": "Q653804",
-"name": "Illidius",
-"links": 3,
-"enwiki": "Illidius",
-"images": [
-"Cl-FD%20Saint-Eutrope%20Saint-Alyre.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 385
-},
-{
 "qid": "Q3398315",
 "name": "Tudno",
 "links": 5,
@@ -21947,6 +22960,21 @@
 "religions": [],
 "birth": 600,
 "death": null
+},
+{
+"qid": "Q17393639",
+"name": "Alyre de Clermont",
+"links": 6,
+"enwiki": "Illidius",
+"images": [
+"Cl-FD%20Saint-Eutrope%20Saint-Alyre.jpg",
+"Vitraux%20-%20%C3%A9glise%20Saint-Joseph%2C%20CLermont-Ferrand%2039.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 385
 },
 {
 "qid": "Q160445",
@@ -22018,18 +23046,6 @@
 "lat": 53.5167
 },
 {
-"qid": "Q612919",
-"name": "Ceratus of Grenoble",
-"links": 8,
-"enwiki": "Ceratus_of_Grenoble",
-"images": [],
-"religions": [],
-"birth": 400,
-"death": 450,
-"lon": 0.588611111,
-"lat": 43.645277777
-},
-{
 "qid": "Q748750",
 "name": "Eustorgius II",
 "links": 8,
@@ -22043,6 +23059,18 @@
 "death": 518,
 "lon": 9.19,
 "lat": 45.466944444
+},
+{
+"qid": "Q612919",
+"name": "Ceratus of Grenoble",
+"links": 8,
+"enwiki": "Ceratus_of_Grenoble",
+"images": [],
+"religions": [],
+"birth": 400,
+"death": 450,
+"lon": 0.588611111,
+"lat": 43.645277777
 },
 {
 "qid": "Q2595757",
@@ -22506,6 +23534,23 @@
 "death": 1597,
 "lon": -40.644444444,
 "lat": -20.805555555
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"links": 62,
+"enwiki": "Ephrem_the_Syrian",
+"images": [
+"Ephrem%20the%20Syrian%20%28mosaic%20in%20Nea%20Moni%29.jpg"
+],
+"religions": [
+"Syriac Christianity"
+],
+"commonscat": "Ephrem the Syrian",
+"birth": 306,
+"death": 373,
+"lon": 38.7825,
+"lat": 37.15
 }
 ],
 "06-10": [
@@ -22537,6 +23582,20 @@
 "lat": 30.328888888
 },
 {
+"qid": "Q1520143",
+"name": "Getulius",
+"links": 10,
+"enwiki": "Getulius",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 100,
+"death": 120,
+"lon": 12.8,
+"lat": 41.966666666
+},
+{
 "qid": "Q3851528",
 "name": "Maximus of Aveia",
 "links": 10,
@@ -22552,20 +23611,6 @@
 "death": 250,
 "lon": 13.48972222,
 "lat": 42.3
-},
-{
-"qid": "Q1520143",
-"name": "Getulius",
-"links": 10,
-"enwiki": "Getulius",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 100,
-"death": 120,
-"lon": 12.8,
-"lat": 41.966666666
 },
 {
 "qid": "Q3740310",
@@ -22673,23 +23718,6 @@
 "death": 361
 },
 {
-"qid": "Q773586",
-"name": "John of Sahagún",
-"links": 14,
-"enwiki": "John_of_Sahag%C3%BAn",
-"images": [
-"JuanSahagun.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint John of Sahagun",
-"birth": 1419,
-"death": 1479,
-"lon": -5.664166666,
-"lat": 40.965
-},
-{
 "qid": "Q445228",
 "name": "Rosa Molas i Vallve",
 "links": 14,
@@ -22724,9 +23752,26 @@
 "lat": 50.818888888
 },
 {
+"qid": "Q773586",
+"name": "John of Sahagún",
+"links": 14,
+"enwiki": "John_of_Sahag%C3%BAn",
+"images": [
+"JuanSahagun.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint John of Sahagun",
+"birth": 1419,
+"death": 1479,
+"lon": -5.664166666,
+"lat": 40.965
+},
+{
 "qid": "Q288906",
 "name": "Paula Frassinetti",
-"links": 18,
+"links": 19,
 "enwiki": "Paula_Frassinetti",
 "images": [
 "Paola%20frassinetti.jpg"
@@ -22794,10 +23839,10 @@
 {
 "qid": "Q43982",
 "name": "Bartholomew the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Bartholomew_the_Apostle",
 "images": [
-"Matteo%20di%20Giovanni%20003.jpg"
+"Circle%20of%20Jusepe%20de%20Ribera%20-%20Saint%20Bartholomew%2C%201961.1.52%2C%201643.jpg"
 ],
 "religions": [
 "Christianity"
@@ -22840,21 +23885,6 @@
 "lat": 52.5997
 },
 {
-"qid": "Q4261242",
-"name": "Alojzy Liguda",
-"links": 7,
-"enwiki": "Alojzy_Liguda",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Alojzy Liguda",
-"birth": 1898,
-"death": 1942,
-"lon": 11.4683,
-"lat": 48.2699
-},
-{
 "qid": "Q1862565",
 "name": "Stanisław Starowieyski",
 "links": 7,
@@ -22868,6 +23898,38 @@
 "commonscat": "Stanisław Kostka Starowieyski",
 "birth": 1895,
 "death": 1941,
+"lon": 11.4683,
+"lat": 48.2699
+},
+{
+"qid": "Q7224947",
+"name": "Ludwik Mzyk",
+"links": 7,
+"enwiki": "Ludwik_Mzyk",
+"images": [
+"Ludwik%20Mzyk%20plaque.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Ludwik Mzyk",
+"birth": 1905,
+"death": 1940,
+"lon": 16.869086,
+"lat": 52.4168
+},
+{
+"qid": "Q4261242",
+"name": "Alojzy Liguda",
+"links": 7,
+"enwiki": "Alojzy_Liguda",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Alojzy Liguda",
+"birth": 1898,
+"death": 1942,
 "lon": 11.4683,
 "lat": 48.2699
 },
@@ -22888,23 +23950,6 @@
 "lat": 51.9597
 },
 {
-"qid": "Q7224947",
-"name": "Ludwik Mzyk",
-"links": 7,
-"enwiki": "Ludwik_Mzyk",
-"images": [
-"Ludwik%20Mzyk%20plaque.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Ludwik Mzyk",
-"birth": 1905,
-"death": 1940,
-"lon": 16.869086,
-"lat": 52.4168
-},
-{
 "qid": "Q2042446",
 "name": "Antonin Bajewski",
 "links": 8,
@@ -22919,23 +23964,6 @@
 "death": 1941,
 "lon": 19.221388888,
 "lat": 50.038055555
-},
-{
-"qid": "Q4344069",
-"name": "Anastazy Pankiewicz",
-"links": 9,
-"enwiki": "Anastazy_Jakub_Pankiewicz",
-"images": [
-"Anastazy%20Pankiewicz.png"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Anastazy Pankiewicz",
-"birth": 1882,
-"death": 1942,
-"lon": 11.4683,
-"lat": 48.2699
 },
 {
 "qid": "Q470859",
@@ -23003,6 +24031,23 @@
 "death": 1940,
 "lon": 13.2624,
 "lat": 52.7662
+},
+{
+"qid": "Q4344069",
+"name": "Anastazy Pankiewicz",
+"links": 9,
+"enwiki": "Anastazy_Jakub_Pankiewicz",
+"images": [
+"Anastazy%20Pankiewicz.png"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Anastazy Pankiewicz",
+"birth": 1882,
+"death": 1942,
+"lon": 11.4683,
+"lat": 48.2699
 },
 {
 "qid": "Q7177924",
@@ -23184,9 +24229,26 @@
 "lat": 48.147222222
 },
 {
+"qid": "Q2509584",
+"name": "Marianna Biernacka",
+"links": 13,
+"enwiki": "Marianna_Biernacka",
+"images": [
+"Marianna%20Biernacka.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Marianna Biernacka",
+"birth": 1888,
+"death": 1943,
+"lon": 23.719833333,
+"lat": 53.720277777
+},
+{
 "qid": "Q167477",
 "name": "Anthony of Padua",
-"links": 82,
+"links": 83,
 "enwiki": "Anthony_of_Padua",
 "images": [
 "%28Venice%29%20Sant%27Antonio%20da%20Padova%20by%20Alvise%20Vivarini%20-%20Correr%20Museum.jpg"
@@ -23225,6 +24287,22 @@
 "death": 806,
 "lon": 0.76655,
 "lat": 49.529561111
+},
+{
+"qid": "Q16965864",
+"name": "Abaskhiron the Soldier",
+"links": 4,
+"enwiki": "Abaskhiron_the_Soldier",
+"images": [
+"%D8%AF%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%85%2040.jpg"
+],
+"religions": [
+"Christianity"
+],
+"birth": 201,
+"death": 201,
+"lon": 29.0,
+"lat": 27.0
 },
 {
 "qid": "Q3748854",
@@ -23429,7 +24507,7 @@
 {
 "qid": "Q44248",
 "name": "Jerome",
-"links": 108,
+"links": 107,
 "enwiki": "Jerome",
 "images": [
 "Domenico%20ghirlandaio%2C%20san%20girolamo%2001.jpg"
@@ -23502,6 +24580,22 @@
 "lat": 48.450833333
 },
 {
+"qid": "Q20922194",
+"name": "Similien of Nantes",
+"links": 5,
+"enwiki": "Similien_of_Nantes",
+"images": [
+"Church%20of%20Saint-Similien%20Nantes%20well.jpg",
+"Nantes%20%2844%29%20%C3%89glise%20Saint-Similien%20Int%C3%A9rieur%20Vitrail%2012.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Similien of Nantes",
+"birth": null,
+"death": 310
+},
+{
 "qid": "Q775270",
 "name": "Ceccardus of Luni",
 "links": 6,
@@ -23517,6 +24611,23 @@
 "death": 860,
 "lon": 10.017,
 "lat": 44.064
+},
+{
+"qid": "Q775906",
+"name": "Aurée",
+"links": 7,
+"enwiki": "Aureus_of_Mainz",
+"images": [
+"Aureus%20von%20Mainz.png"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Aureus von Mainz",
+"birth": null,
+"death": 500,
+"lon": 8.273611111,
+"lat": 49.999444444
 },
 {
 "qid": "Q18921045",
@@ -23804,7 +24915,7 @@
 "qid": "Q543320",
 "name": "Marina the Monk",
 "links": 18,
-"enwiki": "Marina_the_Monk",
+"enwiki": "Saint_Mary_the_Monk",
 "images": [
 "Sainte%20Marine%20accus%C3%A9e%20%28Paris%2C%20BnF%2C%20Fran%C3%A7ais%2051%20f.201v%29.png"
 ],
@@ -23816,23 +24927,6 @@
 "death": 750,
 "lon": 38.583333,
 "lat": 35.216667
-},
-{
-"qid": "Q435658",
-"name": "Elizabeth of Schönau",
-"links": 20,
-"enwiki": "Elisabeth_of_Sch%C3%B6nau",
-"images": [
-"Elisabeth%20von%20Sch%C3%B6nau.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Elisabeth of Schönau",
-"birth": 1129,
-"death": 1164,
-"lon": 7.894167,
-"lat": 50.140556
 },
 {
 "qid": "Q558136",
@@ -23850,6 +24944,40 @@
 "death": 1697,
 "lon": 11.873333333,
 "lat": 45.407777777
+},
+{
+"qid": "Q435658",
+"name": "Elizabeth of Schönau",
+"links": 21,
+"enwiki": "Elisabeth_of_Sch%C3%B6nau",
+"images": [
+"Elisabeth%20von%20Sch%C3%B6nau.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Elisabeth of Schönau",
+"birth": 1129,
+"death": 1164,
+"lon": 7.894167,
+"lat": 50.140556
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"links": 62,
+"enwiki": "Ephrem_the_Syrian",
+"images": [
+"Ephrem%20the%20Syrian%20%28mosaic%20in%20Nea%20Moni%29.jpg"
+],
+"religions": [
+"Syriac Christianity"
+],
+"commonscat": "Ephrem the Syrian",
+"birth": 306,
+"death": 373,
+"lon": 38.7825,
+"lat": 37.15
 }
 ],
 "06-19": [
@@ -23935,7 +25063,7 @@
 {
 "qid": "Q43945",
 "name": "Jude the Apostle",
-"links": 92,
+"links": 93,
 "enwiki": "Jude_the_Apostle",
 "images": [
 "Anthonis%20van%20Dyck%20088.jpg"
@@ -24068,21 +25196,8 @@
 "religions": [],
 "birth": 352,
 "death": 362,
-"lon": 12.482777777,
-"lat": 41.893055555
-},
-{
-"qid": "Q323955",
-"name": "Raoul of Turenne",
-"links": 7,
-"enwiki": "Rodulf_(archbishop_of_Bourges)",
-"images": [],
-"religions": [],
-"commonscat": "Raoul of Bourges",
-"birth": 801,
-"death": 866,
-"lon": 2.395833333,
-"lat": 47.079444444
+"lon": 12.48,
+"lat": 41.89
 },
 {
 "qid": "Q176391",
@@ -24100,6 +25215,19 @@
 "death": 1126,
 "lon": -0.408897222,
 "lat": 42.1401
+},
+{
+"qid": "Q323955",
+"name": "Raoul of Turenne",
+"links": 7,
+"enwiki": "Rodulf_(archbishop_of_Bourges)",
+"images": [],
+"religions": [],
+"commonscat": "Raoul of Bourges",
+"birth": 801,
+"death": 866,
+"lon": 2.395833333,
+"lat": 47.079444444
 },
 {
 "qid": "Q6254927",
@@ -24210,7 +25338,7 @@
 {
 "qid": "Q310307",
 "name": "Aloysius Gonzaga",
-"links": 49,
+"links": 50,
 "enwiki": "Aloysius_Gonzaga",
 "images": [
 "Collection%20Motais%20de%20Narbonne%20-%20Saint%20Louis%20de%20Gonzague%20adorant%20le%20crucifix%20-%20Mazzanti.jpg"
@@ -24287,9 +25415,7 @@
 "name": "Titus Flavius Clemens",
 "links": 21,
 "enwiki": "Titus_Flavius_Clemens_(consul)",
-"images": [
-"Mithraeum%20San%20Clemente%20Rom.JPG"
-],
+"images": [],
 "religions": [
 "Christianity"
 ],
@@ -24378,8 +25504,8 @@
 "commonscat": "Thomas More",
 "birth": 1478,
 "death": 1535,
-"lon": -0.0782,
-"lat": 51.5085
+"lon": -0.1275,
+"lat": 51.507222222
 }
 ],
 "06-23": [
@@ -24592,8 +25718,8 @@
 "commonscat": "Saint John the Baptist",
 "birth": -5,
 "death": 30,
-"lon": 35.63361,
-"lat": 31.56694
+"lon": 35.624166666,
+"lat": 31.5675
 }
 ],
 "06-25": [
@@ -25003,7 +26129,7 @@
 {
 "qid": "Q3780774",
 "name": "Sampson the Hospitable",
-"links": 13,
+"links": 14,
 "enwiki": "Sampson_the_Hospitable",
 "images": [
 "Sampson%20the%20Hospitable%20att.%20to%20M.Dikarev%20%28c.%201900%2C%20Sotheby%27s%29.jpg"
@@ -25168,6 +26294,20 @@
 "death": 501
 },
 {
+"qid": "Q2041802",
+"name": "Yakym Senkivskyi",
+"links": 7,
+"enwiki": "Yakym_Senkivskyi",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1896,
+"death": 1941,
+"lon": 23.5,
+"lat": 49.35
+},
+{
 "qid": "Q15122229",
 "name": "Sergios Niketiates",
 "links": 9,
@@ -25260,20 +26400,6 @@
 "lat": 44.407222222
 },
 {
-"qid": "Q770191",
-"name": "Theodoros of Tabenna",
-"links": 14,
-"enwiki": "Theodorus_of_Tabennese",
-"images": [
-"Theodore%20the%20Sanctified.JPG"
-],
-"religions": [],
-"birth": 314,
-"death": 368,
-"lon": 32.38018,
-"lat": 26.099699
-},
-{
 "qid": "Q561828",
 "name": "Gero",
 "links": 14,
@@ -25288,6 +26414,20 @@
 "death": 976,
 "lon": 6.957777777,
 "lat": 50.942222222
+},
+{
+"qid": "Q770191",
+"name": "Theodoros of Tabenna",
+"links": 14,
+"enwiki": "Theodorus_of_Tabennese",
+"images": [
+"Theodore%20the%20Sanctified.JPG"
+],
+"religions": [],
+"birth": 314,
+"death": 368,
+"lon": 32.38018,
+"lat": 26.099699
 },
 {
 "qid": "Q269074",
@@ -25309,7 +26449,7 @@
 {
 "qid": "Q33923",
 "name": "Saint Peter",
-"links": 154,
+"links": 155,
 "enwiki": "Saint_Peter",
 "images": [
 "Pope-peter%20pprubens.jpg"
@@ -25474,7 +26614,7 @@
 {
 "qid": "Q172520",
 "name": "Tiridates III of Armenia",
-"links": 35,
+"links": 36,
 "enwiki": "Tiridates_III_of_Armenia",
 "images": [
 "Tiridates%20III%20illustration.jpeg"
@@ -25489,10 +26629,10 @@
 {
 "qid": "Q43982",
 "name": "Bartholomew the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Bartholomew_the_Apostle",
 "images": [
-"Matteo%20di%20Giovanni%20003.jpg"
+"Circle%20of%20Jusepe%20de%20Ribera%20-%20Saint%20Bartholomew%2C%201961.1.52%2C%201643.jpg"
 ],
 "religions": [
 "Christianity"
@@ -25548,6 +26688,18 @@
 "death": null
 },
 {
+"qid": "Q37006356",
+"name": "Hesychius I",
+"links": 6,
+"enwiki": "Hesychius_I_(bishop_of_Vienne)",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 490,
+"lon": 4.874722222,
+"lat": 45.525555555
+},
+{
 "qid": "Q3008097",
 "name": "Saint Cybard",
 "links": 6,
@@ -25561,18 +26713,6 @@
 "death": 581,
 "lon": 0.159444444,
 "lat": 45.649444444
-},
-{
-"qid": "Q37006356",
-"name": "Hesychius I",
-"links": 6,
-"enwiki": "Hesychius_I_(bishop_of_Vienne)",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 490,
-"lon": 4.874722222,
-"lat": 45.525555555
 },
 {
 "qid": "Q302972",
@@ -25607,21 +26747,6 @@
 "death": 541
 },
 {
-"qid": "Q3524595",
-"name": "Thierry du Mont d'Hor",
-"links": 8,
-"enwiki": "Theodoric_of_Mont_d%27Hor",
-"images": [
-"Saint%20Thierry.jpg"
-],
-"religions": [],
-"commonscat": "Thierry du Mont d'Hor",
-"birth": 500,
-"death": 533,
-"lon": 3.963611111,
-"lat": 49.303611111
-},
-{
 "qid": "Q3819001",
 "name": "Nicasius of Sicily",
 "links": 8,
@@ -25637,6 +26762,21 @@
 "death": 1187,
 "lon": 35.45382,
 "lat": 32.80758
+},
+{
+"qid": "Q3524595",
+"name": "Thierry du Mont d'Hor",
+"links": 8,
+"enwiki": "Theodoric_of_Mont_d%27Hor",
+"images": [
+"Saint%20Thierry.jpg"
+],
+"religions": [],
+"commonscat": "Thierry du Mont d'Hor",
+"birth": 500,
+"death": 533,
+"lon": 3.963611111,
+"lat": 49.303611111
 },
 {
 "qid": "Q706874",
@@ -25658,7 +26798,7 @@
 {
 "qid": "Q522107",
 "name": "Junípero Serra",
-"links": 30,
+"links": 31,
 "enwiki": "Jun%C3%ADpero_Serra",
 "images": [
 "Engraving%20of%20Jun%C3%ADpero%20Serra%20%281787%29%20%28cropped%29.jpg"
@@ -25791,6 +26931,21 @@
 "lat": 49.122339111
 },
 {
+"qid": "Q20560535",
+"name": "Ethbin",
+"links": 5,
+"enwiki": "Ethbin",
+"images": [
+"033%20Ch%C3%A2teaulin%20Eglise%20Saint-Idunet%20statue.JPG"
+],
+"religions": [],
+"commonscat": "Saint Yben",
+"birth": 450,
+"death": null,
+"lon": -7.921,
+"lat": 53.351
+},
+{
 "qid": "Q164601",
 "name": "Dathus",
 "links": 6,
@@ -25878,7 +27033,7 @@
 {
 "qid": "Q43669",
 "name": "Thomas the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Thomas_the_Apostle",
 "images": [
 "The%20Incredulity%20of%20Saint%20Thomas-Caravaggio%20%281601-2%29.jpg",
@@ -25989,8 +27144,8 @@
 {
 "qid": "Q235857",
 "name": "Elizabeth of Aragon",
-"links": 44,
-"enwiki": "Elizabeth_of_Portugal",
+"links": 45,
+"enwiki": "Isabel_of_Aragon,_Queen_of_Portugal",
 "images": [
 "6-%20Rainha%20D.%20Isabel%20-%20A%20Santa.jpg",
 "Jos%C3%A9%20Gil%20de%20Castro%20isabel%20portugal.jpg"
@@ -26021,6 +27176,18 @@
 "death": null,
 "lon": -1.0,
 "lat": 48.16666667
+},
+{
+"qid": "Q682665",
+"name": "Martha, mother of Simeon Stylites the Younger",
+"links": 6,
+"enwiki": "Martha,_mother_of_Simeon_Stylites_the_Younger",
+"images": [
+"Giovanni%20Barbagelata%2C%20Sant%27Ambrogio%2C%20santi%20e%20angeli%20musicanti%2C%20Collegiata%20di%20Sant%27Ambrogio%20%28Varazze%29%2001.jpg"
+],
+"religions": [],
+"birth": null,
+"death": 551
 },
 {
 "qid": "Q2070002",
@@ -26085,16 +27252,6 @@
 ],
 "07-06": [
 {
-"qid": "Q18535917",
-"name": "Rhedyw",
-"links": 2,
-"enwiki": "Rhedyw",
-"images": [],
-"religions": [],
-"birth": 500,
-"death": null
-},
-{
 "qid": "Q2374674",
 "name": "Rictius Varus",
 "links": 2,
@@ -26105,8 +27262,18 @@
 "death": null
 },
 {
+"qid": "Q18535917",
+"name": "Rhedyw",
+"links": 2,
+"enwiki": "Rhedyw",
+"images": [],
+"religions": [],
+"birth": 500,
+"death": null
+},
+{
 "qid": "Q4301754",
-"name": "Q4301754",
+"name": "Moninne",
 "links": 6,
 "enwiki": "Moninne",
 "images": [
@@ -26254,8 +27421,8 @@
 "commonscat": "Thomas More",
 "birth": 1478,
 "death": 1535,
-"lon": -0.0782,
-"lat": 51.5085
+"lon": -0.1275,
+"lat": 51.507222222
 }
 ],
 "07-07": [
@@ -26295,7 +27462,7 @@
 "Juan%20de%20Roelas%20-%20Santa%20Edilberga%2020131207.jpg"
 ],
 "religions": [],
-"commonscat": "Aethelburg Of Faremoutiers",
+"commonscat": "Æthelburga of Faremoutiers",
 "birth": null,
 "death": 664,
 "lon": 2.9975,
@@ -26395,7 +27562,7 @@
 {
 "qid": "Q3796469",
 "name": "Illuminato da Rieti",
-"links": 2,
+"links": 3,
 "enwiki": "Illuminatus_of_Arce",
 "images": [],
 "religions": [
@@ -26627,7 +27794,7 @@
 {
 "qid": "Q172398",
 "name": "Adrian III",
-"links": 79,
+"links": 80,
 "enwiki": "Pope_Adrian_III",
 "images": [
 "Adrianus%20III%20%28Saint%20Paul%20Outside%20the%20Walls%29.png"
@@ -26638,11 +27805,28 @@
 "commonscat": "Hadrianus III",
 "birth": null,
 "death": 885,
-"lon": 11.033888888,
-"lat": 44.561388888
+"lon": 10.92572,
+"lat": 44.64582
 }
 ],
 "07-09": [
+{
+"qid": "Q9157722",
+"name": "Antonius of Weert",
+"links": 5,
+"enwiki": "Anthony_of_Weert",
+"images": [
+"Gorcum%20Antonius%20van%20Weert.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Antonius of Weert",
+"birth": 1523,
+"death": 1572,
+"lon": 4.1625,
+"lat": 51.901669444
+},
 {
 "qid": "Q4271306",
 "name": "Thaddeus Liu",
@@ -26703,6 +27887,23 @@
 "lat": 51.901669444
 },
 {
+"qid": "Q12151031",
+"name": "Adrian Jansen",
+"links": 6,
+"enwiki": "Adrian_Jansen",
+"images": [
+"Adrianus%20van%20hilvarenbeek.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Adrian Jansen",
+"birth": 1550,
+"death": 1572,
+"lon": 4.1625,
+"lat": 51.901669444
+},
+{
 "qid": "Q4063485",
 "name": "Juan Alcober",
 "links": 6,
@@ -26747,21 +27948,35 @@
 "lat": 26.076944444
 },
 {
-"qid": "Q3912447",
-"name": "Nicholas Pieck",
-"links": 7,
-"enwiki": "Nicholas_Pieck",
+"qid": "Q3436024",
+"name": "Sankt Villehad af Danmark",
+"links": 6,
+"enwiki": "Willehad_of_Denmark",
 "images": [
-"De%20heilige%20Nicolaas%20Pieck%20Nicolaus%20Picus.%20NL-HlmNHA%201477%2053010725.JPG"
+"Sakramentskirken%20Copenhagen%20St%20Willehad.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Nicolaas Pieck",
-"birth": 1534,
-"death": 1572,
-"lon": 4.1625,
-"lat": 51.901669444
+"commonscat": "Willehad of Denmark",
+"birth": 1482,
+"death": 1572
+},
+{
+"qid": "Q603998",
+"name": "Anne-Françoise Moreau",
+"links": 7,
+"enwiki": "Marie_of_Saint_Just",
+"images": [
+"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1866,
+"death": 1900,
+"lon": 112.54245,
+"lat": 37.87326
 },
 {
 "qid": "Q4160548",
@@ -26780,21 +27995,21 @@
 "lat": 37.87326
 },
 {
-"qid": "Q4312835",
-"name": "Mary Clara Nanetti",
+"qid": "Q3912447",
+"name": "Nicholas Pieck",
 "links": 7,
-"enwiki": "Maria_Chiara_Nanetti",
+"enwiki": "Nicholas_Pieck",
 "images": [
-"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
+"De%20heilige%20Nicolaas%20Pieck%20Nicolaus%20Picus.%20NL-HlmNHA%201477%2053010725.JPG"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Clelia Nanetti",
-"birth": 1872,
-"death": 1900,
-"lon": 112.54245,
-"lat": 37.87326
+"commonscat": "Nicolaas Pieck",
+"birth": 1534,
+"death": 1572,
+"lon": 4.1625,
+"lat": 51.901669444
 },
 {
 "qid": "Q4417821",
@@ -26823,20 +28038,18 @@
 "lat": 26.26717
 },
 {
-"qid": "Q603998",
-"name": "Anne-Françoise Moreau",
+"qid": "Q604051",
+"name": "Rémy Isoré",
 "links": 7,
-"enwiki": "Marie_of_Saint_Just",
+"enwiki": "R%C3%A9my_Isor%C3%A9",
 "images": [
-"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
+"Isore.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"birth": 1866,
-"death": 1900,
-"lon": 112.54245,
-"lat": 37.87326
+"birth": 1852,
+"death": 1900
 },
 {
 "qid": "Q9274842",
@@ -26856,18 +28069,21 @@
 "lat": 51.830555555
 },
 {
-"qid": "Q604051",
-"name": "Rémy Isoré",
-"links": 7,
-"enwiki": "R%C3%A9my_Isor%C3%A9",
+"qid": "Q2293099",
+"name": "Francesco Fogolla",
+"links": 8,
+"enwiki": "Francis_Fogolla",
 "images": [
-"Isore.jpg"
+"Francesco%20Antonio%20Domenico%20Fogolla.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"birth": 1852,
-"death": 1900
+"commonscat": "Francesco Fogolla",
+"birth": 1839,
+"death": 1900,
+"lon": 112.54245,
+"lat": 37.87326
 },
 {
 "qid": "Q4161068",
@@ -26884,6 +28100,37 @@
 "death": 1748,
 "lon": 119.291666666,
 "lat": 26.076944444
+},
+{
+"qid": "Q4271304",
+"name": "Peter Liu",
+"links": 8,
+"enwiki": "Peter_Lieou",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1760,
+"death": 1834,
+"lon": 106.707777777,
+"lat": 26.579444444
+},
+{
+"qid": "Q4312835",
+"name": "Mary Clara Nanetti",
+"links": 8,
+"enwiki": "Maria_Chiara_Nanetti",
+"images": [
+"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Clelia Nanetti",
+"birth": 1872,
+"death": 1900,
+"lon": 112.54245,
+"lat": 37.87326
 },
 {
 "qid": "Q4468216",
@@ -26917,21 +28164,35 @@
 "lat": 40.04428
 },
 {
-"qid": "Q2293099",
-"name": "Francesco Fogolla",
-"links": 8,
-"enwiki": "Francis_Fogolla",
+"qid": "Q1101954",
+"name": "Jeanne-Marie Guerguin",
+"links": 9,
+"enwiki": "Marie_of_Saint_Natalie",
 "images": [
-"Francesco%20Antonio%20Domenico%20Fogolla.jpg"
+"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Francesco Fogolla",
-"birth": 1839,
+"commonscat": "Jeanne-Marie Guerguin",
+"birth": 1864,
 "death": 1900,
 "lon": 112.54245,
 "lat": 37.87326
+},
+{
+"qid": "Q4503086",
+"name": "Agnes Tsao Kou Ying",
+"links": 9,
+"enwiki": "Agnes_Tsao_Kou_Ying",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1821,
+"death": 1856,
+"lon": 108.3,
+"lat": 23.6
 },
 {
 "qid": "Q107076198",
@@ -26950,51 +28211,6 @@
 "lat": 51.830555555
 },
 {
-"qid": "Q1101954",
-"name": "Jeanne-Marie Guerguin",
-"links": 9,
-"enwiki": "Marie_of_Saint_Natalie",
-"images": [
-"Belle-Isle-en-Terre.%20Religieuses%20martyres.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Jeanne-Marie Guerguin",
-"birth": 1864,
-"death": 1900,
-"lon": 112.54245,
-"lat": 37.87326
-},
-{
-"qid": "Q4103195",
-"name": "Anna Wang",
-"links": 9,
-"enwiki": "Anna_Wang",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1886,
-"death": 1900,
-"lon": 114.508611111,
-"lat": 38.042222222
-},
-{
-"qid": "Q4503086",
-"name": "Agnes Tsao Kou Ying",
-"links": 9,
-"enwiki": "Agnes_Tsao_Kou_Ying",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1821,
-"death": 1856,
-"lon": 108.3,
-"lat": 23.6
-},
-{
 "qid": "Q3848287",
 "name": "Our Lady of the Rosary of Chiquinquirá",
 "links": 9,
@@ -27006,23 +28222,6 @@
 "commonscat": "Our Lady of Chiquinquirá",
 "birth": null,
 "death": null
-},
-{
-"qid": "Q4171756",
-"name": "Marie-Adolphine",
-"links": 10,
-"enwiki": "Marie-Adolphine",
-"images": [
-"Marie%20Adolphine.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Marie-Adolphine (Kaatje) Dierckx",
-"birth": 1866,
-"death": 1900,
-"lon": 112.54245,
-"lat": 37.87326
 },
 {
 "qid": "Q552659",
@@ -27057,6 +28256,37 @@
 "death": 1572,
 "lon": 4.1625,
 "lat": 51.901669444
+},
+{
+"qid": "Q4103195",
+"name": "Anna Wang",
+"links": 10,
+"enwiki": "Anna_Wang",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1886,
+"death": 1900,
+"lon": 114.508611111,
+"lat": 38.042222222
+},
+{
+"qid": "Q4171756",
+"name": "Marie-Adolphine",
+"links": 10,
+"enwiki": "Marie-Adolphine",
+"images": [
+"Marie%20Adolphine.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Marie-Adolphine (Kaatje) Dierckx",
+"birth": 1866,
+"death": 1900,
+"lon": 112.54245,
+"lat": 37.87326
 },
 {
 "qid": "Q1868144",
@@ -27174,21 +28404,6 @@
 "death": null
 },
 {
-"qid": "Q1063022",
-"name": "Francis Ferdinand de Capillas",
-"links": 14,
-"enwiki": "Francis_Ferdinand_de_Capillas",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Francis Ferdinand de Capillas",
-"birth": 1607,
-"death": 1648,
-"lon": 119.633333333,
-"lat": 27.1
-},
-{
 "qid": "Q536708",
 "name": "Louis Versiglia",
 "links": 14,
@@ -27204,6 +28419,21 @@
 "death": 1930,
 "lon": 112.37346,
 "lat": 24.78675
+},
+{
+"qid": "Q1063022",
+"name": "Francis Ferdinand de Capillas",
+"links": 14,
+"enwiki": "Francis_Ferdinand_de_Capillas",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Francis Ferdinand de Capillas",
+"birth": 1607,
+"death": 1648,
+"lon": 119.633333333,
+"lat": 27.1
 },
 {
 "qid": "Q289346",
@@ -27458,6 +28688,22 @@
 "death": 610
 },
 {
+"qid": "Q2073318",
+"name": "Marciana of Mauretania",
+"links": 10,
+"enwiki": "Marciana_of_Toledo",
+"images": [
+"Marcienne.jpg"
+],
+"religions": [
+"Christianity"
+],
+"birth": 250,
+"death": 303,
+"lon": 2.186828,
+"lat": 36.607284
+},
+{
 "qid": "Q4454789",
 "name": "Kjeld of Viborg",
 "links": 10,
@@ -27473,22 +28719,6 @@
 "death": 1150,
 "lon": 9.4,
 "lat": 56.45
-},
-{
-"qid": "Q2073318",
-"name": "Marciana of Mauretania",
-"links": 10,
-"enwiki": "Marciana_of_Toledo",
-"images": [
-"Marcienne.jpg"
-],
-"religions": [
-"Christianity"
-],
-"birth": 250,
-"death": 303,
-"lon": 2.186828,
-"lat": 36.607284
 },
 {
 "qid": "Q1827850",
@@ -27561,6 +28791,21 @@
 }
 ],
 "07-12": [
+{
+"qid": "Q3940570",
+"name": "Saint Paternian",
+"links": 5,
+"enwiki": "Paternian",
+"images": [
+"Bisschop%20uit%20Fano%20Divus%20Paternianus%20Civitatis%20Fanensis%20Episcopus%20et%20Protector%20%28titel%20op%20object%29%2C%20RP-P-OB-43.337.jpg"
+],
+"religions": [],
+"commonscat": "Saint Paternion",
+"birth": 275,
+"death": 360,
+"lon": 13.013611111,
+"lat": 43.8425
+},
 {
 "qid": "Q436391",
 "name": "Paulinus of Antioch",
@@ -27637,16 +28882,6 @@
 "death": 60
 },
 {
-"qid": "Q3030296",
-"name": "Viventiolus",
-"links": 9,
-"enwiki": "Viventiolus",
-"images": [],
-"religions": [],
-"birth": 460,
-"death": 524
-},
-{
 "qid": "Q3401261",
 "name": "John Jones",
 "links": 9,
@@ -27663,6 +28898,16 @@
 "lat": 51.507222222
 },
 {
+"qid": "Q3030296",
+"name": "Viventiolus",
+"links": 9,
+"enwiki": "Viventiolus",
+"images": [],
+"religions": [],
+"birth": 460,
+"death": 524
+},
+{
 "qid": "Q13107341",
 "name": "Louis Martin",
 "links": 11,
@@ -27676,6 +28921,23 @@
 "death": 1894,
 "lon": 1.104166666,
 "lat": 48.996111111
+},
+{
+"qid": "Q1391756",
+"name": "Hermagoras of Aquileia",
+"links": 13,
+"enwiki": "Hermagoras_of_Aquileia",
+"images": [
+"%28Venice%29%20Sant%27%20Ermagora%20e%20un%20devoto%20-%20Matteo%20Giovannetti%20-%20Museo%20Correr.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Hermagoras of Aquileia",
+"birth": 300,
+"death": 304,
+"lon": 20.456944444,
+"lat": 44.817777777
 },
 {
 "qid": "Q707172",
@@ -27879,7 +29141,7 @@
 {
 "qid": "Q103556",
 "name": "Henry II, Holy Roman Emperor",
-"links": 65,
+"links": 66,
 "enwiki": "Henry_II,_Holy_Roman_Emperor",
 "images": [
 "Waldburg%20Pfarrkirche%20Magnusaltar%20HeinrichII.jpg"
@@ -27896,7 +29158,7 @@
 {
 "qid": "Q81989",
 "name": "Gabriel",
-"links": 115,
+"links": 114,
 "enwiki": "Gabriel",
 "images": [
 "Georgia%20Kintsvisi%20fresco.jpg"
@@ -28102,6 +29364,23 @@
 "lat": 36.847009
 },
 {
+"qid": "Q12191209",
+"name": "Saint Karas",
+"links": 7,
+"enwiki": "Saint_Karas",
+"images": [
+"%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7%20%D9%83%D8%A7%D8%B1%D8%A7%D8%B3.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Saint Karas",
+"birth": 350,
+"death": 451,
+"lon": 30.333333333,
+"lat": 30.416666666
+},
+{
 "qid": "Q3627864",
 "name": "Athanasius I",
 "links": 8,
@@ -28235,7 +29514,7 @@
 ],
 "commonscat": "Swithun",
 "birth": 800,
-"death": 862,
+"death": 863,
 "lon": -1.308611111,
 "lat": 51.063333333
 },
@@ -28258,6 +29537,19 @@
 }
 ],
 "07-16": [
+{
+"qid": "Q106614288",
+"name": "Sisenandus of Beja",
+"links": 2,
+"enwiki": "Sisenandus_of_Beja",
+"images": [
+"S%C3%A3o%20Sisenando%2C%20S%C3%A9%20de%20Beja%202021-04-13.png"
+],
+"religions": [],
+"commonscat": "Sisenandus of Beja",
+"birth": null,
+"death": 851
+},
 {
 "qid": "Q3464107",
 "name": "Saint Ténénan",
@@ -28289,6 +29581,16 @@
 "death": 599,
 "lon": 5.683333333,
 "lat": 50.866666666
+},
+{
+"qid": "Q130286899",
+"name": "Athenogenes of Pedachtoë",
+"links": 8,
+"enwiki": "Athenogenes_of_Pedachto%C3%AB",
+"images": [],
+"religions": [],
+"birth": 300,
+"death": 305
 },
 {
 "qid": "Q463631",
@@ -28478,7 +29780,7 @@
 "qid": "Q543320",
 "name": "Marina the Monk",
 "links": 18,
-"enwiki": "Marina_the_Monk",
+"enwiki": "Saint_Mary_the_Monk",
 "images": [
 "Sainte%20Marine%20accus%C3%A9e%20%28Paris%2C%20BnF%2C%20Fran%C3%A7ais%2051%20f.201v%29.png"
 ],
@@ -28538,7 +29840,7 @@
 {
 "qid": "Q228205",
 "name": "Leo IV",
-"links": 79,
+"links": 80,
 "enwiki": "Pope_Leo_IV",
 "images": [
 "PopeLeoIV%20%28cropped%29.jpg"
@@ -28869,21 +30171,6 @@
 "death": null
 },
 {
-"qid": "Q953527",
-"name": "Epaphras",
-"links": 25,
-"enwiki": "Epaphras",
-"images": [
-"Cappella%20paolina%2C%20ext.%2C%20stefano%20maderno%2C%20s.%20epafra%202.jpg"
-],
-"religions": [],
-"commonscat": "Epaphras",
-"birth": 100,
-"death": 100,
-"lon": 29.1075,
-"lat": 37.835833333
-},
-{
 "qid": "Q530065",
 "name": "Arsenius the Great",
 "links": 25,
@@ -28897,6 +30184,21 @@
 "death": 449,
 "lon": 31.250917,
 "lat": 29.844667
+},
+{
+"qid": "Q953527",
+"name": "Epaphras",
+"links": 25,
+"enwiki": "Epaphras",
+"images": [
+"Cappella%20paolina%2C%20ext.%2C%20stefano%20maderno%2C%20s.%20epafra%202.jpg"
+],
+"religions": [],
+"commonscat": "Epaphras",
+"birth": 100,
+"death": 100,
+"lon": 29.1075,
+"lat": 37.835833333
 },
 {
 "qid": "Q160935",
@@ -28957,21 +30259,6 @@
 "lat": 49.529561111
 },
 {
-"qid": "Q4174987",
-"name": "Elisæus of Albania",
-"links": 8,
-"enwiki": "Elis%C3%A6us_of_Albania",
-"images": [
-"St.%20Eeliseus.jpg"
-],
-"religions": [],
-"commonscat": "Saint Eeliseus",
-"birth": 1,
-"death": 1,
-"lon": 47.170555555,
-"lat": 41.191944444
-},
-{
 "qid": "Q6220606",
 "name": "John Baptist Yi Kwang-nyŏl",
 "links": 8,
@@ -28986,30 +30273,19 @@
 "lat": 37.56
 },
 {
-"qid": "Q983883",
-"name": "Joseph Barsabbas",
-"links": 19,
-"enwiki": "Joseph_Barsabbas",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 100,
-"lon": 34.89626,
-"lat": 31.60673
-},
-{
-"qid": "Q598727",
-"name": "Saint Aurelius",
-"links": 19,
-"enwiki": "Aurelius_of_Carthage",
-"images": [],
-"religions": [
-"Catholic Church"
+"qid": "Q4174987",
+"name": "Elisæus of Albania",
+"links": 8,
+"enwiki": "Elis%C3%A6us_of_Albania",
+"images": [
+"St.%20Eeliseus.jpg"
 ],
-"birth": 301,
-"death": 430,
-"lon": 10.312944,
-"lat": 36.847009
+"religions": [],
+"commonscat": "Saint Eeliseus",
+"birth": 1,
+"death": 1,
+"lon": 47.170555555,
+"lat": 41.191944444
 },
 {
 "qid": "Q702308",
@@ -29027,6 +30303,32 @@
 "death": 1022,
 "lon": 9.95,
 "lat": 52.15
+},
+{
+"qid": "Q598727",
+"name": "Saint Aurelius",
+"links": 19,
+"enwiki": "Aurelius_of_Carthage",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 301,
+"death": 430,
+"lon": 10.312944,
+"lat": 36.847009
+},
+{
+"qid": "Q983883",
+"name": "Joseph Barsabbas",
+"links": 19,
+"enwiki": "Joseph_Barsabbas",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 100,
+"lon": 34.89626,
+"lat": 31.60673
 },
 {
 "qid": "Q297742",
@@ -29120,7 +30422,7 @@
 "SaintPraxedisJohannesVermeerPainting.jpg"
 ],
 "religions": [
-"Early Christianity"
+"Catholicism"
 ],
 "commonscat": "Saint Praxedes",
 "birth": 100,
@@ -29221,6 +30523,23 @@
 "death": 668,
 "lon": 0.767222222,
 "lat": 49.527222222
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"links": 62,
+"enwiki": "Ephrem_the_Syrian",
+"images": [
+"Ephrem%20the%20Syrian%20%28mosaic%20in%20Nea%20Moni%29.jpg"
+],
+"religions": [
+"Syriac Christianity"
+],
+"commonscat": "Ephrem the Syrian",
+"birth": 306,
+"death": 373,
+"lon": 38.7825,
+"lat": 37.15
 },
 {
 "qid": "Q63070",
@@ -29377,6 +30696,19 @@
 "death": 500
 },
 {
+"qid": "Q5410693",
+"name": "Euphrasia of Constantinople",
+"links": 10,
+"enwiki": "Euphrasia_of_Constantinople",
+"images": [
+"Saint%20Euphrasia%20%28cropped%29.JPG"
+],
+"religions": [],
+"commonscat": "Euphrasia of Constantinople",
+"birth": 380,
+"death": 410
+},
+{
 "qid": "Q237882",
 "name": "Christina of Bolsena",
 "links": 30,
@@ -29439,15 +30771,15 @@
 "Christianity"
 ],
 "commonscat": "Athenagoras of Athens",
-"birth": null,
-"death": null,
+"birth": 133,
+"death": 190,
 "lon": 23.728055555,
 "lat": 37.984166666
 },
 {
 "qid": "Q193507",
 "name": "Saint Christopher",
-"links": 60,
+"links": 59,
 "enwiki": "Saint_Christopher",
 "images": [
 "2025%20Ko%C5%9Bci%C3%B3%C5%82%20MBR%20w%20K%C5%82odzku%2C%20figura%20%C5%9Bw.%20Krzysztofa%20%281%29.jpg",
@@ -29598,7 +30930,7 @@
 {
 "qid": "Q193507",
 "name": "Saint Christopher",
-"links": 60,
+"links": 59,
 "enwiki": "Saint_Christopher",
 "images": [
 "2025%20Ko%C5%9Bci%C3%B3%C5%82%20MBR%20w%20K%C5%82odzku%2C%20figura%20%C5%9Bw.%20Krzysztofa%20%281%29.jpg",
@@ -29634,8 +30966,8 @@
 },
 {
 "qid": "Q43999",
-"name": "St. James the Elder",
-"links": 98,
+"name": "Saint James the Elder",
+"links": 99,
 "enwiki": "James_the_Great",
 "images": [
 "Dijon%20fine%20arts%20museum%20mg%201626.jpg"
@@ -29774,6 +31106,16 @@
 "lat": 45.05
 },
 {
+"qid": "Q97036855",
+"name": "St. Anthusa of Mantinea",
+"links": 4,
+"enwiki": "Anthousa_of_Mantinea",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 759
+},
+{
 "qid": "Q3731862",
 "name": "Erlembald",
 "links": 6,
@@ -29787,21 +31129,6 @@
 "death": 1075,
 "lon": 9.19,
 "lat": 45.466944444
-},
-{
-"qid": "Q4530239",
-"name": "Ecclesius",
-"links": 8,
-"enwiki": "Ecclesius_of_Ravenna",
-"images": [
-"Saint%20Ecclesius%20of%20Ravenna%20mosaic%20-%20Sant%27Apollinare%20in%20Classe%20-%20Ravenna%202016.jpg"
-],
-"religions": [],
-"commonscat": "Ecclesius (bishop)",
-"birth": null,
-"death": 532,
-"lon": 12.201666666,
-"lat": 44.416111111
 },
 {
 "qid": "Q1993262",
@@ -29819,6 +31146,48 @@
 "death": 507,
 "lon": -1.228611111,
 "lat": 44.200833333
+},
+{
+"qid": "Q4530239",
+"name": "Ecclesius",
+"links": 8,
+"enwiki": "Ecclesius_of_Ravenna",
+"images": [
+"Saint%20Ecclesius%20of%20Ravenna%20mosaic%20-%20Sant%27Apollinare%20in%20Classe%20-%20Ravenna%202016.jpg"
+],
+"religions": [],
+"commonscat": "Ecclesius (bishop)",
+"birth": null,
+"death": 532,
+"lon": 12.201666666,
+"lat": 44.416111111
+},
+{
+"qid": "Q12271929",
+"name": "Saint Angelar",
+"links": 11,
+"enwiki": "Angelar",
+"images": [
+"Saint%20Angelarius%20Fresco%20from%20Slivnitsa%20Monastery.jpg"
+],
+"religions": [],
+"commonscat": "Saint Angelar",
+"birth": 850,
+"death": 886,
+"lon": 27.125411,
+"lat": 43.362015
+},
+{
+"qid": "Q3046195",
+"name": "Sava Sedmochislenik",
+"links": 12,
+"enwiki": "Sava_Sedmochislenik",
+"images": [
+"Seven%20Saints%20%28%D0%A1%D0%B5%D0%B4%D0%BC%D0%BE%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D0%B8%2C%20%D0%A1%D0%B2%20%D0%9D%D0%B0%D1%83%D0%BC%29.jpg"
+],
+"religions": [],
+"birth": 810,
+"death": 880
 },
 {
 "qid": "Q2177192",
@@ -29884,7 +31253,7 @@
 {
 "qid": "Q17524141",
 "name": "Nazarius and Celsus",
-"links": 10,
+"links": 11,
 "enwiki": "Nazarius_and_Celsus",
 "images": [
 "Abbazia%20San%20Nazzaro%20%28NO%29%20Affresco%20Chiesa%20Nazario.jpg"
@@ -29926,6 +31295,18 @@
 "death": 1936,
 "lon": -3.703333333,
 "lat": 40.416944444
+},
+{
+"qid": "Q1398612",
+"name": "Parmenas",
+"links": 19,
+"enwiki": "Parmenas",
+"images": [],
+"religions": [],
+"birth": 100,
+"death": 98,
+"lon": 24.284576,
+"lat": 41.012072
 },
 {
 "qid": "Q2183266",
@@ -30411,16 +31792,6 @@
 ],
 "08-01": [
 {
-"qid": "Q112845460",
-"name": "Jonatus",
-"links": 2,
-"enwiki": "Jonatus",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q3556050",
 "name": "Vère I",
 "links": 2,
@@ -30429,6 +31800,16 @@
 "religions": [],
 "birth": null,
 "death": null
+},
+{
+"qid": "Q112845460",
+"name": "Jonatus",
+"links": 2,
+"enwiki": "Jonatus",
+"images": [],
+"religions": [],
+"birth": 700,
+"death": 700
 },
 {
 "qid": "Q391212",
@@ -30553,21 +31934,16 @@
 "lat": 41.983333333
 },
 {
-"qid": "Q543858",
-"name": "Æthelwold of Winchester",
-"links": 17,
-"enwiki": "%C3%86thelwold_of_Winchester",
+"qid": "Q2915974",
+"name": "Eleazar",
+"links": 10,
+"enwiki": "Eleazar_(2_Maccabees)",
 "images": [
-"St%20Ethelwold%20-%20St%20Swithun%20upon%20Kingsgate%2C%20Winchester.jpg"
+"149.The%20Martyrdom%20of%20Eleazar%20the%20Scribe.jpg"
 ],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Æthelwold of Winchester",
-"birth": 910,
-"death": 984,
-"lon": -0.45,
-"lat": 51.25
+"religions": [],
+"birth": null,
+"death": -167
 },
 {
 "qid": "Q2359988",
@@ -30583,6 +31959,23 @@
 "death": -165,
 "lon": 35.306389,
 "lat": 31.698889
+},
+{
+"qid": "Q543858",
+"name": "Æthelwold of Winchester",
+"links": 18,
+"enwiki": "%C3%86thelwold_of_Winchester",
+"images": [
+"St%20Ethelwold%20-%20St%20Swithun%20upon%20Kingsgate%2C%20Winchester.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Æthelwold of Winchester",
+"birth": 910,
+"death": 984,
+"lon": -0.45,
+"lat": 51.25
 },
 {
 "qid": "Q251060",
@@ -31187,7 +32580,7 @@
 {
 "qid": "Q114845",
 "name": "Saint Afra",
-"links": 22,
+"links": 23,
 "enwiki": "Saint_Afra",
 "images": [
 "Heilige%20Afra.jpg"
@@ -31204,7 +32597,7 @@
 {
 "qid": "Q379914",
 "name": "Saint Cajetan",
-"links": 34,
+"links": 33,
 "enwiki": "Saint_Cajetan",
 "images": [
 "Iglesia%20de%20San%20Mill%C3%A1n%20y%20San%20Cayetano%20%28Madrid%29%2002b.jpg",
@@ -31281,6 +32674,19 @@
 "death": 1150,
 "lon": 12.399722222,
 "lat": 42.374444444
+},
+{
+"qid": "Q3463989",
+"name": "Mommolin of Fleury",
+"links": 5,
+"enwiki": "Mummolus_of_Fleury",
+"images": [
+"Aureilhan%20%C3%A9glise%20statue%20St%20Mommolin.jpg"
+],
+"religions": [],
+"commonscat": "Mummolus",
+"birth": null,
+"death": 663
 },
 {
 "qid": "Q3061112",
@@ -31368,7 +32774,7 @@
 {
 "qid": "Q379914",
 "name": "Saint Cajetan",
-"links": 34,
+"links": 33,
 "enwiki": "Saint_Cajetan",
 "images": [
 "Iglesia%20de%20San%20Mill%C3%A1n%20y%20San%20Cayetano%20%28Madrid%29%2002b.jpg",
@@ -31427,7 +32833,7 @@
 {
 "qid": "Q3742833",
 "name": "Firmus and Rusticus",
-"links": 6,
+"links": 7,
 "enwiki": "Firmus_and_Rusticus",
 "images": [
 "Sebastiano%20Ricci%20042.jpg"
@@ -31487,7 +32893,7 @@
 {
 "qid": "Q44020",
 "name": "Matthias the Apostle",
-"links": 67,
+"links": 68,
 "enwiki": "Matthias_the_Apostle",
 "images": [
 "Saint%20Matthias.PNG"
@@ -31887,7 +33293,7 @@
 {
 "qid": "Q724169",
 "name": "John Berchmans",
-"links": 25,
+"links": 26,
 "enwiki": "John_Berchmans",
 "images": [
 "%D0%AF%D0%BD%20%D0%91%D0%B5%D1%80%D1%85%D0%BC%D0%B0%D0%BD%D1%81.jpg",
@@ -31931,23 +33337,6 @@
 "lat": 41.01224
 },
 {
-"qid": "Q229307",
-"name": "Aelia Eudocia",
-"links": 42,
-"enwiki": "Aelia_Eudocia",
-"images": [
-"Hagia%20Eudokia.jpg"
-],
-"religions": [
-"Christianity"
-],
-"commonscat": "Aelia Eudocia",
-"birth": 401,
-"death": 460,
-"lon": 35.234156,
-"lat": 31.776679
-},
-{
 "qid": "Q236974",
 "name": "Radegund",
 "links": 42,
@@ -31963,6 +33352,23 @@
 "death": 587,
 "lon": 0.335277777,
 "lat": 46.581111111
+},
+{
+"qid": "Q229307",
+"name": "Aelia Eudocia",
+"links": 42,
+"enwiki": "Aelia_Eudocia",
+"images": [
+"Hagia%20Eudokia.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Aelia Eudocia",
+"birth": 401,
+"death": 460,
+"lon": 35.234156,
+"lat": 31.776679
 },
 {
 "qid": "Q206842",
@@ -32264,6 +33670,18 @@
 ],
 "08-16": [
 {
+"qid": "Q20984946",
+"name": "Ianache Văcărescu",
+"links": 2,
+"enwiki": "Ianache_V%C4%83c%C4%83rescu",
+"images": [],
+"religions": [],
+"birth": 1650,
+"death": 1714,
+"lon": 28.976018,
+"lat": 41.01224
+},
+{
 "qid": "Q5706385",
 "name": "Arsacius of Nicomedia",
 "links": 3,
@@ -32373,7 +33791,7 @@
 {
 "qid": "Q2448029",
 "name": "Diomedes of Tarsus",
-"links": 13,
+"links": 14,
 "enwiki": "Diomedes_of_Tarsus",
 "images": [
 "FrescoDiomedes.jpg"
@@ -32460,6 +33878,20 @@
 ],
 "birth": null,
 "death": 671
+},
+{
+"qid": "Q3595066",
+"name": "Jacobo Kyushei Tomonaga",
+"links": 7,
+"enwiki": "Jacobo_Kyushei_Tomonaga",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1582,
+"death": 1633,
+"lon": 129.879638888,
+"lat": 32.749527777
 },
 {
 "qid": "Q3722920",
@@ -32563,6 +33995,16 @@
 }
 ],
 "08-18": [
+{
+"qid": "Q111512357",
+"name": "Makarios of Pelekete",
+"links": 4,
+"enwiki": "Makarios_of_Pelekete",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 840
+},
 {
 "qid": "Q358474",
 "name": "Agapitus of Palestrina",
@@ -33015,6 +34457,17 @@
 "death": 300
 },
 {
+"qid": "Q3564977",
+"name": "Agathonicus",
+"links": 6,
+"enwiki": "Agathonicus",
+"images": [],
+"religions": [],
+"commonscat": "Saint Agathonikos of Nicomedia",
+"birth": null,
+"death": 305
+},
+{
 "qid": "Q3840897",
 "name": "Luxorius",
 "links": 7,
@@ -33078,7 +34531,7 @@
 {
 "qid": "Q43945",
 "name": "Jude the Apostle",
-"links": 92,
+"links": 93,
 "enwiki": "Jude_the_Apostle",
 "images": [
 "Anthonis%20van%20Dyck%20088.jpg"
@@ -33106,8 +34559,8 @@
 "commonscat": "Pius X",
 "birth": 1835,
 "death": 1914,
-"lon": 12.456388888,
-"lat": 41.903611111
+"lon": 12.482777777,
+"lat": 41.893055555
 }
 ],
 "08-22": [
@@ -33182,6 +34635,16 @@
 ],
 "08-23": [
 {
+"qid": "Q8078337",
+"name": "Éogan of Ardstraw",
+"links": 4,
+"enwiki": "%C3%89ogan_of_Ardstraw",
+"images": [],
+"religions": [],
+"birth": 550,
+"death": null
+},
+{
 "qid": "Q4670633",
 "name": "Abundius and Irenaeus",
 "links": 5,
@@ -33223,18 +34686,6 @@
 "lat": 43.527777777
 },
 {
-"qid": "Q4221280",
-"name": "Quiriacus of Ostia",
-"links": 6,
-"enwiki": "Quiriacus_of_Ostia",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 235
-},
-{
 "qid": "Q3463782",
 "name": "Flavius of Rouen",
 "links": 6,
@@ -33248,6 +34699,18 @@
 "commonscat": "Saint Filleul",
 "birth": 501,
 "death": null
+},
+{
+"qid": "Q4221280",
+"name": "Quiriacus of Ostia",
+"links": 6,
+"enwiki": "Quiriacus_of_Ostia",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 235
 },
 {
 "qid": "Q2062366",
@@ -33411,10 +34874,10 @@
 {
 "qid": "Q43982",
 "name": "Bartholomew the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Bartholomew_the_Apostle",
 "images": [
-"Matteo%20di%20Giovanni%20003.jpg"
+"Circle%20of%20Jusepe%20de%20Ribera%20-%20Saint%20Bartholomew%2C%201961.1.52%2C%201643.jpg"
 ],
 "religions": [
 "Christianity"
@@ -33497,21 +34960,6 @@
 "lat": 42.533333333
 },
 {
-"qid": "Q1502088",
-"name": "Genesius of Arles",
-"links": 11,
-"enwiki": "Genesius_of_Arles",
-"images": [
-"Vitrail-Arles3.jpg"
-],
-"religions": [],
-"commonscat": "Genesius of Arles",
-"birth": 300,
-"death": 308,
-"lon": 4.628611111,
-"lat": 43.676944444
-},
-{
 "qid": "Q640837",
 "name": "Aredius",
 "links": 11,
@@ -33527,6 +34975,21 @@
 "death": 591,
 "lon": 1.203333333,
 "lat": 45.514444444
+},
+{
+"qid": "Q1502088",
+"name": "Genesius of Arles",
+"links": 11,
+"enwiki": "Genesius_of_Arles",
+"images": [
+"Vitrail-Arles3.jpg"
+],
+"religions": [],
+"commonscat": "Genesius of Arles",
+"birth": 300,
+"death": 308,
+"lon": 4.628611111,
+"lat": 43.676944444
 },
 {
 "qid": "Q1545233",
@@ -33592,21 +35055,6 @@
 "lat": 41.893055555
 },
 {
-"qid": "Q43982",
-"name": "Bartholomew the Apostle",
-"links": 93,
-"enwiki": "Bartholomew_the_Apostle",
-"images": [
-"Matteo%20di%20Giovanni%20003.jpg"
-],
-"religions": [
-"Christianity"
-],
-"commonscat": "Saint Bartholomew",
-"birth": -100,
-"death": 100
-},
-{
 "qid": "Q346",
 "name": "Louis IX of France",
 "links": 94,
@@ -33623,6 +35071,21 @@
 "death": 1270,
 "lon": 10.18,
 "lat": 36.800833333
+},
+{
+"qid": "Q43982",
+"name": "Bartholomew the Apostle",
+"links": 94,
+"enwiki": "Bartholomew_the_Apostle",
+"images": [
+"Circle%20of%20Jusepe%20de%20Ribera%20-%20Saint%20Bartholomew%2C%201961.1.52%2C%201643.jpg"
+],
+"religions": [
+"Christianity"
+],
+"commonscat": "Saint Bartholomew",
+"birth": -100,
+"death": 100
 }
 ],
 "08-26": [
@@ -33670,6 +35133,18 @@
 "death": null,
 "lon": -3.897222222,
 "lat": 48.300555555
+},
+{
+"qid": "Q2908130",
+"name": "Anastasius the Fuller",
+"links": 8,
+"enwiki": "Anastasius_the_Fuller",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 304
 },
 {
 "qid": "Q752046",
@@ -33766,6 +35241,21 @@
 "death": 1878,
 "lon": 35.206111111,
 "lat": 31.704444444
+},
+{
+"qid": "Q219395",
+"name": "Melchizedek",
+"links": 56,
+"enwiki": "Melchizedek",
+"images": [
+"Jaume%20Hughet%20-%20Compartiment%20del%20revers%20de%20la%20predel%C2%B7la%20de%20Santa%20Maria%20de%20Ripoll-%20Melquisedec.JPG"
+],
+"religions": [
+"Canaanite religion"
+],
+"commonscat": "Melchizedek",
+"birth": -1800,
+"death": -1700
 },
 {
 "qid": "Q101306",
@@ -34142,6 +35632,21 @@
 "lat": 48.429722222
 },
 {
+"qid": "Q2626436",
+"name": "Florentina",
+"links": 15,
+"enwiki": "Saint_Florentina",
+"images": [
+"Santa%20Florentina%20%2820240712%20092823%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Florentina of Cartagena",
+"birth": 501,
+"death": 615
+},
+{
 "qid": "Q738752",
 "name": "Pope Theonas of Alexandria",
 "links": 22,
@@ -34190,6 +35695,16 @@
 }
 ],
 "08-29": [
+{
+"qid": "Q56291270",
+"name": "Victor de Cambon",
+"links": 2,
+"enwiki": "Victor_de_Cambon",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
 {
 "qid": "Q109969165",
 "name": "Verona of Leefdaal",
@@ -34284,6 +35799,30 @@
 ],
 "08-30": [
 {
+"qid": "Q127324884",
+"name": "Richard Flower",
+"links": 1,
+"enwiki": "Richard_Flower_(martyr)",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 1588
+},
+{
+"qid": "Q3739416",
+"name": "Fantinus",
+"links": 3,
+"enwiki": "Fantinus",
+"images": [
+"San%20Nicodemo%20-%20Ritratto%20San%20Fantino.jpg"
+],
+"religions": [],
+"birth": 927,
+"death": 1000,
+"lon": 22.935555555,
+"lat": 40.640277777
+},
+{
 "qid": "Q4299297",
 "name": "Saint Modan",
 "links": 3,
@@ -34295,20 +35834,6 @@
 "commonscat": "Saint Modan",
 "birth": null,
 "death": 501
-},
-{
-"qid": "Q4942557",
-"name": "Bononio",
-"links": 5,
-"enwiki": "Bononio",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 1026,
-"lon": 8.2325,
-"lat": 45.238056
 },
 {
 "qid": "Q393840",
@@ -34325,6 +35850,20 @@
 "lat": 48.847222222
 },
 {
+"qid": "Q4942557",
+"name": "Bononio",
+"links": 6,
+"enwiki": "Bononio",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 1026,
+"lon": 8.2325,
+"lat": 45.238056
+},
+{
 "qid": "Q2972035",
 "name": "Emeterius and Celedonius",
 "links": 6,
@@ -34337,21 +35876,6 @@
 "commonscat": "Saints Celedonius and Emeterius",
 "birth": null,
 "death": null
-},
-{
-"qid": "Q940860",
-"name": "Saint Pammachius",
-"links": 11,
-"enwiki": "Pammachius",
-"images": [
-"Pammachius%20Ss%20Giovanni%20e%20Paolo.JPG"
-],
-"religions": [],
-"commonscat": "Pammachius",
-"birth": 345,
-"death": 409,
-"lon": 12.482777777,
-"lat": 41.893055555
 },
 {
 "qid": "Q452014",
@@ -34369,6 +35893,21 @@
 "death": 1159,
 "lon": 6.633333333,
 "lat": 46.533333333
+},
+{
+"qid": "Q940860",
+"name": "Saint Pammachius",
+"links": 11,
+"enwiki": "Pammachius",
+"images": [
+"Pammachius%20Ss%20Giovanni%20e%20Paolo.JPG"
+],
+"religions": [],
+"commonscat": "Pammachius",
+"birth": 345,
+"death": 409,
+"lon": 12.482777777,
+"lat": 41.893055555
 },
 {
 "qid": "Q1141647",
@@ -34452,6 +35991,16 @@
 }
 ],
 "08-31": [
+{
+"qid": "Q56291270",
+"name": "Victor de Cambon",
+"links": 2,
+"enwiki": "Victor_de_Cambon",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
 {
 "qid": "Q2712040",
 "name": "Dominguito del Val",
@@ -34726,7 +36275,7 @@
 {
 "qid": "Q274091",
 "name": "Dionysius Exiguus",
-"links": 47,
+"links": 48,
 "enwiki": "Dionysius_Exiguus",
 "images": [
 "Dionysius%20Exiguus.jpg"
@@ -34761,6 +36310,18 @@
 "death": 600
 },
 {
+"qid": "Q6795631",
+"name": "Maxima of Rome",
+"links": 6,
+"enwiki": "Maxima_of_Rome",
+"images": [],
+"religions": [],
+"birth": 250,
+"death": 304,
+"lon": 12.482777777,
+"lat": 41.893055555
+},
+{
 "qid": "Q3463699",
 "name": "Saint Brocard",
 "links": 6,
@@ -34776,18 +36337,6 @@
 "death": 1231,
 "lon": 35.023333,
 "lat": 32.6725
-},
-{
-"qid": "Q6795631",
-"name": "Maxima of Rome",
-"links": 6,
-"enwiki": "Maxima_of_Rome",
-"images": [],
-"religions": [],
-"birth": 250,
-"death": 304,
-"lon": 12.482777777,
-"lat": 41.893055555
 },
 {
 "qid": "Q9374558",
@@ -34832,6 +36381,23 @@
 "death": 1792,
 "lon": 2.352222222,
 "lat": 48.856666666
+},
+{
+"qid": "Q4011032",
+"name": "Viator of Lyons",
+"links": 8,
+"enwiki": "Viator_of_Lyons",
+"images": [
+"Viator%20de%20Lyon%20%28cropped%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Viator of Lyons",
+"birth": 400,
+"death": 390,
+"lon": 29.0,
+"lat": 27.0
 },
 {
 "qid": "Q2696437",
@@ -34883,7 +36449,7 @@
 },
 {
 "qid": "Q181440",
-"name": "Q181440",
+"name": "Nonnosus of Soracte",
 "links": 10,
 "enwiki": "Nonnosus",
 "images": [
@@ -34915,7 +36481,7 @@
 {
 "qid": "Q532019",
 "name": "Mammes of Caesarea",
-"links": 19,
+"links": 18,
 "enwiki": "Mammes_of_Caesarea",
 "images": [
 "Docheiariou%20Monastery%2C%20Saint%20Mamas%20Fresco%2C%2016th%20century.jpg"
@@ -35304,7 +36870,7 @@
 {
 "qid": "Q30547",
 "name": "Mother Teresa",
-"links": 200,
+"links": 201,
 "enwiki": "Mother_Teresa",
 "images": [
 "MotherTeresa%20090.jpg"
@@ -35548,6 +37114,21 @@
 "lat": 45.737222222
 },
 {
+"qid": "Q443847",
+"name": "Regina",
+"links": 17,
+"enwiki": "Regina_of_Autun",
+"images": [
+"Ars-sur-Formans%20Basilique%20Vitrail%2021102015%2002%20Sainte%20Reine.jpg"
+],
+"religions": [],
+"commonscat": "Saint Regina",
+"birth": 237,
+"death": 253,
+"lon": 4.298611111,
+"lat": 46.951111111
+},
+{
 "qid": "Q832681",
 "name": "Stephen Pongracz",
 "links": 17,
@@ -35563,21 +37144,6 @@
 "death": 1619,
 "lon": 21.25,
 "lat": 48.716666666
-},
-{
-"qid": "Q443847",
-"name": "Regina",
-"links": 17,
-"enwiki": "Regina_of_Autun",
-"images": [
-"Ars-sur-Formans%20Basilique%20Vitrail%2021102015%2002%20Sainte%20Reine.jpg"
-],
-"religions": [],
-"commonscat": "Saint Regina",
-"birth": 237,
-"death": 253,
-"lon": 4.298611111,
-"lat": 46.951111111
 },
 {
 "qid": "Q927698",
@@ -35679,6 +37245,21 @@
 "lat": 48.402777777
 },
 {
+"qid": "Q172480",
+"name": "Isaac of Armenia",
+"links": 25,
+"enwiki": "Isaac_of_Armenia",
+"images": [
+"St.%20Sahak%20Partev.jpg"
+],
+"religions": [],
+"commonscat": "Isaac Parthev",
+"birth": 348,
+"death": 439,
+"lon": 41.451111111,
+"lat": 38.972222222
+},
+{
 "qid": "Q173086",
 "name": "Sergius I",
 "links": 77,
@@ -35750,7 +37331,7 @@
 ],
 "commonscat": "Ciarán of Clonmacnoise",
 "birth": 516,
-"death": 546,
+"death": 548,
 "lon": -7.991111111,
 "lat": 53.323888888
 },
@@ -35827,7 +37408,7 @@
 {
 "qid": "Q16185936",
 "name": "Sébastien Kimura",
-"links": 4,
+"links": 5,
 "enwiki": "Sebastian_Kimura",
 "images": [
 "Sebasti%C3%A3o%20Kimura.jpg"
@@ -35835,6 +37416,7 @@
 "religions": [
 "Catholic Church"
 ],
+"commonscat": "Sebastião Kimura",
 "birth": 1565,
 "death": 1622,
 "lon": 129.879638888,
@@ -36180,6 +37762,20 @@
 "lat": 44.027222222
 },
 {
+"qid": "Q2000474",
+"name": "Saint Aimé",
+"links": 7,
+"enwiki": "Saint_Aim%C3%A9",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 690,
+"lon": 2.640277777,
+"lat": 50.643888888
+},
+{
 "qid": "Q2462380",
 "name": "Saint Ame",
 "links": 7,
@@ -36193,20 +37789,6 @@
 "death": 630,
 "lon": 6.59,
 "lat": 48.016944444
-},
-{
-"qid": "Q2000474",
-"name": "Saint Aimé",
-"links": 7,
-"enwiki": "Saint_Aim%C3%A9",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 690,
-"lon": 2.640277777,
-"lat": 50.643888888
 },
 {
 "qid": "Q1927072",
@@ -36364,8 +37946,8 @@
 "commonscat": "Maternus of Cologne",
 "birth": 300,
 "death": 328,
-"lon": 6.957777777,
-"lat": 50.942222222
+"lon": 5.4631,
+"lat": 50.7794
 },
 {
 "qid": "Q235603",
@@ -36629,7 +38211,7 @@
 "Heiliger%20Cyprianus.jpg"
 ],
 "religions": [
-"Christianity"
+"Catholicism"
 ],
 "commonscat": "Saint Cyprian",
 "birth": 200,
@@ -36854,7 +38436,7 @@
 "links": 114,
 "enwiki": "Hildegard_of_Bingen",
 "images": [
-"Hildegard%20von%20Bingen.jpg"
+"Hildegard%20von%20Bingen.%20Line%20engraving%20by%20W.%20Marshall%20%283x4%20cropped%29.jpg"
 ],
 "religions": [
 "Catholic Church"
@@ -36999,6 +38581,36 @@
 ],
 "09-19": [
 {
+"qid": "Q21010838",
+"name": "Elias of Palestine",
+"links": 1,
+"enwiki": "Elias_of_Palestine",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
+"qid": "Q24907950",
+"name": "Patermutius",
+"links": 1,
+"enwiki": "Patermutius",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
+"qid": "Q24907943",
+"name": "Nilus of Palestine",
+"links": 2,
+"enwiki": "Nilus_of_Palestine",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
 "qid": "Q22212885",
 "name": "Sigo",
 "links": 4,
@@ -37038,6 +38650,20 @@
 "religions": [],
 "birth": 450,
 "death": 461
+},
+{
+"qid": "Q3297080",
+"name": "Columba of Spain",
+"links": 8,
+"enwiki": "Columba_of_Spain",
+"images": [
+"SantaColumba.jpg"
+],
+"religions": [],
+"birth": null,
+"death": 853,
+"lon": -4.78,
+"lat": 37.89
 },
 {
 "qid": "Q423084",
@@ -37158,20 +38784,6 @@
 ],
 "09-20": [
 {
-"qid": "Q4260689",
-"name": "Catherine Yi",
-"links": 6,
-"enwiki": "Catherine_Yi",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1783,
-"death": 1839,
-"lon": 126.99,
-"lat": 37.56
-},
-{
 "qid": "Q11687378",
 "name": "Barbara Yi",
 "links": 6,
@@ -37186,46 +38798,18 @@
 "lat": 37.56
 },
 {
-"qid": "Q1050694",
-"name": "Peter Yu Tae-chol",
-"links": 7,
-"enwiki": "Peter_Yu_Tae-chol",
+"qid": "Q4260689",
+"name": "Catherine Yi",
+"links": 6,
+"enwiki": "Catherine_Yi",
 "images": [],
 "religions": [
 "Catholic Church"
 ],
-"birth": 1826,
+"birth": 1783,
 "death": 1839,
 "lon": 126.99,
 "lat": 37.56
-},
-{
-"qid": "Q4516984",
-"name": "Magdalene Cho",
-"links": 7,
-"enwiki": "Madeleine_Cho",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1807,
-"death": 1839,
-"lon": 126.99,
-"lat": 37.56
-},
-{
-"qid": "Q7794090",
-"name": "Thomas Son Chasuhn",
-"links": 7,
-"enwiki": "Thomas_Son_Chasuhn",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 1838,
-"death": 1866,
-"lon": 127.124722222,
-"lat": 36.455555555
 },
 {
 "qid": "Q9357310",
@@ -37254,6 +38838,48 @@
 ],
 "birth": 1814,
 "death": 1840,
+"lon": 126.99,
+"lat": 37.56
+},
+{
+"qid": "Q1050694",
+"name": "Peter Yu Tae-chol",
+"links": 7,
+"enwiki": "Peter_Yu_Tae-chol",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1826,
+"death": 1839,
+"lon": 126.99,
+"lat": 37.56
+},
+{
+"qid": "Q7794090",
+"name": "Thomas Son Chasuhn",
+"links": 7,
+"enwiki": "Thomas_Son_Chasuhn",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1838,
+"death": 1866,
+"lon": 127.124722222,
+"lat": 36.455555555
+},
+{
+"qid": "Q4516984",
+"name": "Magdalene Cho",
+"links": 7,
+"enwiki": "Madeleine_Cho",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1807,
+"death": 1839,
 "lon": 126.99,
 "lat": 37.56
 },
@@ -37470,9 +39096,21 @@
 "lat": 37.5249626
 },
 {
+"qid": "Q379564",
+"name": "103 Korean martyrs",
+"links": 16,
+"enwiki": "103_Korean_martyrs",
+"images": [
+"Les%20douze%20martyrs%20cor%C3%A9ens%20de%20la%20Soci%C3%A9t%C3%A9%20des%20Missions%20%C3%89trang%C3%A8res%20de%20Paris.jpg"
+],
+"religions": [],
+"birth": null,
+"death": null
+},
+{
 "qid": "Q1151286",
 "name": "Laurent-Joseph-Marius Imbert",
-"links": 16,
+"links": 17,
 "enwiki": "Laurent-Joseph-Marius_Imbert",
 "images": [
 "Laurent%20Imbert.png"
@@ -37485,18 +39123,6 @@
 "death": 1839,
 "lon": 126.956892,
 "lat": 37.5249626
-},
-{
-"qid": "Q379564",
-"name": "103 Korean martyrs",
-"links": 16,
-"enwiki": "103_Korean_martyrs",
-"images": [
-"Les%20douze%20martyrs%20cor%C3%A9ens%20de%20la%20Soci%C3%A9t%C3%A9%20des%20Missions%20%C3%89trang%C3%A8res%20de%20Paris.jpg"
-],
-"religions": [],
-"birth": null,
-"death": null
 },
 {
 "qid": "Q343569",
@@ -37547,6 +39173,35 @@
 "death": 850
 },
 {
+"qid": "Q2377089",
+"name": "Gerulfus",
+"links": 5,
+"enwiki": "Gerulfus",
+"images": [
+"Hoogaltaar%20Sint-Gerolfkerk%20Drongen%2016-07-2019%2012-11-48.jpg"
+],
+"religions": [],
+"birth": 740,
+"death": 748
+},
+{
+"qid": "Q1801999",
+"name": "Landelin von Ettenheimmünster",
+"links": 8,
+"enwiki": "Landelin_of_Ettenheimm%C3%BCnster",
+"images": [
+"Landelin%20von%20Ettenheimm%C3%BCnster.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Landelin (Ettenheimmünster)",
+"birth": 600,
+"death": 680,
+"lon": 7.811944444,
+"lat": 48.255555555
+},
+{
 "qid": "Q974960",
 "name": "Castor of Apt",
 "links": 9,
@@ -37576,7 +39231,7 @@
 {
 "qid": "Q1151286",
 "name": "Laurent-Joseph-Marius Imbert",
-"links": 16,
+"links": 17,
 "enwiki": "Laurent-Joseph-Marius_Imbert",
 "images": [
 "Laurent%20Imbert.png"
@@ -37625,7 +39280,7 @@
 {
 "qid": "Q43600",
 "name": "Matthew the Apostle",
-"links": 105,
+"links": 107,
 "enwiki": "Matthew_the_Apostle",
 "images": [
 "Anthony%20van%20Dyck%20-%20De%20apostel%20Mattheus%20-%20L%27apotre%20Matthieu%20-%20Fonds%20Generet%20-%20Koning%20Boudewijnstichting%20-%20Fondation%20Roi%20Baudouin.jpg"
@@ -37663,19 +39318,6 @@
 "death": null
 },
 {
-"qid": "Q3945274",
-"name": "Sadalberga",
-"links": 8,
-"enwiki": "Sadalberga",
-"images": [],
-"religions": [],
-"commonscat": "Salaberge",
-"birth": 650,
-"death": 656,
-"lon": 3.622496,
-"lat": 49.562244
-},
-{
 "qid": "Q2276670",
 "name": "Exuperius",
 "links": 8,
@@ -37688,6 +39330,19 @@
 "death": 286,
 "lon": 7.004166666,
 "lat": 46.213888888
+},
+{
+"qid": "Q3945274",
+"name": "Sadalberga",
+"links": 8,
+"enwiki": "Sadalberga",
+"images": [],
+"religions": [],
+"commonscat": "Salaberge",
+"birth": 650,
+"death": 656,
+"lon": 3.622496,
+"lat": 49.562244
 },
 {
 "qid": "Q3218578",
@@ -37990,6 +39645,22 @@
 ],
 "09-24": [
 {
+"qid": "Q63848046",
+"name": "Rusticus of Clermont",
+"links": 5,
+"enwiki": "Rusticus_of_Clermont",
+"images": [
+"%C3%89glise%20Saint-Denis%20de%20Saint-Denis-le-V%C3%AAtu%20-%20Statue%20de%20saint%20Rustique.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 446,
+"lon": 3.086944444,
+"lat": 45.779722222
+},
+{
 "qid": "Q3339298",
 "name": "Terence of Pesaro",
 "links": 5,
@@ -38005,22 +39676,6 @@
 "death": 251,
 "lon": 12.9133,
 "lat": 43.91015
-},
-{
-"qid": "Q63848046",
-"name": "Rusticus of Clermont",
-"links": 5,
-"enwiki": "Rusticus_of_Clermont",
-"images": [
-"%C3%89glise%20Saint-Denis%20de%20Saint-Denis-le-V%C3%AAtu%20-%20Statue%20de%20saint%20Rustique.JPG"
-],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 446,
-"lon": 3.086944444,
-"lat": 45.779722222
 },
 {
 "qid": "Q3104253",
@@ -38072,6 +39727,21 @@
 "lat": 43.228855555
 },
 {
+"qid": "Q487361",
+"name": "Anathalon",
+"links": 14,
+"enwiki": "Anathalon",
+"images": [
+"Ablis%20-%20Saint%20Anatole%20cropped.jpg"
+],
+"religions": [],
+"commonscat": "Saint Anatolius of Milan",
+"birth": 101,
+"death": 300,
+"lon": 10.220280555,
+"lat": 45.538888888
+},
+{
 "qid": "Q117759",
 "name": "Gerard of Csanád",
 "links": 28,
@@ -38110,7 +39780,7 @@
 {
 "qid": "Q51885",
 "name": "Thecla",
-"links": 38,
+"links": 39,
 "enwiki": "Thecla",
 "images": [
 "0924Thecla.jpg"
@@ -38124,6 +39794,16 @@
 }
 ],
 "09-25": [
+{
+"qid": "Q3403378",
+"name": "Prince de Soissons",
+"links": 3,
+"enwiki": "Principius_of_Soissons",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 505
+},
 {
 "qid": "Q95692949",
 "name": "Solemnis",
@@ -38377,7 +40057,7 @@
 {
 "qid": "Q328804",
 "name": "John the Evangelist",
-"links": 62,
+"links": 63,
 "enwiki": "John_the_Evangelist",
 "images": [
 "Grandes%20Heures%20Anne%20de%20Bretagne%20Saint%20Jean.jpg"
@@ -38564,7 +40244,7 @@
 {
 "qid": "Q244413",
 "name": "Vincent de Paul",
-"links": 64,
+"links": 66,
 "enwiki": "Vincent_de_Paul",
 "images": [
 "Saint%20Vincent%20de%20Paul.jpg"
@@ -38604,6 +40284,18 @@
 "death": 630
 },
 {
+"qid": "Q24036028",
+"name": "Vinsenti Shiwozuka",
+"links": 3,
+"enwiki": "Vincent_Shiwozuka",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1576,
+"death": 1637
+},
+{
 "qid": "Q4054154",
 "name": "Aaron of Auxerre",
 "links": 5,
@@ -38633,6 +40325,20 @@
 "death": 1076
 },
 {
+"qid": "Q3595066",
+"name": "Jacobo Kyushei Tomonaga",
+"links": 7,
+"enwiki": "Jacobo_Kyushei_Tomonaga",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1582,
+"death": 1633,
+"lon": 129.879638888,
+"lat": 32.749527777
+},
+{
 "qid": "Q3119773",
 "name": "Guillaume Courtet",
 "links": 8,
@@ -38648,9 +40354,21 @@
 "death": 1637
 },
 {
+"qid": "Q3293239",
+"name": "Marina of Omura",
+"links": 9,
+"enwiki": "Marina_of_Omura",
+"images": [],
+"religions": [],
+"birth": 1501,
+"death": 1634,
+"lon": 129.879638888,
+"lat": 32.749527777
+},
+{
 "qid": "Q2075720",
 "name": "Annemund",
-"links": 9,
+"links": 10,
 "enwiki": "Annemund",
 "images": [
 "Ennemond%20de%20Lyon%2C%20au%20Palais%20Saint-Pierre%20de%20Lyon%20%28cropped%29.JPG"
@@ -38674,6 +40392,23 @@
 "death": 415,
 "lon": 1.39,
 "lat": 43.635555555
+},
+{
+"qid": "Q2486334",
+"name": "Giordano Ansaloni",
+"links": 12,
+"enwiki": "Giordano_Ansalone",
+"images": [
+"San%20Giacinto%20Giordano%20Ansalone.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Giacinto Giordano Ansalone",
+"birth": 1598,
+"death": 1634,
+"lon": 129.879638888,
+"lat": 32.749527777
 },
 {
 "qid": "Q3079827",
@@ -38786,7 +40521,7 @@
 "Catholicism"
 ],
 "commonscat": "Lorenzo Ruiz",
-"birth": 1600,
+"birth": 1594,
 "death": 1637,
 "lon": 129.879638888,
 "lat": 32.749527777
@@ -38811,6 +40546,35 @@
 }
 ],
 "09-29": [
+{
+"qid": "Q24036028",
+"name": "Vinsenti Shiwozuka",
+"links": 3,
+"enwiki": "Vincent_Shiwozuka",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1576,
+"death": 1637
+},
+{
+"qid": "Q260488",
+"name": "Maurice of Carnoet",
+"links": 6,
+"enwiki": "Maurice_of_Carnoet",
+"images": [
+"Procession%20des%20saints%20de%20Bretagne%20-%20dioc%C3%A8se%20de%20Rennes%2C%20cath%C3%A9drale%20saint%20Pierre%2C%20Rennes%2C%20France.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Maurice of Carnoet",
+"birth": 1117,
+"death": 1191,
+"lon": -3.52865,
+"lat": 47.804811111
+},
 {
 "qid": "Q3305109",
 "name": "Donatus of Evorea",
@@ -38905,7 +40669,7 @@
 {
 "qid": "Q81989",
 "name": "Gabriel",
-"links": 115,
+"links": 114,
 "enwiki": "Gabriel",
 "images": [
 "Georgia%20Kintsvisi%20fresco.jpg"
@@ -39002,7 +40766,7 @@
 {
 "qid": "Q543873",
 "name": "Ursus of Solothurn",
-"links": 16,
+"links": 17,
 "enwiki": "Ursus_of_Solothurn",
 "images": [
 "Solothurn%20Markt.JPG"
@@ -39081,7 +40845,7 @@
 {
 "qid": "Q44248",
 "name": "Jerome",
-"links": 108,
+"links": 107,
 "enwiki": "Jerome",
 "images": [
 "Domenico%20ghirlandaio%2C%20san%20girolamo%2001.jpg"
@@ -39097,6 +40861,18 @@
 }
 ],
 "10-01": [
+{
+"qid": "Q2381772",
+"name": "Wasnon de Condé",
+"links": 4,
+"enwiki": "Wasnulf",
+"images": [],
+"religions": [],
+"birth": 650,
+"death": 677,
+"lon": 3.590555555,
+"lat": 50.449166666
+},
 {
 "qid": "Q3463997",
 "name": "Melor",
@@ -39227,6 +41003,16 @@
 }
 ],
 "10-02": [
+{
+"qid": "Q5359499",
+"name": "Eleutherius of Nicomedia",
+"links": 4,
+"enwiki": "Eleutherius_of_Nicomedia",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 303
+},
 {
 "qid": "Q1115762",
 "name": "Saint Warinus",
@@ -39582,7 +41368,7 @@
 "StFrancis%20part.jpg"
 ],
 "religions": [
-"Catholic Church"
+"Catholicism"
 ],
 "commonscat": "Francis of Assisi",
 "birth": 1182,
@@ -39653,21 +41439,6 @@
 "lat": 36.2
 },
 {
-"qid": "Q2239586",
-"name": "Flora of Beaulieu",
-"links": 10,
-"enwiki": "Flora_of_Beaulieu",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Fleur d'Issendolus",
-"birth": 1309,
-"death": 1347,
-"lon": 1.787777777,
-"lat": 44.7425
-},
-{
 "qid": "Q705797",
 "name": "Attilanus of Zamora",
 "links": 10,
@@ -39683,6 +41454,34 @@
 "death": 919,
 "lon": -5.755555555,
 "lat": 41.503333333
+},
+{
+"qid": "Q2239586",
+"name": "Flora of Beaulieu",
+"links": 10,
+"enwiki": "Flora_of_Beaulieu",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Fleur d'Issendolus",
+"birth": 1309,
+"death": 1347,
+"lon": 1.787777777,
+"lat": 44.7425
+},
+{
+"qid": "Q5074458",
+"name": "Charitina of Amisus",
+"links": 10,
+"enwiki": "Charitina_of_Amisus",
+"images": [
+"%D0%A5%D0%B0%D1%80%D0%B8%D1%82%D0%B8%D0%BD%D0%B0%20%D0%90%D0%BC%D0%B8%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%28%D0%9F%D0%BE%D0%BD%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%29%2C%20%D0%BC%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%86%D0%B0%20%28304%29.png"
+],
+"religions": [],
+"commonscat": "Charitina of Amisus",
+"birth": 287,
+"death": 304
 },
 {
 "qid": "Q2026066",
@@ -39715,8 +41514,8 @@
 "commonscat": "Bartolo Longo",
 "birth": 1841,
 "death": 1926,
-"lon": 14.5,
-"lat": 40.75
+"lon": 14.489722222,
+"lat": 40.750555555
 },
 {
 "qid": "Q67028",
@@ -39772,6 +41571,20 @@
 ],
 "10-06": [
 {
+"qid": "Q2211620",
+"name": "Sagar",
+"links": 5,
+"enwiki": "Sagar_of_Laodicea",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 100,
+"death": 175,
+"lon": 29.1075,
+"lat": 37.835833333
+},
+{
 "qid": "Q4023320",
 "name": "Iwig",
 "links": 5,
@@ -39788,18 +41601,16 @@
 "lat": 47.9675
 },
 {
-"qid": "Q2211620",
-"name": "Sagar",
+"qid": "Q91267902",
+"name": "John Xenos",
 "links": 5,
-"enwiki": "Sagar_of_Laodicea",
+"enwiki": "John_Xenos",
 "images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": 100,
-"death": 175,
-"lon": 29.1075,
-"lat": 37.835833333
+"religions": [],
+"birth": 970,
+"death": 1027,
+"lon": 24.1405,
+"lat": 35.58437
 },
 {
 "qid": "Q3932844",
@@ -39932,7 +41743,7 @@
 {
 "qid": "Q43669",
 "name": "Thomas the Apostle",
-"links": 93,
+"links": 94,
 "enwiki": "Thomas_the_Apostle",
 "images": [
 "The%20Incredulity%20of%20Saint%20Thomas-Caravaggio%20%281601-2%29.jpg",
@@ -40011,7 +41822,7 @@
 {
 "qid": "Q140013",
 "name": "Sergius and Bacchus",
-"links": 27,
+"links": 28,
 "enwiki": "Sergius_and_Bacchus",
 "images": [
 "Sergebac7thcentury.jpg"
@@ -40096,6 +41907,20 @@
 "death": null
 },
 {
+"qid": "Q14309964",
+"name": "Pelagia the Virgin",
+"links": 9,
+"enwiki": "Pelagia_the_Virgin",
+"images": [
+"Pelagia%20of%20Antioch%20%28Menologion%20of%20Basil%20II%29.jpg"
+],
+"religions": [],
+"birth": 250,
+"death": 305,
+"lon": 36.15,
+"lat": 36.2
+},
+{
 "qid": "Q4002764",
 "name": "Hugh Canefro",
 "links": 9,
@@ -40111,20 +41936,6 @@
 "death": 1233,
 "lon": 8.933888888,
 "lat": 44.407222222
-},
-{
-"qid": "Q14309964",
-"name": "Pelagia the Virgin",
-"links": 9,
-"enwiki": "Pelagia_the_Virgin",
-"images": [
-"Pelagia%20of%20Antioch%20%28Menologion%20of%20Basil%20II%29.jpg"
-],
-"religions": [],
-"birth": 250,
-"death": 305,
-"lon": 36.15,
-"lat": 36.2
 },
 {
 "qid": "Q451820",
@@ -40221,8 +42032,32 @@
 ],
 "birth": 1086,
 "death": 1165,
-"lon": 3.215833333,
-"lat": 50.377222222
+"lon": 3.219549,
+"lat": 50.384069
+},
+{
+"qid": "Q3819183",
+"name": "Manuel Seco Gutiérrez",
+"links": 5,
+"enwiki": "Manuel_Seco_Guti%C3%A9rrez",
+"images": [],
+"religions": [],
+"birth": 1912,
+"death": 1934,
+"lon": -5.75711112,
+"lat": 43.20926806
+},
+{
+"qid": "Q11690857",
+"name": "Marciano José Filomeno López",
+"links": 5,
+"enwiki": "Marciano_Jos%C3%A9",
+"images": [],
+"religions": [],
+"birth": 1900,
+"death": 1934,
+"lon": -5.75711112,
+"lat": 43.20926806
 },
 {
 "qid": "Q923125",
@@ -40259,7 +42094,7 @@
 "qid": "Q2735762",
 "name": "Martyrs of Turon",
 "links": 9,
-"enwiki": "Martyrs_of_Turon",
+"enwiki": "Martyrs_of_Tur%C3%B3n",
 "images": [],
 "religions": [],
 "commonscat": "Martyrs of Turon",
@@ -40625,20 +42460,6 @@
 ],
 "10-11": [
 {
-"qid": "Q7782265",
-"name": "Theophanes the Branded",
-"links": 3,
-"enwiki": "Theophanes_the_Branded",
-"images": [
-"TheophanesG.jpg"
-],
-"religions": [],
-"birth": 775,
-"death": 845,
-"lon": 29.7195,
-"lat": 40.429
-},
-{
 "qid": "Q3059269",
 "name": "Æthelburh of Barking",
 "links": 3,
@@ -40659,6 +42480,20 @@
 "religions": [],
 "birth": null,
 "death": null
+},
+{
+"qid": "Q7782265",
+"name": "Theophanes the Branded",
+"links": 4,
+"enwiki": "Theophanes_the_Branded",
+"images": [
+"TheophanesG.jpg"
+],
+"religions": [],
+"birth": 775,
+"death": 845,
+"lon": 29.7195,
+"lat": 40.429
 },
 {
 "qid": "Q15982413",
@@ -40738,6 +42573,23 @@
 "lat": 52.9221
 },
 {
+"qid": "Q459189",
+"name": "Soledad Torres Acosta",
+"links": 14,
+"enwiki": "Maria_Soledad_Torres_y_Acosta",
+"images": [
+"Soledad%20Torres%20Acosta%20%28cropped%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Soledad Torres Acosta",
+"birth": 1826,
+"death": 1887,
+"lon": -3.703333333,
+"lat": 40.416944444
+},
+{
 "qid": "Q697892",
 "name": "Saint Meinhard",
 "links": 19,
@@ -40785,6 +42637,23 @@
 "lat": 37.9074
 },
 {
+"qid": "Q243427",
+"name": "Adalbert of Prague",
+"links": 45,
+"enwiki": "Adalbert_of_Prague",
+"images": [
+"Votivni%20obraz%20Ocko%20-%20Vojtech%20inverse.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Adalbert of Prague",
+"birth": 956,
+"death": 997,
+"lon": 18.6540233,
+"lat": 54.3482907
+},
+{
 "qid": "Q23873",
 "name": "John XXIII",
 "links": 137,
@@ -40798,8 +42667,8 @@
 "commonscat": "Ioannes XXIII",
 "birth": 1881,
 "death": 1963,
-"lon": 12.453,
-"lat": 41.904
+"lon": 12.456388888,
+"lat": 41.903611111
 }
 ],
 "10-12": [
@@ -40953,7 +42822,7 @@
 },
 {
 "qid": "Q355121",
-"name": "Penitent Thief",
+"name": "Penitent  thief",
 "links": 40,
 "enwiki": "Penitent_thief",
 "images": [
@@ -41667,7 +43536,9 @@
 "links": 7,
 "enwiki": "Paul_of_Tammah",
 "images": [],
-"religions": [],
+"religions": [
+"Christianity"
+],
 "birth": 301,
 "death": 415
 },
@@ -41710,6 +43581,19 @@
 "religions": [],
 "birth": 100,
 "death": 136
+},
+{
+"qid": "Q2749467",
+"name": "John of Egypt",
+"links": 15,
+"enwiki": "John_of_Egypt",
+"images": [
+"Joan%20ermit%C3%A0%20b.jpg"
+],
+"religions": [],
+"commonscat": "John of Egypt",
+"birth": 305,
+"death": 394
 },
 {
 "qid": "Q539890",
@@ -41873,7 +43757,7 @@
 {
 "qid": "Q128538",
 "name": "Luke the Evangelist",
-"links": 96,
+"links": 97,
 "enwiki": "Luke_the_Evangelist",
 "images": [
 "2025%20K%C5%82odzko%2C%20ul.%20Szpitalna%202%20%2811%29.jpg",
@@ -41916,6 +43800,21 @@
 "death": 223,
 "lon": 12.482777777,
 "lat": 41.893055555
+},
+{
+"qid": "Q20560535",
+"name": "Ethbin",
+"links": 5,
+"enwiki": "Ethbin",
+"images": [
+"033%20Ch%C3%A2teaulin%20Eglise%20Saint-Idunet%20statue.JPG"
+],
+"religions": [],
+"commonscat": "Saint Yben",
+"birth": 450,
+"death": null,
+"lon": -7.921,
+"lat": 53.351
 },
 {
 "qid": "Q3115689",
@@ -41994,7 +43893,7 @@
 "qid": "Q1314431",
 "name": "Fritheswith",
 "links": 11,
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "images": [
 "St%20Frideswide%2014th-century%20window%20at%20Christ%20Church%20Oxford.jpg"
 ],
@@ -42221,7 +44120,7 @@
 {
 "qid": "Q389586",
 "name": "Wendelin of Trier",
-"links": 13,
+"links": 14,
 "enwiki": "Wendelin_of_Trier",
 "images": [
 "Bremenried%20St%20Wendelin%20Heiligenfigur%20Wendelin.jpg"
@@ -42251,7 +44150,7 @@
 {
 "qid": "Q461646",
 "name": "Maria Bertilla Boscardin",
-"links": 16,
+"links": 17,
 "enwiki": "Maria_Bertilla_Boscardin",
 "images": [
 "Statua%20Santa%20Bertilla%20%28cropped%29.JPG"
@@ -42326,6 +44225,32 @@
 "death": 464
 },
 {
+"qid": "Q3079733",
+"name": "Malchus of Syria",
+"links": 6,
+"enwiki": "Malchus_of_Syria",
+"images": [
+"Malc%20monjo%20CauFerrat%20Escriptori%20mallorca%20sXVII%281%29%203869%20-%20Copy.jpg"
+],
+"religions": [],
+"birth": null,
+"death": 301
+},
+{
+"qid": "Q1050694",
+"name": "Peter Yu Tae-chol",
+"links": 7,
+"enwiki": "Peter_Yu_Tae-chol",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1826,
+"death": 1839,
+"lon": 126.99,
+"lat": 37.56
+},
+{
 "qid": "Q4011032",
 "name": "Viator of Lyons",
 "links": 8,
@@ -42359,7 +44284,7 @@
 {
 "qid": "Q389586",
 "name": "Wendelin of Trier",
-"links": 13,
+"links": 14,
 "enwiki": "Wendelin_of_Trier",
 "images": [
 "Bremenried%20St%20Wendelin%20Heiligenfigur%20Wendelin.jpg"
@@ -42515,21 +44440,6 @@
 "lat": 50.942222222
 },
 {
-"qid": "Q389586",
-"name": "Wendelin of Trier",
-"links": 13,
-"enwiki": "Wendelin_of_Trier",
-"images": [
-"Bremenried%20St%20Wendelin%20Heiligenfigur%20Wendelin.jpg"
-],
-"religions": [],
-"commonscat": "Saint Wendelin",
-"birth": 554,
-"death": 617,
-"lon": 7.031111111,
-"lat": 49.481111111
-},
-{
 "qid": "Q2667038",
 "name": "Nunilo and Alodia",
 "links": 13,
@@ -42541,6 +44451,21 @@
 "commonscat": "Saints Nunilo and Alodia",
 "birth": null,
 "death": 851
+},
+{
+"qid": "Q389586",
+"name": "Wendelin of Trier",
+"links": 14,
+"enwiki": "Wendelin_of_Trier",
+"images": [
+"Bremenried%20St%20Wendelin%20Heiligenfigur%20Wendelin.jpg"
+],
+"religions": [],
+"commonscat": "Saint Wendelin",
+"birth": 554,
+"death": 617,
+"lon": 7.031111111,
+"lat": 49.481111111
 },
 {
 "qid": "Q319319",
@@ -42578,7 +44503,7 @@
 {
 "qid": "Q989",
 "name": "John Paul II",
-"links": 209,
+"links": 210,
 "enwiki": "Pope_John_Paul_II",
 "images": [
 "Pope%20John%20Paul%20II%20smile.jpg"
@@ -42718,7 +44643,7 @@
 {
 "qid": "Q26925",
 "name": "James the Just",
-"links": 60,
+"links": 61,
 "enwiki": "James,_brother_of_Jesus",
 "images": [
 "Saint%20James%20the%20Just.jpg"
@@ -42776,21 +44701,6 @@
 "lat": 36.847009
 },
 {
-"qid": "Q3463964",
-"name": "Magloire",
-"links": 7,
-"enwiki": "Magloire",
-"images": [
-"San-Maglorio%20di%20Dol.JPG"
-],
-"religions": [],
-"commonscat": "Saint Magloire",
-"birth": 535,
-"death": 575,
-"lon": -2.360833333,
-"lat": 49.433055555
-},
-{
 "qid": "Q3295693",
 "name": "Martin of Vertou",
 "links": 7,
@@ -42804,6 +44714,21 @@
 "death": 601,
 "lon": -1.471388888,
 "lat": 47.168055555
+},
+{
+"qid": "Q3463964",
+"name": "Magloire",
+"links": 7,
+"enwiki": "Magloire",
+"images": [
+"San-Maglorio%20di%20Dol.JPG"
+],
+"religions": [],
+"commonscat": "Saint Magloire",
+"birth": 535,
+"death": 575,
+"lon": -2.360833333,
+"lat": 49.433055555
 },
 {
 "qid": "Q316643",
@@ -42892,16 +44817,19 @@
 ],
 "10-25": [
 {
-"qid": "Q1987319",
-"name": "Tegulus",
+"qid": "Q37944456",
+"name": "Crispinian",
 "links": 3,
-"enwiki": "Tegulus",
-"images": [],
+"enwiki": "Crispinian",
+"images": [
+"Altarpiece%20wings%2C%20St.%20Crispinus%20and%20St.%20Crispinianus%2C%20by%20the%20Meister%20von%20Messkirch%2C%20c.%201520-1530%2C%20spruce%20wood%20-%20Bode-Museum%20-%20DSC03289.JPG",
+"Der%20Meister%20von%20Messkirch-Staatsgalerie-Kat.-52-55-Der%20Heilige%20Crispianus-EP-Scanjet.jpg"
+],
 "religions": [],
-"birth": null,
-"death": 300,
-"lon": 8.09665,
-"lat": 45.16709
+"birth": 300,
+"death": 287,
+"lon": 3.3225,
+"lat": 49.381111111
 },
 {
 "qid": "Q17634408",
@@ -42932,6 +44860,18 @@
 "lat": 47.872777777
 },
 {
+"qid": "Q1987319",
+"name": "Tegulus",
+"links": 4,
+"enwiki": "Tegulus",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 300,
+"lon": 8.09665,
+"lat": 45.16709
+},
+{
 "qid": "Q3404543",
 "name": "Canna",
 "links": 4,
@@ -42942,6 +44882,20 @@
 "religions": [],
 "birth": 600,
 "death": 501
+},
+{
+"qid": "Q37944442",
+"name": "Crispin",
+"links": 5,
+"enwiki": "Saint_Crispin_(3rd_century)",
+"images": [
+"Der%20Meister%20von%20Messkirch-Staatsgalerie-Kat.-52-55-Der%20Heilige%20Crispinus-EP-Scanjet.jpg"
+],
+"religions": [],
+"birth": 250,
+"death": 287,
+"lon": 3.32361111,
+"lat": 49.38166667
 },
 {
 "qid": "Q539422",
@@ -43002,21 +44956,6 @@
 "lat": 51.481666666
 },
 {
-"qid": "Q3858417",
-"name": "Minias of Florence",
-"links": 8,
-"enwiki": "Minias",
-"images": [
-"Saint%20Miniato%20-%20Palazzo%20Abatellis%20-%20Palermo%20-%20Italy%202015.JPG"
-],
-"religions": [],
-"commonscat": "Minias of Florence",
-"birth": 250,
-"death": 250,
-"lon": 11.254166666,
-"lat": 43.771388888
-},
-{
 "qid": "Q2068996",
 "name": "Polydore Plasden",
 "links": 8,
@@ -43031,6 +44970,21 @@
 "death": 1591,
 "lon": -0.164,
 "lat": 51.512861111
+},
+{
+"qid": "Q3858417",
+"name": "Minias of Florence",
+"links": 8,
+"enwiki": "Minias",
+"images": [
+"Saint%20Miniato%20-%20Palazzo%20Abatellis%20-%20Palermo%20-%20Italy%202015.JPG"
+],
+"religions": [],
+"commonscat": "Minias of Florence",
+"birth": 250,
+"death": 250,
+"lon": 11.254166666,
+"lat": 43.771388888
 },
 {
 "qid": "Q2884061",
@@ -43113,23 +45067,6 @@
 "lat": 51.512861111
 },
 {
-"qid": "Q961817",
-"name": "Alexander Briant",
-"links": 10,
-"enwiki": "Alexander_Briant",
-"images": [
-"Alexander%20Briant.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Alexander Briant",
-"birth": 1556,
-"death": 1581,
-"lon": -0.164,
-"lat": 51.512861111
-},
-{
 "qid": "Q1327697",
 "name": "Gavinus",
 "links": 10,
@@ -43160,6 +45097,23 @@
 "commonscat": "Alban Roe",
 "birth": 1583,
 "death": 1642,
+"lon": -0.164,
+"lat": 51.512861111
+},
+{
+"qid": "Q961817",
+"name": "Alexander Briant",
+"links": 10,
+"enwiki": "Alexander_Briant",
+"images": [
+"Alexander%20Briant.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Alexander Briant",
+"birth": 1556,
+"death": 1581,
 "lon": -0.164,
 "lat": 51.512861111
 },
@@ -43284,6 +45238,16 @@
 "death": null
 },
 {
+"qid": "Q4900400",
+"name": "Beóán of Mortlach",
+"links": 3,
+"enwiki": "Be%C3%B3%C3%A1n_of_Mortlach",
+"images": [],
+"religions": [],
+"birth": 901,
+"death": 1001
+},
+{
 "qid": "Q3747051",
 "name": "Fulk of Pavia",
 "links": 5,
@@ -43324,22 +45288,6 @@
 "lat": 51.120555555
 },
 {
-"qid": "Q93667",
-"name": "Eata of Hexham",
-"links": 8,
-"enwiki": "Eata_of_Hexham",
-"images": [
-"The%20seven%20canonised%20Saxon%20bishops%20of%20Hexham%20%28part%201%29%2C%20former%20reredos%2C%20Hexham%20Abbey%20-%20geograph.org.uk%20-%20748673.jpg"
-],
-"religions": [
-"Catholic Church",
-"Christianity"
-],
-"commonscat": "Eata of Hexham",
-"birth": 700,
-"death": 686
-},
-{
 "qid": "Q454355",
 "name": "Amand de Strasbourg",
 "links": 9,
@@ -43366,6 +45314,22 @@
 "death": 306,
 "lon": 22.935555555,
 "lat": 40.640277777
+},
+{
+"qid": "Q93667",
+"name": "Eata of Hexham",
+"links": 9,
+"enwiki": "Eata_of_Hexham",
+"images": [
+"The%20seven%20canonised%20Saxon%20bishops%20of%20Hexham%20%28part%201%29%2C%20former%20reredos%2C%20Hexham%20Abbey%20-%20geograph.org.uk%20-%20748673.jpg"
+],
+"religions": [
+"Catholic Church",
+"Christianity"
+],
+"commonscat": "Eata of Hexham",
+"birth": 700,
+"death": 686
 },
 {
 "qid": "Q177896",
@@ -43572,6 +45536,19 @@
 ],
 "10-28": [
 {
+"qid": "Q603655",
+"name": "Fidelis of Como",
+"links": 6,
+"enwiki": "Fidelis_of_Como",
+"images": [],
+"religions": [],
+"commonscat": "Saint Fidelis",
+"birth": null,
+"death": 304,
+"lon": 9.381388888,
+"lat": 46.172222222
+},
+{
 "qid": "Q4396767",
 "name": "Joaquín Royo Pérez",
 "links": 6,
@@ -43584,19 +45561,6 @@
 "death": 1748,
 "lon": 119.291666666,
 "lat": 26.076944444
-},
-{
-"qid": "Q603655",
-"name": "Fidelis of Como",
-"links": 6,
-"enwiki": "Fidelis_of_Como",
-"images": [],
-"religions": [],
-"commonscat": "Saint Fidelis",
-"birth": null,
-"death": 304,
-"lon": 9.381388888,
-"lat": 46.172222222
 },
 {
 "qid": "Q2821860",
@@ -43630,7 +45594,7 @@
 {
 "qid": "Q18398390",
 "name": "Sauve d'Amiens",
-"links": 8,
+"links": 9,
 "enwiki": "Salvius_of_Amiens",
 "images": [
 "Villers-Pol%20%28Nord%2CFr%29%20%C3%A9glise%20Saint-Martin%2C%20statue%20St.Saulve.JPG"
@@ -43659,7 +45623,7 @@
 {
 "qid": "Q12871",
 "name": "Simon the Zealot",
-"links": 80,
+"links": 81,
 "enwiki": "Simon_the_Zealot",
 "images": [
 "Ribera-san%20simon.jpg"
@@ -43677,7 +45641,7 @@
 {
 "qid": "Q43945",
 "name": "Jude the Apostle",
-"links": 92,
+"links": 93,
 "enwiki": "Jude_the_Apostle",
 "images": [
 "Anthonis%20van%20Dyck%20088.jpg"
@@ -43704,16 +45668,17 @@
 "death": null
 },
 {
-"qid": "Q3456080",
-"name": "Remigius of Lyon",
+"qid": "Q1919604",
+"name": "Ermelinde",
 "links": 5,
-"enwiki": "Remigius_of_Lyon",
+"enwiki": "Ermelinde",
 "images": [],
 "religions": [],
-"birth": null,
-"death": 875,
-"lon": 4.835,
-"lat": 45.7675
+"commonscat": "Saint Ermelinde",
+"birth": 510,
+"death": 590,
+"lon": 4.8347,
+"lat": 50.7894
 },
 {
 "qid": "Q5147732",
@@ -43732,17 +45697,16 @@
 "lat": 53.046944444
 },
 {
-"qid": "Q1919604",
-"name": "Ermelinde",
+"qid": "Q3456080",
+"name": "Remigius of Lyon",
 "links": 5,
-"enwiki": "Ermelinde",
+"enwiki": "Remigius_of_Lyon",
 "images": [],
 "religions": [],
-"commonscat": "Saint Ermelinde",
-"birth": 510,
-"death": 590,
-"lon": 4.8347,
-"lat": 50.7894
+"birth": null,
+"death": 875,
+"lon": 4.835,
+"lat": 45.7675
 },
 {
 "qid": "Q3615079",
@@ -43775,6 +45739,24 @@
 "death": 216,
 "lon": 35.23104,
 "lat": 31.775689
+},
+{
+"qid": "Q181489",
+"name": "Eusebius of Vercelli",
+"links": 24,
+"enwiki": "Eusebius_of_Vercelli",
+"images": [
+"Eusebius%20von%20Vercelli.jpg"
+],
+"religions": [
+"Catholic Church",
+"Christianity"
+],
+"commonscat": "Eusebius of Vercelli",
+"birth": 283,
+"death": 371,
+"lon": 8.42341,
+"lat": 45.32615
 }
 ],
 "10-30": [
@@ -44278,16 +46260,6 @@
 ],
 "11-02": [
 {
-"qid": "Q47045991",
-"name": "Saint Vulgan",
-"links": 2,
-"enwiki": "Saint_Vulgan",
-"images": [],
-"religions": [],
-"birth": null,
-"death": null
-},
-{
 "qid": "Q3035613",
 "name": "Domnin",
 "links": 2,
@@ -44296,6 +46268,16 @@
 "religions": [],
 "birth": null,
 "death": 384
+},
+{
+"qid": "Q47045991",
+"name": "Saint Vulgan",
+"links": 2,
+"enwiki": "Saint_Vulgan",
+"images": [],
+"religions": [],
+"birth": null,
+"death": null
 },
 {
 "qid": "Q18593818",
@@ -44358,6 +46340,20 @@
 ],
 "11-03": [
 {
+"qid": "Q68972847",
+"name": "Saint Apostle the Young",
+"links": 4,
+"enwiki": "Apostolos_the_New",
+"images": [
+"Agios%20Apostolos%20the%20New.jpg"
+],
+"religions": [],
+"birth": 1667,
+"death": 1686,
+"lon": 28.961111111,
+"lat": 41.029166666
+},
+{
 "qid": "Q18535514",
 "name": "Clydog",
 "links": 4,
@@ -44392,8 +46388,8 @@
 ],
 "birth": 1,
 "death": 200,
-"lon": 13.57661,
-"lat": 37.31065
+"lon": 13.57465,
+"lat": 37.3122991
 },
 {
 "qid": "Q3822562",
@@ -44519,23 +46515,6 @@
 "lat": 53.139
 },
 {
-"qid": "Q45283",
-"name": "Rupert Mayer",
-"links": 17,
-"enwiki": "Rupert_Mayer",
-"images": [
-"RupertMayer.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Rupert Mayer",
-"birth": 1876,
-"death": 1945,
-"lon": 11.575,
-"lat": 48.1375
-},
-{
 "qid": "Q1088039",
 "name": "Saint Silvia",
 "links": 17,
@@ -44551,6 +46530,23 @@
 "death": 592,
 "lon": 12.482777777,
 "lat": 41.893055555
+},
+{
+"qid": "Q45283",
+"name": "Rupert Mayer",
+"links": 17,
+"enwiki": "Rupert_Mayer",
+"images": [
+"RupertMayer.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Rupert Mayer",
+"birth": 1876,
+"death": 1945,
+"lon": 11.575,
+"lat": 48.1375
 },
 {
 "qid": "Q701046",
@@ -44729,19 +46725,6 @@
 "death": 533
 },
 {
-"qid": "Q3463930",
-"name": "Saint Kea",
-"links": 6,
-"enwiki": "Saint_Kea",
-"images": [],
-"religions": [],
-"commonscat": "Saint Kea",
-"birth": 400,
-"death": 600,
-"lon": -4.103611111,
-"lat": 48.663333333
-},
-{
 "qid": "Q638109",
 "name": "Trofimena",
 "links": 6,
@@ -44755,6 +46738,19 @@
 "death": 700,
 "lon": 14.96481,
 "lat": 38.1389
+},
+{
+"qid": "Q3463930",
+"name": "Saint Kea",
+"links": 6,
+"enwiki": "Saint_Kea",
+"images": [],
+"religions": [],
+"commonscat": "Saint Kea",
+"birth": 400,
+"death": 600,
+"lon": -4.103611111,
+"lat": 48.663333333
 },
 {
 "qid": "Q3819705",
@@ -44785,6 +46781,22 @@
 "commonscat": "Saint Gwezheneg",
 "birth": 401,
 "death": null
+},
+{
+"qid": "Q937788",
+"name": "Bertila de Chelles",
+"links": 10,
+"enwiki": "Berthild_of_Chelles",
+"images": [
+"Bertila%20b.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 601,
+"death": 705,
+"lon": 2.588888888,
+"lat": 48.878611111
 },
 {
 "qid": "Q1993082",
@@ -44818,7 +46830,7 @@
 {
 "qid": "Q26925",
 "name": "James the Just",
-"links": 60,
+"links": 61,
 "enwiki": "James,_brother_of_Jesus",
 "images": [
 "Saint%20James%20the%20Just.jpg"
@@ -44849,6 +46861,16 @@
 "commonscat": "17 Thomasian Martyrs",
 "birth": null,
 "death": null
+},
+{
+"qid": "Q3526344",
+"name": "Saint Théobald",
+"links": 3,
+"enwiki": "Theobald_of_Dorat",
+"images": [],
+"religions": [],
+"birth": 990,
+"death": 1070
 },
 {
 "qid": "Q3049070",
@@ -44894,6 +46916,21 @@
 "lat": 41.3825
 },
 {
+"qid": "Q2353144",
+"name": "Winnoc",
+"links": 10,
+"enwiki": "Winnoc",
+"images": [
+"WinnocofFlanders.jpg"
+],
+"religions": [],
+"commonscat": "Saint Winnoc",
+"birth": 640,
+"death": 716,
+"lon": 2.438611111,
+"lat": 50.968055555
+},
+{
 "qid": "Q937788",
 "name": "Bertila de Chelles",
 "links": 10,
@@ -44908,21 +46945,6 @@
 "death": 705,
 "lon": 2.588888888,
 "lat": 48.878611111
-},
-{
-"qid": "Q2353144",
-"name": "Winnoc",
-"links": 10,
-"enwiki": "Winnoc",
-"images": [
-"WinnocofFlanders.jpg"
-],
-"religions": [],
-"commonscat": "Saint Winnoc",
-"birth": 640,
-"death": 716,
-"lon": 2.438611111,
-"lat": 50.968055555
 },
 {
 "qid": "Q3086457",
@@ -44957,7 +46979,7 @@
 {
 "qid": "Q558148",
 "name": "Leonard of Noblac",
-"links": 20,
+"links": 21,
 "enwiki": "Leonard_of_Noblac",
 "images": [
 "Raffaellino%20del%20Garbo%20%28attr.%29%20San%20Lorenzo%20fra%20i%20Santi%20Stefano%20e%20Leonardo%2003.jpg"
@@ -45060,22 +47082,6 @@
 "lat": 31.776679
 },
 {
-"qid": "Q3732351",
-"name": "Saint Ernest",
-"links": 10,
-"enwiki": "Saint_Ernest",
-"images": [
-"Ernest%2007039.JPG",
-"Zwiefalten15.jpeg"
-],
-"religions": [],
-"commonscat": "Ernest of Steisslingen",
-"birth": 1116,
-"death": 1148,
-"lon": 39.826111111,
-"lat": 21.4225
-},
-{
 "qid": "Q616072",
 "name": "Florentius von Straßburg",
 "links": 10,
@@ -45091,6 +47097,22 @@
 "death": null,
 "lon": 7.752222222,
 "lat": 48.573333333
+},
+{
+"qid": "Q3732351",
+"name": "Saint Ernest",
+"links": 10,
+"enwiki": "Saint_Ernest",
+"images": [
+"Ernest%2007039.JPG",
+"Zwiefalten15.jpeg"
+],
+"religions": [],
+"commonscat": "Ernest of Steisslingen",
+"birth": 1116,
+"death": 1148,
+"lon": 39.826111111,
+"lat": 21.4225
 },
 {
 "qid": "Q2032210",
@@ -45117,23 +47139,6 @@
 "lat": 44.985833333
 },
 {
-"qid": "Q980830",
-"name": "Herculanus of Perugia",
-"links": 12,
-"enwiki": "Herculanus_of_Perugia",
-"images": [
-"Pietro%20Perugino%20cat48h.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint Herculanus of Perugia",
-"birth": 450,
-"death": 549,
-"lon": 12.38854847,
-"lat": 43.11191816
-},
-{
 "qid": "Q666061",
 "name": "Vicente Liem de la Paz",
 "links": 12,
@@ -45149,6 +47154,23 @@
 "death": 1773,
 "lon": 106.0,
 "lat": 21.0
+},
+{
+"qid": "Q980830",
+"name": "Herculanus of Perugia",
+"links": 12,
+"enwiki": "Herculanus_of_Perugia",
+"images": [
+"Pietro%20Perugino%20cat48h.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Herculanus of Perugia",
+"birth": 450,
+"death": 549,
+"lon": 12.38854847,
+"lat": 43.11191816
 },
 {
 "qid": "Q914115",
@@ -45170,7 +47192,7 @@
 {
 "qid": "Q160714",
 "name": "Willibrord",
-"links": 34,
+"links": 35,
 "enwiki": "Willibrord",
 "images": [
 "Portret%20van%20Willibrord%2C%20RP-P-1907-41.jpg"
@@ -45194,7 +47216,7 @@
 "images": [],
 "religions": [],
 "birth": null,
-"death": null
+"death": 934
 },
 {
 "qid": "Q3399340",
@@ -45309,7 +47331,7 @@
 {
 "qid": "Q81989",
 "name": "Gabriel",
-"links": 115,
+"links": 114,
 "enwiki": "Gabriel",
 "images": [
 "Georgia%20Kintsvisi%20fresco.jpg"
@@ -45337,19 +47359,15 @@
 "lat": 41.01224
 },
 {
-"qid": "Q3766297",
-"name": "Giovanna da Signa",
-"links": 5,
-"enwiki": "Giovanna_da_Signa",
-"images": [
-"Giovanna%20da%20Signa%20beata.JPG"
-],
+"qid": "Q935870",
+"name": "Vitonus",
+"links": 6,
+"enwiki": "Vitonus",
+"images": [],
 "religions": [],
-"commonscat": "Giovanna of Signa",
-"birth": 1266,
-"death": 1307,
-"lon": 11.1,
-"lat": 43.783333333
+"commonscat": "Vitonus",
+"birth": null,
+"death": 529
 },
 {
 "qid": "Q2253832",
@@ -45360,17 +47378,6 @@
 "religions": [],
 "birth": 474,
 "death": null
-},
-{
-"qid": "Q935870",
-"name": "Vitonus",
-"links": 6,
-"enwiki": "Vitonus",
-"images": [],
-"religions": [],
-"commonscat": "Vitonus",
-"birth": null,
-"death": 529
 },
 {
 "qid": "Q4887989",
@@ -45458,6 +47465,16 @@
 "religions": [],
 "birth": 801,
 "death": 910
+},
+{
+"qid": "Q1185432",
+"name": "Demetrius of Antioch",
+"links": 6,
+"enwiki": "Demetrius_of_Antioch",
+"images": [],
+"religions": [],
+"birth": 200,
+"death": null
 },
 {
 "qid": "Q2696763",
@@ -45561,7 +47578,7 @@
 "Herrera%20mozo%20San%20Le%C3%B3n%20magno%20Lienzo.%20%C3%93valo.%20164%20x%20105%20cm.%20Museo%20del%20Prado.png"
 ],
 "religions": [
-"Christianity"
+"Chalcedonian Christianity"
 ],
 "commonscat": "Leo I Magnus",
 "birth": 400,
@@ -45572,9 +47589,9 @@
 ],
 "11-11": [
 {
-"qid": "Q101864573",
+"qid": "Q30879544",
 "name": "Menas of Samnium",
-"links": 2,
+"links": 4,
 "enwiki": "Menas_of_Samnium",
 "images": [],
 "religions": [],
@@ -45729,6 +47746,20 @@
 ],
 "birth": 500,
 "death": 401
+},
+{
+"qid": "Q1895207",
+"name": "Margarito Flores García",
+"links": 5,
+"enwiki": "Margarito_Flores_Garc%C3%ADa",
+"images": [
+"Margarito%20Flores%20Garc%C3%ADa.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1899,
+"death": 1927
 },
 {
 "qid": "Q7886906",
@@ -45921,23 +47952,6 @@
 "lat": 43.527777777
 },
 {
-"qid": "Q913528",
-"name": "Brice of Tours",
-"links": 12,
-"enwiki": "Brice_of_Tours",
-"images": [
-"Sv.%20Brikcij%20%28kon.%2018.%20ali%20za%C4%8D.%2019.%20st.%29.jpg"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint Brice",
-"birth": 397,
-"death": 444,
-"lon": 0.688333333,
-"lat": 47.392777777
-},
-{
 "qid": "Q580706",
 "name": "Antiochus of Sulcis",
 "links": 12,
@@ -45951,6 +47965,23 @@
 "death": 127,
 "lon": 9.0,
 "lat": 40.0
+},
+{
+"qid": "Q913528",
+"name": "Brice of Tours",
+"links": 13,
+"enwiki": "Brice_of_Tours",
+"images": [
+"Sv.%20Brikcij%20%28kon.%2018.%20ali%20za%C4%8D.%2019.%20st.%29.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Brice",
+"birth": 397,
+"death": 444,
+"lon": 0.688333333,
+"lat": 47.392777777
 },
 {
 "qid": "Q536708",
@@ -46083,8 +48114,8 @@
 "religions": [],
 "birth": 927,
 "death": 1000,
-"lon": 23.0,
-"lat": 38.5
+"lon": 22.935555555,
+"lat": 40.640277777
 },
 {
 "qid": "Q18812016",
@@ -46198,7 +48229,7 @@
 {
 "qid": "Q204843",
 "name": "Theodora",
-"links": 64,
+"links": 65,
 "enwiki": "Theodora_(wife_of_Justinian_I)",
 "images": [
 "Meister%20von%20San%20Vitale%20in%20Ravenna%20008.jpg",
@@ -46216,7 +48247,7 @@
 {
 "qid": "Q43675",
 "name": "Philip the Apostle",
-"links": 79,
+"links": 80,
 "enwiki": "Philip_the_Apostle",
 "images": [
 "Georges%20de%20La%20Tour%20053.jpg"
@@ -46250,6 +48281,16 @@
 }
 ],
 "11-15": [
+{
+"qid": "Q99674722",
+"name": "Fidentian",
+"links": 2,
+"enwiki": "Fidentian",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 304
+},
 {
 "qid": "Q4070328",
 "name": "Saint Arthur",
@@ -46311,9 +48352,25 @@
 "lat": 44.4475
 },
 {
+"qid": "Q2597582",
+"name": "Alfonso Rodríguez Olmedo",
+"links": 11,
+"enwiki": "Alfonso_Rodr%C3%ADguez_Olmedo",
+"images": [
+"Santuario%20de%20loyola.%20Detalle%20interior%205.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1599,
+"death": 1628,
+"lon": -53.15,
+"lat": -29.75
+},
+{
 "qid": "Q3125328",
 "name": "Abibus of Edessa",
-"links": 12,
+"links": 13,
 "enwiki": "Abibus_of_Edessa",
 "images": [
 "Abibus%20of%20Edessa%20%28Menologion%20of%20Basil%20II%29.jpg"
@@ -46435,20 +48492,17 @@
 "lat": -29.75
 },
 {
-"qid": "Q19179",
-"name": "Ælfric of Abingdon",
-"links": 14,
-"enwiki": "%C3%86lfric_of_Abingdon",
+"qid": "Q5382216",
+"name": "Ephigenia of Ethiopia",
+"links": 11,
+"enwiki": "Ephigenia_of_Ethiopia",
 "images": [
-"Abingdon%20Abbey%2C%20geograph.jpg"
+"Igreja%20de%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20dos%20Pretos%20Salvador%20Imagem%20Santa%20Ifig%C3%AAnia%202019-1566.jpg"
 ],
-"religions": [
-"Catholic Church"
-],
-"birth": 901,
-"death": 1005,
-"lon": -1.278333333,
-"lat": 51.671666666
+"religions": [],
+"commonscat": "Saint Ephigenia",
+"birth": null,
+"death": null
 },
 {
 "qid": "Q1235967",
@@ -46468,21 +48522,20 @@
 "lat": 48.511666666
 },
 {
-"qid": "Q115719",
-"name": "Othmar",
-"links": 19,
-"enwiki": "Saint_Othmar",
+"qid": "Q19179",
+"name": "Ælfric of Abingdon",
+"links": 14,
+"enwiki": "%C3%86lfric_of_Abingdon",
 "images": [
-"Otmar%20von%20St-Gallen2.jpg"
+"Abingdon%20Abbey%2C%20geograph.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Saint Othmar",
-"birth": 689,
-"death": 759,
-"lon": 8.86667,
-"lat": 47.6556
+"birth": 901,
+"death": 1005,
+"lon": -1.278333333,
+"lat": 51.671666666
 },
 {
 "qid": "Q394693",
@@ -46500,6 +48553,23 @@
 "death": 1253,
 "lon": 12.618056,
 "lat": 43.061667
+},
+{
+"qid": "Q115719",
+"name": "Othmar",
+"links": 19,
+"enwiki": "Saint_Othmar",
+"images": [
+"Otmar%20von%20St-Gallen2.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Othmar",
+"birth": 689,
+"death": 759,
+"lon": 8.86667,
+"lat": 47.6556
 },
 {
 "qid": "Q61934",
@@ -46537,7 +48607,7 @@
 {
 "qid": "Q43600",
 "name": "Matthew the Apostle",
-"links": 105,
+"links": 107,
 "enwiki": "Matthew_the_Apostle",
 "images": [
 "Anthony%20van%20Dyck%20-%20De%20apostel%20Mattheus%20-%20L%27apotre%20Matthieu%20-%20Fonds%20Generet%20-%20Koning%20Boudewijnstichting%20-%20Fondation%20Roi%20Baudouin.jpg"
@@ -46700,8 +48770,8 @@
 "commonscat": "Juan de Castillo",
 "birth": 1596,
 "death": 1628,
-"lon": -57.634444444,
-"lat": -25.28
+"lon": -55.1098355,
+"lat": -28.0538412
 },
 {
 "qid": "Q2486334",
@@ -46860,7 +48930,7 @@
 {
 "qid": "Q11754482",
 "name": "Léonard Kimura",
-"links": 4,
+"links": 5,
 "enwiki": "Leonardo_Kimura",
 "images": [
 "Leonardo%20Kimura.jpg"
@@ -46945,7 +49015,7 @@
 {
 "qid": "Q1274242",
 "name": "Romanus of Caesarea",
-"links": 17,
+"links": 16,
 "enwiki": "Romanus_of_Caesarea",
 "images": [
 "Francisco%20de%20Zurbar%C3%A1n%20048.jpg"
@@ -47166,6 +49236,21 @@
 "death": null,
 "lon": 2.603611111,
 "lat": 49.301111111
+},
+{
+"qid": "Q20901842",
+"name": "Solutor",
+"links": 7,
+"enwiki": "Solutor",
+"images": [
+"SolutorAdventorOctavius.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Solutor",
+"birth": null,
+"death": null
 },
 {
 "qid": "Q3050857",
@@ -47393,6 +49478,20 @@
 "lat": 46.951111111
 },
 {
+"qid": "Q16588065",
+"name": "Pedro Esqueda Ramírez",
+"links": 4,
+"enwiki": "Pedro_Esqueda_Ram%C3%ADrez",
+"images": [
+"Pedro%20Esqueda%20Ram%C3%ADrez.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"birth": 1887,
+"death": 1927
+},
+{
 "qid": "Q3638206",
 "name": "Benignus",
 "links": 6,
@@ -47405,9 +49504,21 @@
 "lat": 45.466944444
 },
 {
+"qid": "Q3046195",
+"name": "Sava Sedmochislenik",
+"links": 12,
+"enwiki": "Sava_Sedmochislenik",
+"images": [
+"Seven%20Saints%20%28%D0%A1%D0%B5%D0%B4%D0%BC%D0%BE%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D0%B8%2C%20%D0%A1%D0%B2%20%D0%9D%D0%B0%D1%83%D0%BC%29.jpg"
+],
+"religions": [],
+"birth": 810,
+"death": 880
+},
+{
 "qid": "Q709209",
 "name": "Philemon",
-"links": 30,
+"links": 31,
 "enwiki": "Philemon_(biblical_figure)",
 "images": [
 "Frescos%20in%20St.%20George%27s%20Church%20%28Staro%20Nagoricane%29%20068.JPG"
@@ -47452,21 +49563,6 @@
 "lat": 50.5964
 },
 {
-"qid": "Q347820",
-"name": "Severinus von Paris",
-"links": 7,
-"enwiki": "S%C3%A9verin_of_Paris",
-"images": [
-"Paris%20Eglise%20St-S%C3%A9verin%20Vitrail%20de%20St-S%C3%A9verin.jpg"
-],
-"religions": [],
-"commonscat": "Saint Severin of Paris",
-"birth": 500,
-"death": null,
-"lon": 2.352222222,
-"lat": 48.856666666
-},
-{
 "qid": "Q720076",
 "name": "Clement",
 "links": 8,
@@ -47495,8 +49591,8 @@
 "commonscat": "Saint Trudo",
 "birth": 629,
 "death": 698,
-"lon": 5.183333333,
-"lat": 50.816666666
+"lon": 5.18685,
+"lat": 50.815605555
 },
 {
 "qid": "Q9282211",
@@ -47512,8 +49608,8 @@
 "commonscat": "Gregory of Agrigento",
 "birth": 650,
 "death": 630,
-"lon": 13.57661,
-"lat": 37.31065
+"lon": 13.57465,
+"lat": 37.3122991
 },
 {
 "qid": "Q257960",
@@ -47667,21 +49763,18 @@
 "lat": 37.89
 },
 {
-"qid": "Q1091486",
-"name": "Protasius",
-"links": 9,
-"enwiki": "Protasius_(bishop_of_Milan)",
-"images": [
-"B3%20Protaso%2029m.JPG"
-],
+"qid": "Q4893085",
+"name": "Bernard Due Van Vo",
+"links": 6,
+"enwiki": "Bernard_V%C5%A9_V%C4%83n_Du%E1%BB%87",
+"images": [],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Protasius (bishop of Milan)",
-"birth": 250,
-"death": 344,
-"lon": 9.19,
-"lat": 45.466944444
+"birth": 1755,
+"death": 1838,
+"lon": 108.0,
+"lat": 16.0
 },
 {
 "qid": "Q2043452",
@@ -47701,21 +49794,21 @@
 "lat": 16.0
 },
 {
-"qid": "Q954085",
-"name": "François-Isidore Gagelin",
-"links": 10,
-"enwiki": "Fran%C3%A7ois-Isidore_Gagelin",
+"qid": "Q1091486",
+"name": "Protasius",
+"links": 9,
+"enwiki": "Protasius_(bishop_of_Milan)",
 "images": [
-"Fran%C3%A7ois-Isidore%20Gagelin.jpg"
+"B3%20Protaso%2029m.JPG"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "François-Isidore Gagelin",
-"birth": 1799,
-"death": 1833,
-"lon": 107.576388888,
-"lat": 16.456111111
+"commonscat": "Protasius (bishop of Milan)",
+"birth": 250,
+"death": 344,
+"lon": 9.19,
+"lat": 45.466944444
 },
 {
 "qid": "Q568014",
@@ -47735,19 +49828,21 @@
 "lat": 17.483333333
 },
 {
-"qid": "Q2044436",
-"name": "Michael Hồ Đình Hy",
+"qid": "Q954085",
+"name": "François-Isidore Gagelin",
 "links": 10,
-"enwiki": "Michael_H%E1%BB%93_%C4%90%C3%ACnh_Hy",
+"enwiki": "Fran%C3%A7ois-Isidore_Gagelin",
 "images": [
-"St%20Michael%20HDHy.jpg"
+"Fran%C3%A7ois-Isidore%20Gagelin.jpg"
 ],
 "religions": [
 "Catholic Church"
 ],
-"commonscat": "Michael Hồ Đình Hy",
-"birth": 1808,
-"death": 1857
+"commonscat": "François-Isidore Gagelin",
+"birth": 1799,
+"death": 1833,
+"lon": 107.576388888,
+"lat": 16.456111111
 },
 {
 "qid": "Q1281159",
@@ -47773,6 +49868,21 @@
 "death": null
 },
 {
+"qid": "Q2044436",
+"name": "Michael Hồ Đình Hy",
+"links": 11,
+"enwiki": "Michael_H%E1%BB%93_%C4%90%C3%ACnh_Hy",
+"images": [
+"St%20Michael%20HDHy.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Michael Hồ Đình Hy",
+"birth": 1808,
+"death": 1857
+},
+{
 "qid": "Q666061",
 "name": "Vicente Liem de la Paz",
 "links": 12,
@@ -47788,6 +49898,23 @@
 "death": 1773,
 "lon": 106.0,
 "lat": 21.0
+},
+{
+"qid": "Q597965",
+"name": "Théophane Vénard",
+"links": 13,
+"enwiki": "Th%C3%A9ophane_V%C3%A9nard",
+"images": [
+"Theophane%20Venard.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Théophane Vénard",
+"birth": 1829,
+"death": 1861,
+"lon": 105.84117,
+"lat": 21.0245
 },
 {
 "qid": "Q3746001",
@@ -47905,6 +50032,16 @@
 ],
 "11-25": [
 {
+"qid": "Q124675313",
+"name": "Marculus of Thamugadi",
+"links": 2,
+"enwiki": "Marculus_of_Thamugadi",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 347
+},
+{
 "qid": "Q434620",
 "name": "Margherita Occhiena",
 "links": 16,
@@ -47952,6 +50089,23 @@
 "lat": 45.817222222
 },
 {
+"qid": "Q1318394",
+"name": "Humilis of Bisignano",
+"links": 12,
+"enwiki": "Humilis_of_Bisignano",
+"images": [
+"Umile%20bisignano.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Humilis of Bisignano",
+"birth": 1582,
+"death": 1637,
+"lon": 16.28106,
+"lat": 39.50727
+},
+{
 "qid": "Q705868",
 "name": "Conrad of Constance",
 "links": 15,
@@ -47967,6 +50121,21 @@
 "death": 975,
 "lon": 9.175277777,
 "lat": 47.663333333
+},
+{
+"qid": "Q450316",
+"name": "St. Alypius the Stylite",
+"links": 18,
+"enwiki": "Alypius_the_Stylite",
+"images": [
+"Alypius%20the%20Stylite.jpg"
+],
+"religions": [],
+"commonscat": "Alypius the Stylite",
+"birth": 700,
+"death": 700,
+"lon": 32.530555555,
+"lat": 40.943055555
 },
 {
 "qid": "Q771520",
@@ -48119,7 +50288,7 @@
 {
 "qid": "Q43675",
 "name": "Philip the Apostle",
-"links": 79,
+"links": 80,
 "enwiki": "Philip_the_Apostle",
 "images": [
 "Georges%20de%20La%20Tour%20053.jpg"
@@ -48136,6 +50305,18 @@
 }
 ],
 "11-28": [
+{
+"qid": "Q13633589",
+"name": "Felix of Hadrumetum",
+"links": 3,
+"enwiki": "Felix_of_Hadrumetum",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 430
+},
 {
 "qid": "Q3819183",
 "name": "Manuel Seco Gutiérrez",
@@ -48308,6 +50489,23 @@
 "death": 257,
 "lon": 1.443888888,
 "lat": 43.604438888
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"links": 62,
+"enwiki": "Ephrem_the_Syrian",
+"images": [
+"Ephrem%20the%20Syrian%20%28mosaic%20in%20Nea%20Moni%29.jpg"
+],
+"religions": [
+"Syriac Christianity"
+],
+"commonscat": "Ephrem the Syrian",
+"birth": 306,
+"death": 373,
+"lon": 38.7825,
+"lat": 37.15
 }
 ],
 "11-30": [
@@ -48386,6 +50584,21 @@
 "lat": 43.154611111
 },
 {
+"qid": "Q1281133",
+"name": "Tudwal",
+"links": 14,
+"enwiki": "Tudwal",
+"images": [
+"Saint%20Tugdual.jpg"
+],
+"religions": [],
+"commonscat": "Tudwal",
+"birth": 490,
+"death": 564,
+"lon": -3.2325,
+"lat": 48.785
+},
+{
 "qid": "Q2481272",
 "name": "Joseph Marchand",
 "links": 14,
@@ -48422,7 +50635,7 @@
 {
 "qid": "Q43399",
 "name": "Andrew the Apostle",
-"links": 100,
+"links": 102,
 "enwiki": "Andrew_the_Apostle",
 "images": [
 "Martirio%20de%20San%20Andr%C3%A9s%2C%20por%20Juan%20Correa%20de%20Vivar.jpg"
@@ -48515,7 +50728,9 @@
 "religions": [],
 "commonscat": "Saint Bessus",
 "birth": 201,
-"death": 300
+"death": 300,
+"lon": 7.0047,
+"lat": 46.219
 },
 {
 "qid": "Q3271625",
@@ -48942,6 +51157,33 @@
 ],
 "12-04": [
 {
+"qid": "Q4782141",
+"name": "Aprus of Sens",
+"links": 4,
+"enwiki": "Aprus_of_Sens",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": null
+},
+{
+"qid": "Q50803",
+"name": "Solus",
+"links": 5,
+"enwiki": "Saint_Solus",
+"images": [
+"Bild-Sola%2C%20Pontifikale%20Gundekarianum%2C%2011.%20Jahrhundert.jpg"
+],
+"religions": [],
+"commonscat": "Saint Sola",
+"birth": 800,
+"death": 794,
+"lon": 10.993888888,
+"lat": 48.896388888
+},
+{
 "qid": "Q729774",
 "name": "Sigiramnus",
 "links": 5,
@@ -49095,8 +51337,8 @@
 "commonscat": "John of Damascus",
 "birth": 675,
 "death": 749,
-"lon": 35.331,
-"lat": 31.705
+"lon": 35.234156,
+"lat": 31.776679
 }
 ],
 "12-05": [
@@ -49113,6 +51355,18 @@
 "death": 662,
 "lon": 13.8425,
 "lat": 42.124722222
+},
+{
+"qid": "Q4782141",
+"name": "Aprus of Sens",
+"links": 4,
+"enwiki": "Aprus_of_Sens",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": null
 },
 {
 "qid": "Q4062792",
@@ -49148,7 +51402,7 @@
 {
 "qid": "Q583862",
 "name": "Crispina",
-"links": 9,
+"links": 10,
 "enwiki": "Crispina_of_Numidia",
 "images": [
 "Sancta%20Crispina%20Ravenna.jpg"
@@ -49276,8 +51530,8 @@
 "commonscat": "Saint Trudo",
 "birth": 629,
 "death": 698,
-"lon": 5.183333333,
-"lat": 50.816666666
+"lon": 5.18685,
+"lat": 50.815605555
 },
 {
 "qid": "Q744531",
@@ -49299,6 +51553,16 @@
 ],
 "12-07": [
 {
+"qid": "Q2927784",
+"name": "Buite",
+"links": 3,
+"enwiki": "Bu%C3%ADte_of_Monasterboice",
+"images": [],
+"religions": [],
+"birth": null,
+"death": 521
+},
+{
 "qid": "Q16198922",
 "name": "Gerbold",
 "links": 3,
@@ -49310,16 +51574,6 @@
 "commonscat": "Saint Gereboldus",
 "birth": null,
 "death": 690
-},
-{
-"qid": "Q2927784",
-"name": "Buite",
-"links": 3,
-"enwiki": "Bu%C3%ADte_of_Monasterboice",
-"images": [],
-"religions": [],
-"birth": null,
-"death": 521
 },
 {
 "qid": "Q1627230",
@@ -49358,7 +51612,7 @@
 {
 "qid": "Q43689",
 "name": "Ambrose",
-"links": 98,
+"links": 99,
 "enwiki": "Ambrose",
 "images": [
 "AmbroseOfMilan.jpg"
@@ -49923,7 +52177,7 @@
 "religions": [],
 "commonscat": "Saint Finnian of Clonard",
 "birth": 470,
-"death": 552
+"death": 563
 },
 {
 "qid": "Q234521",
@@ -49995,6 +52249,21 @@
 "lat": 50.175833333
 },
 {
+"qid": "Q580706",
+"name": "Antiochus of Sulcis",
+"links": 12,
+"enwiki": "Antiochus_of_Sulcis",
+"images": [
+"Statua%20Sant%27Antioco%2C%20processione%20Sant%27Antioco%20martire%202015.jpg"
+],
+"religions": [],
+"commonscat": "Antiochus of Sulcis",
+"birth": 95,
+"death": 127,
+"lon": 9.0,
+"lat": 40.0
+},
+{
 "qid": "Q1398293",
 "name": "Judoc",
 "links": 17,
@@ -50047,18 +52316,6 @@
 ],
 "12-14": [
 {
-"qid": "Q7227464",
-"name": "Pompeius of Pavia",
-"links": 3,
-"enwiki": "Pompeius_of_Pavia",
-"images": [],
-"religions": [
-"Catholic Church"
-],
-"birth": null,
-"death": 290
-},
-{
 "qid": "Q15695813",
 "name": "Matronian",
 "links": 3,
@@ -50070,6 +52327,18 @@
 "commonscat": "Saint Matronianus",
 "birth": null,
 "death": 500
+},
+{
+"qid": "Q7227464",
+"name": "Pompeius of Pavia",
+"links": 3,
+"enwiki": "Pompeius_of_Pavia",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": null,
+"death": 290
 },
 {
 "qid": "Q394401",
@@ -50191,7 +52460,7 @@
 {
 "qid": "Q3851104",
 "name": "Mesmin",
-"links": 5,
+"links": 6,
 "enwiki": "Mesmin",
 "images": [],
 "religions": [],
@@ -50395,6 +52664,16 @@
 ],
 "12-17": [
 {
+"qid": "Q2363253",
+"name": "Michael Syncellus",
+"links": 3,
+"enwiki": "Michael_Synkellos",
+"images": [],
+"religions": [],
+"birth": 761,
+"death": 846
+},
+{
 "qid": "Q4457150",
 "name": "Tydecho",
 "links": 3,
@@ -50407,16 +52686,6 @@
 ],
 "birth": 600,
 "death": null
-},
-{
-"qid": "Q2363253",
-"name": "Michael Syncellus",
-"links": 3,
-"enwiki": "Michael_Synkellos",
-"images": [],
-"religions": [],
-"birth": 761,
-"death": 846
 },
 {
 "qid": "Q13582379",
@@ -50519,7 +52788,9 @@
 "images": [
 "1%20Mark%20Notgeld%201921%20Stadt%20Marsberg%20No%20005588%20Ausschnitt.png"
 ],
-"religions": [],
+"religions": [
+"Catholic Church"
+],
 "commonscat": "Sturmius",
 "birth": 704,
 "death": 779,
@@ -50529,7 +52800,7 @@
 {
 "qid": "Q266765",
 "name": "Begga",
-"links": 25,
+"links": 26,
 "enwiki": "Begga",
 "images": [
 "Jacob%20Jordaens%20-%20Saint%20Begga.jpg"
@@ -50544,7 +52815,7 @@
 {
 "qid": "Q470597",
 "name": "John of Matha",
-"links": 27,
+"links": 26,
 "enwiki": "John_of_Matha",
 "images": [
 "GiovMatha%20big.jpg",
@@ -50562,7 +52833,7 @@
 {
 "qid": "Q171724",
 "name": "Daniel",
-"links": 80,
+"links": 81,
 "enwiki": "Daniel_(biblical_figure)",
 "images": [
 "Michelangelo%20Buonarroti%20026.jpg"
@@ -50789,6 +53060,21 @@
 "lat": 47.365046483
 },
 {
+"qid": "Q20901842",
+"name": "Solutor",
+"links": 7,
+"enwiki": "Solutor",
+"images": [
+"SolutorAdventorOctavius.jpg"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Solutor",
+"birth": null,
+"death": null
+},
+{
 "qid": "Q4013502",
 "name": "Vicenç Romano",
 "links": 12,
@@ -50856,7 +53142,7 @@
 {
 "qid": "Q43689",
 "name": "Ambrose",
-"links": 98,
+"links": 99,
 "enwiki": "Ambrose",
 "images": [
 "AmbroseOfMilan.jpg"
@@ -51027,23 +53313,6 @@
 "lat": 50.061388888
 },
 {
-"qid": "Q335609",
-"name": "Saint Thorlak",
-"links": 22,
-"enwiki": "Saint_Thorlak",
-"images": [
-"Saint%20Thorlakur.JPG"
-],
-"religions": [
-"Catholic Church"
-],
-"commonscat": "Saint Thorlak",
-"birth": 1133,
-"death": 1193,
-"lon": -20.5247,
-"lat": 64.1256
-},
-{
 "qid": "Q469209",
 "name": "Frei Galvão",
 "links": 22,
@@ -51059,6 +53328,23 @@
 "death": 1822,
 "lon": -46.633947222,
 "lat": -23.550394444
+},
+{
+"qid": "Q335609",
+"name": "Saint Thorlak",
+"links": 23,
+"enwiki": "Saint_Thorlak",
+"images": [
+"Saint%20Thorlakur.JPG"
+],
+"religions": [
+"Catholic Church"
+],
+"commonscat": "Saint Thorlak",
+"birth": 1133,
+"death": 1193,
+"lon": -20.5247,
+"lat": 64.1256
 },
 {
 "qid": "Q316874",
@@ -51262,7 +53548,7 @@
 {
 "qid": "Q44015",
 "name": "John the Apostle",
-"links": 102,
+"links": 104,
 "enwiki": "John_the_Apostle",
 "images": [
 "Rubens%20apostel%20johannes%20grt.jpg"
@@ -51280,9 +53566,23 @@
 ],
 "12-27": [
 {
+"qid": "Q7782265",
+"name": "Theophanes the Branded",
+"links": 4,
+"enwiki": "Theophanes_the_Branded",
+"images": [
+"TheophanesG.jpg"
+],
+"religions": [],
+"birth": 775,
+"death": 845,
+"lon": 29.7195,
+"lat": 40.429
+},
+{
 "qid": "Q328804",
 "name": "John the Evangelist",
-"links": 62,
+"links": 63,
 "enwiki": "John_the_Evangelist",
 "images": [
 "Grandes%20Heures%20Anne%20de%20Bretagne%20Saint%20Jean.jpg"
@@ -51316,7 +53616,7 @@
 {
 "qid": "Q44015",
 "name": "John the Apostle",
-"links": 102,
+"links": 104,
 "enwiki": "John_the_Apostle",
 "images": [
 "Rubens%20apostel%20johannes%20grt.jpg"
@@ -51442,6 +53742,20 @@
 "death": 300
 },
 {
+"qid": "Q179935",
+"name": "Paul Chong Hasang",
+"links": 14,
+"enwiki": "Paul_Chong_Hasang",
+"images": [],
+"religions": [
+"Catholic Church"
+],
+"birth": 1795,
+"death": 1839,
+"lon": 126.99,
+"lat": 37.56
+},
+{
 "qid": "Q192236",
 "name": "Thomas Becket",
 "links": 68,
@@ -51461,7 +53775,7 @@
 {
 "qid": "Q41370",
 "name": "David",
-"links": 132,
+"links": 133,
 "enwiki": "David",
 "images": [
 "David%20SM%20Maggiore.jpg",
@@ -51599,8 +53913,8 @@
 },
 {
 "qid": "Q43999",
-"name": "St. James the Elder",
-"links": 98,
+"name": "Saint James the Elder",
+"links": 99,
 "enwiki": "James_the_Great",
 "images": [
 "Dijon%20fine%20arts%20museum%20mg%201626.jpg"

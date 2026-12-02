@@ -338,7 +338,7 @@
 "qid": "Q235863",
 "name": "Genevieve of Paris",
 "name_es": "Genoveva",
-"desc": "Patron saint of Paris",
+"desc": "patron saint of Paris",
 "desc_es": "patrona de París",
 "enwiki": "Genevieve",
 "eswiki": "Genoveva de París",
@@ -515,21 +515,6 @@
 },
 "birth": 1248,
 "death": 1309
-},
-{
-"qid": "Q459032",
-"name": "Elizabeth Ann Seton",
-"name_es": "Isabel Ana Bayley",
-"desc": "first native-born American saint of the Roman Catholic Church",
-"desc_es": "",
-"enwiki": "Elizabeth Ann Seton",
-"eswiki": "Isabel Ana Seton",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/30750"
-},
-"birth": 1774,
-"death": 1821
 },
 {
 "qid": "Q2012633",
@@ -2920,6 +2905,21 @@
 "death": 304
 },
 {
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"name_es": "Efrén de Siria",
+"desc": "Syriac saint, theologian and writer",
+"desc_es": "santo, teólogo y escritor siríaco",
+"enwiki": "Ephrem the Syrian",
+"eswiki": "Efrén de Siria",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/27700"
+},
+"birth": 306,
+"death": 373
+},
+{
 "qid": "Q452014",
 "name": "Amadeus of Lausanne",
 "name_es": "Amédée de Lausanne",
@@ -3423,6 +3423,21 @@
 "death": 525
 },
 {
+"qid": "Q384364",
+"name": "Ursus of Aosta",
+"name_es": "Ursus of Aosta",
+"desc": "Irish saint",
+"desc_es": "",
+"enwiki": "Ursus of Aosta",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/31250"
+},
+"birth": 550,
+"death": 600
+},
+{
 "qid": "Q316892",
 "name": "Sigebert III",
 "name_es": "Sigeberto III",
@@ -3528,6 +3543,21 @@
 },
 "birth": null,
 "death": 652
+},
+{
+"qid": "Q256455",
+"name": "Catherine of Ricci",
+"name_es": "Catalina de Ricci",
+"desc": "Italian Dominican Tertiary Religious Sister",
+"desc_es": "",
+"enwiki": "Catherine de' Ricci",
+"eswiki": "Catalina de Ricci",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/31400"
+},
+"birth": 1522,
+"death": 1590
 },
 {
 "qid": "Q288825",
@@ -3714,21 +3744,6 @@
 ],
 "02-04": [
 {
-"qid": "Q196653",
-"name": "Veronica",
-"name_es": "Verónica",
-"desc": "",
-"desc_es": "",
-"enwiki": "Saint Veronica",
-"eswiki": "Verónica (santa)",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/62275"
-},
-"birth": 1,
-"death": 1
-},
-{
 "qid": "Q713530",
 "name": "Isidore of Pelusium",
 "name_es": "Isidoro de Pelusio",
@@ -3877,6 +3892,21 @@
 },
 "birth": null,
 "death": null
+},
+{
+"qid": "Q196653",
+"name": "Veronica",
+"name_es": "Verónica",
+"desc": "",
+"desc_es": "",
+"enwiki": "Saint Veronica",
+"eswiki": "Verónica (santa)",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/62275"
+},
+"birth": null,
+"death": null
 }
 ],
 "02-05": [
@@ -3944,7 +3974,7 @@
 "qid": "Q2671480",
 "name": "Philip of Jesus",
 "name_es": "Felipe de Jesús",
-"desc": "Catholic misionary",
+"desc": "Catholic missionary",
 "desc_es": "misionero católico y mártir novohispano",
 "enwiki": "Philip of Jesus",
 "eswiki": "Felipe de Jesús",
@@ -4018,6 +4048,21 @@
 "death": 1317
 },
 {
+"qid": "Q2853866",
+"name": "Antoine Deynan",
+"name_es": "Antoine Deynan",
+"desc": "one of 26 Martyrs of Japan",
+"desc_es": "",
+"enwiki": "Antony Dainan",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/5625/Saint-Antoine-Deynan.html"
+},
+"birth": 1584,
+"death": 1597
+},
+{
 "qid": "Q4221957",
 "name": "James Kisai",
 "name_es": "Diego Kisai",
@@ -4045,6 +4090,21 @@
 "url": "https://www.santiebeati.it/dettaglio/22700"
 },
 "birth": 1564,
+"death": 1597
+},
+{
+"qid": "Q2671480",
+"name": "Philip of Jesus",
+"name_es": "Felipe de Jesús",
+"desc": "Catholic missionary",
+"desc_es": "misionero católico y mártir novohispano",
+"enwiki": "Philip of Jesus",
+"eswiki": "Felipe de Jesús",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93367"
+},
+"birth": 1572,
 "death": 1597
 },
 {
@@ -4414,6 +4474,21 @@
 "death": 1225
 },
 {
+"qid": "Q1358473",
+"name": "Miguel Febres Cordero",
+"name_es": "Miguel Febres Cordero",
+"desc": "Ecuadorian Christian Brother, educator and saint",
+"desc_es": "Sacerdote católico y educador ecuatoriano venerado como santo por la Iglesia Católica",
+"enwiki": "Miguel Febres Cordero",
+"eswiki": "Miguel Febres Cordero",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/91611"
+},
+"birth": 1854,
+"death": 1910
+},
+{
 "qid": "Q3740324",
 "name": "Faustino Míguez González",
 "name_es": "Faustino Míguez González",
@@ -4648,9 +4723,9 @@
 "qid": "Q1314431",
 "name": "Fritheswith",
 "name_es": "Fritheswith",
-"desc": "Anglo-Saxon noble and patron saint of Oxford, England",
+"desc": "Mercian princess and abbess; patron saint of Oxford",
 "desc_es": "",
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "eswiki": "Frideswide",
 "ref": {
 "title": "Santi e Beati",
@@ -4872,6 +4947,21 @@
 },
 "birth": 501,
 "death": 625
+},
+{
+"qid": "Q470621",
+"name": "Methodius of Thessaloniki",
+"name_es": "Metodio",
+"desc": "Christian missionary to the Slavs",
+"desc_es": "apóstol de los eslavos, proveniente de Tesalónica",
+"enwiki": "Methodius of Thessaloniki",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/22850"
+},
+"birth": 815,
+"death": 885
 },
 {
 "qid": "Q239925",
@@ -5309,7 +5399,7 @@
 "qid": "Q1848481",
 "name": "Eleutherius of Tournai",
 "name_es": "Eleuterio de Tournai",
-"desc": "Frankish bishop",
+"desc": "Frankish bishop and saint",
 "desc_es": "obispo franco",
 "enwiki": "Eleutherius of Tournai",
 "eswiki": "Eleuterio de Tournai",
@@ -5786,7 +5876,7 @@
 "qid": "Q44794",
 "name": "Pope Alexandros of Alexandria",
 "name_es": "Alejandro de Alejandría",
-"desc": "Patriarch of Alexandria",
+"desc": "Patriarch of Alexandria from 313 to 326",
 "desc_es": "",
 "enwiki": "Pope Alexander I of Alexandria",
 "eswiki": "Alejandro de Alejandría",
@@ -6035,7 +6125,7 @@
 "name": "Leoluca",
 "name_es": "Leoluca",
 "desc": "Calabrian abbot",
-"desc_es": "sacerdote y abad, uno de los fundadores del monoteísmo greco-italiano",
+"desc_es": "sacerdote y abad, uno de los fundadores del monacato greco-italiano",
 "enwiki": "Leoluca",
 "eswiki": "Leoluca de Corleone",
 "ref": {
@@ -6524,7 +6614,7 @@
 "qid": "Q768098",
 "name": "Colette",
 "name_es": "Coleta",
-"desc": "15th c. French abbess: founded Colettine Poor Clares",
+"desc": "French abbess: founded Colettine Poor Clares",
 "desc_es": "Religiosa y reformadora francesa",
 "enwiki": "Colette of Corbie",
 "eswiki": "Coleta Boylet de Corbie",
@@ -6703,6 +6793,21 @@
 },
 "birth": 550,
 "death": 648
+},
+{
+"qid": "Q961838",
+"name": "Theophylact of Nicomedia",
+"name_es": "Teófilo de Nicomedia",
+"desc": "Byzantine bishop and saint",
+"desc_es": "",
+"enwiki": "Theophylact of Nicomedia",
+"eswiki": "Teófilo de Constantinopla",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/44270"
+},
+"birth": 765,
+"death": 845
 },
 {
 "qid": "Q3065847",
@@ -7148,6 +7253,21 @@
 },
 "birth": 534,
 "death": 600
+},
+{
+"qid": "Q116639",
+"name": "Nikephoros I of Constantinople",
+"name_es": "Nicéforo de Constantinopla",
+"desc": "patriarch of Constantinople",
+"desc_es": "patriarca de Constantinopla",
+"enwiki": "Nikephoros I of Constantinople",
+"eswiki": "Nicéforo de Constantinopla",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92503"
+},
+"birth": 750,
+"death": 828
 },
 {
 "qid": "Q2182041",
@@ -7888,6 +8008,21 @@
 "death": 300
 },
 {
+"qid": "Q14110381",
+"name": "Basil of Ancyra",
+"name_es": "Basilio de Ancira",
+"desc": "Galatian Christian priest and saint (died 362)",
+"desc_es": "",
+"enwiki": "Basil of Ancyra (martyr)",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92522"
+},
+"birth": null,
+"death": 362
+},
+{
 "qid": "Q770924",
 "name": "Basil of Ancyra",
 "name_es": "Basilio de Ancira",
@@ -8060,7 +8195,7 @@
 "03-25": [
 {
 "qid": "Q355121",
-"name": "Penitent Thief",
+"name": "Penitent  thief",
 "name_es": "Buen Ladrón",
 "desc": "Christian saint; thief pardoned by Jesus on the cross in Luke 23:39-43",
 "desc_es": "Uno de los ladrones crucificados junto a Jesucristo",
@@ -8628,6 +8763,21 @@
 "death": 421
 },
 {
+"qid": "Q1972421",
+"name": "Walric, abbot of Leuconay",
+"name_es": "Valerio de Leuconay",
+"desc": "Roman Catholic saint",
+"desc_es": "",
+"enwiki": "Walaric",
+"eswiki": "Valerio de Leuconay",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/48130"
+},
+"birth": 565,
+"death": 622
+},
+{
 "qid": "Q1052985",
 "name": "Cellach of Armagh",
 "name_es": "Cellach de Armagh",
@@ -8829,7 +8979,7 @@
 "name": "Francisco Coll Guitar",
 "name_es": "Francisco Coll Guitart",
 "desc": "Spanish saint",
-"desc_es": "24 de abril 1875",
+"desc_es": "sacerdote y santo español",
 "enwiki": "Francisco Coll Guitart",
 "eswiki": "Francisco Coll Guitart",
 "ref": {
@@ -9318,6 +9468,21 @@
 }
 ],
 "04-09": [
+{
+"qid": "Q328736",
+"name": "Pope Dionysius of Alexandria",
+"name_es": "Dionisio de Alejandría",
+"desc": "Head of the Church in Alexandria from 248 to 264",
+"desc_es": "",
+"enwiki": "Dionysius of Alexandria",
+"eswiki": "Dionisio de Alejandría",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/48820"
+},
+"birth": 190,
+"death": 264
+},
 {
 "qid": "Q1278118",
 "name": "Pope Maximus of Alexandria",
@@ -10271,6 +10436,21 @@
 "death": 374
 },
 {
+"qid": "Q486816",
+"name": "Anastasius II of Antioch",
+"name_es": "Anastasio II de Antioquía",
+"desc": "bishop of Antioch",
+"desc_es": "",
+"enwiki": "Anastasius II of Antioch",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/50130"
+},
+"birth": 600,
+"death": 609
+},
+{
 "qid": "Q612390",
 "name": "Beuno",
 "name_es": "Beuno",
@@ -10654,6 +10834,21 @@
 "death": 700
 },
 {
+"qid": "Q719721",
+"name": "Wilfrid",
+"name_es": "Wilfrid",
+"desc": "Christian saint, Bishop of York from 664 to 678",
+"desc_es": "obispo católico anglosajón",
+"enwiki": "Wilfrid",
+"eswiki": "Wilfredo de York",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/50680"
+},
+"birth": 634,
+"death": 709
+},
+{
 "qid": "Q764523",
 "name": "Ecgberht of Ripon",
 "name_es": "Ecgberht of Ripon",
@@ -10774,6 +10969,36 @@
 },
 "birth": 20,
 "death": 68
+},
+{
+"qid": "Q382012",
+"name": "Anianus of Alexandria",
+"name_es": "Aniano de Alejandría",
+"desc": "1st century Patriarch of Alexandria",
+"desc_es": "segundo obispo de Alejandría y santo cristiano (f. c. 82/86)",
+"enwiki": "Pope Anianus of Alexandria",
+"eswiki": "Aniano de Alejandría",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93004"
+},
+"birth": 100,
+"death": 85
+},
+{
+"qid": "Q41321451",
+"name": "Stephen II of Antioch",
+"name_es": "Stephen II of Antioch",
+"desc": "Patriarch of Antioch",
+"desc_es": "arzobispo católico",
+"enwiki": "Stephen II of Antioch",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/50730"
+},
+"birth": null,
+"death": 479
 },
 {
 "qid": "Q976357",
@@ -11033,6 +11258,21 @@
 },
 "birth": 1218,
 "death": 1278
+},
+{
+"qid": "Q1931293",
+"name": "Petrus Armengol",
+"name_es": "Pedro Armengol",
+"desc": "Spanish saint",
+"desc_es": "fraile mercedario",
+"enwiki": "Pedro Armengol",
+"eswiki": "Pedro Ermengol",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/51075"
+},
+"birth": 1238,
+"death": 1304
 },
 {
 "qid": "Q44624",
@@ -12086,6 +12326,21 @@
 "death": 465
 },
 {
+"qid": "Q3300230",
+"name": "Maurontius of Douai",
+"name_es": "Mauronto de Douai",
+"desc": "",
+"desc_es": "santo franco del siglo VII",
+"enwiki": "Maurontius of Douai",
+"eswiki": "Mauronto de Douai",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92771"
+},
+"birth": 634,
+"death": 701
+},
+{
 "qid": "Q2560586",
 "name": "Sacerdos of Limoges",
 "name_es": "Sacerdote de Limoges",
@@ -12174,21 +12429,6 @@
 },
 "birth": 1817,
 "death": 1836
-},
-{
-"qid": "Q3300230",
-"name": "Maurontius of Douai",
-"name_es": "Mauronto de Douai",
-"desc": "",
-"desc_es": "santo franco del siglo VII",
-"enwiki": "Maurontius of Douai",
-"eswiki": "Mauronto de Douai",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/92771"
-},
-"birth": 634,
-"death": null
 }
 ],
 "05-06": [
@@ -12572,6 +12812,21 @@
 "death": 710
 },
 {
+"qid": "Q3392202",
+"name": "Plechelm",
+"name_es": "Plechelm",
+"desc": "Irish Benedictine monk, missionary and saint",
+"desc_es": "",
+"enwiki": "Plechelm",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/91589"
+},
+"birth": 601,
+"death": 730
+},
+{
 "qid": "Q1268108",
 "name": "Wera of Utrecht",
 "name_es": "Wera von Utrecht",
@@ -12633,6 +12888,36 @@
 }
 ],
 "05-09": [
+{
+"qid": "Q1799472",
+"name": "Hermas",
+"name_es": "Hermas de Roma",
+"desc": "2nd century Roman freedman and writer",
+"desc_es": "escritor romano cristiano del siglo II",
+"enwiki": "Hermas (freedman)",
+"eswiki": "Hermas de Roma",
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/8882/Saint-Hermas.html"
+},
+"birth": 150,
+"death": 150
+},
+{
+"qid": "Q1227021",
+"name": "Dionysius of Vienne",
+"name_es": "Dionisio de Viena",
+"desc": "Bishop of Vienne and missionary",
+"desc_es": "",
+"enwiki": "Dionysius of Vienne",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/52440"
+},
+"birth": 200,
+"death": 193
+},
 {
 "qid": "Q3922154",
 "name": "Priscus of Nocera",
@@ -13351,6 +13636,21 @@
 ],
 "05-15": [
 {
+"qid": "Q386801",
+"name": "Achillius of Larissa",
+"name_es": "Aquilo",
+"desc": "bishop and saint",
+"desc_es": "antiguo obispo y santo griego",
+"enwiki": "Achillius of Larissa",
+"eswiki": "Aquilo",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93009"
+},
+"birth": 150,
+"death": 330
+},
+{
 "qid": "Q3429935",
 "name": "Reticius",
 "name_es": "Reticio",
@@ -13399,9 +13699,9 @@
 "qid": "Q1314431",
 "name": "Fritheswith",
 "name_es": "Fritheswith",
-"desc": "Anglo-Saxon noble and patron saint of Oxford, England",
+"desc": "Mercian princess and abbess; patron saint of Oxford",
 "desc_es": "",
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "eswiki": "Frideswide",
 "ref": {
 "title": "Santi e Beati",
@@ -13492,7 +13792,7 @@
 "name": "Brendan the Navigator",
 "name_es": "Brandán",
 "desc": "Irish monastic saint",
-"desc_es": "",
+"desc_es": "monje evangelizador irlandés del siglo VI",
 "enwiki": "Brendan the Navigator",
 "eswiki": "Brandán",
 "ref": {
@@ -13582,7 +13882,7 @@
 "name": "Luigi Orione",
 "name_es": "Luis Orione",
 "desc": "Italian Catholic saint, priest, social advocate and religious founder",
-"desc_es": "sacedorte italiano, defensor social y fundador religioso",
+"desc_es": "sacerdote, defensor social y fundador religioso italiano",
 "enwiki": "Luigi Orione",
 "eswiki": "Luis Orione",
 "ref": {
@@ -13825,7 +14125,7 @@
 },
 {
 "qid": "Q288442",
-"name": "Joaquina",
+"name": "Joaquina de Vedruna",
 "name_es": "Joaquina de Marco",
 "desc": "founder of the Carmelite Sisters of Charity",
 "desc_es": "monja carmelita española",
@@ -13843,7 +14143,7 @@
 "name": "Francisco Coll Guitar",
 "name_es": "Francisco Coll Guitart",
 "desc": "Spanish saint",
-"desc_es": "24 de abril 1875",
+"desc_es": "sacerdote y santo español",
 "enwiki": "Francisco Coll Guitart",
 "eswiki": "Francisco Coll Guitart",
 "ref": {
@@ -14126,6 +14426,96 @@
 },
 "birth": 1782,
 "death": 1861
+},
+{
+"qid": "Q5799997",
+"name": "David Galván Bermúdez",
+"name_es": "David Galván Bermúdez",
+"desc": "Mexican Roman Catholic priest and saint",
+"desc_es": "filósofo mexicano",
+"enwiki": "David Galván Bermúdez",
+"eswiki": "David Galván Bermúdez",
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/11400/Saint-David-Galvan-Bermudes.html"
+},
+"birth": 1881,
+"death": 1915
+},
+{
+"qid": "Q1152723",
+"name": "Cristóbal Magallanes Jara",
+"name_es": "Cristóbal Magallanes Jara",
+"desc": "Martyr and saint",
+"desc_es": "mártir y santo mexicano",
+"enwiki": "Cristóbal Magallanes",
+"eswiki": "Cristóbal Magallanes Jara",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90018"
+},
+"birth": 1869,
+"death": 1927
+},
+{
+"qid": "Q1895207",
+"name": "Margarito Flores García",
+"name_es": "Margarito Flores García",
+"desc": "Mexican priest",
+"desc_es": "",
+"enwiki": "Margarito Flores García",
+"eswiki": "Margarito Flores García",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90121"
+},
+"birth": 1899,
+"death": 1927
+},
+{
+"qid": "Q3852114",
+"name": "Mateo Correa Magallanes",
+"name_es": "Mateo Correa Magallanes",
+"desc": "Argentinian priest",
+"desc_es": "sacerdote mexicano canonizado por la Iglesia Católica",
+"enwiki": "Mateo Correa Magallanes",
+"eswiki": "Mateo Correa Magallanes",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90117"
+},
+"birth": 1867,
+"death": 1927
+},
+{
+"qid": "Q3944219",
+"name": "Sabas Reyes Salazar",
+"name_es": "Sabas Reyes Salazar",
+"desc": "Mexican presbyter",
+"desc_es": "",
+"enwiki": "Sabás Reyes Salazar",
+"eswiki": "Sabás Reyes Salazar",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90129"
+},
+"birth": 1883,
+"death": 1927
+},
+{
+"qid": "Q1408965",
+"name": "Toribio Romo González",
+"name_es": "Toribio Rommo Gonzalez",
+"desc": "padre y proctector de los migrantes indocumentados y choferes",
+"desc_es": "santo y mártir mexicano",
+"enwiki": "Toribio Romo",
+"eswiki": "Toribio Romo González",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90132"
+},
+"birth": 1900,
+"death": 1928
 }
 ],
 "05-22": [
@@ -14220,6 +14610,21 @@
 "death": 1310
 },
 {
+"qid": "Q153024",
+"name": "Rita of Cascia",
+"name_es": "Rita de Cascia",
+"desc": "Italian Augustinian nun and Catholic saint",
+"desc_es": "religiosa agustina, mística y santa italiana de la Iglesia católica",
+"enwiki": "Rita of Cascia",
+"eswiki": "Rita de Casia",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/32950"
+},
+"birth": 1381,
+"death": 1457
+},
+{
 "qid": "Q2044436",
 "name": "Michael Hồ Đình Hy",
 "name_es": "Miguel Hồ Đình Hy",
@@ -14283,6 +14688,21 @@
 }
 ],
 "05-24": [
+{
+"qid": "Q269889",
+"name": "Joanna",
+"name_es": "Juana, esposa de Cusa",
+"desc": "Wife of Chuza, Saint of Holy land",
+"desc_es": "Personaje del Nuevo Testamento",
+"enwiki": "Joanna, wife of Chuza",
+"eswiki": "Juana de Cusa",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92686"
+},
+"birth": 1,
+"death": 100
+},
 {
 "qid": "Q644057",
 "name": "Vincent of Lérins",
@@ -14404,6 +14824,21 @@
 },
 "birth": 672,
 "death": 735
+},
+{
+"qid": "Q8963713",
+"name": "Gennadius of Astorga",
+"name_es": "Genadio de Astorga",
+"desc": "Lliones abbot, bishop and saint",
+"desc_es": "",
+"enwiki": "Genadio of Astorga",
+"eswiki": "Genadio de Astorga",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/54665"
+},
+"birth": 850,
+"death": 936
 },
 {
 "qid": "Q133063",
@@ -14866,6 +15301,21 @@
 ],
 "05-30": [
 {
+"qid": "Q1881976",
+"name": "Basil the Elder",
+"name_es": "Basilio el Viejo",
+"desc": "Roman saint",
+"desc_es": "",
+"enwiki": "Basil the Elder",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/10038/Saint-Basile-l-Ancien.html"
+},
+"birth": 300,
+"death": 350
+},
+{
 "qid": "Q4751939",
 "name": "Anastasius of Pavia",
 "name_es": "Anastasio de Pavia",
@@ -15215,6 +15665,21 @@
 },
 "birth": 700,
 "death": 657
+},
+{
+"qid": "Q116639",
+"name": "Nikephoros I of Constantinople",
+"name_es": "Nicéforo de Constantinopla",
+"desc": "patriarch of Constantinople",
+"desc_es": "patriarca de Constantinopla",
+"enwiki": "Nikephoros I of Constantinople",
+"eswiki": "Nicéforo de Constantinopla",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92503"
+},
+"birth": 750,
+"death": 828
 },
 {
 "qid": "Q3779522",
@@ -15904,6 +16369,21 @@
 },
 "birth": 250,
 "death": 305
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"name_es": "Efrén de Siria",
+"desc": "Syriac saint, theologian and writer",
+"desc_es": "santo, teólogo y escritor siríaco",
+"enwiki": "Ephrem the Syrian",
+"eswiki": "Efrén de Siria",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/27700"
+},
+"birth": 306,
+"death": 373
 },
 {
 "qid": "Q236326",
@@ -16599,7 +17079,7 @@
 "name": "Aurelianus of Arles",
 "name_es": "Aureliano de Arlés",
 "desc": "French saint and archbishop",
-"desc_es": "",
+"desc_es": "arzobispo de Arlés, santo francés",
 "enwiki": "Aurelianus of Arles",
 "eswiki": "Aureliano de Arlés",
 "ref": {
@@ -16808,6 +17288,21 @@
 }
 ],
 "06-18": [
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"name_es": "Efrén de Siria",
+"desc": "Syriac saint, theologian and writer",
+"desc_es": "santo, teólogo y escritor siríaco",
+"enwiki": "Ephrem the Syrian",
+"eswiki": "Efrén de Siria",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/27700"
+},
+"birth": 306,
+"death": 373
+},
 {
 "qid": "Q933438",
 "name": "Amand de Bordeaux",
@@ -18421,7 +18916,7 @@
 "name_es": "Isabel de Portugal",
 "desc": "Queen of Portugal",
 "desc_es": "Reina consorte de Portugal",
-"enwiki": "Elizabeth of Portugal",
+"enwiki": "Isabel of Aragon, Queen of Portugal",
 "eswiki": "Isabel de Portugal (santa)",
 "ref": {
 "title": "Santi e Beati",
@@ -18835,7 +19330,7 @@
 "desc": "early follower of Francis of Assisi",
 "desc_es": "",
 "enwiki": "Illuminatus of Arce",
-"eswiki": null,
+"eswiki": "Fray Iluminado",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/61350"
@@ -19497,6 +19992,21 @@
 "death": 67
 },
 {
+"qid": "Q3940570",
+"name": "Paternian",
+"name_es": "Paternian",
+"desc": "bishop and saint",
+"desc_es": "",
+"enwiki": "Paternian",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90981"
+},
+"birth": 275,
+"death": 360
+},
+{
 "qid": "Q3030296",
 "name": "Viventiolus",
 "name_es": "Vivenciolo de Lyon",
@@ -19875,7 +20385,7 @@
 "url": "https://www.santiebeati.it/dettaglio/60475"
 },
 "birth": 800,
-"death": 862
+"death": 863
 },
 {
 "qid": "Q3627864",
@@ -20217,8 +20727,8 @@
 "qid": "Q1269091",
 "name": "Samson of Dol",
 "name_es": "Sansón de Dol",
-"desc": "Welsh saint who settled down in Brittany (c. C.E.485 — c. 565)",
-"desc_es": "Santa galesa que se estableció en Bretaña",
+"desc": "Welsh saint who settled down in Brittany (c. C.E. 485 — c. 565)",
+"desc_es": "santo galés que se estableció en Bretaña",
 "enwiki": "Samson of Dol",
 "eswiki": "Sansón de Dol",
 "ref": {
@@ -20595,6 +21105,21 @@
 },
 "birth": null,
 "death": 100
+},
+{
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"name_es": "Efrén de Siria",
+"desc": "Syriac saint, theologian and writer",
+"desc_es": "santo, teólogo y escritor siríaco",
+"enwiki": "Ephrem the Syrian",
+"eswiki": "Efrén de Siria",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/27700"
+},
+"birth": 306,
+"death": 373
 },
 {
 "qid": "Q1373694",
@@ -21044,6 +21569,21 @@
 ],
 "07-28": [
 {
+"qid": "Q1398612",
+"name": "Parmenas",
+"name_es": "Parmenas",
+"desc": "1st century deacon",
+"desc_es": "diácono de los primeros tiempos de la Iglesia",
+"enwiki": "Parmenas",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/491/Saint-Parmenas.html"
+},
+"birth": 100,
+"death": 98
+},
+{
 "qid": "Q127989",
 "name": "Victor I",
 "name_es": "Víctor I",
@@ -21426,6 +21966,21 @@
 }
 ],
 "08-01": [
+{
+"qid": "Q2915974",
+"name": "Eleazar",
+"name_es": "Eleazar",
+"desc": "character from 2 Maccabees; described as a martyr",
+"desc_es": "personaje bíblico",
+"enwiki": "Eleazar (2 Maccabees)",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93011"
+},
+"birth": null,
+"death": -167
+},
 {
 "qid": "Q2359988",
 "name": "Woman with seven sons",
@@ -22195,8 +22750,8 @@
 {
 "qid": "Q76749",
 "name": "Edith Stein",
-"name_es": "Edith Stein",
-"desc": "Jewish-German Catholic nun, theologian and philosopher",
+"name_es": "Teresa Benedicta de la Cruz",
+"desc": "Jewish-German Catholic nun, theologian and philosopher, victim of the Holocaust",
 "desc_es": "religiosa alemana",
 "enwiki": "Edith Stein",
 "eswiki": "Edith Stein",
@@ -22987,6 +23542,21 @@
 },
 "birth": 1424,
 "death": 1492
+},
+{
+"qid": "Q3595066",
+"name": "Jacobo Kyushei Tomonaga",
+"name_es": "Santiago Kyushei Tomonaga",
+"desc": "Japanese Roman Catholic",
+"desc_es": "sacerdote japonés",
+"enwiki": "Jacobo Kyushei Tomonaga",
+"eswiki": "Jacobo Kyushei Tomonaga",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93350"
+},
+"birth": 1582,
+"death": 1633
 },
 {
 "qid": "Q439670",
@@ -23802,6 +24372,21 @@
 ],
 "08-26": [
 {
+"qid": "Q219395",
+"name": "Melchizedek",
+"name_es": "Melquisedec",
+"desc": "biblical person; King of Salem and priest of the Most High (Gen. 14)",
+"desc_es": "personaje de la Biblia",
+"enwiki": "Melchizedek",
+"eswiki": "Melquisedec",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92445"
+},
+"birth": -1800,
+"death": -1700
+},
+{
 "qid": "Q752046",
 "name": "Orontius of Lecce",
 "name_es": "Orontius of Lecce",
@@ -23845,6 +24430,21 @@
 },
 "birth": 201,
 "death": 303
+},
+{
+"qid": "Q2908130",
+"name": "Anastasius the Fuller",
+"name_es": "Anastasio de Salona",
+"desc": "Italian Roman Catholic saint",
+"desc_es": "",
+"enwiki": "Anastasius the Fuller",
+"eswiki": "Anastasio de Salona",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/67670"
+},
+"birth": null,
+"death": 304
 },
 {
 "qid": "Q50323768",
@@ -23927,7 +24527,7 @@
 "qid": "Q738752",
 "name": "Pope Theonas of Alexandria",
 "name_es": "Theonas de Alejandría",
-"desc": "Egyptian priest",
+"desc": "Patriarch of Alexandria from 282 to 300",
 "desc_es": "",
 "enwiki": "Pope Theonas of Alexandria",
 "eswiki": "Theonas de Alejandría",
@@ -24139,7 +24739,7 @@
 "qid": "Q738752",
 "name": "Pope Theonas of Alexandria",
 "name_es": "Theonas de Alejandría",
-"desc": "Egyptian priest",
+"desc": "Patriarch of Alexandria from 282 to 300",
 "desc_es": "",
 "enwiki": "Pope Theonas of Alexandria",
 "eswiki": "Theonas de Alejandría",
@@ -24209,6 +24809,21 @@
 },
 "birth": 500,
 "death": 460
+},
+{
+"qid": "Q2626436",
+"name": "Florentina",
+"name_es": "Florentina de Cartagena",
+"desc": "Christian female saint",
+"desc_es": "",
+"enwiki": "Saint Florentina",
+"eswiki": "Florentina de Cartagena",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/67830"
+},
+"birth": 501,
+"death": 615
 },
 {
 "qid": "Q1285954",
@@ -24348,6 +24963,21 @@
 },
 "birth": 607,
 "death": 670
+},
+{
+"qid": "Q3739416",
+"name": "Fantinus",
+"name_es": "Fantinus",
+"desc": "Italian saint",
+"desc_es": "",
+"enwiki": "Fantinus",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90673"
+},
+"birth": 927,
+"death": 1000
 },
 {
 "qid": "Q4942557",
@@ -24668,6 +25298,21 @@
 "url": "https://www.santiebeati.it/dettaglio/68660"
 },
 "birth": 301,
+"death": 390
+},
+{
+"qid": "Q4011032",
+"name": "Viator of Lyons",
+"name_es": "Viator de Lyon",
+"desc": "French saint",
+"desc_es": "",
+"enwiki": "Viator of Lyons",
+"eswiki": "Viator de Lyon",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/74610"
+},
+"birth": 400,
 "death": 390
 },
 {
@@ -25268,6 +25913,21 @@
 ],
 "09-08": [
 {
+"qid": "Q172480",
+"name": "Isaac of Armenia",
+"name_es": "Isaac de Armenia",
+"desc": "Armenian saint",
+"desc_es": "catolicós y santo de Armenia",
+"enwiki": "Isaac of Armenia",
+"eswiki": "Isaac de Armenia",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/69620"
+},
+"birth": 348,
+"death": 439
+},
+{
 "qid": "Q173086",
 "name": "Sergius I",
 "name_es": "Sergio I",
@@ -25327,7 +25987,7 @@
 "url": "https://www.santiebeati.it/dettaglio/69680"
 },
 "birth": 516,
-"death": 546
+"death": 548
 },
 {
 "qid": "Q758962",
@@ -26569,6 +27229,21 @@
 "death": 426
 },
 {
+"qid": "Q2377089",
+"name": "Gerulfus",
+"name_es": "Gerulfus",
+"desc": "Belgian saint",
+"desc_es": "",
+"enwiki": "Gerulfus",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/10439/Saint-Gerulphe.html"
+},
+"birth": 740,
+"death": 748
+},
+{
 "qid": "Q3852403",
 "name": "Maura of Troyes",
 "name_es": "Maura of Troyes",
@@ -26858,6 +27533,21 @@
 },
 "birth": 210,
 "death": 251
+},
+{
+"qid": "Q487361",
+"name": "Anathalon",
+"name_es": "Anatalón",
+"desc": "Bishop of Milan",
+"desc_es": "",
+"enwiki": "Anathalon",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90297"
+},
+"birth": 101,
+"death": 300
 },
 {
 "qid": "Q63848046",
@@ -27363,6 +28053,36 @@
 "death": 1624
 },
 {
+"qid": "Q3595066",
+"name": "Jacobo Kyushei Tomonaga",
+"name_es": "Santiago Kyushei Tomonaga",
+"desc": "Japanese Roman Catholic",
+"desc_es": "sacerdote japonés",
+"enwiki": "Jacobo Kyushei Tomonaga",
+"eswiki": "Jacobo Kyushei Tomonaga",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93350"
+},
+"birth": 1582,
+"death": 1633
+},
+{
+"qid": "Q2486334",
+"name": "Giordano Ansaloni",
+"name_es": "Giordano Ansaloni",
+"desc": "Italian Dominican missionary in Asia",
+"desc_es": "",
+"enwiki": "Giordano Ansalone",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/77900"
+},
+"birth": 1598,
+"death": 1634
+},
+{
 "qid": "Q3269307",
 "name": "Magdalene of Nagasaki",
 "name_es": "Magdalene of Nagasaki",
@@ -27375,6 +28095,21 @@
 "url": "https://www.santiebeati.it/dettaglio/90173"
 },
 "birth": 1611,
+"death": 1634
+},
+{
+"qid": "Q3293239",
+"name": "Marina of Omura",
+"name_es": "Marina de Omura",
+"desc": "Japanese martyr",
+"desc_es": "",
+"enwiki": "Marina of Omura",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90885"
+},
+"birth": 1501,
 "death": 1634
 },
 {
@@ -27404,7 +28139,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/90886"
 },
-"birth": 1600,
+"birth": 1594,
 "death": 1637
 }
 ],
@@ -27947,6 +28682,21 @@
 "death": 235
 },
 {
+"qid": "Q5074458",
+"name": "Charitina of Amisus",
+"name_es": "Caritina de Amisus",
+"desc": "Christianikí agía",
+"desc_es": "",
+"enwiki": "Charitina of Amisus",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/8430/Sainte-Charitine.html"
+},
+"birth": 287,
+"death": 304
+},
+{
 "qid": "Q14309964",
 "name": "Pelagia the Virgin",
 "name_es": "Pelagia de Antioquía",
@@ -28485,7 +29235,7 @@
 "name_es": "Mártires de Turón",
 "desc": "Eight executed Catholics",
 "desc_es": "",
-"enwiki": "Martyrs of Turon",
+"enwiki": "Martyrs of Turón",
 "eswiki": "Mártires de Turón",
 "ref": {
 "title": "Santi e Beati",
@@ -28754,6 +29504,21 @@
 "death": 965
 },
 {
+"qid": "Q243427",
+"name": "Adalbert of Prague",
+"name_es": "Adalberto de Praga",
+"desc": "Bohemian missionary and saint",
+"desc_es": "",
+"enwiki": "Adalbert of Prague",
+"eswiki": "Adalberto de Praga",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/50550"
+},
+"birth": 956,
+"death": 997
+},
+{
 "qid": "Q697892",
 "name": "Meinhard",
 "name_es": "Meinhard",
@@ -28782,6 +29547,21 @@
 },
 "birth": 1534,
 "death": 1592
+},
+{
+"qid": "Q459189",
+"name": "Soledad Torres Acosta",
+"name_es": "Soledad Torres Acosta",
+"desc": "Spanish saint and foundress",
+"desc_es": "santa española",
+"enwiki": "Maria Soledad Torres y Acosta",
+"eswiki": "María Soledad Torres Acosta",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90005"
+},
+"birth": 1826,
+"death": 1887
 },
 {
 "qid": "Q23873",
@@ -28817,7 +29597,7 @@
 "10-12": [
 {
 "qid": "Q355121",
-"name": "Penitent Thief",
+"name": "Penitent  thief",
 "name_es": "Buen Ladrón",
 "desc": "Christian saint; thief pardoned by Jesus on the cross in Luke 23:39-43",
 "desc_es": "Uno de los ladrones crucificados junto a Jesucristo",
@@ -29598,9 +30378,9 @@
 "qid": "Q1314431",
 "name": "Fritheswith",
 "name_es": "Fritheswith",
-"desc": "Anglo-Saxon noble and patron saint of Oxford, England",
+"desc": "Mercian princess and abbess; patron saint of Oxford",
 "desc_es": "",
-"enwiki": "Frithuswith",
+"enwiki": "Fritheswith",
 "eswiki": "Frideswide",
 "ref": {
 "title": "Santi e Beati",
@@ -29957,6 +30737,21 @@
 },
 "birth": 1786,
 "death": 1837
+},
+{
+"qid": "Q1050694",
+"name": "Peter Yu Tae-chol",
+"name_es": "Peter Yu Tae-chol",
+"desc": "Korean Catholic saint",
+"desc_es": "",
+"enwiki": "Peter Yu Tae-chol",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/12299/Saint-Pierre-Yu-Tae-ch%92ol.html"
+},
+"birth": 1826,
+"death": 1839
 },
 {
 "qid": "Q1141596",
@@ -30950,6 +31745,21 @@
 "death": 250
 },
 {
+"qid": "Q181489",
+"name": "Eusebius of Vercelli",
+"name_es": "Eusebio de Vercelli",
+"desc": "Catholic bishop and saint",
+"desc_es": "obispo católico",
+"enwiki": "Eusebius of Vercelli",
+"eswiki": "Eusebio de Vercelli",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/28500"
+},
+"birth": 283,
+"death": 371
+},
+{
 "qid": "Q1919604",
 "name": "Ermelinde",
 "name_es": "Ermelinde",
@@ -31624,6 +32434,21 @@
 ],
 "11-05": [
 {
+"qid": "Q937788",
+"name": "Bertila de Chelles",
+"name_es": "Bertila de Chelles",
+"desc": "Frankish abbesses",
+"desc_es": "",
+"enwiki": "Berthild of Chelles",
+"eswiki": "Bertila de Chelles",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/76230"
+},
+"birth": 601,
+"death": 705
+},
+{
 "qid": "Q3819705",
 "name": "Guiraud",
 "name_es": "Guiraud",
@@ -32129,6 +32954,21 @@
 "death": 1608
 },
 {
+"qid": "Q1185432",
+"name": "Demetrius of Antioch",
+"name_es": "Demetrio de Antioquía",
+"desc": "bishop of Antiochia, 3rd century",
+"desc_es": "",
+"enwiki": "Demetrius of Antioch",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90409"
+},
+"birth": 200,
+"death": null
+},
+{
 "qid": "Q453924",
 "name": "Justus",
 "name_es": "Justo de Canterbury",
@@ -32161,7 +33001,7 @@
 "death": 397
 },
 {
-"qid": "Q101864573",
+"qid": "Q30879544",
 "name": "Menas of Samnium",
 "name_es": "Menas of Samnium",
 "desc": "Italian Roman Catholic saint",
@@ -32328,6 +33168,21 @@
 "death": 1623
 },
 {
+"qid": "Q1895207",
+"name": "Margarito Flores García",
+"name_es": "Margarito Flores García",
+"desc": "Mexican priest",
+"desc_es": "",
+"enwiki": "Margarito Flores García",
+"eswiki": "Margarito Flores García",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90121"
+},
+"birth": 1899,
+"death": 1927
+},
+{
 "qid": "Q3842078",
 "name": "Machar",
 "name_es": "Macario de Aberdeen",
@@ -32468,7 +33323,7 @@
 "qid": "Q238983",
 "name": "Frances Xavier Cabrini",
 "name_es": "Francisca Javiera Cabrini",
-"desc": "Italian-American Catholic nun, misionary and saint",
+"desc": "Italian-American Catholic nun, missionary and saint",
 "desc_es": "religiosa ítaloestadounidense, santa de la Iglesia Católica",
 "enwiki": "Frances Xavier Cabrini",
 "eswiki": "Francisca Javiera Cabrini",
@@ -32677,6 +33532,21 @@
 },
 "birth": 1200,
 "death": 1280
+},
+{
+"qid": "Q2597582",
+"name": "Alfonso Rodríguez Olmedo",
+"name_es": "Alfonso Rodríguez Olmedo",
+"desc": "Spanish Jesuit priest",
+"desc_es": "",
+"enwiki": "Alfonso Rodríguez Olmedo",
+"eswiki": "Alfonso Rodríguez Olmedo",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92146"
+},
+"birth": 1599,
+"death": 1628
 },
 {
 "qid": "Q245621",
@@ -33311,7 +34181,7 @@
 "qid": "Q80513",
 "name": "Cecilia",
 "name_es": "Cecilia de Roma",
-"desc": "Roman Catholic saint, martyr and patron saint of music",
+"desc": "Roman Catholic saint, martyr and patron saint of music (ca. 180 - ca. 200)",
 "desc_es": "santa cristiana y patrona de la música",
 "enwiki": "Cecilia of Rome",
 "eswiki": "Cecilia de Roma",
@@ -33473,21 +34343,6 @@
 },
 "birth": 629,
 "death": 698
-},
-{
-"qid": "Q347820",
-"name": "Severinus von Paris",
-"name_es": "Severino de París",
-"desc": "French monk",
-"desc_es": "",
-"enwiki": null,
-"eswiki": null,
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/78870"
-},
-"birth": 500,
-"death": null
 }
 ],
 "11-24": [
@@ -33732,6 +34587,21 @@
 "death": 1857
 },
 {
+"qid": "Q597965",
+"name": "Théophane Vénard",
+"name_es": "Teófano Vénard",
+"desc": "French missionary",
+"desc_es": "misionero francés",
+"enwiki": "Théophane Vénard",
+"eswiki": "Teófano Vénard",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/39380"
+},
+"birth": 1829,
+"death": 1861
+},
+{
 "qid": "Q441644",
 "name": "Eleutherius and Antia",
 "name_es": "Eleuterio y Antia de Roma",
@@ -33799,7 +34669,7 @@
 "qid": "Q235863",
 "name": "Genevieve of Paris",
 "name_es": "Genoveva",
-"desc": "Patron saint of Paris",
+"desc": "patron saint of Paris",
 "desc_es": "patrona de París",
 "enwiki": "Genevieve",
 "eswiki": "Genoveva de París",
@@ -33809,6 +34679,21 @@
 },
 "birth": 423,
 "death": 502
+},
+{
+"qid": "Q450316",
+"name": "Alypius the Stylite",
+"name_es": "Alypius the Stylite",
+"desc": "",
+"desc_es": "",
+"enwiki": "Alypius the Stylite",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/91581"
+},
+"birth": 700,
+"death": 700
 },
 {
 "qid": "Q705868",
@@ -33839,6 +34724,21 @@
 },
 "birth": 1177,
 "death": 1267
+},
+{
+"qid": "Q1318394",
+"name": "Humilis of Bisignano",
+"name_es": "Humilde de Bisignano",
+"desc": "",
+"desc_es": "",
+"enwiki": "Humilis of Bisignano",
+"eswiki": "Humilde de Bisignano",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90425"
+},
+"birth": 1582,
+"death": 1637
 },
 {
 "qid": "Q119289",
@@ -34042,6 +34942,21 @@
 "death": 320
 },
 {
+"qid": "Q200608",
+"name": "Ephrem the Syrian",
+"name_es": "Efrén de Siria",
+"desc": "Syriac saint, theologian and writer",
+"desc_es": "santo, teólogo y escritor siríaco",
+"enwiki": "Ephrem the Syrian",
+"eswiki": "Efrén de Siria",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/27700"
+},
+"birth": 306,
+"death": 373
+},
+{
 "qid": "Q250370",
 "name": "Brendan of Birr",
 "name_es": "Brendan of Birr",
@@ -34117,6 +35032,21 @@
 },
 "birth": 201,
 "death": 316
+},
+{
+"qid": "Q1281133",
+"name": "Tudwal",
+"name_es": "Tudwal",
+"desc": "Medieval Breton bishop, considered to be one of the seven founder saints of Brittany.",
+"desc_es": "",
+"enwiki": "Tudwal",
+"eswiki": "Tugdual",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92755"
+},
+"birth": 490,
+"death": 564
 },
 {
 "qid": "Q2706288",
@@ -34650,6 +35580,21 @@
 },
 "birth": 675,
 "death": 749
+},
+{
+"qid": "Q50803",
+"name": "Solus",
+"name_es": "Sola",
+"desc": "English monk and saint",
+"desc_es": "monje del Reino Unido",
+"enwiki": "Saint Solus",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92057"
+},
+"birth": 800,
+"death": 794
 },
 {
 "qid": "Q180797",
@@ -35235,7 +36180,7 @@
 "url": "https://www.santiebeati.it/dettaglio/93212"
 },
 "birth": 470,
-"death": 552
+"death": 563
 },
 {
 "qid": "Q1972421",
@@ -35299,6 +36244,21 @@
 }
 ],
 "12-13": [
+{
+"qid": "Q580706",
+"name": "Antiochus of Sulcis",
+"name_es": "Antíoco de Sulcis",
+"desc": "Christian martyr",
+"desc_es": "Mártir africano en Cerdeña",
+"enwiki": "Antiochus of Sulcis",
+"eswiki": "Antíoco de Sulcis",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/90511"
+},
+"birth": 95,
+"death": 127
+},
 {
 "qid": "Q183240",
 "name": "Lucy",
@@ -36293,7 +37253,7 @@
 "qid": "Q738752",
 "name": "Pope Theonas of Alexandria",
 "name_es": "Theonas de Alejandría",
-"desc": "Egyptian priest",
+"desc": "Patriarch of Alexandria from 282 to 300",
 "desc_es": "",
 "enwiki": "Pope Theonas of Alexandria",
 "eswiki": "Theonas de Alejandría",
@@ -36395,6 +37355,21 @@
 },
 "birth": 1119,
 "death": 1171
+},
+{
+"qid": "Q179935",
+"name": "Paul Chong Hasang",
+"name_es": "Paul Chong Hasang",
+"desc": "Korean Roman Catholic saint and martyr",
+"desc_es": "mártir coreano de la iglesia católica",
+"enwiki": "Paul Chong Hasang",
+"eswiki": "Pablo Chong Hasang",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/93403"
+},
+"birth": 1795,
+"death": 1839
 }
 ],
 "12-30": [
