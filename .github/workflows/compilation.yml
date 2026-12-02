@@ -1,9 +1,7 @@
 name: Monthly compilation
 on:
-  schedule:
-    # 15:07 UTC = 10–11 AM New York, after the day's 7:30 post. On the month's last day it makes that month;
-    # on the 1st–3rd it retries last month if it failed. Other days exit at once (compilation.due_month).
-    - cron: "7 15 28-31,1-3 * *"
+  # Off since 2026-12-01 (Luis: a compilation of Shorts won't bring long-form views). Was: cron "7 15 28-31,1-3 * *",
+  # the month's last day, retrying on the 1st–3rd. A manual run needs force (config compilation_from was removed).
   workflow_dispatch:
     inputs:
       month:

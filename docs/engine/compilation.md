@@ -1,5 +1,7 @@
 # Monthly compilation (`compilation.py`)
 
+**Off since 2026-12-01:** Luis decided a compilation of Shorts won't bring long-form views. The workflow has no schedule and `config.compilation_from` is gone; the code stays. November 2026 was never uploaded (it failed on invalid YouTube tags).
+
 *Moved out of `engine/CLAUDE.md` (2026-11-10) so it loads only when needed. Reliability rules stay in `engine/CLAUDE.md`.*
 
 - On a month's last day (after the 7:30 post) the month's **published** Shorts become one 16:9 video: each Short centred on its own blurred icon, saint name/feast on the left, monogram on the right; a "Saints of <Month>" title card and an end card (tagline + `youtube.footer`) over `assets/music/allsaints-2.mp3`. Chapters per saint, links to each saint's page, the disclosure, Spanish `localizations` when every episode has `es`. Custom thumbnail (five icons + month). No AI, ~1 min of runner time per saint.
