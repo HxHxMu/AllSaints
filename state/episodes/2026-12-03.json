@@ -1,8 +1,8 @@
 {
  "id": "2026-12-03",
  "date": "2026-12-03",
- "status": "approved",
- "updated": "2026-11-26T13:29:55+00:00",
+ "status": "published",
+ "updated": "2026-12-03T12:34:13+00:00",
  "saint": {
   "qid": "Q473131",
   "name": "Saint Cassian of Tangier",
@@ -295,7 +295,8 @@
    "Tánger",
    "Marruecos",
    "Mauritania Tingitana"
-  ]
+  ],
+  "slug": "casiano-de-tanger"
  },
  "books": [],
  "caption": "He was only the man who wrote things down, until the day he refused to.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint Francis Xavier, meet a court clerk of Tangier the world forgot.\n\nSaint Cassian of Tangier · Feast day: December 3\nAccording to the account of his passion, Cassian, a court recorder at Tangier, threw down his stylus rather than record the unjust death sentence of Marcellus the centurion, and was himself martyred.\n\nSaint Cassian, pray for us. 🕯\n\nKnow someone named Cassian? Send them their saint.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintcassian #stenographers",
@@ -306,5 +307,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-03/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-03/art.jpg"
  },
- "review_message_id": 299
+ "review_message_id": 299,
+ "slug": "cassian-of-tangier",
+ "published": {
+  "media_id": "18113595992577030",
+  "permalink": "https://www.instagram.com/reel/DgfIk-4yB7B/",
+  "location_id": null
+ },
+ "published_at": "2026-12-03T07:30-05:00",
+ "facebook": {
+  "id": "1146356255031149",
+  "url": "https://www.facebook.com/reel/1146356255031149/",
+  "published_at": "2026-12-03T07:32-05:00"
+ },
+ "threads": {
+  "id": "18031185521699752",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgfIzBPBWe-",
+  "published_at": "2026-12-03T07:33-05:00"
+ },
+ "youtube": {
+  "id": "hXMPMq0cR6o",
+  "url": "https://youtube.com/shorts/hXMPMq0cR6o",
+  "privacy": "public",
+  "published_at": "2026-12-03T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Africa"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Africa",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7715054519972874253",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-03T07:34-05:00"
+ }
 }
