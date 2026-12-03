@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "status": "review",
+ "updated": "2026-12-03T10:25:16+00:00",
+ "saint": {
+  "qid": "Q2067236",
+  "name": "Saint Edmund Gennings",
+  "display_name": "St. Edmund Gennings",
+  "dates": "c. 1566 – 1591",
+  "region": "London, England",
+  "feast": "December 10",
+  "martyr": true
+ },
+ "saint_pick": {
+  "qid": "Q2067236",
+  "name": "Edmund Gennings",
+  "links": 8,
+  "enwiki": "Edmund_Gennings",
+  "images": [
+   "Edmund%20Gennings.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "birth": 1567,
+  "death": 1591,
+  "lon": -0.112222222,
+  "lat": 51.519444444,
+  "selection_reason": "Edmund Gennings has a vivid, well-sourced story (a Lichfield Protestant who converted abroad, was ordained at Reims, returned to England, and was hanged on 10 December 1591 outside the Gray's Inn Lane house of his host Swithun Wells), and he is checkable against three Catholic references. Eulalia of Mérida shares her feast day, but she would repeat the Spanish virgin-martyr story of Leocadia the day before, and Edmund's feast day is the same date as his martyrdom.",
+  "catholic_veneration": "Canonized by Pope Paul VI on 25 October 1970 as one of the Forty Martyrs of England and Wales; listed in the Roman Martyrology on 10 December, and in the proper calendar for England and Wales."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Edmund Gennings",
+   "display_name": "St. Edmund Gennings",
+   "dates": "c. 1566 – 1591",
+   "region": "London, England",
+   "feast": "December 10",
+   "martyr": true
+  },
+  "portrait": "A young man in the plain Mass vestments of a sixteenth-century English priest, a white alb with a stole, standing in a simple stone-walled room. He holds a martyr's palm in one hand and a small chalice in the other, with a narrow leaded window glowing behind him.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "He searched London for a month to find his brother.",
+    "visual": "art",
+    "scene": "A young priest in plain dark Elizabethan traveling clothes walks a crowded London lane of timber-framed Tudor houses, searching the faces in the doorways and shopfronts. Behind him rise the spires of the city under a pale sky."
+   },
+   {
+    "role": "who",
+    "text": "Saint Edmund Gennings was a priest in sixteenth-century London.",
+    "visual": "map",
+    "lat": 51.52,
+    "lon": -0.12,
+    "place": "London · England"
+   },
+   {
+    "role": "story",
+    "text": "Raised Protestant in Lichfield, he followed his Catholic master abroad and was ordained in fifteen ninety.",
+    "visual": "art",
+    "scene": "A young man in a page's doublet stands beside an older Catholic gentleman at the door of a Gothic college chapel in northern France. A bishop lays hands on the kneeling young man in white vestments before a candlelit altar."
+   },
+   {
+    "role": "story",
+    "text": "He returned in secret, under the name Ironmonger. Most of his family was gone. One brother, John, was in London.",
+    "visual": "art",
+    "scene": "A traveler in plain cloak and hat steps from a small boat onto an English shore in grey morning light, with a modest harbor town of stone and timber houses behind him. He looks inland along the road."
+   },
+   {
+    "role": "story",
+    "text": "When he found him, John begged him to leave, afraid of being suspected.",
+    "visual": "art",
+    "scene": "Two brothers in Elizabethan dress face each other in a modest London room with a leaded window. The younger man raises a hand in anxious refusal while the priest listens quietly with open hands."
+   },
+   {
+    "role": "story",
+    "text": "In fifteen ninety-one, officers seized him while he said Mass at the house of Saint Swithun Wells. He was hanged at its door on the tenth of December.",
+    "visual": "art",
+    "scene": "Inside an upper room of a timber-framed London house, a priest in vestments stands at a small candlelit altar while a few lay worshippers kneel. At the doorway behind them, officers in Tudor dress enter, and the scene is solemn and without violence."
+   },
+   {
+    "role": "turn",
+    "text": "He offered Mass in a land that forbade it. His death moved John, who became Catholic and wrote his life. Love keeps searching, even when refused.",
+    "visual": "art",
+    "scene": "A man in plain dark seventeenth-century dress sits at a wooden desk in a quiet cell, writing by candlelight. Above him, in a gold-ground devotional image, the martyred priest in vestments holds a palm."
+   },
+   {
+    "role": "close",
+    "text": "Saint Edmund Gennings, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Gennings": "GEN-ings",
+   "Lichfield": "LITCH-feeld",
+   "Swithun": "SWITH-un",
+   "Ironmonger": "EYE-urn-mung-ger"
+  },
+  "caption_hook": "A priest came home in secret and searched London for the brother who did not want to be found.",
+  "summary": "Edmund Gennings, raised Protestant in Lichfield, became a Catholic priest, returned to Elizabethan England in secret, and was hanged in London in 1591, a death that brought his brother John to the faith.",
+  "youtube_title": "St. Edmund Gennings: The Priest Who Sought His Brother",
+  "hashtags": [
+   "#saintedmundgennings",
+   "#lichfield",
+   "#fortymartyrsofenglandandwales",
+   "#englishmartyrs",
+   "#catholicmartyr",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#allsaints",
+   "#saintsofinstagram",
+   "#catholicreels",
+   "#december10"
+  ],
+  "share_cta": "Know someone named Edmund? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Edmund Gennings was born in Lichfield, Staffordshire, around 1566 or 1567; most sources give 1567.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was raised in a Protestant family.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "As a teenager he became a page to the Catholic gentleman Richard Sherwood; when Sherwood left England to become a priest, Gennings followed.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He studied at the English College at Reims and was ordained a priest in 1590.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He returned to England under the assumed name Ironmonger.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He went to Lichfield to find his family and learned that most of them were dead or scattered, and that his younger brother John had gone to London.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He searched London for a month before finding John, who begged him to go away lest he himself be suspected.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The story of the search for John comes from John's own later account.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was seized while saying Mass in the house of Swithun Wells at Gray's Inn Lane, London, in 1591, and hanged outside the same house on 10 December 1591.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Swithun Wells, who had given him hospitality, was put to death immediately afterward; the Roman Martyrology names Swithun Wells a saint.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Priests trained abroad were condemned under Elizabethan law as traitors; there is no record that Edmund was convicted of violence or of any armed plot.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "It is reported that he called on Saint Gregory in prayer as he died.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "His brother John later became Catholic and a Franciscan, and his brother's biography was published in 1614 at Saint-Omer.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "John Gennings was a Franciscan, but Edmund was not.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was beatified in 1929 and canonized by Pope Paul VI on 25 October 1970 as one of the Forty Martyrs of England and Wales.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His feast is 10 December in the Roman Martyrology; the Forty Martyrs are kept on 25 October.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "A church in Willenhall, West Midlands, is dedicated to him, and a statue of him stands in Saint Etheldreda's Church in Ely Place, London.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The 1585 law made it a grave offence for priests ordained abroad to enter or remain in the kingdom.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Lichfield",
+   "London",
+   "Reims",
+   "Willenhall"
+  ],
+  "story": [
+   "Edmund Gennings was born in Lichfield, Staffordshire, in the middle years of the reign of Elizabeth I. Most sources give the year 1567, though one careful scholarly entry prefers 1566, so the date is not entirely settled. His family belonged to the religious world that took shape after England's break with Rome, and Edmund was raised a Protestant. Much of what we know of his boyhood comes from the life later published by his brother John. That account describes a thoughtful, serious boy drawn to prayer, but it was written long afterward and cannot be checked against other sources.",
+   "As a teenager Edmund entered the service of Richard Sherwood, a Catholic gentleman. The accounts differ on his exact age, placing it somewhere between about fourteen and sixteen. In Sherwood's household he saw the Catholic faith practised, and he was drawn to it. In Elizabethan England this was a costly choice, with real risks to a young man's livelihood and freedom. When Sherwood left England to become a priest, Edmund followed him abroad.",
+   "He went to the English College at Reims, which at that time trained priests for the Catholic mission to their homeland. The sources mention difficulties of health and a period of hard work, though they do not say more. He was ordained in 1590, still very young. Tradition holds that his age required a dispensation. Sources differ slightly on the place of his ordination, but all agree on the year.",
+   "Priests trained abroad were no ordinary parish clergy. A law of 1585 made it a grave offence for such a priest to enter or remain in the kingdom, and the state presented it as a measure against a threat to its security. Catholics saw in it a persecution of their religion. Edmund went back all the same, taking, according to the traditional biographies, the name Ironmonger. He would live among hidden rooms and depend on the hospitality of families who risked punishment for sheltering him.",
+   "One of the best-known stories of his life concerns his younger brother. Edmund had been cut off from his family by his conversion, and on his return he went to Lichfield to find them. He learned that most were dead or scattered, and that his brother John had gone to London. He followed, and searched the city for a whole month, going to every place where he thought John might be found. When he was nearly ready to give up, he found him. John, far from being persuaded, begged him to go away, for fear of being suspected himself. Edmund returned to France. The story rests chiefly on John's own later account, so the conversations should not be read as exact transcripts.",
+   "In 1591 Edmund came back to London. He and another priest, Polydore Plasden, were seized by Richard Topcliffe and his officers while Mass was being said in the house of Swithun Wells, near Gray's Inn Lane. The sources differ on the date of the arrest, and one gives 7 November. Edmund was hanged outside the door of that house on 10 December 1591, and Swithun Wells, the schoolmaster who had sheltered him, was put to death immediately afterward. Other Catholics who had helped priests died that day at Tyburn. Edmund was condemned as a traitor under the law, yet there is no record that he was convicted of violence or of any armed plot. He was a priest who had said Mass, and it is for this that the Church honors him as a martyr. It is reported that he called on Saint Gregory in prayer at the end.",
+   "His death changed the brother he had sought. John Gennings became a Catholic and later a Franciscan, and helped to rebuild the English Franciscan presence from abroad. In 1614, at Saint-Omer, he published the life of Edmund on which so much of this story depends. Edmund himself was a missionary priest and was never a Franciscan.",
+   "Edmund was beatified in 1929 and canonized by Pope Paul VI on 25 October 1970, as one of the Forty Martyrs of England and Wales. The Roman Martyrology remembers him with Swithun Wells on 10 December, and the Forty Martyrs together on 25 October. A Catholic church in Willenhall in the West Midlands bears his name, and a statue of him stands in Saint Etheldreda's Church in Ely Place, London."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Spoken beats checked line by line (128 words). Every claim is supported by sources 0 and 1. The brother story is told as in the sources, and the spoken beats make no unverified claims. No change needed.",
+   "Beat 7 scene showed John in a Franciscan habit while writing the 1614 life. The sources do not say when he joined the Franciscans (source 3 dates his Franciscan work to 1619). Changed to plain dark seventeenth-century dress.",
+   "Portrait described 'plain black Mass vestments' together with a white alb, which is contradictory and unsupported. Removed 'black'.",
+   "caption_hook implied Edmund crossed the sea in order to find John. The sources say he returned for the mission and sought his family at Lichfield, then John in London. Reworded.",
+   "Story: 'he was not accused of violence or of any plot' overstates source 1, which says there is no record that he was convicted of violence or a plot. Softened.",
+   "Story: 'secular priest' is not stated in the sources. Replaced with 'missionary priest', as in source 1."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Spoken text is unchanged at 128 words. Check that Gray's Inn (map pin at 51.52, -0.12) is acceptable for 'London'. Sources 0 and 3 disagree on where he was ordained (Soissons vs Reims) and on the arrest date, so the script avoids both."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2318,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 918,
+   "thinking": 646
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2095,
+   "cache_write": 8257,
+   "cache_read": 0,
+   "out": 13683,
+   "thinking": 9586
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4691,
+   "cache_write": 0,
+   "cache_read": 8257,
+   "out": 8064,
+   "thinking": 4539
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1842,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3060,
+   "thinking": 961
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Edmund Gennings",
+   "url": "https://en.wikipedia.org/wiki/Edmund_Gennings"
+  },
+  {
+   "title": "Santi e Beati: Edmund Gennings",
+   "url": "https://www.santiebeati.it/dettaglio/93228"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Edmund Gennings",
+   "url": "https://nominis.cef.fr/contenus/saint/9526/Saint-Edmond-Genings.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Edmund Gennings",
+   "url": "https://www.heiligenlexikon.de/BiographienE/Edmund_Genings.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 62.8,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Edmundo Gennings",
+  "display_name": "San Edmundo",
+  "region": "Londres, Inglaterra",
+  "dates": "c. 1566 – 1591",
+  "hook": "Un sacerdote regresó en secreto y recorrió Londres en busca del hermano que no quería ser encontrado.",
+  "summary": "Edmundo Gennings, criado como protestante en Lichfield, se hizo sacerdote católico, regresó en secreto a la Inglaterra isabelina y fue ahorcado en Londres en 1591; su muerte llevó a su hermano John a la fe.",
+  "story": [
+   "Edmundo Gennings nació en Lichfield, Staffordshire, en los años intermedios del reinado de Isabel I. La mayoría de las fuentes da el año 1567, aunque una entrada académica cuidadosa prefiere 1566, así que la fecha no está del todo establecida. Su familia pertenecía al mundo religioso que tomó forma tras la ruptura de Inglaterra con Roma, y Edmundo fue criado como protestante. Gran parte de lo que sabemos de su infancia procede de la vida publicada más tarde por su hermano John. Ese relato describe a un niño reflexivo y serio, inclinado a la oración, pero fue escrito mucho tiempo después y no puede contrastarse con otras fuentes.",
+   "Siendo adolescente, Edmundo entró al servicio de Richard Sherwood, un caballero católico. Los relatos difieren sobre su edad exacta, situándola entre unos catorce y dieciséis años. En la casa de Sherwood vio practicar la fe católica y se sintió atraído por ella. En la Inglaterra isabelina esta era una decisión costosa, con riesgos reales para el sustento y la libertad de un joven. Cuando Sherwood salió de Inglaterra para hacerse sacerdote, Edmundo lo siguió al extranjero.",
+   "Fue al Colegio Inglés de Reims, que en aquella época formaba sacerdotes para la misión católica en su patria. Las fuentes mencionan problemas de salud y un periodo de trabajo intenso, aunque no dicen más. Fue ordenado en 1590, todavía muy joven. Según la tradición, su edad requería una dispensa. Las fuentes difieren ligeramente en el lugar de su ordenación, pero todas coinciden en el año.",
+   "Los sacerdotes formados en el extranjero no eran clérigos parroquiales comunes. Una ley de 1585 convirtió en grave delito que esos sacerdotes entraran o permanecieran en el reino, y el Estado la presentó como una medida contra una amenaza a su seguridad. Los católicos vieron en ella una persecución de su religión. Aun así, Edmundo regresó, adoptando, según las biografías tradicionales, el nombre de Ironmonger. Viviría en habitaciones ocultas y dependería de la hospitalidad de familias que arriesgaban el castigo por darle refugio.",
+   "Uno de los episodios más conocidos de su vida se refiere a su hermano menor. La conversión de Edmundo lo había separado de su familia, y a su regreso fue a Lichfield para buscarlos. Supo que la mayoría había muerto o se había dispersado, y que su hermano John se había marchado a Londres. Lo siguió y recorrió la ciudad durante un mes entero, visitando todos los lugares donde pensaba que podría encontrarlo. Cuando estaba casi dispuesto a rendirse, lo halló. John, lejos de dejarse persuadir, le rogó que se marchara, por temor a ser sospechoso él mismo. Edmundo regresó a Francia. El relato descansa sobre todo en la posterior narración del propio John, por lo que las conversaciones no deben leerse como transcripciones exactas.",
+   "En 1591 Edmundo volvió a Londres. Él y otro sacerdote, Polydore Plasden, fueron apresados por Richard Topcliffe y sus oficiales mientras se celebraba la Misa en la casa de Swithun Wells, cerca de Gray's Inn Lane. Las fuentes difieren sobre la fecha del arresto, y una da el 7 de noviembre. Edmundo fue ahorcado frente a la puerta de aquella casa el 10 de diciembre de 1591, y Swithun Wells, el maestro de escuela que lo había amparado, fue ejecutado inmediatamente después. Otros católicos que habían ayudado a sacerdotes murieron ese mismo día en Tyburn. Edmundo fue condenado como traidor según la ley, pero no hay constancia de que fuera declarado culpable de violencia ni de conspiración armada alguna. Era un sacerdote que había celebrado la Misa, y por ello la Iglesia lo honra como mártir. Se cuenta que al final invocó en oración a San Gregorio.",
+   "Su muerte cambió al hermano al que había buscado. John Gennings se hizo católico y después franciscano, y ayudó a reconstruir desde el extranjero la presencia franciscana inglesa. En 1614, en Saint-Omer, publicó la vida de Edmundo, en la que descansa buena parte de esta historia. Edmundo, por su parte, fue sacerdote misionero y nunca fue franciscano.",
+   "Edmundo fue beatificado en 1929 y canonizado por el papa Pablo VI el 25 de octubre de 1970, como uno de los Cuarenta Mártires de Inglaterra y Gales. El Martirologio Romano lo recuerda junto a Swithun Wells el 10 de diciembre, y a los Cuarenta Mártires en conjunto el 25 de octubre. Una iglesia católica en Willenhall, en West Midlands, lleva su nombre, y una estatua suya se encuentra en la iglesia de Santa Etelreda, en Ely Place, Londres."
+  ],
+  "prayer": "San Edmundo Gennings, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Lichfield",
+   "Londres",
+   "Reims",
+   "Willenhall"
+  ]
+ },
+ "books": [],
+ "caption": "A priest came home in secret and searched London for the brother who did not want to be found.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Edmund Gennings · Feast day: December 10\nEdmund Gennings, raised Protestant in Lichfield, became a Catholic priest, returned to Elizabethan England in secret, and was hanged in London in 1591, a death that brought his brother John to the faith.\n\nSaint Edmund Gennings, pray for us. 🕯\n\nSave this to pray with again next December 10.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintedmundgennings #lichfield",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/art.jpg"
+ },
+ "review_message_id": 380
+}
