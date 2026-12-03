@@ -210,8 +210,12 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part3.mp4",
-  "status": "pending",
-  "playlist": "margaret-of-cortona"
+  "status": "posted",
+  "playlist": "margaret-of-cortona",
+  "posted": {
+   "id": "GPjUvdn3Lv0"
+  },
+  "posted_at": "2026-12-03T00:30+00:00"
  },
  {
   "id": "lots-margaret-part4-youtube",
@@ -644,8 +648,14 @@
   "message": "One Sunday she walked into church with a cord around her neck, and begged the town's forgiveness.\n\nLives of the Saints · St. Margaret of Cortona · Part III of VI: The Rope\nNext part tomorrow, 7:30 PM ET. Follow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part3.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part3-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18225346900346232",
+   "permalink": "https://www.instagram.com/reel/Dgd2LciSUXP/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-03T00:30+00:00"
  },
  {
   "id": "lots-margaret-part4-instagram",
