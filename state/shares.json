@@ -233,8 +233,12 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part4.mp4",
-  "status": "pending",
-  "playlist": "margaret-of-cortona"
+  "status": "posted",
+  "playlist": "margaret-of-cortona",
+  "posted": {
+   "id": "1iG5KMSUQAc"
+  },
+  "posted_at": "2026-12-04T00:30+00:00"
  },
  {
   "id": "lots-margaret-part5-youtube",
@@ -664,8 +668,14 @@
   "message": "Cortona whispered that her penance was for show. The friars made her wait three years.\n\nLives of the Saints · St. Margaret of Cortona · Part IV of VI: The Habit\nNext part tomorrow, 7:30 PM ET. Follow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part4.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part4-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18366470371221695",
+   "permalink": "https://www.instagram.com/reel/DggbE5yJmGY/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-04T00:30+00:00"
  },
  {
   "id": "lots-margaret-part5-instagram",
