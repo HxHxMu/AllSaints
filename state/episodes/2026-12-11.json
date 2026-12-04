@@ -1,0 +1,312 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "status": "review",
+ "updated": "2026-12-04T10:23:31+00:00",
+ "saint": {
+  "qid": "Q269696",
+  "name": "Saint Maravillas de Jesús",
+  "display_name": "St. Maravillas de Jesús",
+  "dates": "1891 – 1974",
+  "region": "Madrid, Spain",
+  "feast": "December 11",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q269696",
+  "name": "Maravillas de Jesús",
+  "links": 15,
+  "enwiki": "Mar%C3%ADa_de_las_Maravillas_de_Jes%C3%BAs",
+  "images": [
+   "Saint%20Maravillas%20de%20Jes%C3%BAs%20-%20Catedral%20de%20la%20Almudena.JPG"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Maravillas de Jesús",
+  "birth": 1891,
+  "death": 1974,
+  "lon": -3.716666666,
+  "lat": 40.3,
+  "selection_reason": "Maravillas de Jesús, a Spanish Carmelite reformer canonized in 2003, has a vivid and well-documented story (founding Carmels in Spain, including through the Civil War) and the strongest Catholic sourcing (Dicastery for the Causes of Saints, Santi e Beati), whereas the other candidates are thinly sourced, not Catholic, or only Orthodox.",
+  "catholic_veneration": "Canonized by Pope John Paul II on 4 May 2003; her feast on 11 December is in the Roman Martyrology and the Carmelite calendar."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Maravillas de Jesús",
+   "display_name": "St. Maravillas de Jesús",
+   "dates": "1891 – 1974",
+   "region": "Madrid, Spain",
+   "feast": "December 11",
+   "martyr": false
+  },
+  "portrait": "A Discalced Carmelite nun in a brown habit and scapular, a white mantle, and a black veil over a white wimple, standing and facing the viewer with a plain wooden crucifix held to her chest. Behind her rises the bare hill of Cerro de los Ángeles under a pale Castilian sky, with a stone monument to the Sacred Heart and a simple monastery below.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Over thirty-five years, she slept three hours a day, seated on the floor.",
+    "visual": "art",
+    "scene": "A Carmelite nun in a brown habit and black veil sits on the bare floor of a whitewashed monastery cell. Her head rests against the edge of a plain bed, and a small crucifix hangs on the wall above a single candle."
+   },
+   {
+    "role": "who",
+    "text": "Maravillas de Jesús was a twentieth-century Carmelite nun from Madrid, Spain.",
+    "visual": "map",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "place": "Madrid · Spain"
+   },
+   {
+    "role": "story",
+    "text": "Her father was Spain's ambassador to the Holy See. In nineteen nineteen, she entered the Carmel of El Escorial.",
+    "visual": "art",
+    "scene": "A young woman in early twentieth-century Spanish dress stands at the door of the grey granite monastery of El Escorial. Carmelite nuns in brown habits and white mantles welcome her at the threshold."
+   },
+   {
+    "role": "story",
+    "text": "In nineteen twenty-four, she went with three sisters to Cerro de los Ángeles, the center of the Iberian peninsula. There, beside a monument to the Sacred Heart, she founded a new monastery.",
+    "visual": "art",
+    "scene": "Four Carmelite nuns in brown habits and white mantles climb a bare hill on the Castilian plain. Ahead of them stands a tall stone monument crowned by a statue of Christ with open arms."
+   },
+   {
+    "role": "story",
+    "text": "In July nineteen thirty-six, civil war forced the sisters from their monastery. They could return only three years later.",
+    "visual": "art",
+    "scene": "A small group of Carmelite nuns in habits and dark cloaks leaves the monastery gate at dusk, carrying a few bundles. Behind them the monastery and the hilltop monument stand quiet against the evening sky."
+   },
+   {
+    "role": "turn",
+    "text": "She went on to found ten more Carmels. Though enclosed, she helped found schools and build homes for the poor. Prayer and charity can share one heart.",
+    "visual": "art",
+    "scene": "A Carmelite nun in a brown habit and black veil stands among poor families outside a row of small new prefabricated houses in the Spanish countryside, handing a key to a mother with her children. A simple church is rising in the background."
+   },
+   {
+    "role": "close",
+    "text": "Saint Maravillas de Jesús, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Maravillas": "Mah-rah-VEE-yahs",
+   "Escorial": "Es-ko-ree-AHL",
+   "Cerro": "SEH-rro",
+   "Ángeles": "AHN-hel-es"
+  },
+  "caption_hook": "She prayed for decades on three hours of sleep, and helped build homes for the poor.",
+  "summary": "Maravillas de Jesús was a Spanish Carmelite nun who founded monasteries across Spain, led her sisters through the Civil War, and joined a hidden life of prayer to practical charity for the poor.",
+  "youtube_title": "St. Maravillas de Jesús: The Carmelite Who Slept Sitting Up",
+  "hashtags": [
+   "#saintmaravillasdejesus",
+   "#cerrodelosangeles",
+   "#carmelite",
+   "#discalcedcarmelites",
+   "#teresianreform",
+   "#spain",
+   "#madrid",
+   "#catholicsaints",
+   "#saintoftheday",
+   "#canonized2003",
+   "#catholic",
+   "#allsaints"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "For more than thirty-five years she slept only three hours a day, dressed and seated on the floor with her head resting on the bed, as a penance.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Maravillas was born in Madrid in 1891; her father, Luis Pidal y Mon, was Spain's ambassador to the Holy See.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She entered the Discalced Carmelite monastery of El Escorial in 1919.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1924 she left El Escorial with three sisters and founded a Carmelite monastery at Cerro de los Ángeles, beside the monument to the Sacred Heart.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Cerro de los Ángeles is the geographic center of the Iberian peninsula.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On 22 July 1936, because of the Spanish revolution, she and her sisters were forced to leave the monastery; the monastery reopened in May 1939.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "After the persecution she founded ten more Carmelite convents, restoring places tied to Saint Teresa and Saint John of the Cross.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Though she kept the enclosure, she promoted schools for children without them, sixteen prefabricated houses for families living in shacks, and a neighborhood of 200 homes with a church at Perales del Río.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her contemplative life and enclosure did not stop her from answering people's needs and promoting social and charitable works.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was beatified on 10 May 1998 and canonized by John Paul II in Madrid on 4 May 2003.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her feast day is 11 December, the day she died in 1974 at La Aldehuela.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Eight of her sisters founded a Carmelite monastery at Kottayam in India in 1933; her superiors prevented her from going herself.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her motto was: What God wants, as God wants, when God wants.",
+    "source": 4,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Cerro de los Ángeles",
+   "El Escorial",
+   "La Aldehuela",
+   "Madrid",
+   "Las Batuecas"
+  ],
+  "story": [
+   "María Maravillas Pidal y Chico de Guzmán was born in Madrid on 4 November 1891, into a deeply Christian family. Her father, Luis Pidal y Mon, the second Marquis of Pidal, was at that time Spain's ambassador to the Holy See. She was baptized in the church of San Sebastián in Madrid. From childhood she wished to give herself to God, and in her youth she devoted herself to helping people in need.",
+   "She was drawn to the spirituality of Saint Teresa of Jesus and Saint John of the Cross, and to a deep love of the Virgin Mary. On 12 October 1919 she entered the Discalced Carmelite monastery of El Escorial, near Madrid, taking the name Maravillas de Jesús. She made her vows on 7 May 1921. In those early years she found the humble, hidden life she had longed for.",
+   "In 1923, while still in temporary vows, she felt called several times to found a Carmel at Cerro de los Ángeles, near Getafe. The hill is the geographic center of the Iberian peninsula. There, in 1919, King Alfonso XIII had inaugurated a monument to the Sacred Heart of Jesus and consecrated Spain to it. On 19 May 1924, in obedience to her superiors, she left El Escorial with three sisters and founded the monastery beside the monument. In 1926 the bishop of Madrid named her its first prioress. She led the community with both strength and gentleness, in complete fidelity to Saint Teresa, with a deep contemplative ideal and a great apostolic spirit.",
+   "Her love of the Cross was great. As a penance, for more than thirty-five years she slept only three hours a day, dressed and seated on the floor with her head resting against the bed. Her monastery lived in remarkable poverty, supported by its own work. Her motto was: What God wants, as God wants, when God wants.",
+   "In 1933 eight of her sisters founded a cloistered monastery at Kottayam, in India. She wished to go herself, but her superiors did not allow it. Then came the Spanish Civil War. On 22 July 1936 she and all the sisters were forced to leave their monastery in a time of hatred for anything to do with religion. They were first received by French Ursuline sisters in Getafe, then found shelter in a house in Madrid. Later they traveled by way of Valencia, Barcelona, Port-Bou and Lourdes to the other side of Spain, and settled at Las Batuecas, an ancient Carmelite hermitage near Salamanca. The Vatican's biography later said that during the persecution she shone with fortitude, serenity and trust in the Lord.",
+   "In May 1939 the monastery at Cerro de los Ángeles reopened, and from it the Carmelite spirit spread again across Spain. Many young women came, drawn by her strong and motherly character. New houses followed, including Mancera and Duruelo, places tied to Saint John of the Cross, then Cabrera, Arenas de San Pedro, Córdoba, Aravaca, La Aldehuela and Málaga. In 1966 she restored the Monastery of the Incarnation in Ávila and the house of Saint Teresa. She also sent three sisters to Cuenca, in Ecuador. People called her the Saint Teresa of Jesus of the twentieth century.",
+   "Her cloister never closed her heart to the poor. She promoted schools for children without them at Ventorro, and in 1969 handed over sixteen prefabricated houses to families living in shacks. Between 1972 and 1974 she helped build a neighborhood of 200 homes, with a church and social works, at Perales del Río, working with the local parish priest. In 1972 the Holy See approved the Association of Saint Teresa, which she had formed for her monasteries and which took up social initiatives. She was its president.",
+   "From 1961 she lived at the monastery of La Aldehuela, in great poverty, guiding her many monasteries with a mother's word and her own example. After pneumonia on Good Friday of 1967 she grew steadily weaker, though she never spared herself in keeping the Rule. She died there on 11 December 1974. Her last words were: What joy to die a Carmelite! Her body rests in the very poor chapel of the monastery. John Paul II beatified her on 10 May 1998 and canonized her in Madrid on 4 May 2003, only twenty-nine years after her death."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story paragraph 5 attributed 'heroic faith, serenity and trust' to John Paul II as a description of how she met the war. The sources say two separate things. The Vatican biography says that during the persecution she shone with fortitude, serenity and trust. The homily speaks of her heroic faith across her whole life. Reworded to match the Vatican biography.",
+   "The 'who' beat says she is from Madrid, but the map pinned Cerro de los Ángeles in Getafe. Moved the pin to Madrid, her birthplace, so the line and the map agree.",
+   "Turn beat said she 'helped build schools'. The source says she promoted the founding of schools at Ventorro, and that she built homes. Changed to 'helped found schools and build homes'. The script is now 128 words.",
+   "caption_hook said she 'built homes for the poor'. Changed to 'helped build', since the sources say she helped, working with a parish priest and others."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Sources disagree on the date of the Cerro de los Ángeles foundation: 1924 in the Catholic references, 1926 in the Heiligenlexikon. The script follows 1924. Also check that the 'Over thirty-five years' hook reads as 'more than'; the sources say 'more than thirty-five years'."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1790,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 586,
+   "thinking": 380
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2032,
+   "cache_write": 11520,
+   "cache_read": 0,
+   "out": 9119,
+   "thinking": 5284
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4519,
+   "cache_write": 0,
+   "cache_read": 11520,
+   "out": 7431,
+   "thinking": 4696
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1979,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3176,
+   "thinking": 1042
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: María de las Maravillas de Jesús",
+   "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_de_las_Maravillas_de_Jes%C3%BAs"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Maravillas de Jesús",
+   "url": "https://www.causesanti.va/it/santi-e-beati/maria-maravillas-de-jesus.html"
+  },
+  {
+   "title": "Santi e Beati: Maravillas de Jesús",
+   "url": "https://www.santiebeati.it/dettaglio/91489"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Maravillas de Jesús",
+   "url": "https://nominis.cef.fr/contenus/saint/10224/Sainte-Maria-Maravillas-de-Jes%FAs.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Maravillas de Jesús",
+   "url": "https://www.heiligenlexikon.de/BiographienM/Maria_Wundern_Jesu.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 62.3,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Maravillas de Jesús",
+  "display_name": "Santa Maravillas",
+  "region": "Madrid, España",
+  "dates": "1891 – 1974",
+  "hook": "Oró durante décadas con apenas tres horas de sueño y ayudó a construir viviendas para los pobres.",
+  "summary": "Maravillas de Jesús fue una monja carmelita española que fundó monasterios por toda España, guió a sus hermanas durante la guerra civil y unió una vida oculta de oración a la caridad práctica con los pobres.",
+  "story": [
+   "María Maravillas Pidal y Chico de Guzmán nació en Madrid el 4 de noviembre de 1891, en el seno de una familia profundamente cristiana. Su padre, Luis Pidal y Mon, segundo marqués de Pidal, era entonces embajador de España ante la Santa Sede. Fue bautizada en la iglesia de San Sebastián de Madrid. Desde la infancia deseó entregarse a Dios y, en su juventud, se dedicó a ayudar a las personas necesitadas.",
+   "Sintió atracción por la espiritualidad de Santa Teresa de Jesús y San Juan de la Cruz, así como por un profundo amor a la Virgen María. El 12 de octubre de 1919 ingresó en el monasterio de Carmelitas Descalzas de El Escorial, cerca de Madrid, y tomó el nombre de Maravillas de Jesús. Emitió sus votos el 7 de mayo de 1921. En aquellos primeros años encontró la vida humilde y oculta que tanto había anhelado.",
+   "En 1923, aún con votos temporales, sintió varias veces la llamada a fundar un Carmelo en el Cerro de los Ángeles, cerca de Getafe. La colina es el centro geográfico de la península ibérica. Allí, en 1919, el rey Alfonso XIII había inaugurado un monumento al Sagrado Corazón de Jesús y había consagrado España a él. El 19 de mayo de 1924, en obediencia a sus superiores, salió de El Escorial con tres hermanas y fundó el monasterio junto al monumento. En 1926 el obispo de Madrid la nombró su primera priora. Dirigió la comunidad con fortaleza y dulzura, en plena fidelidad a Santa Teresa, con un profundo ideal contemplativo y un gran espíritu apostólico.",
+   "Su amor a la cruz era grande. Como penitencia, durante más de treinta y cinco años durmió solo tres horas al día, vestida y sentada en el suelo, con la cabeza apoyada contra la cama. Su monasterio vivía en una pobreza notable, sostenido por su propio trabajo. Su lema era: Lo que Dios quiere, como Dios quiere, cuando Dios quiere.",
+   "En 1933 ocho de sus hermanas fundaron un monasterio de clausura en Kottayam, en la India. Ella deseaba ir también, pero sus superiores no lo permitieron. Después llegó la guerra civil española. El 22 de julio de 1936, en una época de odio hacia todo lo relacionado con la religión, ella y todas las hermanas se vieron obligadas a abandonar su monasterio. Primero fueron acogidas por religiosas ursulinas francesas en Getafe y luego encontraron refugio en una casa de Madrid. Más tarde viajaron por Valencia, Barcelona, Port-Bou y Lourdes hasta el otro lado de España, y se establecieron en Las Batuecas, antigua ermita carmelita cerca de Salamanca. La biografía publicada por el Vaticano afirma después que, durante la persecución, resplandeció por su fortaleza, serenidad y confianza en el Señor.",
+   "En mayo de 1939 reabrió el monasterio del Cerro de los Ángeles, y desde allí el espíritu carmelita volvió a extenderse por España. Muchas jóvenes llegaron, atraídas por su carácter firme y maternal. Siguieron nuevas casas, entre ellas Mancera y Duruelo, lugares vinculados a San Juan de la Cruz, y después Cabrera, Arenas de San Pedro, Córdoba, Aravaca, La Aldehuela y Málaga. En 1966 restauró el Monasterio de la Encarnación de Ávila y la casa de Santa Teresa. También envió tres hermanas a Cuenca, en Ecuador. La gente la llamaba la Santa Teresa de Jesús del siglo XX.",
+   "Su clausura nunca cerró su corazón a los pobres. Promovió escuelas para niños sin recursos en Ventorro y, en 1969, entregó dieciséis casas prefabricadas a familias que vivían en chabolas. Entre 1972 y 1974 ayudó a construir un barrio de 200 viviendas, con una iglesia y obras sociales, en Perales del Río, en colaboración con el párroco local. En 1972 la Santa Sede aprobó la Asociación Santa Teresa, que ella había formado para sus monasterios y que asumió iniciativas sociales. Fue su presidenta.",
+   "Desde 1961 vivió en el monasterio de La Aldehuela, en gran pobreza, guiando a sus numerosos monasterios con la palabra de una madre y con su propio ejemplo. Tras una neumonía el Viernes Santo de 1967, se fue debilitando poco a poco, aunque nunca dejó de exigirse en la observancia de la Regla. Murió allí el 11 de diciembre de 1974. Sus últimas palabras fueron: ¡Qué alegría morir carmelita! Su cuerpo descansa en la capilla, muy sencilla, del monasterio. Juan Pablo II la beatificó el 10 de mayo de 1998 y la canonizó en Madrid el 4 de mayo de 2003, solo veintinueve años después de su muerte."
+  ],
+  "prayer": "Santa Maravillas de Jesús, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Cerro de los Ángeles",
+   "El Escorial",
+   "La Aldehuela",
+   "Madrid",
+   "Las Batuecas"
+  ]
+ },
+ "books": [],
+ "caption": "She prayed for decades on three hours of sleep, and helped build homes for the poor.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Maravillas de Jesús · Feast day: December 11\nMaravillas de Jesús was a Spanish Carmelite nun who founded monasteries across Spain, led her sisters through the Civil War, and joined a hidden life of prayer to practical charity for the poor.\n\nSaint Maravillas de Jesús, pray for us. 🕯\n\nHad you ever heard of St. Maravillas de Jesús before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintmaravillasdejesus #cerrodelosangeles",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/art.jpg"
+ },
+ "review_message_id": 391
+}
