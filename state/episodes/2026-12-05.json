@@ -1,8 +1,8 @@
 {
  "id": "2026-12-05",
  "date": "2026-12-05",
- "status": "approved",
- "updated": "2026-11-28T14:21:37+00:00",
+ "status": "published",
+ "updated": "2026-12-05T12:33:40+00:00",
  "saint": {
   "qid": "Q316440",
   "name": "Saint Sabas",
@@ -322,7 +322,8 @@
    "Jerusalén",
    "Desierto de Judea",
    "Capadocia"
-  ]
+  ],
+  "slug": "sabas"
  },
  "books": [],
  "caption": "A boy of eight chose the monastery. Fifteen centuries later, his desert community still stands.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Sabas · Feast day: December 5\nSaint Sabas entered a monastery as a child, became a hermit and founded the Great Lavra, today's Mar Saba, then defended the faith before emperors.\n\nSilence with God makes room for everyone else. Saint Sabas, pray for us. 🕯\n\nHad you ever heard of St. Sabas before today?\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintsabas #marsaba",
@@ -333,5 +334,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-05/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-05/art.jpg"
  },
- "review_message_id": 319
+ "review_message_id": 319,
+ "slug": "sabas",
+ "published": {
+  "media_id": "18132362396513381",
+  "permalink": "https://www.instagram.com/reel/DgkSJN_sx-c/",
+  "location_id": null
+ },
+ "published_at": "2026-12-05T07:30-05:00",
+ "facebook": {
+  "id": "1684353059767342",
+  "url": "https://www.facebook.com/reel/1684353059767342/",
+  "published_at": "2026-12-05T07:32-05:00"
+ },
+ "threads": {
+  "id": "18424571791158438",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgkSVmghhaf",
+  "published_at": "2026-12-05T07:32-05:00"
+ },
+ "youtube": {
+  "id": "GPchxhEg1y4",
+  "url": "https://youtube.com/shorts/GPchxhEg1y4",
+  "privacy": "public",
+  "published_at": "2026-12-05T07:32-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of the Middle East"
+  ],
+  "playlists_done": true
+ },
+ "continent": "the Middle East",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7715796862690805774",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-05T07:33-05:00"
+ }
 }
