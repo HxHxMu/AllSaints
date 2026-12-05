@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-12",
+ "date": "2026-12-12",
+ "status": "review",
+ "updated": "2026-12-05T10:25:29+00:00",
+ "saint": {
+  "qid": "Q2381253",
+  "name": "Saint Corentin of Quimper",
+  "display_name": "St. Corentin of Quimper",
+  "dates": "traditionally fifth century (uncertain)",
+  "region": "Quimper, Brittany, France",
+  "feast": "December 12",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q2381253",
+  "name": "Corentin of Quimper",
+  "links": 15,
+  "enwiki": "Corentin_of_Quimper",
+  "images": [
+   "Saint%20Corentin.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Saint Corentin",
+  "birth": 375,
+  "death": 460,
+  "lon": -4.097777777,
+  "lat": 47.995833333,
+  "selection_reason": "Corentin of Quimper is a securely venerated pre-congregation saint, and his story is vivid: a Breton hermit whose daily meal was a single miraculous fish, who was drawn out of solitude by King Gradlon to become Quimper's first bishop. He also differs in region and era from the recent German-bishop and French entries, though his legends come from late sources and Santi e Beati is the only checkable reference listed.",
+  "catholic_veneration": "Saint, commemorated on 12 December in the Roman Martyrology as first bishop of Quimper; patron of Cornouaille and Quimper diocese, one of the seven founding saints of Brittany.",
+  "major_feast": "the feast of Our Lady of Guadalupe",
+  "feast_link": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Corentin of Quimper",
+   "display_name": "St. Corentin of Quimper",
+   "dates": "traditionally fifth century (uncertain)",
+   "region": "Quimper, Brittany, France",
+   "feast": "December 12",
+   "martyr": false
+  },
+  "portrait": "A bishop in a green cope and pallium with a mitre, holding a pastoral staff in one hand and a single whole fish in the other. Behind him, a quiet Breton woodland with a small spring and the rounded hill of the Ménez-Hom under a gold sky.",
+  "feast_line": "On the feast of Our Lady of Guadalupe, meet a Breton hermit and first bishop the world forgot.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition holds a hermit's daily fish grew whole again after every meal.",
+    "visual": "art",
+    "scene": "A bearded hermit in a plain brown robe kneels beside a clear forest spring in Brittany, holding a knife and a fish that is still alive in the water. Ancient oaks and a small thatched hut stand behind him."
+   },
+   {
+    "role": "who",
+    "text": "Saint Corentin, traditionally of the fifth century, lived near Plomodiern, in Brittany.",
+    "visual": "map",
+    "lat": 48.2017,
+    "lon": -4.265,
+    "place": "Plomodiern · Brittany"
+   },
+   {
+    "role": "story",
+    "text": "According to tradition, he lived in the woods beneath the Ménez-Hom, a man of prayer and welcome.",
+    "visual": "art",
+    "scene": "A hermit in a simple robe stands praying before a small wooden hut at the edge of a Breton forest. A rounded hill rises behind the trees, with a spring and a worn path beside him."
+   },
+   {
+    "role": "story",
+    "text": "The old Life tells of a spring beside his home, and of many guests fed from little.",
+    "visual": "art",
+    "scene": "The hermit sits at a rough outdoor table by a spring, serving a small portion of fish to several travelers in early medieval Breton dress. A single fish is visible in the water beside them."
+   },
+   {
+    "role": "story",
+    "text": "In that Life, King Gradlon, lost while hunting, is welcomed and fed by him.",
+    "visual": "art",
+    "scene": "A crowned king in a fur-trimmed tunic dismounts from his horse before the hermit's hut, with hunting hounds beside him. The hermit offers him food with open hands, in a dim Breton forest."
+   },
+   {
+    "role": "story",
+    "text": "The Life says the king, struck by his holiness, helped make him bishop of Quimper. The king gave a royal building for the new church.",
+    "visual": "art",
+    "scene": "The hermit, now vested as a bishop with a mitre and staff, stands before a king and a gathering of clergy. Behind them rises a modest early medieval church with a timber and stone hall, beside the river at Quimper."
+   },
+   {
+    "role": "turn",
+    "text": "Tradition says he never fully left the hermit's way, moving between his people and solitude.",
+    "visual": "art",
+    "scene": "A bishop in green vestments walks alone from a small church toward a quiet forest path, his staff in hand. Behind him a few villagers watch from the church door in early medieval Breton dress."
+   },
+   {
+    "role": "close",
+    "text": "A shared meal can become holy ground. Saint Corentin, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Corentin": "Kor-an-TAN",
+   "Quimper": "kam-PAIR",
+   "Plomodiern": "Plo-mo-DYERN",
+   "Gradlon": "GRAD-lon",
+   "Ménez-Hom": "May-nez-OM",
+   "Brittany": "BRIT-ta-nee"
+  },
+  "caption_hook": "A hermit, a fish, and a king who lost his way in the woods.",
+  "summary": "Saint Corentin, remembered as the first bishop of Quimper, is known in Breton tradition as a hermit of prayer and welcome whom King Gradlon drew out of the woods to lead a church.",
+  "youtube_title": "Saint Corentin: The Legend of the Hermit's Fish",
+  "hashtags": [
+   "#saintcorentin",
+   "#quimper",
+   "#brittany",
+   "#breton",
+   "#plomodiern",
+   "#cornouaille",
+   "#hermit",
+   "#firstbishop",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#sevensaintsofbrittany",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone who loves seafood? Corentin is their patron. Send them their saint.",
+  "claims": [
+   {
+    "claim": "Corentin is venerated as the first bishop of Quimper, and the Roman Martyrology commemorates him on December 12.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His feast day is December 12.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The precise chronology of his life is uncertain; no contemporary documents survive, and placing him in the fifth century cannot be treated as an established dating.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Corentin is counted among the seven founding saints of Brittany.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Armorican Cornouaille should not be confused with British Cornwall.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The seven founding saints are not proof that the seven were contemporaries or acted as an organized college.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to the Life, Corentin lived as a hermit in the woods near the Ménez-Hom, in the area of present-day Plomodiern.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He appears in tradition as a man of prayer and hospitality.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Legend says a fish presented itself in a fountain near his home, and the piece he cut for his meal regrew; otherwise he fed on herbs and roots from the forest.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The Life tells that the fish provided a portion each day and returned whole, and that many guests were fed from an apparently insufficient food.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Local ecclesial tradition has interpreted the fish in relation to the Eucharist; this reading does not prove the miracle's historicity.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "According to the Life, King Gradlon, lost during a hunt, was welcomed and fed by Corentin.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The king, struck by his holiness, favored his elevation to bishop and provided a royal building for the church of Quimper.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Gradlon gave him a palace on the site where Quimper Cathedral now stands.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Some accounts say Corentin went to Tours to be consecrated by Martin of Tours, accompanied by his disciples Guénolé and Tudy; these accounts face chronological difficulties.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Written evidence for the history of the city of Quimper becomes substantial only from the eleventh century, and a thirteenth-century Life projects the city's origins into Gradlon's time.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Tradition describes Corentin as a pastor who did not wholly abandon the hermit's ideal after becoming bishop; no authentic episcopal acts or letters survive.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In the Breton legend of the city of Ys, Corentin appears as the saint who warned King Gradlon; this is not direct testimony about his life.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The tie between Corentin and the legend of the drowned city of Ys is not direct testimony about his life.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After his death he was buried in front of the altar of Quimper Cathedral.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "King Philippe Auguste dedicated an abbey to him in 1201, near Mantes.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "A church at Cury in Cornwall is dedicated to him.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The cathedral of Quimper bears his name and keeps the memory of relics returned in the seventeenth century.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Latin Lives of Corentin were composed centuries after the events, generally between the twelfth and thirteenth centuries.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "François Plaine published hagiographic material on Corentin in 1886.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A calendar in an Angers manuscript dated 897 records a Saint Corentin on May 1; its identification with the later celebrations needs caution.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Corentin is patron of the diocese of Quimper and of Cornouaille, and is also called patron of seafood.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He is shown with a fish, a pastoral staff, a mitre, a cope and a pallium.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Quimper",
+   "Cornouaille",
+   "seafood"
+  ],
+  "places": [
+   "Quimper",
+   "Plomodiern",
+   "Ménez-Hom",
+   "Cornouaille",
+   "Brittany"
+  ],
+  "story": [
+   "In the far west of Brittany, the cathedral of Quimper still bears the name of Saint Corentin. The Roman Martyrology remembers him on December 12 in a single line: at Quimper in Brittany, Saint Corentin, venerated as the first bishop of this city. Almost everything else about him comes to us through tradition, and the Church is honest about that.",
+   "Even the dates are uncertain. No documents from his own time survive. Many popular accounts place him in the fifth century, and some give a death around the middle of that century, but this cannot be treated as an established dating. A tradition links him to a council at Angers in 453, yet that alone does not prove he took part in it. So we meet him as the Church has long remembered him, not as a figure whose years can be fixed on a calendar.",
+   "He belongs to the land called Cornouaille, on the Breton side of the Channel. It should not be confused with Cornwall in Britain, though the two shores shared a good deal of religious memory across the sea. Corentin is counted among the seven founding saints of Brittany, with Tugdual, Paterne, Samson, Pol of Léon, Malo and Brieuc. The pilgrimage called the Tro Breiz, the tour of Brittany, links their cities. Scholars caution that the grouping does not mean the seven lived at the same time or worked as one body.",
+   "According to the old Life, Corentin first lived as a hermit in the woods beneath the Ménez-Hom, in the area of present-day Plomodiern. It is a country of springs, heights and quiet places. There he appears as a man of prayer and hospitality. The best-known story tells that a fish came to a fountain near his home. He cut a small piece for his meal, and the fish was whole again. In that account, he otherwise ate herbs and roots from the forest. The Life adds that many guests were fed from what seemed too little. Storytellers have read this as a sign of providence, simple living and welcome, and local tradition has also seen in the fish a pointer to the Eucharist. These are meanings handed down with the story, not proof that it happened.",
+   "The Life then tells of King Gradlon, who lost his way while hunting and was welcomed and fed by the hermit. Struck by his holiness, the king helped bring about his election as bishop and gave a royal building for the church of Quimper. Other accounts say Corentin was sent to Tours to be consecrated by Martin of Tours, with his disciples Guénolé and Tudy at his side. Historians point out real chronological difficulties here. Written evidence for the city of Quimper becomes solid only from the eleventh century, and the Life that places its beginnings in Gradlon's day was written long after. The king of legend may also gather the memory of several people from different times.",
+   "Tradition describes Corentin as a bishop who never wholly gave up the hermit's way. He is pictured moving between the care of his people and the silence of solitude. No letters or official acts from him survive, so we cannot follow his daily work. Breton legend also places him in the story of the drowned city of Ys, as a saint who warned King Gradlon, but that tale is part of Breton storytelling and tells us nothing certain about his life.",
+   "After his death he was buried, tradition says, before the altar of the cathedral at Quimper. In 1201 King Philippe Auguste dedicated an abbey to him near Mantes, and a church at Cury in Cornwall also bears his name. A calendar from Angers dated 897 names a Saint Corentin on May 1, so the devotion is old, though how that entry relates to the later feast is uncertain. The cathedral still keeps the memory of relics returned in the seventeenth century. He is patron of the diocese of Quimper and of Cornouaille, and is also called the patron of seafood. In sacred art he holds a fish, with the staff, mitre and pallium of a bishop. The picture says what the stories mean: a life of simple food, open doors and a table shared with strangers."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Spoken beat 6 stated the king making Corentin bishop and giving a royal building as plain fact. Source 1 gives this only as the Life's narrative, and says the history of Quimper's episcopate is later and uncertain. Added 'The Life says' attribution (script is now about 124 words).",
+   "Portrait described a 'chasuble'. Source 1's iconography lists the piviale (cope), so changed it to cope.",
+   "youtube_title presented the regrowing fish as fact and used 'St.'. Reworded it as a legend and wrote 'Saint'.",
+   "dates field 'fl. fifth century' implied a firmer dating than the sources allow (Source 1: not an established dating). Marked it as traditional and uncertain.",
+   "Story paragraph 3 named 'Pol Aurelian' and 'Paternus', which are not the forms in Source 0 (Pol de Léon, Paterne de Vannes). Changed to the sourced names.",
+   "Story paragraph 4 cited 'Wikipedia's account' in public text and said he ate 'only' herbs and roots. Source 0 says 'otherwise'. Reworded without naming Wikipedia and dropped 'only'.",
+   "Checked and found fine: map pin at Plomodiern, Saint title (venerated as first bishop, not a martyr), hook length, Dec 12 and Our Lady of Guadalupe feast_line, hedging of the fish and Gradlon legends, and the Ys, Tours and Angers cautions in the story."
+  ],
+  "confidence": 85,
+  "reviewer_note": "Spoken script is about 124 words after the beat 6 attribution. Please check the 'traditionally of the fifth century' wording in the who beat. It is hedged, but Source 1 says this dating is not established."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2884,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1046,
+   "thinking": 813
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2186,
+   "cache_write": 5772,
+   "cache_read": 0,
+   "out": 9577,
+   "thinking": 4958
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5447,
+   "cache_write": 0,
+   "cache_read": 5772,
+   "out": 10273,
+   "thinking": 6022
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1824,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 5388,
+   "thinking": 3341
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Corentin of Quimper",
+   "url": "https://en.wikipedia.org/wiki/Corentin_of_Quimper"
+  },
+  {
+   "title": "Santi e Beati: Corentin of Quimper",
+   "url": "https://www.santiebeati.it/dettaglio/92841"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.1,
+ "narrator": "gemini:Riko",
+ "es": {
+  "display_name": "San Corentino",
+  "name": "San Corentino de Quimper",
+  "region": "Quimper, Bretaña, Francia",
+  "dates": "según la tradición, siglo V (incierto)",
+  "hook": "Un ermitaño, un pez y un rey que se perdió en el bosque.",
+  "summary": "San Corentino, recordado como el primer obispo de Quimper, es conocido en la tradición bretona como un ermitaño de oración y acogida, a quien el rey Gradlón sacó del bosque para dirigir una iglesia.",
+  "story": [
+   "En el extremo occidental de Bretaña, la catedral de Quimper aún lleva el nombre de San Corentino. El Martirologio Romano lo recuerda el 12 de diciembre en una sola línea: en Quimper, en Bretaña, San Corentino, venerado como primer obispo de esta ciudad. Casi todo lo demás sobre él nos llega a través de la tradición, y la Iglesia es honesta al respecto.",
+   "Incluso las fechas son inciertas. No se conserva ningún documento de su propio tiempo. Muchos relatos populares lo sitúan en el siglo V, y algunos dan una muerte hacia la mitad de ese siglo, pero esto no puede tomarse como una datación establecida. Una tradición lo vincula con un concilio en Angers en 453, pero eso por sí solo no prueba que participara en él. Así que lo encontramos como la Iglesia lo ha recordado desde hace mucho tiempo, no como una figura cuyos años puedan fijarse en un calendario.",
+   "Pertenece a la tierra llamada Cornouaille, en el lado bretón del Canal de la Mancha. No debe confundirse con Cornualles, en Gran Bretaña, aunque ambas costas compartieron buena parte de la memoria religiosa a través del mar. San Corentino figura entre los siete santos fundadores de Bretaña, junto con Tudual, Paterno, Samsón, Pol de Léon, Malo y Brieuc. La peregrinación llamada Tro Breiz, la vuelta a Bretaña, une sus ciudades. Los estudiosos advierten que esta agrupación no significa que los siete vivieran en la misma época ni trabajaran como un solo grupo.",
+   "Según la antigua Vida, San Corentino vivió primero como ermitaño en el bosque al pie del Ménez-Hom, en la zona de la actual Plomodiern. Es una tierra de manantiales, alturas y lugares tranquilos. Allí aparece como un hombre de oración y hospitalidad. El relato más conocido cuenta que un pez llegó a una fuente cerca de su casa. Él cortó un pequeño trozo para su comida, y el pez volvió a estar entero. En ese relato, por lo demás, comía hierbas y raíces del bosque. La Vida añade que muchos huéspedes fueron alimentados con lo que parecía muy poco. Los narradores han leído esto como señal de providencia, sencillez de vida y acogida, y la tradición local ha visto también en el pez una alusión a la Eucaristía. Son significados transmitidos junto con el relato, no una prueba de que sucediera.",
+   "La Vida habla luego del rey Gradlón, que se perdió mientras cazaba y fue acogido y alimentado por el ermitaño. Impresionado por su santidad, el rey ayudó a que fuera elegido obispo y entregó un edificio real para la iglesia de Quimper. Otros relatos dicen que San Corentino fue enviado a Tours para ser consagrado por San Martín de Tours, acompañado por sus discípulos Guénolé y Tudy. Los historiadores señalan dificultades cronológicas reales aquí. La evidencia escrita sobre la ciudad de Quimper se vuelve sólida solo a partir del siglo XI, y la Vida que sitúa sus inicios en tiempos de Gradlón fue escrita mucho después. El rey de la leyenda puede también reunir la memoria de varias personas de distintas épocas.",
+   "La tradición describe a San Corentino como un obispo que nunca abandonó del todo el camino del ermitaño. Se le representa moviéndose entre el cuidado de su pueblo y el silencio de la soledad. No se conservan cartas ni actas oficiales suyas, así que no podemos seguir su labor cotidiana. La leyenda bretona también lo sitúa en el relato de la ciudad sumergida de Ys, como santo que advirtió al rey Gradlón, pero ese cuento forma parte de la narrativa bretona y no nos dice nada cierto sobre su vida.",
+   "Tras su muerte fue sepultado, según la tradición, ante el altar de la catedral de Quimper. En 1201 el rey Felipe Augusto dedicó a su nombre una abadía cerca de Mantes, y una iglesia en Cury, en Cornualles, también lleva su nombre. Un calendario de Angers fechado en 897 nombra a un San Corentino el 1 de mayo, así que la devoción es antigua, aunque no se sabe con certeza cómo se relaciona ese registro con la fiesta posterior. La catedral conserva aún la memoria de las reliquias devueltas en el siglo XVII. Es patrono de la diócesis de Quimper y de Cornouaille, y también se le llama patrono de los mariscos. En el arte sagrado sostiene un pez, con el báculo, la mitra y el palio de obispo. La imagen dice lo que significan los relatos: una vida de comida sencilla, puertas abiertas y una mesa compartida con extraños."
+  ],
+  "prayer": "Una comida compartida puede convertirse en tierra santa. San Corentino, ruega por nosotros.",
+  "patronages": [
+   "Quimper",
+   "Cornouaille",
+   "mariscos"
+  ],
+  "places": [
+   "Quimper",
+   "Plomodiern",
+   "Ménez-Hom",
+   "Cornouaille",
+   "Bretaña"
+  ]
+ },
+ "books": [],
+ "caption": "A hermit, a fish, and a king who lost his way in the woods.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Our Lady of Guadalupe, meet a Breton hermit and first bishop the world forgot.\n\nSaint Corentin of Quimper · Feast day: December 12\nSaint Corentin, remembered as the first bishop of Quimper, is known in Breton tradition as a hermit of prayer and welcome whom King Gradlon drew out of the woods to lead a church.\n\nA shared meal can become holy ground. Saint Corentin, pray for us. 🕯\n\nKnow someone who loves seafood? Corentin is their patron. Send them their saint.\n\n—\nSources: Wikipedia · Santi e Beati\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintcorentin #brittany",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-12/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-12/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-12/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-12/art.jpg"
+ },
+ "review_message_id": 402
+}
