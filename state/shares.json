@@ -256,8 +256,12 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part5.mp4",
-  "status": "pending",
-  "playlist": "margaret-of-cortona"
+  "status": "posted",
+  "playlist": "margaret-of-cortona",
+  "posted": {
+   "id": "jZbnqiRXkIU"
+  },
+  "posted_at": "2026-12-05T00:30+00:00"
  },
  {
   "id": "lots-margaret-part6-youtube",
@@ -684,8 +688,14 @@
   "message": "The woman Cortona once whispered about now begged in its streets for the poor.\n\nLives of the Saints · St. Margaret of Cortona · Part V of VI: The House of Mercy\nNext part tomorrow, 7:30 PM ET. Follow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part5.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part5-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18182112592384965",
+   "permalink": "https://www.instagram.com/reel/Dgi_zBWClS5/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-05T00:30+00:00"
  },
  {
   "id": "lots-margaret-part6-instagram",
