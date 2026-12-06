@@ -229,5 +229,26 @@
   "at": "2026-11-29T15:00-05:00",
   "status": "skipped",
   "reason": "another post (lots-margaret-teaser-story)"
+ },
+ {
+  "id": "music-2026-12-06",
+  "at": "2026-12-06T15:00-05:00",
+  "image": "https://github.com/HxHxMu/AllSaints/releases/download/stories-music-2026/2026-12-06.jpg",
+  "status": "posted",
+  "album": "Blue Chant",
+  "track": "Rosa Mystica",
+  "video": "https://github.com/HxHxMu/AllSaints/releases/download/music-blue-chant-vol1/story-5.mp4",
+  "posted": {
+   "media_id": "18136228183753607",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4046389444461558830"
+  },
+  "posted_at": "2026-12-06T15:00-05:00",
+  "facebook": {
+   "id": "1172503155738549"
+  },
+  "youtube": {
+   "id": "z-XhvM_uJNc",
+   "url": "https://youtube.com/shorts/z-XhvM_uJNc"
+  }
  }
 ]
