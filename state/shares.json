@@ -279,8 +279,12 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part6.mp4",
-  "status": "pending",
-  "playlist": "margaret-of-cortona"
+  "status": "posted",
+  "playlist": "margaret-of-cortona",
+  "posted": {
+   "id": "eh64gSSaFvc"
+  },
+  "posted_at": "2026-12-06T00:30+00:00"
  },
  {
   "id": "lots-john-teaser-youtube",
@@ -704,8 +708,14 @@
   "message": "She died above the town she once scandalized. Cortona built a great church over her grave.\n\nLives of the Saints · St. Margaret of Cortona · Part VI of VI: The Hermitage\nThe full film premieres on YouTube Monday, December 7, 7:30 PM ET.\nFollow the whole series on YouTube: @AllHolySaints.\n\nEvery line comes from her documented life; what comes from tradition is told as tradition.\n\nNarration is an AI voice; film and stills are AI-generated (Meta AI, Google Gemini). Score by Luis E. Bonilla, made with AI tools (Suno).\n\n#StMargaretOfCortona #LivesOfTheSaints #CatholicSaints #Advent #AllHolySaints",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part6.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/series-margaret/part6-cover.jpg",
-  "status": "pending",
-  "share_to_feed": false
+  "status": "posted",
+  "share_to_feed": false,
+  "posted": {
+   "media_id": "18202213285394971",
+   "permalink": "https://www.instagram.com/reel/Dglkk2JA2S7/",
+   "location_id": null
+  },
+  "posted_at": "2026-12-06T00:30+00:00"
  },
  {
   "title": "Lives of the Saints · St. John of God · The Full Film (6 parts)",
