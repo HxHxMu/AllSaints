@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "status": "review",
+ "updated": "2026-12-06T10:25:20+00:00",
+ "saint": {
+  "qid": "Q269867",
+  "name": "Saint Odile",
+  "display_name": "St. Odile",
+  "dates": "c. 660 – c. 720",
+  "region": "Alsace, France",
+  "feast": "December 13",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q269867",
+  "name": "Odile of Alsace",
+  "links": 22,
+  "enwiki": "Odile_of_Alsace",
+  "images": [
+   "Strasbourg%20ChToussaint%2012.JPG"
+  ],
+  "religions": [],
+  "commonscat": "Saint Odile",
+  "birth": 662,
+  "death": 720,
+  "lon": 7.4044908,
+  "lat": 48.437458,
+  "selection_reason": "Odile of Alsace has the most vivid, well-sourced story (Catholic Encyclopedia, Santi e Beati, Nominis, Ökumenisches Heiligenlexikon): the Alsatian duke's daughter, traditionally born blind and given sight at baptism, who founded the Hohenburg (Mont Sainte-Odile) abbey. She is also the one candidate who shares Saint Lucy's day and her patronage of eyesight.",
+  "catholic_veneration": "Saint in the Roman Catholic Church, commemorated on 13 December in the Roman Martyrology (14 December in Alsace, where she is patroness); also venerated by the Eastern Orthodox.",
+  "major_feast": "the feast of Saint Lucy",
+  "feast_link": "Odile is commemorated on 13 December, the same day as Saint Lucy, and like Lucy she is a patroness of good eyesight."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Odile",
+   "display_name": "St. Odile",
+   "dates": "c. 660 – c. 720",
+   "region": "Alsace, France",
+   "feast": "December 13",
+   "martyr": false
+  },
+  "portrait": "A young abbess in a dark Benedictine-style habit and veil, standing and facing the viewer, holding an open book on which rest two eyes. Behind her are the pale stone walls of a hilltop convent above the forested Vosges.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition holds a blind girl first saw the world at her baptism.",
+    "visual": "art",
+    "scene": "A girl of about twelve in a plain novice's dress stands in a small Romanesque convent chapel, her face lifted as her eyes open to a shaft of golden light from a round-arched window. A bishop in seventh-century vestments rests a hand on her head while nuns look on."
+   },
+   {
+    "role": "who",
+    "text": "Saint Odile, a duke's daughter in seventh-century Alsace, France.",
+    "visual": "map",
+    "lat": 48.4358,
+    "lon": 7.4028,
+    "place": "Mont Sainte-Odile · France"
+   },
+   {
+    "role": "story",
+    "text": "Tradition holds her father wanted a son. He would not keep a daughter born blind. Her mother sent her away to be raised in safety.",
+    "visual": "art",
+    "scene": "At the gate of a Frankish hilltop fortress, a noblewoman in a long Merovingian gown and veil hands a swaddled infant to a plainly dressed woman. In the background, a stern duke in a heavy cloak turns away."
+   },
+   {
+    "role": "story",
+    "text": "According to legend, the bishop Erhard baptized her at twelve, and her sight returned. She was named Odile, said to mean daughter of light.",
+    "visual": "art",
+    "scene": "Bishop Erhard, in a bishop's chasuble and mitre, pours baptismal water over the bowed head of a young girl in a stone font. Nuns of a Burgundian convent stand around them in a vaulted chapel as light fills the room."
+   },
+   {
+    "role": "story",
+    "text": "Years later, her father gave her a mountain for a convent. She became its first abbess.",
+    "visual": "art",
+    "scene": "On a forested Vosges summit, an aging duke in a Frankish cloak gestures toward new stone convent walls rising behind him. A young woman in a nun's veil stands beside him, and masons work on scaffolds."
+   },
+   {
+    "role": "turn",
+    "text": "Her holiness was plain care. Tradition holds she opened a hospital at the mountain's foot. Pilgrims still climb her mountain today.",
+    "visual": "art",
+    "scene": "In a simple stone hospital hall at the foot of a wooded mountain, an abbess in a dark habit kneels beside a sick man on a straw pallet and offers him water. Other veiled sisters tend the sick along the walls."
+   },
+   {
+    "role": "close",
+    "text": "She was sent away, and she made a home for others. Saint Odile, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Odile": "oh-DEEL",
+   "Erhard": "AIR-hard",
+   "Alsace": "al-SASS"
+  },
+  "caption_hook": "A girl sent away as a baby, tradition says, later opened a hospital at the foot of her mountain.",
+  "summary": "Saint Odile, a duke's daughter in seventh-century Alsace, traditionally born blind and given sight at baptism, became the first abbess of Hohenburg on the mountain now called Mont Sainte-Odile.",
+  "youtube_title": "St. Odile: The Blind Girl Who Became an Abbess",
+  "hashtags": [
+   "#saintodile",
+   "#montsainteodile",
+   "#alsace",
+   "#patronofeyesight",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#saintodilia",
+   "#abbess",
+   "#december13",
+   "#catholicreels",
+   "#saintsoftheday",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Odile? Send them their saint.",
+  "feast_line": "On the feast of Saint Lucy, meet another patroness of sight the world forgot.",
+  "claims": [
+   {
+    "claim": "Odile was born in the seventh century in Alsace, the daughter of the Frankish duke Adalrich and his wife Bereswinda",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to the tenth-century Life, Odile was born blind and received her sight at baptism",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her father, who wanted a son, did not want a daughter who was blind, and her mother had her sent away to be raised",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In the legend the bishop Erhard baptized her at twelve and she recovered her sight",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her name Odile is said to mean daughter of light",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her father gave her a mountain, where the convent of Hohenburg was founded and she became its first abbess",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Tradition holds she founded a second monastery with a hospital at the foot of the mountain, the site shown to her in a vision of Saint John the Baptist",
+    "source": 4,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Pilgrims still visit Mont Sainte-Odile today",
+    "source": 3,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Alsace",
+   "the blind",
+   "eye diseases",
+   "ophthalmologists",
+   "winegrowers",
+   "Arlesheim"
+  ],
+  "places": [
+   "Mont Sainte-Odile",
+   "Alsace",
+   "Baume-les-Dames"
+  ],
+  "story": [
+   "Odile was born in Alsace in the seventh century, in the days when the Franks ruled that country. Her father was Adalrich, a duke whose family would leave many descendants. Her mother was Bereswinda. The sources give the dates only roughly: she was born about 660 and died about 720.",
+   "Odile's earliest biography, written down in the tenth century and apparently based on an older eighth-century life, tells of a hard beginning. Her father wanted a son, and Odile was a daughter who was born blind. Tradition holds that he wanted to be rid of her, and that her mother, Bereswinda, saved her and had her carried away to be raised elsewhere. Some accounts say she was raised among peasants. Others say she was raised in the convent of Baume-les-Dames, in Burgundy. Historians treat this early Life carefully and do not count it as strong evidence for the details of her story.",
+   "According to legend, when Odile was twelve the wandering bishop Erhard of Regensburg was led to her, and some tellings say an angel guided him. He baptized her, and she received her sight. Santi e Beati records that she was given the name Odile, meaning daughter of light. This miracle is the center of her story, and she is shown with a book on which lie two eyes.",
+   "The legends go on to tell of her return home and of a family quarrel. Her younger brother Hugh brought her back to the castle. In the story, her angry father struck him so hard that the boy fell dead, and Odile restored him to life. Then she fled again. Tradition holds that she hid in a cleft in the rock near Freiburg, that the cliff opened to shelter her, and that her father was wounded by falling stones when he pursued her. A chapel stands near that place today. Another account says that when her father planned her marriage, Odile asked him instead for a monastery.",
+   "Whatever happened in those early years, the later history is firmer. Tradition holds that when her father fell ill, Odile came back to nurse him. He gave her a place on the mountain in Alsace where the convent of Hohenburg was founded, and she became its first abbess. The Catholic Encyclopedia, a sound source, confirms that she founded Hohenburg and that Charlemagne granted the convent immunity, which his successor Louis the Pious confirmed in 837. Tradition adds that she later founded a second house at the foot of the mountain, at a site that Saint John the Baptist showed her in a vision. It included a hospital. One account says the sisters' rule was severe, with bread, water and vegetables, prayer, little sleep, and service to the sick and the disabled.",
+   "Odile died about 720. A legend records that her sisters, praying through their grief, called her back to life for a short time. She told them she had seen what eyes cannot see, then took the chalice herself, received Communion, and died again. Her niece Eugenia succeeded her as abbess. Odile was buried at the convent, and her tomb is still there beside the church.",
+   "Her fame spread across Alsace and Germany. In 1807 Pope Pius VII confirmed her as patroness of Alsace, and the faithful have long asked her help for diseases of the eyes. Mont Sainte-Odile remains one of the best-loved pilgrimage places in France. In 2021, the thirteen-hundredth anniversary of her death, Cardinal Pietro Parolin made a visit there on behalf of the Pope. Her feast is December 13, the same day as Saint Lucy, who is also a patroness of sight."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Beat 3 (first story beat) told the father's rejection and the mother sending her away as plain history, but these come from the legendary Life. Added 'Tradition holds'.",
+   "Beat 4 gave 'daughter of light' as a flat etymology. Only Santi e Beati gives it, and Wikipedia and the Heiligenlexikon give other meanings. Changed to 'said to mean'.",
+   "The close beat had only the prayer, with no line of meaning. Moved 'She was sent away, and she made a home for others.' (11 words) into the close and kept the turn to the hospital and pilgrims.",
+   "In the turn, 'Pilgrims still climb there today' was ambiguous, since 'there' could mean the hospital at the foot of the mountain. Now reads 'her mountain'.",
+   "Caption hook said she 'gave her mountain to the sick', which no source supports. The hospital was at the foot of the mountain, and only by tradition. Rewritten.",
+   "Story paragraph 5 listed her nursing her father among the 'firmer' later history, but it comes from the legendary Life. Added 'Tradition holds'.",
+   "Story paragraph 3 said the baptism miracle 'is why' she is shown with two eyes. That is an inference, and the sources only say she is shown that way. Softened.",
+   "Story paragraph 5 placed Hohenburg 'in the Vosges', which none of the sources say. Changed to 'in Alsace'.",
+   "Spoken word count is now about 122, within range. Map coordinates for Mont Sainte-Odile, Saint/Blessed usage and the non-martyr flag are correct."
+  ],
+  "confidence": 82,
+  "reviewer_note": "Saint Lucy's Dec 13 feast and her patronage of sight (story's last paragraph and feast_line) are not in the supplied sources, though they are true. Confirm you are comfortable keeping them. Also check that the 'sent away' close line works on the close visual."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1953,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 934,
+   "thinking": 639
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2237,
+   "cache_write": 14284,
+   "cache_read": 0,
+   "out": 7746,
+   "thinking": 4658
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 3736,
+   "cache_write": 0,
+   "cache_read": 14284,
+   "out": 10210,
+   "thinking": 7595
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1692,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2946,
+   "thinking": 1011
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Odile of Alsace",
+   "url": "https://en.wikipedia.org/wiki/Odile_of_Alsace"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Odile of Alsace",
+   "url": "https://www.newadvent.org/cathen/11207b.htm"
+  },
+  {
+   "title": "Santi e Beati: Odile of Alsace",
+   "url": "https://www.santiebeati.it/dettaglio/81200"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Odile of Alsace",
+   "url": "https://nominis.cef.fr/contenus/saint/257/Sainte-Odile.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Odile of Alsace",
+   "url": "https://www.heiligenlexikon.de/BiographienO/Odilia_Ottilie.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.2,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Odilia",
+  "display_name": "Santa Odilia",
+  "region": "Alsacia, Francia",
+  "dates": "c. 660 – c. 720",
+  "hook": "Una niña enviada lejos de niña, según la tradición, abrió más tarde un hospital al pie de su montaña.",
+  "summary": "Santa Odilia, hija de un duque en la Alsacia del siglo VII, nacida según la tradición ciega y que recobró la vista en el bautismo, fue la primera abadesa de Hohenburg, en la montaña que hoy se llama Mont Sainte-Odile.",
+  "story": [
+   "Odilia nació en Alsacia en el siglo VII, cuando los francos gobernaban esa tierra. Su padre era Adalrico, un duque cuya familia dejaría numerosos descendientes. Su madre se llamaba Bereswinda. Las fuentes dan las fechas solo de manera aproximada: nació hacia el año 660 y murió hacia el año 720.",
+   "La primera biografía de Odilia, puesta por escrito en el siglo X y aparentemente basada en una vida más antigua del siglo VIII, cuenta un comienzo difícil. Su padre deseaba tener un hijo, y Odilia era una hija que había nacido ciega. Según la tradición, él quería deshacerse de ella, y su madre, Bereswinda, la salvó y la hizo llevar lejos para que se criara en otro lugar. Algunos relatos dicen que fue criada entre campesinos. Otros afirman que se crió en el convento de Baume-les-Dames, en Borgoña. Los historiadores tratan esta primera Vida con cautela y no la consideran una prueba sólida de los detalles de su historia.",
+   "Según la leyenda, cuando Odilia tenía doce años llegó hasta ella el obispo itinerante Erhard de Ratisbona, y algunas versiones dicen que un ángel lo guió. Él la bautizó, y ella recobró la vista. Santi e Beati recoge que recibió el nombre de Odilia, que significa hija de la luz. Este milagro es el centro de su historia, y se la representa con un libro sobre el que descansan dos ojos.",
+   "Las leyendas continúan con su regreso a casa y con una disputa familiar. Su hermano menor, Hugo, la llevó de vuelta al castillo. Según el relato, su padre, lleno de ira, golpeó al muchacho con tanta fuerza que cayó muerto, y Odilia lo devolvió a la vida. Después volvió a huir. Según la tradición, se escondió en una grieta de la roca cerca de Friburgo, la peña se abrió para protegerla y su padre resultó herido por las piedras que cayeron cuando la perseguía. Hoy existe una capilla cerca de ese lugar. Otro relato cuenta que, cuando su padre planeó su matrimonio, Odilia le pidió en cambio un monasterio.",
+   "Fuera lo que fuera lo que ocurrió en aquellos primeros años, la historia posterior es más firme. Según la tradición, cuando su padre cayó enfermo, Odilia volvió a cuidarlo. Él le dio un lugar en la montaña de Alsacia donde se fundó el convento de Hohenburg, y ella llegó a ser su primera abadesa. La Enciclopedia Católica, fuente fiable, confirma que fundó Hohenburg y que Carlomagno concedió al convento la inmunidad, la cual su sucesor Luis Pío confirmó en el año 837. La tradición añade que más tarde fundó una segunda casa al pie de la montaña, en un lugar que San Juan Bautista le mostró en una visión. Incluía un hospital. Un relato dice que la regla de las hermanas era severa, con pan, agua y verduras, oración, poco sueño y servicio a los enfermos y a los discapacitados.",
+   "Odilia murió hacia el año 720. Una leyenda recoge que sus hermanas, orando en medio de su dolor, la hicieron volver a la vida por un breve tiempo. Ella les dijo que había visto lo que los ojos no pueden ver, luego tomó ella misma el cáliz, recibió la Comunión y volvió a morir. Su sobrina Eugenia la sucedió como abadesa. Odilia fue sepultada en el convento, y su tumba sigue allí, junto a la iglesia.",
+   "Su fama se extendió por Alsacia y Alemania. En 1807, el papa Pío VII la confirmó como patrona de Alsacia, y los fieles han pedido desde hace mucho su ayuda para las enfermedades de los ojos. El Mont Sainte-Odile sigue siendo uno de los lugares de peregrinación más queridos de Francia. En 2021, en el milésimo trescientos aniversario de su muerte, el cardenal Pietro Parolin la visitó en nombre del Papa. Su fiesta se celebra el 13 de diciembre, el mismo día que Santa Lucía, también patrona de la vista."
+  ],
+  "prayer": "La enviaron lejos, y ella hizo un hogar para otros. Santa Odilia, ruega por nosotros.",
+  "patronages": [
+   "Alsacia",
+   "los ciegos",
+   "enfermedades de los ojos",
+   "oftalmólogos",
+   "viticultores",
+   "Arlesheim"
+  ],
+  "places": [
+   "Mont Sainte-Odile",
+   "Alsacia",
+   "Baume-les-Dames"
+  ]
+ },
+ "books": [],
+ "caption": "A girl sent away as a baby, tradition says, later opened a hospital at the foot of her mountain.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint Lucy, meet another patroness of sight the world forgot.\n\nSaint Odile · Feast day: December 13\nSaint Odile, a duke's daughter in seventh-century Alsace, traditionally born blind and given sight at baptism, became the first abbess of Hohenburg on the mountain now called Mont Sainte-Odile.\n\nShe was sent away, and she made a home for others. Saint Odile, pray for us. 🕯\n\nSave this to pray with again next December 13.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintodile #alsace",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/art.jpg"
+ },
+ "review_message_id": 413
+}
