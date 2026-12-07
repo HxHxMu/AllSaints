@@ -1,0 +1,356 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "status": "review",
+ "updated": "2026-12-07T10:24:19+00:00",
+ "saint": {
+  "qid": "Q379262",
+  "name": "Saint Nimatullah Kassab",
+  "display_name": "St. Nimatullah Kassab",
+  "dates": "1808 – 1858",
+  "region": "Kfifan, Lebanon",
+  "feast": "December 14",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q379262",
+  "name": "Nimattullah Kassab",
+  "links": 26,
+  "enwiki": "Nimatullah_Kassab",
+  "images": [
+   "Hardini.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Maronite Catholic Church",
+  "birth": 1808,
+  "death": 1858,
+  "lon": 35.71892,
+  "lat": 34.230124,
+  "selection_reason": "Nimattullah Kassab, the Maronite monk who taught Saint Charbel and kept his serenity through years of blindness, has a vivid, well-documented life (Dicastery for the Causes of Saints, Santi e Beati) and brings Lebanon and the 19th-century Eastern Catholic world after a run of French and Spanish saints.",
+  "catholic_veneration": "Canonized by Pope John Paul II in 2004; Maronite (Eastern Catholic) calendar and Roman Martyrology, feast on December 14.",
+  "major_feast": "the feast of Saint John of the Cross",
+  "feast_link": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Nimatullah Kassab",
+   "display_name": "St. Nimatullah Kassab",
+   "dates": "1808 – 1858",
+   "region": "Kfifan, Lebanon",
+   "feast": "December 14",
+   "martyr": false
+  },
+  "feast_line": "On the feast of Saint John of the Cross, meet a Lebanese monk the world forgot.",
+  "portrait": "A Maronite monk in a plain black habit and hood, standing and facing the viewer, one hand holding a closed book and the other resting on a small wooden cross at his chest. Behind him, a simple stone monastery wall and cedar trees of the Lebanese mountains.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "He said he would rather die than lead his order.",
+    "visual": "art",
+    "scene": "A nineteenth-century Maronite monk in a black habit stands before a seated elder monk and a small council in a plain stone monastery chamber, gently shaking his head and holding his hands open in refusal."
+   },
+   {
+    "role": "who",
+    "text": "Saint Nimatullah Kassab, a Maronite monk of nineteenth-century Lebanon.",
+    "visual": "map",
+    "lat": 34.19,
+    "lon": 35.77,
+    "place": "Kfifan · Lebanon"
+   },
+   {
+    "role": "story",
+    "text": "Born Youssef in the village of Hardine, he entered the monastery at twenty and took the name Nimatullah, gift of God.",
+    "visual": "art",
+    "scene": "A young Lebanese man in a simple village tunic and sash stands at the arched stone gate of a mountain monastery. An older monk in a black habit welcomes him, with terraced hillsides and cedars behind."
+   },
+   {
+    "role": "story",
+    "text": "He prayed for hours before the tabernacle, kneeling, arms open like a cross. He was ordained on Christmas Day, eighteen thirty-three.",
+    "visual": "art",
+    "scene": "A young monk in a black habit kneels alone in a dim stone monastery chapel with his arms stretched wide in the shape of a cross, his eyes fixed on the tabernacle on the altar. A single lamp glows before it."
+   },
+   {
+    "role": "story",
+    "text": "At Kfifan he taught seminarians. One student was Charbel, now a saint. By obedience he assisted the order's head.",
+    "visual": "art",
+    "scene": "A monk in a black habit teaches a small group of young monks seated on benches in the courtyard of a stone monastery. One of the students listens with quiet attention."
+   },
+   {
+    "role": "turn",
+    "text": "His brother, a hermit, urged him to seek solitude. He answered that striving for virtue among brothers earns the greater merit. He was strict with himself, gentle with his brothers. Holiness, for him, meant never wounding a brother.",
+    "visual": "art",
+    "scene": "Two Maronite monks in black habits speak at the door of a hermit's small stone cell on a rocky hillside. One gestures toward the monastery below while the other listens, and monks walk together in the valley beyond."
+   },
+   {
+    "role": "close",
+    "text": "Holiness is often quiet gentleness. Saint Nimatullah Kassab, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Nimatullah": "Nee-mat-OOL-lah",
+   "Kassab": "kah-SAHB",
+   "Hardine": "har-DEEN",
+   "Kfifan": "k-fee-FAHN",
+   "Charbel": "SHAR-bel",
+   "Youssef": "YOO-sef"
+  },
+  "caption_hook": "A monk who refused to lead his order, and taught a future saint.",
+  "summary": "Saint Nimatullah Kassab was a Lebanese Maronite monk and teacher of Saint Charbel who found holiness in patient life among his brothers.",
+  "youtube_title": "St. Nimatullah Kassab: The Monk Who Taught Saint Charbel",
+  "hashtags": [
+   "#saintnimatullahkassab",
+   "#kfifan",
+   "#lebanon",
+   "#maronite",
+   "#saintcharbel",
+   "#hardini",
+   "#catholicmonk",
+   "#easterncatholic",
+   "#lesserknownsaints",
+   "#catholicsaints",
+   "#saintoftheday",
+   "#allsaints"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "He said he would rather die than be named Superior General of his order.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He refused to be named Abbot General.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was a Maronite monk of nineteenth-century Lebanon, born in 1808 in Hardine and died in 1858 at Kfifan.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was born Youssef and was one of six children.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He entered the Lebanese Maronite Order at age twenty in 1828, at Saint Anthony's monastery in Qozhaya.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He took the name Nimatullah, meaning gift of God.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He prayed for hours before the Blessed Sacrament, kneeling with arms open like a cross, eyes fixed on the tabernacle.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was ordained a priest on Christmas Day 1833 at the monastery of Saints Cyprian and Justina in Kfifan.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He taught at the order's seminary in Kfifan, where Charbel Makhlouf was among his students.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Holy See appointed him Assistant General of the order in 1845; he served three terms, accepting out of obedience.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His hermit brother Eliseo invited him to withdraw to a hermitage; he answered that those who struggle for virtue in community life earn the greater merit.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was reported to be hard on himself but merciful and indulgent toward his brothers.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Words attributed to him: a monk's first concern must be never to wound or afflict his brothers.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He founded free schools at Kfifan and later at Bhersaf; tradition calls the school the School under the Oak.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He fell ill and died on December 14, 1858, at Kfifan, calling on the name of the Virgin Mary.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "A great light and a sweet fragrance are said to have marked his death.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In 1864 his tomb was opened and his body was found intact.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He was beatified on May 10, 1998, and canonized on May 16, 2004, by Pope John Paul II.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The healing of Andre Najm in 1987 was accepted as the miracle for the cause.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He prayed the Rosary daily and founded sixteen altars to the Mother of God.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His feast is December 14.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "share_cta_note": "",
+  "patronages": [],
+  "places": [
+   "Kfifan",
+   "Hardine",
+   "Qozhaya",
+   "Lebanon"
+  ],
+  "story": [
+   "Nimatullah Kassab was born in 1808 and baptized Youssef, in the village of Hardine in northern Lebanon. His father, Girgis Kassab, and his mother, Mariam Raad, raised six children in a deep devotion to God and the Church. His mother's father, Youssef Raad, was the parish priest of nearby Tannourin. Four of the children gave their lives to the Church. One brother became a parish priest, another a hermit for forty-four years, and a sister entered a cloister. Youssef was the fourth.",
+   "As a boy he studied with the Lebanese Maronite monks at the monastery of Saint Anthony in Houb, and later lived for a time with his grandfather in Tannourin. There he prayed the Divine Office with the monks and with the parish. The example of the monks and of his grandfather drew him toward the priesthood. In 1828, at twenty, he left his father's house for the monastery of Saint Anthony in Qozhaya, near the Qadisha, the Holy Valley. The Maronite tradition he joined was rooted in the Syriac heritage of the Patriarchate of Antioch.",
+   "As a novice he learned communal prayer and manual work, and the craft of binding books. He gave every free moment, even time meant for rest, to the Blessed Sacrament. Brothers found him kneeling in the church with his arms open in the form of a cross, eyes fixed on the tabernacle, motionless. After his vows on November 14, 1830, he took the name Nimatullah, which means gift of God. He was sent to the monastery of Saints Cyprian and Justina in Kfifan to study philosophy and theology. He sang the Office in choir and worked in the fields. His fasting and hard study wore on his health. His superior eased the labor by making him the community's tailor. He was ordained a priest on Christmas Day 1833.",
+   "For the rest of his life he was a teacher and a guide to young monks, serving as director of the seminarians and professor of theology. Among his students was Charbel Makhlouf, now widely venerated across the Catholic Church. He founded free schools for the young at Kfifan and later at Bhersaf, and tradition calls the school the School under the Oak. His days were divided between preparing for Mass and giving thanks after it. He prayed the Rosary daily, loved the Immaculate Conception, and founded sixteen altars to the Mother of God. His constant companions, according to Maronite sources, were the Bible and Saint Alphonsus Liguori's book, The Glories of Mary.",
+   "It was a hard time for Lebanon. Two civil wars, in 1840 and 1845, prepared the way for the bloodshed of 1860, when many monasteries were burned. Nimatullah suffered with his people. He is said to have repeated to his brothers that the wisest person is the one who can save his soul. In 1845 the Holy See named him Assistant General of his order, and he served three terms, accepting out of obedience. He refused to be named Abbot General, saying he would rather die than be named Superior General.",
+   "His brother Eliseo, the hermit, once invited him to leave the common life for a hermitage. Nimatullah declined. Those who struggle for virtue in community, he said, earn the greater merit. Witnesses said he was hard on himself but merciful and indulgent toward his brothers, so much so that he was once reproached for it. Words attributed to him sum up his idea of holiness: a monk's first concern, day and night, must be never to wound or afflict his brothers.",
+   "In the winter of 1858 he fell gravely ill. He died on December 14 at Kfifan, calling on the name of Mary. One source reports that a great light filled his humble room and a sweet fragrance lingered for days, which is remembered as tradition. In 1864, when his tomb was opened for reburial, the monks found his body intact. The faithful came to pray at his tomb, and healings were reported there. Maronite folklore and some sources also tell of wise foresight during his life, such as a warning that saved his students from a falling wall, but these stories rest on tradition rather than documented history.",
+   "The Church examined one healing closely: that of Andre Najm, who prayed at the tomb in 1987. After study by physicians and theologians, the miracle was accepted. Pope John Paul II beatified Nimatullah Kassab on May 10, 1998, and canonized him on May 16, 2004. He is remembered as the Saint of Kfifan, and his feast is December 14. He is honored beside Saint Charbel and Saint Rafqa as one of Lebanon's saints."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "The close had only the prayer and lacked the required one-line meaning for today. I added 'Holiness is often quiet gentleness.' and trimmed the 'assistant' beat from 'By obedience he served as assistant to the order's head.' to 'By obedience he assisted the order's head.' to stay in range. The spoken total is now about 129 words.",
+   "caption_hook said he 'refused every crown' and 'taught a future saint to pray'. That overstates the sources: he accepted the post of Assistant General three times and refused only the post of Abbot or Superior General. The sources say he taught Charbel theology, not prayer. I reworded it to match.",
+   "The beat 'Holiness, for him, meant never wounding a brother' rests on words the sources only attribute to him. I kept it because it paraphrases the attributed saying and Dicastery's reading of his holiness as communion. It is close to the limit, so it is flagged for review below.",
+   "The map pin (34.19, 35.77) is approximate for Kfifan, which lies near Batroun. I could not confirm the coordinates from the sources, so they are flagged for review below."
+  ],
+  "confidence": 86,
+  "reviewer_note": "Check the map pin for Kfifan (monastery of Saints Cyprian and Justina, near Batroun), since the coordinates are approximate. Sources differ on when he took the name Nimatullah: Wikipedia says the 1828 novitiate, Santi e Beati says the 1830 vows. The story follows the Catholic source (1830), and the spoken beat stays neutral. The 'never wounding a brother' line is a paraphrase of words only attributed to him."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2207,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 838,
+   "thinking": 637
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2146,
+   "cache_write": 13322,
+   "cache_read": 0,
+   "out": 10547,
+   "thinking": 6413
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4884,
+   "cache_write": 0,
+   "cache_read": 13322,
+   "out": 8654,
+   "thinking": 5652
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1998,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3444,
+   "thinking": 1108
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Nimatullah Kassab",
+   "url": "https://en.wikipedia.org/wiki/Nimatullah_Kassab"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Nimattullah Kassab",
+   "url": "https://www.causesanti.va/it/santi-e-beati/nimatullah-kassab-al-hardini.html"
+  },
+  {
+   "title": "Santi e Beati: Nimattullah Kassab",
+   "url": "https://www.santiebeati.it/dettaglio/91046"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Nimattullah Kassab",
+   "url": "https://nominis.cef.fr/contenus/saint/9980/Saint-Hardini.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Nimattullah Kassab",
+   "url": "https://www.heiligenlexikon.de/BiographienN/Nimatullah_al-Hardini.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 64.7,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Nimatullah Kassab",
+  "display_name": "San Nimatullah",
+  "region": "Kfifan, Líbano",
+  "dates": "1808 – 1858",
+  "hook": "Un monje que se negó a dirigir su orden y que enseñó a un futuro santo.",
+  "summary": "San Nimatullah Kassab fue un monje maronita libanés y maestro de San Charbel, que halló la santidad en una vida paciente entre sus hermanos.",
+  "story": [
+   "Nimatullah Kassab nació en 1808 y fue bautizado como Youssef, en el pueblo de Hardine, en el norte del Líbano. Su padre, Girgis Kassab, y su madre, Mariam Raad, criaron a seis hijos en una profunda devoción a Dios y a la Iglesia. El padre de su madre, Youssef Raad, fue párroco de la vecina Tannourin. Cuatro de los hijos entregaron su vida a la Iglesia. Uno de los hermanos fue párroco, otro vivió cuarenta y cuatro años como ermitaño y una hermana ingresó en un claustro. Youssef fue el cuarto.",
+   "De niño estudió con los monjes maronitas libaneses en el monasterio de San Antonio, en Houb, y más tarde vivió por un tiempo con su abuelo en Tannourin. Allí rezaba el Oficio Divino junto con los monjes y con la parroquia. El ejemplo de los monjes y de su abuelo lo inclinó hacia el sacerdocio. En 1828, a los veinte años, dejó la casa de su padre para ir al monasterio de San Antonio, en Qozhaya, cerca del Qadisha, el Valle Santo. La tradición maronita a la que se unió tenía sus raíces en la herencia siríaca del Patriarcado de Antioquía.",
+   "Como novicio aprendió la oración comunitaria, el trabajo manual y el oficio de encuadernar libros. Dedicaba a la Eucaristía cada momento libre, incluso el tiempo destinado al descanso. Los hermanos lo encontraban arrodillado en la iglesia, con los brazos abiertos en forma de cruz y los ojos fijos en el sagrario, inmóvil. Tras emitir sus votos el 14 de noviembre de 1830, tomó el nombre de Nimatullah, que significa don de Dios. Fue enviado al monasterio de los Santos Cipriano y Justina, en Kfifan, para estudiar filosofía y teología. Cantaba el Oficio en el coro y trabajaba en los campos. Sus ayunos y su intenso estudio afectaron su salud. Su superior le alivió el trabajo nombrándolo sastre de la comunidad. Fue ordenado sacerdote el día de Navidad de 1833.",
+   "Durante el resto de su vida fue maestro y guía de los jóvenes monjes, y ejerció como director de los seminaristas y profesor de teología. Entre sus alumnos estuvo Charbel Makhlouf, hoy venerado en toda la Iglesia católica. Fundó escuelas gratuitas para los jóvenes en Kfifan y, más tarde, en Bhersaf; según la tradición, a la escuela la llaman la Escuela bajo el Roble. Sus días se dividían entre la preparación para la Misa y la acción de gracias después de ella. Rezaba el Rosario todos los días, amaba a la Inmaculada Concepción y levantó dieciséis altares en honor a la Madre de Dios. Sus compañeros constantes, según las fuentes maronitas, fueron la Biblia y el libro de san Alfonso María de Ligorio, Las glorias de María.",
+   "Fue un tiempo difícil para el Líbano. Dos guerras civiles, en 1840 y 1845, prepararon el camino para la matanza de 1860, cuando muchos monasterios fueron incendiados. Nimatullah sufrió junto a su pueblo. Se dice que repetía a sus hermanos que la persona más sabia es aquella que logra salvar su alma. En 1845 la Santa Sede lo nombró Asistente General de su orden, y sirvió tres mandatos, aceptándolos por obediencia. Se negó a ser nombrado Abad General, diciendo que preferiría morir antes que ser nombrado Superior General.",
+   "Su hermano Eliseo, el ermitaño, le propuso en una ocasión que dejara la vida común para retirarse a una ermita. Nimatullah se negó. Quienes luchan por la virtud en comunidad, decía, merecen un mérito mayor. Los testigos afirmaban que era severo consigo mismo, pero misericordioso e indulgente con sus hermanos, tanto que en una ocasión fue reprendido por ello. Unas palabras que se le atribuyen resumen su idea de la santidad: la primera preocupación de un monje, de día y de noche, debe ser no herir ni afligir jamás a sus hermanos.",
+   "En el invierno de 1858 cayó gravemente enfermo. Murió el 14 de diciembre en Kfifan, invocando el nombre de María. Una fuente relata que una gran luz llenó su humilde habitación y que una dulce fragancia permaneció durante días, lo que se recuerda como tradición. En 1864, cuando se abrió su tumba para trasladar sus restos, los monjes encontraron su cuerpo incorrupto. Los fieles acudieron a rezar ante su sepulcro, y se informó de curaciones en ese lugar. La tradición popular maronita y algunas fuentes también hablan de una previsión sabia durante su vida, como una advertencia que salvó a sus alumnos de un muro que se derrumbaba, pero estos relatos se basan en la tradición y no en una historia documentada.",
+   "La Iglesia examinó con detenimiento una curación: la de Andre Najm, quien rezó ante la tumba en 1987. Tras el estudio de médicos y teólogos, el milagro fue aceptado. El Papa Juan Pablo II beatificó a Nimatullah Kassab el 10 de mayo de 1998 y lo canonizó el 16 de mayo de 2004. Es recordado como el Santo de Kfifan, y su fiesta se celebra el 14 de diciembre. Es venerado junto a San Charbel y Santa Rafqa como uno de los santos del Líbano."
+  ],
+  "prayer": "La santidad suele ser una dulzura silenciosa. San Nimatullah Kassab, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Kfifan",
+   "Hardine",
+   "Qozhaya",
+   "Líbano"
+  ]
+ },
+ "books": [],
+ "caption": "A monk who refused to lead his order, and taught a future saint.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint John of the Cross, meet a Lebanese monk the world forgot.\n\nSaint Nimatullah Kassab · Feast day: December 14\nSaint Nimatullah Kassab was a Lebanese Maronite monk and teacher of Saint Charbel who found holiness in patient life among his brothers.\n\nHoliness is often quiet gentleness. Saint Nimatullah Kassab, pray for us. 🕯\n\nSave this to pray with again next December 14.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintnimatullahkassab #kfifan",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/art.jpg"
+ },
+ "review_message_id": 423
+}
