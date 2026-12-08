@@ -11,7 +11,7 @@ const sections = library();
 const count = sections.reduce((n, s) => n + s.books.length, 0);
 const description = "Books on the lives of the Catholic saints: the early Church, the desert fathers, martyrs and saints of every continent, each linked to the saints it tells about.";
 ---
-<Base title="The library" description={description} noindex={count === 0}>
+<Base title="The Library · Books on the Lives of the Saints" description={description} noindex={count === 0}>
   <div class="wrap library">
     <p class="label">{T.deeper}</p>
     <h1 class="title">The library</h1>

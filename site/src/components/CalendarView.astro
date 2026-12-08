@@ -21,7 +21,7 @@ const hasPatrons = topics(lang, "patron").length > 0, hasPlaces = topics(lang, "
 const year = Array.from({ length: 12 }, (_, i) => days.filter((k) => Number(k.slice(0, 2)) === i + 1));
 const line = (s: (typeof rows)[number]) => s.hook.length > 90 ? s.hook.slice(0, 88).replace(/\s+\S*$/, "") + "…" : s.hook;
 ---
-<Base title={T.litany} description={T.litanyDesc} current="calendar" lang={lang} alt={lang === "en" ? paths.es.calendar : paths.en.calendar}>
+<Base title={T.litanyTitle} description={T.litanyMeta} current="calendar" lang={lang} alt={lang === "en" ? paths.es.calendar : paths.en.calendar}>
   <div class="wrap litany">
     <p class="label">{T.litanyKicker}</p>
     <h1 class="title">{T.litany}</h1>

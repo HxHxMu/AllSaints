@@ -12,7 +12,7 @@ const list = topics(lang, kind);
 const title = kind === "patron" ? T.patronsTitle : T.placesTitle;
 const other = lang === "en" ? paths.es : paths.en;
 ---
-<Base title={title} description={kind === "patron" ? T.patronsDesc : T.placesDesc} lang={lang}
+<Base title={T.indexTitle(title)} description={T.indexMeta(kind === "patron" ? T.patronsDesc : T.placesDesc)} lang={lang}
   alt={kind === "patron" ? other.patrons : other.places} noindex={list.length === 0}>
   <div class="wrap topics">
     <h1 class="title">{title}</h1>
