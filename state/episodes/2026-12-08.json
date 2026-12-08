@@ -1,8 +1,8 @@
 {
  "id": "2026-12-08",
  "date": "2026-12-08",
- "status": "approved",
- "updated": "2026-12-01T13:19:39+00:00",
+ "status": "published",
+ "updated": "2026-12-08T12:34:12+00:00",
  "saint": {
   "qid": "Q262832",
   "name": "Saint Narcisa de Jesús",
@@ -312,7 +312,8 @@
    "Nobol",
    "Lima",
    "Ecuador"
-  ]
+  ],
+  "slug": "narcisa-de-jesus"
  },
  "books": [],
  "caption": "A seamstress, a guitar, and a goodbye the sisters took for a joke.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the Solemnity of the Immaculate Conception, meet a seamstress who received Communion on this very feast in 1869 and died that night.\n\nSaint Narcisa de Jesús · Feast day: December 8\nNarcisa de Jesús was an Ecuadorian seamstress who lived a hidden life of prayer, fasting and service to the poor, and who died in Lima in 1869 at thirty-seven.\n\nSaint Narcisa, pray for us. 🕯\n\nHad you ever heard of St. Narcisa de Jesús before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintnarcisa #guayaquil",
@@ -323,5 +324,40 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-08/art.jpg"
  },
- "review_message_id": 357
+ "review_message_id": 357,
+ "slug": "narcisa-de-jesus",
+ "published": {
+  "media_id": "18037082039859840",
+  "permalink": "https://www.instagram.com/reel/DgsAj9rOJHS/",
+  "location_id": null
+ },
+ "published_at": "2026-12-08T07:30-05:00",
+ "facebook": {
+  "id": "2377134013101877",
+  "url": "https://www.facebook.com/reel/2377134013101877/",
+  "published_at": "2026-12-08T07:32-05:00"
+ },
+ "threads": {
+  "id": "18042835700909908",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgsAwkFvaxM",
+  "published_at": "2026-12-08T07:33-05:00"
+ },
+ "youtube": {
+  "id": "BAoq34VEz80",
+  "url": "https://youtube.com/shorts/BAoq34VEz80",
+  "privacy": "public",
+  "published_at": "2026-12-08T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of the Americas"
+  ],
+  "playlists_done": true
+ },
+ "continent": "the Americas",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7716910297226905631",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-08T07:34-05:00"
+ }
 }
