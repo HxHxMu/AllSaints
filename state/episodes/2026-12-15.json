@@ -1,0 +1,390 @@
+{
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "status": "review",
+ "updated": "2026-12-08T10:25:56+00:00",
+ "saint": {
+  "qid": "Q436723",
+  "name": "Saint Virginia Centurione Bracelli",
+  "display_name": "St. Virginia Centurione Bracelli",
+  "dates": "1587 – 1651",
+  "region": "Genoa, Italy",
+  "feast": "December 15",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q436723",
+  "name": "Virginia Centurione Bracelli",
+  "links": 20,
+  "enwiki": "Virginia_Centurione_Bracelli",
+  "images": [
+   "Virgina%20Centurione%20Pittura%20Busto.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Virginia Centurione Bracelli",
+  "birth": 1587,
+  "death": 1651,
+  "lon": 8.933888888,
+  "lat": 44.407222222,
+  "selection_reason": "Virginia Centurione Bracelli, a Doge's daughter from Genoa, was married against her wishes, widowed at twenty, and then spent her fortune and her palace on the starving poor during famine and plague, a vivid and well-documented arc, and she is canonized (2003) with solid Catholic sources (Dicastery, Santi e Beati, Nominis, Heiligenlexikon).",
+  "catholic_veneration": "Canonized saint (John Paul II, 2003), commemorated on December 15 in the Roman Martyrology; the Latin Church's calendar of saints, with her Genoese congregation (Suore di N.S. del Rifugio in Monte Calvario) continuing her work."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Virginia Centurione Bracelli",
+   "display_name": "St. Virginia Centurione Bracelli",
+   "dates": "1587 – 1651",
+   "region": "Genoa, Italy",
+   "feast": "December 15",
+   "martyr": false
+  },
+  "portrait": "A noblewoman of seventeenth-century Genoa in a plain dark gown and black widow's veil, standing and facing the viewer, a rosary in one hand and a loaf of bread held in the other. Behind her, the harbor of Genoa with its old lighthouse and a hillside of tall painted houses.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A widow heard a girl crying in the cold, and took her home.",
+    "visual": "art",
+    "scene": "On a cold winter night in a narrow Genoese street between tall stone houses, a widow in a dark gown and veil bends to a weeping, thinly clad girl and wraps her in her cloak, an open wooden door glowing with lamplight behind them."
+   },
+   {
+    "role": "who",
+    "text": "Saint Virginia Centurione Bracelli lived in seventeenth-century Genoa, Italy.",
+    "visual": "map",
+    "lat": 44.4056,
+    "lon": 8.9463,
+    "place": "Genoa · Italy"
+   },
+   {
+    "role": "story",
+    "text": "Her father arranged her marriage at fifteen, though she longed for the cloister. She was widowed at twenty.",
+    "visual": "art",
+    "scene": "A young Genoese noblewoman in a rich dark gown stands at the bedside of her dying husband in a modest chamber, hands clasped in prayer, with a crucifix on the wall and a window onto the Italian countryside."
+   },
+   {
+    "role": "story",
+    "text": "War had driven refugees into Genoa. She told the girl, You will stay with me, and be my daughter.",
+    "visual": "art",
+    "scene": "Inside a Genoese palace hall with frescoed walls, the saint in a plain dark dress kneels to share bread and warmth with a group of ragged girls, refugees seated around a hearth."
+   },
+   {
+    "role": "story",
+    "text": "Then came famine and plague. She moved them into an empty convent on Mount Calvary. Within three years, her houses sheltered about three hundred.",
+    "visual": "art",
+    "scene": "A line of poor women and girls climbs a hillside toward a plain old convent with a small church and cloister arches, welcomed at the gate by the saint in a dark gown and veil, Genoa and its harbor spread below."
+   },
+   {
+    "role": "turn",
+    "text": "She lived as the least among them, begging morning and evening for their bread, and nursing the sick. She also made peace between feuding noble families.",
+    "visual": "art",
+    "scene": "The aging saint in a worn dark habit-like dress carries a basket through a Genoese street at dawn, then kneels at the pallet of a sick woman in a bare infirmary, washing her hands with a basin and cloth."
+   },
+   {
+    "role": "close",
+    "text": "Her whole life was one answer: serve God in his poor. Saint Virginia Centurione Bracelli, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Centurione": "Chen-too-ree-OH-neh",
+   "Bracelli": "Brah-CHEL-lee"
+  },
+  "caption_hook": "She was a Doge's daughter, and she ended her life begging bread for the girls Genoa had forgotten.",
+  "summary": "Married young by her father's choice and widowed at twenty, Saint Virginia Centurione Bracelli of Genoa opened her home to abandoned girls and spent her life serving God in the poor.",
+  "youtube_title": "St. Virginia Bracelli: Doge's Daughter Who Served the Poor",
+  "hashtags": [
+   "#saintvirginiabracelli",
+   "#genoa",
+   "#liguria",
+   "#italy",
+   "#ourladyofrefuge",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#widowsaints",
+   "#allsaints",
+   "#catholicreels",
+   "#sistersofourladyofrefuge",
+   "#saintsofitaly"
+  ],
+  "share_cta": "Know someone named Virginia? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Virginia heard a girl abandoned and crying in the cold of the street and took her into her home.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She said to the girl: 'You will stay with me and be my daughter.'",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She was a widow.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her father arranged her marriage to Gaspare Grimaldi Bracelli although she had a desire for the cloistered life from childhood; she married at about fifteen (born 1587, married 1602).",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her husband died in 1607 when she was twenty; she vowed perpetual chastity and refused a second marriage her father proposed.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She had two daughters, Lelia and Isabella.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In the winter of 1624-1625 a war between the Republic of Genoa and the Duke of Savoy, backed by France, caused unemployment and hunger; refugees arrived in Genoa and she took in abandoned girls, at first about fifteen.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Famine and plague of 1629-1630 forced her to rent the empty convent of Monte Calvario, where she moved with the girls under the protection of Our Lady of Refuge.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After three years the work counted three houses with about 300 residents.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She lived as the last of the 'daughters', serving the house and going out morning and evening to beg for the community's support.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She cared for the sick with the humblest services.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She intervened to settle bloody rivalries between noble families and knights, and in 1647 reconciled the archbishop's curia and the government of the Republic.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her motto was 'To serve God in his poor'.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her father was a Doge of Genoa.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her husband was inclined to a dissolute life and gambling; she tried with patience and prayer to bring him to a better life and nursed him at Alessandria before he died.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "From 1610 she felt more clearly her vocation to serve God in his poor and gave half her dowry income to the needy.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After her daughters were settled in marriage she devoted herself full time to abandoned children, the old, the sick and the marginalized.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After her mother-in-law died in August 1625 she went through the city, especially its worst districts, seeking the most needy girls.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She founded the Cento Signore della Misericordia, who visited the poor in their homes, especially the 'shamed' poor.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to a biography, she boarded galleys full of slaves and entered the crowded Lazzaretto, unafraid of threats, blows and stones, and taught catechism to children.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Protectors were appointed in 1641 and she stepped back from governing the work, living as the last of the sisters.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her collaborators, especially women of the middle and upper classes, fell away as the work grew.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her religious were not nuns in enclosure; like Saint Vincent de Paul she founded religious free to work outside the cloister, living without vows like the most observant religious.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The work developed into two congregations: the Sisters of Our Lady of Refuge on Mount Calvary and the Daughters of Our Lady on Mount Calvary.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She obtained that the Republic take the Virgin as protector (1637), and asked the archbishop for Forty Hours devotion and popular missions.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was graced with ecstasies, visions and interior locutions.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She died in Genoa on 15 December 1651 at age 64.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She was buried in Santa Chiara; her remains were moved in 1801 to the mother house and later to the new mother house.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "She was beatified by John Paul II at Genoa on 22 September 1985 and canonized by him on 18 May 2003.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her sisters continue their work with the sick, elderly and poor, and with young people in Nicaragua, the Dominican Republic and India.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Genoa",
+   "Liguria"
+  ],
+  "story": [
+   "Virginia Centurione was born in Genoa on April 2, 1587, into a family of ancient nobility. Her father, Giorgio Centurione, would become Doge of the Genoese Republic; her mother was Lelia Spinola. She was baptized two days after her birth and received her first religious and literary education from her mother and a household tutor.",
+   "From childhood Virginia felt drawn to the cloistered life. Her father decided otherwise. At about fifteen she was given in marriage to Gaspare Grimaldi Bracelli, a young and wealthy heir of an illustrious house, who was inclined to a reckless life and to gambling. Two daughters were born, Lelia and Isabella. The sources say that Virginia tried, with silent patience, prayer and loving attention, to turn her husband toward a steadier life. When his health failed, she went to him at Alessandria and nursed him until he died on June 13, 1607. She was twenty years old.",
+   "Widowed, Virginia vowed perpetual chastity and refused the second marriages her father proposed. She lived in her mother-in-law's house, raising her daughters, managing their property, and giving herself to prayer and charity. In 1610 she heard more clearly the call that would shape her life: to serve God in his poor. Never neglecting her family duties, she began giving away half of her dowry income, directly and through the charities of the day. When her daughters were suitably married, she turned to the abandoned children, the old and the sick full time.",
+   "The turning point came in the winter of 1624 to 1625. War between the Republic of Genoa and the Duke of Savoy, backed by France, had brought unemployment, hunger and a tide of refugees into the city. According to a biography in the Santi e Beati collection, Virginia heard the crying of an abandoned girl in the cold of the street, took her in and told her, 'You will stay with me and be my daughter.' Soon about fifteen girls shared her home. After her mother-in-law died in August 1625, Virginia went out herself into the city, even its worst districts, looking for those most in need and most in danger.",
+   "Her works multiplied. She founded the Hundred Ladies of Mercy, protectors of the poor of Jesus Christ, whose task was to visit the poor in their homes and learn their needs, especially those too ashamed to ask. She is also recorded as climbing aboard galleys full of slaves and entering the overcrowded lazaretto, undeterred by threats, blows and thrown stones. When famine and plague struck in 1629 and 1630, she rented the empty convent of Monte Calvario and moved there in 1631 with her girls, placing them under the protection of Our Lady of Refuge. Within three years the work counted three houses and about three hundred residents, and the Senate of the Republic officially recognized it. She shared food and clothing with them, taught them the catechism, and trained them to work so they could earn their own living.",
+   "Her sisters were not enclosed nuns. Like Saint Vincent de Paul, she saw the need for religious free to serve outside the cloister. They were to live like the most observant religious, in obedience and poverty, ready to serve in public hospitals. Over time the work grew into two congregations: the Sisters of Our Lady of Refuge on Mount Calvary and the Daughters of Our Lady on Mount Calvary.",
+   "In 1641 lay Protectors were named to govern the work, and Virginia stepped aside. She lived as the last of the girls, going out morning and evening to beg for the household and caring for the sick with the humblest tasks. Many of the middle-class and noble women who had helped her drew back, wary of her bold ventures, and her health was failing. Yet she seemed to draw new strength from this solitude. She asked the archbishop to introduce the Forty Hours devotion and popular missions, and she worked to settle quarrels between noble families. In 1647 she helped reconcile the archbishop's curia and the government of the Republic. The sources also record that she was graced with ecstasies, visions and interior locutions.",
+   "Virginia died in Genoa on December 15, 1651, at the age of sixty-four. She was buried in the church of Santa Chiara, and in 1801 her remains were moved to the mother house of her sisters. Pope John Paul II beatified her in Genoa on September 22, 1985, and canonized her in Rome on May 18, 2003. Her feast is December 15. The sisters of Our Lady of Refuge on Mount Calvary still work among the sick, the elderly and the poor, and with young people in Nicaragua, the Dominican Republic and India."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Close lacked the required one-line meaning before the prayer. I moved the sentence 'Her whole life was one answer: serve God in his poor.' (11 words) from the turn into the close, so word count is unchanged.",
+   "Turn said she 'reconciled feuding noble families'. The sources say she 'intervened to settle' rivalries and acted as a peacemaker, so I softened it to 'made peace between'.",
+   "Story and claim said her sisters were 'bound by private vows'. The Dicastery (the Catholic reference) says they lived 'pur senza voti', without vows, like the most observant religious. Santi e Beati contradicts itself on this. I followed the Dicastery and removed the private vows claim, and corrected the claims entry to match.",
+   "Story called the Lazzaretto the 'plague hospital'. The sources say only 'Lazzaretto' and that it was overcrowded, so the 'plague' label is an inference. Changed to 'lazaretto'.",
+   "Story said 'Keeping a close eye on her family duties'. The source says she never neglected them ('senza mai trascurare'). Reworded."
+  ],
+  "confidence": 86,
+  "reviewer_note": "The hook and 'You will stay with me' line rest on a single biography in Santi e Beati and are presented as history; the sources disagree on the marriage date (10 Dec 1602 vs 7 Jan 1602) and on whether her sisters took vows (I followed the Dicastery: no vows). Word count is about 128, and the close meaning line is now the old turn ending."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2656,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 762,
+   "thinking": 516
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2073,
+   "cache_write": 12031,
+   "cache_read": 0,
+   "out": 11534,
+   "thinking": 6765
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5579,
+   "cache_write": 0,
+   "cache_read": 12031,
+   "out": 9364,
+   "thinking": 5674
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 2014,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3294,
+   "thinking": 985
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Virginia Centurione Bracelli",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Centurione_Bracelli"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Virginia Centurione Bracelli",
+   "url": "https://www.causesanti.va/it/santi-e-beati/virginia-centurione-bracelli.html"
+  },
+  {
+   "title": "Santi e Beati: Virginia Centurione Bracelli",
+   "url": "https://www.santiebeati.it/dettaglio/90296"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Virginia Centurione Bracelli",
+   "url": "https://nominis.cef.fr/contenus/saint/9687/Sainte-Virginie-Bracelli.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Virginia Centurione Bracelli",
+   "url": "https://www.heiligenlexikon.de/BiographienV/Virginia_Centurione_Bracelli.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.9,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Virginia Centurione Bracelli",
+  "display_name": "Santa Virginia",
+  "region": "Génova, Italia",
+  "dates": "1587 – 1651",
+  "hook": "Era hija de un dux y terminó su vida pidiendo pan para las niñas que Génova había olvidado.",
+  "summary": "Casada joven por decisión de su padre y viuda a los veinte años, Santa Virginia Centurione Bracelli, de Génova, abrió su casa a niñas abandonadas y dedicó su vida a servir a Dios en los pobres.",
+  "story": [
+   "Virginia Centurione nació en Génova el 2 de abril de 1587, en una familia de nobleza antigua. Su padre, Giorgio Centurione, llegaría a ser dux de la República de Génova; su madre era Lelia Spinola. Fue bautizada dos días después de su nacimiento y recibió sus primeras enseñanzas religiosas y literarias de su madre y de un preceptor de la casa.",
+   "Desde la niñez, Virginia se sintió atraída por la vida claustral. Su padre decidió de otro modo. Hacia los quince años fue entregada en matrimonio a Gaspare Grimaldi Bracelli, un joven y acaudalado heredero de una casa ilustre, inclinado a una vida temeraria y al juego. Nacieron dos hijas, Lelia e Isabella. Según las fuentes, Virginia intentó, con paciencia silenciosa, oración y una atención llena de amor, encaminar a su esposo hacia una vida más estable. Cuando su salud se quebrantó, ella acudió a él en Alessandria y lo cuidó hasta su muerte, ocurrida el 13 de junio de 1607. Tenía veinte años.",
+   "Viuda, Virginia hizo voto de castidad perpetua y rechazó las segundas nupcias que su padre le proponía. Vivió en la casa de su suegra, criando a sus hijas, administrando sus bienes y entregándose a la oración y a la caridad. En 1610 escuchó con más claridad la llamada que daría forma a su vida: servir a Dios en sus pobres. Sin descuidar nunca sus deberes familiares, comenzó a entregar la mitad de los ingresos de su dote, directamente y a través de las obras de caridad de la época. Cuando sus hijas se casaron convenientemente, se dedicó por completo a los niños abandonados, a los ancianos y a los enfermos.",
+   "El punto de inflexión llegó en el invierno de 1624 a 1625. La guerra entre la República de Génova y el duque de Saboya, apoyado por Francia, había traído a la ciudad desempleo, hambre y una oleada de refugiados. Según una biografía de la colección Santi e Beati, Virginia oyó el llanto de una niña abandonada en el frío de la calle, la acogió y le dijo: «Te quedarás conmigo y serás mi hija». Pronto unas quince niñas compartían su casa. Tras la muerte de su suegra en agosto de 1625, Virginia salió ella misma a la ciudad, incluso a sus barrios más peligrosos, en busca de quienes estaban en mayor necesidad y en mayor peligro.",
+   "Sus obras se multiplicaron. Fundó las Cien Damas de la Misericordia, protectoras de los pobres de Jesucristo, cuya tarea era visitar a los pobres en sus casas y conocer sus necesidades, especialmente las de quienes sentían demasiada vergüenza para pedir ayuda. Se recuerda también que subió a galeras llenas de esclavos y entró en el lazareto superpoblado, sin arredrarse ante las amenazas, los golpes y las piedras que le lanzaban. Cuando el hambre y la peste azotaron en 1629 y 1630, alquiló el convento vacío de Monte Calvario y se trasladó allí en 1631 con sus niñas, bajo la protección de Nuestra Señora del Refugio. En tres años la obra contaba con tres casas y unas trescientas residentes, y el Senado de la República la reconoció oficialmente. Compartía con ellas alimento y vestido, les enseñaba el catecismo y las formaba en el trabajo para que pudieran ganarse la vida.",
+   "Sus hermanas no eran monjas de clausura. Como San Vicente de Paúl, Virginia vio la necesidad de religiosas libres para servir fuera del claustro. Debían vivir como los religiosos más observantes, en obediencia y pobreza, dispuestas a servir en los hospitales públicos. Con el tiempo, la obra se convirtió en dos congregaciones: las Hermanas de Nuestra Señora del Refugio en el Monte Calvario y las Hijas de Nuestra Señora en el Monte Calvario.",
+   "En 1641 se nombraron protectores laicos para dirigir la obra, y Virginia se retiró de la dirección. Vivió como la última de las niñas, saliendo por la mañana y por la tarde a pedir limosna para la casa y cuidando de los enfermos en las tareas más humildes. Muchas de las mujeres de clase media y de la nobleza que la habían ayudado se apartaron, recelosas de sus audaces empresas, y su salud iba decayendo. Sin embargo, parecía recobrar fuerzas en esta soledad. Pidió al arzobispo que introdujera la devoción de las Cuarenta Horas y las misiones populares, y trabajó para poner fin a las disputas entre familias nobles. En 1647 ayudó a reconciliar la curia arzobispal y el gobierno de la República. Las fuentes también registran que recibió éxtasis, visiones y locuciones interiores.",
+   "Virginia murió en Génova el 15 de diciembre de 1651, a los sesenta y cuatro años. Fue sepultada en la iglesia de Santa Chiara, y en 1801 sus restos fueron trasladados a la casa madre de sus hermanas. El papa Juan Pablo II la beatificó en Génova el 22 de septiembre de 1985 y la canonizó en Roma el 18 de mayo de 2003. Su fiesta se celebra el 15 de diciembre. Las hermanas de Nuestra Señora del Refugio en el Monte Calvario siguen trabajando entre los enfermos, los ancianos y los pobres, y con jóvenes en Nicaragua, la República Dominicana y la India."
+  ],
+  "prayer": "Toda su vida fue una sola respuesta: servir a Dios en sus pobres. Santa Virginia Centurione Bracelli, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Génova",
+   "Liguria"
+  ]
+ },
+ "books": [],
+ "caption": "She was a Doge's daughter, and she ended her life begging bread for the girls Genoa had forgotten.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Virginia Centurione Bracelli · Feast day: December 15\nMarried young by her father's choice and widowed at twenty, Saint Virginia Centurione Bracelli of Genoa opened her home to abandoned girls and spent her life serving God in the poor.\n\nHer whole life was one answer: serve God in his poor. Saint Virginia Centurione Bracelli, pray for us. 🕯\n\nKnow someone named Virginia? Send them their saint.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintvirginiabracelli #genoa",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-15/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-15/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-15/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-15/art.jpg"
+ },
+ "review_message_id": 440
+}
