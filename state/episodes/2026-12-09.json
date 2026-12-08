@@ -1,8 +1,8 @@
 {
  "id": "2026-12-09",
  "date": "2026-12-09",
- "status": "redo_requested",
- "updated": "2026-12-08T01:55:26+00:00",
+ "status": "review",
+ "updated": "2026-12-08T02:03:46+00:00",
  "saint": {
   "qid": "Q442235",
   "name": "Saint Leocadia",
@@ -40,46 +40,51 @@
    "feast": "December 9",
    "martyr": true
   },
-  "feast_line": "On the feast of Saint Juan Diego, meet a martyr of Toledo the world forgot.",
-  "portrait": "A woman of late-Roman Hispania in a plain dark veil and long tunic with a mantle, facing the viewer. She holds a martyr's palm in one hand and a small stone tower in the other. Behind her is a simple gold ground with the walls of Toledo above a river.",
+  "portrait": "A consecrated virgin of fourth-century Hispania in a plain long tunic and a dark veil, standing and facing the viewer, holding the palm of martyrdom in one hand and a small stone tower in the other. Behind her, a gold-ground sky and the pale hills above the river Tagus.",
   "beats": [
    {
     "role": "hook",
-    "text": "She refused to deny Christ, and died in a prison cell.",
+    "text": "She died in prison; bishops later met in the church over her grave.",
     "visual": "art",
-    "scene": "A veiled woman in a plain late-Roman tunic kneels in a small stone prison cell, hands raised in prayer. A narrow barred window lets in a thin shaft of golden light."
+    "scene": "A Visigothic basilica with horseshoe-shaped arches and stone columns, where bishops in early medieval liturgical vestments sit in two rows in council. Below the altar, a small shrine marks a tomb."
    },
    {
     "role": "who",
     "text": "Saint Leocadia, a Christian of Toledo, Spain, in the fourth century.",
     "visual": "map",
-    "lat": 39.86,
-    "lon": -4.02,
+    "lat": 39.8628,
+    "lon": -4.0273,
     "place": "Toledo · Spain"
    },
    {
     "role": "story",
-    "text": "Under Diocletian, Christians in Spain were persecuted. Her later Acts say the governor Decianus had her seized.",
+    "text": "Diocletian's persecution reached Spain. The later Acts say the governor Decianus had her seized and tortured, to make her deny Christ.",
     "visual": "art",
-    "scene": "A Roman governor in a toga sits on a raised chair in a columned hall of judgment, with soldiers at his sides. Leocadia, veiled and calm, stands before him."
+    "scene": "A Roman provincial governor in a toga sits on a raised seat in a columned hall. Soldiers in Roman armor stand beside a young woman in a dark veil, who faces him calmly."
    },
    {
     "role": "story",
-    "text": "The Acts say she suffered cruelly, yet would not renounce Christ. She was sent back to prison, where she died.",
+    "text": "She refused. Sent back to prison, she died there of her sufferings.",
     "visual": "art",
-    "scene": "Two Roman guards lead the veiled Leocadia toward the heavy wooden door of a stone prison in a Roman-era Spanish town. She walks upright with her head lifted."
+    "scene": "A bare stone prison cell with a small barred window and a shaft of light. A young woman in a dark veil kneels in prayer on the floor."
    },
    {
     "role": "story",
-    "text": "Centuries later, a witness wrote of touching a cross pressed into her prison's stone. Tradition says her own fingers made it.",
+    "text": "Tradition holds her fingers pressed a cross into her cell wall. A witness in the thirteenth century wrote, \"We touched it.\"",
     "visual": "art",
-    "scene": "Inside a dim stone cell, Leocadia kneels with her fingertips resting on the wall, where a small cross is pressed into the stone. A soft light gathers around it."
+    "scene": "Inside a stone cell, a veiled woman rests her fingertips on the wall, where a small cross is marked in the stone. Centuries later, a medieval Castilian man in a long robe reaches out to touch the same cross."
+   },
+   {
+    "role": "story",
+    "text": "She was buried near the river Tagus. A church was built over her grave, and three councils met there in the seventh century.",
+    "visual": "art",
+    "scene": "A Visigothic church stands outside the walls of Toledo on a green plain beside a river. Clergy and townspeople in early medieval dress gather at its doors."
    },
    {
     "role": "turn",
-    "text": "Her holiness was faithfulness in a cell. In time, a church rose over her grave. Three synods of Toledo met in her church in the seventh century. Faith can hold firm where no one is watching.",
+    "text": "Her holiness was steadfastness: she would not let go of Christ, even in prison. Faith kept in a cell is never forgotten by heaven.",
     "visual": "art",
-    "scene": "A seventh-century Visigothic basilica stands outside the walls of Toledo near the river. Bishops in plain vestments walk toward its doors."
+    "scene": "A veiled woman in a dark tunic holds a palm of martyrdom, seated in a stone cell. Above her, a gold-ground sky with a ray of heavenly light falling on her."
    },
    {
     "role": "close",
@@ -88,189 +93,192 @@
    }
   ],
   "pronunciations": {
-   "Leocadia": "Lee-oh-KAY-dee-uh",
-   "Decianus": "Dee-shee-AY-nus",
-   "Toledo": "Toh-LAY-doh",
-   "Diocletian": "Dy-oh-KLEE-shun"
+   "Leocadia": "Lay-oh-KAH-dee-ah",
+   "Diocletian": "Dy-oh-KLEE-shun",
+   "Decianus": "Deh-see-AH-nus",
+   "Tagus": "TAY-gus"
   },
-  "caption_hook": "Three councils of bishops met in a church built over her grave.",
-  "summary": "Saint Leocadia of Toledo, a Christian who remained faithful in prison under Diocletian, is honored in a basilica that later hosted the Councils of Toledo.",
-  "youtube_title": "St. Leocadia of Toledo: Faithful Even in Prison",
+  "caption_hook": "A prisoner who died in a cell, and a church where bishops later met.",
+  "summary": "Saint Leocadia of Toledo, a Christian who died in prison during the Diocletianic persecution, is honored by a basilica built over her grave, where Spain's bishops later met in council.",
+  "youtube_title": "Saint Leocadia: The Prisoner Whose Grave Hosted Councils",
   "hashtags": [
    "#saintleocadia",
    "#toledo",
    "#spain",
    "#martyr",
-   "#diocletian",
-   "#earlychurch",
+   "#diocletianpersecution",
    "#visigothic",
-   "#santaleocadia",
    "#catholicsaints",
+   "#lesserknownsaints",
    "#allsaints",
+   "#december9",
    "#saintoftheday",
-   "#december9"
+   "#earlychurch"
   ],
-  "share_cta": "Know someone named Leocadia? Send them their saint.",
+  "share_cta": "Know someone from Toledo? Send them their patron saint.",
+  "feast_line": "On her feast, December 9, meet a martyr of Toledo the world forgot.",
   "claims": [
    {
-    "claim": "Leocadia was a Christian of Toledo, Spain, who died around 303 or 304 in the Diocletianic persecution; the exact year is traditional.",
+    "claim": "Leocadia of Toledo died on December 9, probably in 304, in the Diocletianic persecution; the exact date is traditional",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "The Diocletian persecution gave the Church in Spain a succession of martyrs.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "According to her later Acts, the governor Decianus had her seized.",
-    "source": 1,
-    "kind": "tradition"
-   },
-   {
-    "claim": "She was cruelly tortured to make her apostatize, remained steadfast, and was sent back to prison, where she died of the effects. Later accounts add details that cannot be treated as court records.",
-    "source": 1,
-    "kind": "tradition"
-   },
-   {
-    "claim": "She died in prison without a public execution, awaiting sentence, according to the surviving passion.",
+    "claim": "Tradition places her death in 303 or 304; the details of her trial and imprisonment depend on a passio composed centuries later",
     "source": 2,
     "kind": "tradition"
    },
    {
-    "claim": "A witness from the time of Alfonso X wrote that he touched a cross pressed into the prison stone, made, it was said, by her fingers touching the walls.",
+    "claim": "The martyrology describes the governor Decianus as the most furious persecutor in Spain; the more recent Acts say he had her seized and cruelly tortured to make her renounce the faith",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She remained steadfast, was sent back to prison, and died there of the effects of the torture",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In the passio she dies in prison awaiting sentence, without a public execution; only some versions add torments",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "A witness in the time of Alfonso X recorded 'we touched it' of a cross impressed in the stone of her prison, said to come from her fingers touching the walls",
     "source": 0,
     "kind": "tradition"
    },
    {
-    "claim": "A basilica dedicated to her stood at Toledo, built over her grave.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "The Fourth, Fifth and Sixth Synods of Toledo (633, 636, 638) met in the church of Saint Leocadia.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "Her feast on December 9 is in the Roman Martyrology; she is patroness of Toledo.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "Prudentius does not name her in his hymn on the Spanish martyrs.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "Her name is of Greek origin, tied to the place-name Leukadia.",
-    "source": 2,
-    "kind": "history"
-   },
-   {
-    "claim": "In 2004 the Archdiocese of Toledo proclaimed her patroness of the diocesan youth.",
-    "source": 2,
-    "kind": "history"
-   },
-   {
-    "claim": "She is shown with a palm, a tower, chains or rods; the tower signifies that she died in prison.",
-    "source": 1,
-    "kind": "history"
-   },
-   {
-    "claim": "A tale in the Life of Saint Ildephonsus, attributed to Bishop Cixila, says Leocadia appeared at her tomb and Ildephonsus kept a piece of her veil; this is devotion and hagiography, not established history.",
-    "source": 2,
-    "kind": "tradition"
-   },
-   {
-    "claim": "Her relics were moved to Oviedo, then to the abbey of Saint-Ghislain in present-day Belgium, and returned to Toledo in April 1587 under Philip II.",
+    "claim": "She was buried in the local cemetery near the Tagus, outside the walls of Toledo",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "Philip the Handsome and Joanna of Castile venerated her relics at Saint-Ghislain and recovered a tibia for Toledo; the Jesuit Miguel Hernández found the relics in 1583.",
-    "source": 0,
+    "claim": "A church built over her grave hosted the Fourth Synod of Toledo in 633, the fifth in 636 and the sixth in 638",
+    "source": 1,
     "kind": "history"
    },
    {
-    "claim": "The church built over her house in Toledo has surviving parts from the eleventh century, and its crypt is said to be the room where she prayed.",
+    "claim": "The basilica was evidently built over her grave; there is no doubt of the historical fact of her martyrdom",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her feast on December 9 appears in ninth-century martyrologies and in the Roman Martyrology",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Prudentius does not name her in his hymn on the martyrs of Spain",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She is patroness of Toledo and was named patron of the youth of the archdiocese in 2004",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "A church in Toledo is said to stand over her house, with a crypt said to be the room where she withdrew to pray",
     "source": 3,
     "kind": "tradition"
    },
    {
-    "claim": "A town in northern Portugal is named after her.",
+    "claim": "A text attributed to Cixila describes her appearing at her tomb to Ildephonsus, who kept a fragment of her veil",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her relics were moved to Oviedo in the early Middle Ages, later reached Saint-Ghislain in present-day Belgium, and were brought back to Toledo in 1587 under Philip II",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "A Jesuit, Miguel Hernández, found her relics in 1583 and brought them to Rome in 1586",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Philip the Handsome and Joanna of Castile venerated her relics at Saint-Ghislain and recovered a tibia for Toledo",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She is shown with a palm and a tower, sometimes chains; the tower signifies that she died in prison",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The town of Leocadia in northern Portugal is named after her",
     "source": 0,
     "kind": "history"
    }
   ],
   "patronages": [
-   "Toledo"
+   "Toledo",
+   "youth"
   ],
   "places": [
    "Toledo",
    "Oviedo",
-   "Saint-Ghislain"
+   "Saint-Ghislain",
+   "Tagus"
   ],
   "story": [
-   "Leocadia lived in Toledo, a city of the Roman province of Hispania Carthaginensis, in the years when the empire turned against the Church. Almost nothing is known for certain about her family, her age or her upbringing. No document from her own time survives. Local tradition remembers her as a consecrated virgin and a native of the city, and honors her as one of Spain's early martyrs.",
-   "The Church in Spain came under the last great Roman persecution in these years. Under the emperor Diocletian, from about 303 to 305, a succession of Spanish Christians died for their faith. Tradition places Leocadia among them and gives her death as December 9, in 303 or 304. Scholars note that the day is first of all her day of liturgical commemoration, and that the exact year is a traditional reckoning.",
-   "Her later Acts, compiled some centuries afterward, tell the story. They say the governor Decianus, remembered in the martyrology as a furious persecutor of Christians in Spain, had her seized. She was pressed to renounce her faith and cruelly treated, yet she held firm and was sent back to prison. There she died of what she had suffered. A modern Italian account of the surviving passion adds that she died while awaiting sentence, with no public execution, and warns that these details belong to hagiography rather than to court records. The Church has always counted such a death as a true witness to Christ. The Acts also say she was inspired by the story of Saint Eulalia's martyrdom.",
-   "A touching detail comes from centuries later. During the reign of Alfonso X of Castile, a witness wrote that the prison where she was said to have been held still showed a cross pressed into the stone. He recorded that they touched it, and that it was said the martyr had made it by constantly touching the wall with her fingers, that sign of our redemption. This is a tradition, and not a documented fact.",
-   "What can be documented is her veneration. She was buried near the River Tagus, outside Toledo's walls, and a church rose over her grave, the ancestor of today's basilica of Santa Leocadia and Cristo de la Vega. Tradition ties a great rebuilding to the Visigothic king Sisebut in the early seventh century. In 633, 636 and 638 the Fourth, Fifth and Sixth Synods of Toledo met in the church of Saint Leocadia. This shows she was publicly honored long before. The Catholic Encyclopedia says there is no doubt of the historical fact of her martyrdom. The poet Prudentius does not name her among the Spanish martyrs, but the silence of one poet does not disprove her story. Another church in Toledo stands over what tradition calls her house, with a crypt said to be the room where she withdrew to pray.",
-   "Devotion also gave her a tale. A life of Saint Ildephonsus, attributed to Bishop Cixila, says she appeared at her tomb, and that Ildephonsus kept a piece of her veil. Painters in Toledo returned to the scene often. The Church treats it as part of the history of devotion, not as a certain event.",
-   "Her relics travelled far. In the early Middle Ages they were taken from Toledo to Oviedo, where Alfonso the Chaste built a basilica in her honor. In the eleventh century a Count of Hainault, returning from pilgrimage and campaigns in Spain, received them, and they came to the Benedictine abbey of Saint-Ghislain in present-day Belgium. Philip the Handsome and Joanna of Castile venerated them there and recovered a tibia for Toledo. After the abbey suffered in the wars of the sixteenth century, the Jesuit Miguel Hernández found the relics in 1583. They went by way of Rome and Valencia, and Philip II presided over a solemn ceremony of their return to Toledo in April 1587.",
-   "Today Leocadia is patroness of Toledo, and since 2004 of the youth of its archdiocese. Her feast, December 9, is kept in the Roman Martyrology. Artists show her with the palm of martyrdom and a tower, a sign that she died in prison. A small town in northern Portugal bears her name."
+   "Saint Leocadia is remembered in Toledo, in the Roman province of Hispania Carthaginensis, as a virgin and martyr. Almost nothing about her early life can be proved. No document from her own time survives to tell us her family, her age, or her place in society. Local tradition describes her as a consecrated virgin of the city, and the Church has long honored her as one of the martyrs of Spain.",
+   "She belongs to the last great persecution of Christians in the Roman Empire, begun under Emperor Diocletian in 303. For two or three years it brought death to a succession of Christians in Spain. The martyrology names the governor Decianus as the most furious persecutor of the Christians there. According to the more recent Acts, Leocadia was filled with a desire for martyrdom by the story of Saint Eulalia. Scholars caution that Decianus appears in the stories of several Spanish martyrs, so his presence in her account is part of a familiar pattern.",
+   "The account that has come down to us says she was seized and cruelly tortured so that she would renounce her faith. She held firm. She was sent back to prison and died there of what she had suffered. In the passio she dies in prison awaiting sentence, without a public execution, and only some versions add torments. That account was written centuries after the events, so the details belong to tradition. The Church nonetheless has always honored those who gave their lives in connection with their imprisonment and their confession of faith. For this reason she is called martyr, and in early texts also confessor. She is often shown with a tower, a sign that she died in prison.",
+   "Another tradition comes from the thirteenth century. In the time of King Alfonso X of Castile, a witness wrote that her prison still bore a sign of the cross pressed into the stone, which he and others had touched. The cross was said to have been made by her fingers, as she constantly touched the walls. Elsewhere in Toledo, a church is said to stand over her home, and its crypt is said to be the room where she withdrew to pray. These places are honored by long memory, but they cannot all be confirmed by archaeology.",
+   "What can be shown is the early and lasting veneration of her. She was buried in the cemetery near the river Tagus, outside the walls of Toledo, and a cult soon grew around her grave. Her name is missing from the hymn on the Spanish martyrs by the poet Prudentius, which urges caution about how early her fame spread. Yet by the seventh century the evidence is solid. A basilica built over her grave, improved in 618 under the Visigothic king Sisebut, hosted the Fourth Synod of Toledo in 633, the fifth in 636 and the sixth in 638. The Catholic Encyclopedia concludes that there is no doubt of the historical fact of her martyrdom. Her feast on December 9 appears in the martyrologies of the ninth century and remains in the Roman Martyrology today.",
+   "A later tradition, told in a text attributed to Cixila, describes her appearing at her tomb to Saint Ildephonsus, bishop of Toledo, in the presence of the king. Ildephonsus is said to have kept a fragment of her veil. The story is not an eyewitness account of her life, but it inspired many works of art and tied her memory closely to one of Toledo's most beloved bishops.",
+   "Her relics traveled a long way, though the earliest stages are less certain. In the early Middle Ages, during the persecutions under the Muslim ruler Abd ar-Rahman II, they were moved to Oviedo. In the eleventh century a Count of Hainault, who had come to Spain as a pilgrim to Compostela and fought beside Alfonso VI of Castile, received her relics and those of Saint Sulpicius. They were taken to the abbey of Saint-Ghislain, in present-day Belgium. Philip the Handsome and Joanna of Castile venerated them there and recovered a tibia for Toledo. When the abbey was ravaged in the wars of the sixteenth century, a Jesuit from Toledo Province, Miguel Hernández, found her relics in 1583. He brought them to Rome in 1586. In April 1587 Philip II of Spain presided at a solemn ceremony marking their final return to Toledo.",
+   "Today Leocadia is the patroness of Toledo, and in 2004 the archdiocese named her patron of its youth. Churches in the city bear her name, and a small town in northern Portugal is named after her. Artists show her with the martyr's palm, a tower and sometimes chains. Her life reminds us that the Church's history is carried not only by famous names, but also by those who remained faithful in obscurity."
   ]
  },
  "factcheck": {
   "verdict": "fixed",
   "issues": [
-   "Beat 3: 'Christians were persecuted across the empire' goes beyond the sources, which speak of the Church in Spain. Changed to 'in Spain'.",
-   "Beat 4: the cruel suffering and her refusal were stated as plain fact, but the sources treat these details as coming from the later Acts and hagiography. Attributed them with 'The Acts say'.",
-   "Turn visual: 'horseshoe arches' is not in the sources. Removed it.",
-   "Story: 'the last and greatest of the Roman persecutions' heightens the Catholic Encyclopedia's 'last great persecution'. Fixed.",
-   "Story: 'kept by those who prayed there' is not in the sources. Removed.",
-   "Checked and fine: the map coordinates for Toledo, the dates, the synods of 633, 636 and 638, the Saint title, the Ildephonsus tale marked as devotion, the relic history and the patronages. Revised spoken word count is about 120."
+   "Beat 3 credited the seizure and torture to 'the martyrology'. The martyrology only calls Decianus the most furious persecutor; the seizure and torture come from the later Acts. Changed to 'The later Acts say' and fixed the matching claim.",
+   "Beat 5 had the thirteenth-century witness say 'he touched it'. The source quotes 'we touched it'. Changed to the sourced quote, which also keeps the word count within range (129 words).",
+   "Story paragraph 3 attributed to the passio the Catholic Encyclopedia's version, that she died of the effects of torture. The passio itself has her die awaiting sentence, and only some versions add torments. The two accounts are now kept separate.",
+   "Story paragraph 3: 'This is why she is often shown with a tower' wrongly linked the tower to the martyr title. The tower signifies that she died in prison. Reworded.",
+   "Story paragraph 4 said the witness touched the cross 'himself'. The source says 'we'. Corrected.",
+   "Story paragraph 6 called Ildephonsus only 'Bishop'. The sources call him Saint. Corrected.",
+   "Story paragraph 7 presented the early relic journey (Toledo to Oviedo to Saint-Ghislain) as certain. The Italian source says not every stage is equally documented. Added a hedge.",
+   "caption_hook said 'never saw a verdict' and 'kings' filled the church. The first is passio-only and conflicts with the Catholic Encyclopedia; no source says kings attended the councils. Rewritten.",
+   "feast_line mentioned Saint Juan Diego, which is not in the sources. Replaced with her own feast.",
+   "youtube_title used the abbreviation 'St.'. Changed to 'Saint'."
   ],
-  "confidence": 85,
-  "reviewer_note": "The feast_line names Saint Juan Diego, which is a calendar fact not in the sources, so please confirm it. The hook says she died in prison as plain fact; the sources call the details traditional, though the Catholic Encyclopedia says her martyrdom is certain."
+  "confidence": 82,
+  "reviewer_note": "Hook and beat 4 state death in prison plainly (supported by the Catholic Encyclopedia and the tower iconography), but the Italian source says the details depend on a later passio; the account of how she died differs between sources. Spoken beats total about 129 words."
  },
  "usage": [
   {
-   "step": "select",
-   "model": "claude-sonnet-5-5",
-   "in": 3144,
-   "cache_write": 0,
-   "cache_read": 0,
-   "out": 746,
-   "thinking": 479
-  },
-  {
    "step": "script",
    "model": "claude-sonnet-5-5",
-   "in": 2207,
-   "cache_write": 9474,
+   "in": 2226,
+   "cache_write": 9476,
    "cache_read": 0,
-   "out": 9499,
-   "thinking": 5589
+   "out": 10452,
+   "thinking": 6269
   },
   {
    "step": "factcheck",
    "model": "claude-sonnet-5-5",
-   "in": 4635,
+   "in": 4925,
    "cache_write": 0,
-   "cache_read": 9474,
-   "out": 7856,
-   "thinking": 4976
+   "cache_read": 9476,
+   "out": 9971,
+   "thinking": 6484
   },
   {
    "step": "translate_es",
    "model": "claude-haiku-5-5",
-   "in": 1821,
+   "in": 2002,
    "cache_write": 0,
    "cache_read": 0,
-   "out": 3156,
-   "thinking": 1221
+   "out": 3301,
+   "thinking": 1100
   }
  ],
  "sources": [
@@ -294,37 +302,39 @@
  "art_credits": [
   "Illustration in the Byzantine style, AI-generated (Google Gemini)"
  ],
- "duration": 59.3,
+ "duration": 63.7,
  "narrator": "gemini:Riko",
  "es": {
   "name": "Santa Leocadia",
   "display_name": "Santa Leocadia",
   "region": "Toledo, España",
   "dates": "m. c. 304",
-  "hook": "Tres concilios de obispos se reunieron en una iglesia construida sobre su tumba.",
-  "summary": "Santa Leocadia de Toledo, cristiana que permaneció fiel en la prisión bajo Diocleciano, es venerada en una basílica que más tarde acogió los concilios de Toledo.",
+  "hook": "Una prisionera que murió en su celda, y una iglesia donde más tarde se reunieron obispos.",
+  "summary": "Santa Leocadia de Toledo, cristiana que murió en prisión durante la persecución de Diocleciano, es honrada por una basílica construida sobre su tumba, donde los obispos de España se reunieron después en concilio.",
   "story": [
-   "Leocadia vivió en Toledo, ciudad de la provincia romana de Hispania Cartaginense, en los años en que el imperio se volvió contra la Iglesia. Casi nada se sabe con certeza sobre su familia, su edad o su educación. No se conserva ningún documento de su propio tiempo. La tradición local la recuerda como virgen consagrada y natural de la ciudad, y la honra como una de las primeras mártires de España.",
-   "La Iglesia en España sufrió en estos años la última gran persecución romana. Bajo el emperador Diocleciano, aproximadamente entre 303 y 305, una serie de cristianos españoles murieron por su fe. La tradición sitúa a Leocadia entre ellos y fija su muerte el 9 de diciembre, en 303 o 304. Los historiadores señalan que, ante todo, esa fecha es su día de conmemoración litúrgica, y que el año exacto es un cálculo tradicional.",
-   "Sus Actas posteriores, compiladas algunos siglos después, narran la historia. Dicen que el gobernador Deciano, recordado en el martirologio como un furioso perseguidor de los cristianos en España, ordenó su arresto. La presionaron para que renunciara a su fe y fue tratada con crueldad, pero se mantuvo firme y fue devuelta a la prisión. Allí murió a causa de lo que había padecido. Un relato italiano moderno de la pasión conservada añade que murió mientras esperaba la sentencia, sin ejecución pública, y advierte que estos detalles pertenecen a la hagiografía y no a los registros judiciales. La Iglesia siempre ha considerado una muerte así como un verdadero testimonio de Cristo. Las Actas también afirman que se inspiró en el martirio de santa Eulalia.",
-   "Un detalle conmovedor llega de siglos después. Durante el reinado de Alfonso X de Castilla, un testigo escribió que la prisión en la que se decía que había estado retenida aún mostraba una cruz impresa en la piedra. Registró que la tocaron, y que se decía que la mártir la había hecho al tocar constantemente la pared con sus dedos, aquella señal de nuestra redención. Esto es una tradición, no un hecho documentado.",
-   "Lo que sí puede documentarse es su veneración. Fue enterrada cerca del río Tajo, fuera de las murallas de Toledo, y sobre su tumba se levantó una iglesia, antecesora de la actual basílica de Santa Leocadia y Cristo de la Vega. La tradición vincula una gran reconstrucción con el rey visigodo Sisebuto, a comienzos del siglo VII. En los años 633, 636 y 638 se reunieron los Cuarto, Quinto y Sexto Concilios de Toledo en la iglesia de santa Leocadia. Esto muestra que había sido honrada públicamente mucho antes. La Enciclopedia Católica afirma que no hay duda sobre el hecho histórico de su martirio. El poeta Prudencio no la menciona entre los mártires españoles, pero el silencio de un poeta no desmiente su historia. Otra iglesia de Toledo se alza sobre lo que la tradición llama su casa, con una cripta que se dice es la habitación a la que se retiraba a orar.",
-   "La devoción también le dio una leyenda. Una vida de san Ildefonso, atribuida al obispo Cixila, dice que ella se apareció junto a su sepulcro y que Ildefonso conservó un trozo de su velo. Los pintores de Toledo volvieron a menudo sobre esta escena. La Iglesia la considera parte de la historia de la devoción, no un suceso cierto.",
-   "Sus reliquias viajaron lejos. En la alta Edad Media fueron llevadas de Toledo a Oviedo, donde Alfonso el Casto construyó una basílica en su honor. En el siglo XI, un conde de Henao, que regresaba de una peregrinación y de campañas en España, las recibió, y llegaron a la abadía benedictina de Saint-Ghislain, en la actual Bélgica. Felipe el Hermoso y Juana de Castilla las veneraron allí y recuperaron una tibia para Toledo. Tras los daños que sufrió la abadía en las guerras del siglo XVI, el jesuita Miguel Hernández encontró las reliquias en 1583. Pasaron por Roma y Valencia, y en abril de 1587 Felipe II presidió una solemne ceremonia para su regreso a Toledo.",
-   "Hoy Leocadia es patrona de Toledo y, desde 2004, de la juventud de su archidiócesis. Su fiesta, el 9 de diciembre, se celebra en el Martirologio Romano. Los artistas la representan con la palma del martirio y una torre, señal de que murió en prisión. Una pequeña localidad del norte de Portugal lleva su nombre."
+   "Santa Leocadia es recordada en Toledo, en la provincia romana de Hispania Cartaginense, como virgen y mártir. Casi nada de su vida temprana puede probarse. No se conserva ningún documento de su propia época que informe sobre su familia, su edad o su lugar en la sociedad. La tradición local la describe como una virgen consagrada de la ciudad, y la Iglesia la ha honrado desde hace tiempo como una de los mártires de España.",
+   "Ella pertenece a la última gran persecución de los cristianos en el Imperio romano, iniciada bajo el emperador Diocleciano en el año 303. Durante dos o tres años trajo la muerte a una sucesión de cristianos en España. El martirologio nombra al gobernador Deciano como el más furioso perseguidor de los cristianos de allí. Según las actas más recientes, Leocadia se llenó de deseos de martirio al escuchar la historia de Santa Eulalia. Los estudiosos advierten que Deciano aparece en los relatos de varios mártires españoles, por lo que su presencia en el relato de Leocadia forma parte de un patrón conocido.",
+   "El relato que nos ha llegado dice que fue apresada y cruelmente torturada para que renunciara a su fe. Ella se mantuvo firme. La devolvieron a la prisión y murió allí a causa de lo que había sufrido. En la pasión, muere en prisión mientras espera la sentencia, sin una ejecución pública, y solo algunas versiones añaden tormentos. Ese relato fue escrito siglos después de los hechos, por lo que los detalles pertenecen a la tradición. No obstante, la Iglesia siempre ha honrado a quienes entregaron su vida en relación con su encarcelamiento y su confesión de fe. Por ello se la llama mártir y, en textos antiguos, también confesora. Con frecuencia se la representa con una torre, signo de que murió en prisión.",
+   "Otra tradición procede del siglo XIII. En tiempos del rey Alfonso X de Castilla, un testigo escribió que su prisión conservaba una señal de la cruz grabada en la piedra, que él y otros habían tocado. Se decía que la cruz había sido hecha por sus dedos, pues tocaba constantemente las paredes. En otro lugar de Toledo, se dice que una iglesia se levanta sobre su casa, y que su cripta es la estancia donde se retiraba a orar. Estos lugares son honrados por una memoria de larga data, pero no todos pueden confirmarse mediante la arqueología.",
+   "Lo que sí puede demostrarse es la veneración temprana y duradera hacia ella. Fue enterrada en el cementerio junto al río Tajo, fuera de las murallas de Toledo, y en torno a su tumba pronto creció un culto. Su nombre no aparece en el himno sobre los mártires españoles del poeta Prudencio, lo que invita a la cautela sobre lo temprano que se extendió su fama. Aun así, hacia el siglo VII la evidencia es sólida. Una basílica construida sobre su tumba, mejorada en el año 618 por el rey visigodo Sisebuto, acogió el IV Concilio de Toledo en el 633, el quinto en el 636 y el sexto en el 638. La Enciclopedia Católica concluye que no hay duda sobre la realidad histórica de su martirio. Su fiesta, el 9 de diciembre, aparece en los martirologios del siglo IX y sigue en el Martirologio Romano actual.",
+   "Una tradición posterior, narrada en un texto atribuido a Cixila, describe cómo se le apareció junto a su tumba a San Ildefonso, obispo de Toledo, en presencia del rey. Se dice que Ildefonso conservó un fragmento de su velo. El relato no es el testimonio de un testigo presencial de su vida, pero inspiró numerosas obras de arte y vinculó estrechamente su memoria con uno de los obispos más queridos de Toledo.",
+   "Sus reliquias recorrieron un largo camino, aunque las primeras etapas son menos seguras. Durante la Alta Edad Media, en tiempos de las persecuciones bajo el gobernante musulmán Abderramán II, fueron trasladadas a Oviedo. En el siglo XI, un conde de Henao, que había llegado a España como peregrino a Compostela y había combatido junto a Alfonso VI de Castilla, recibió sus reliquias y las de San Sulpicio. Fueron llevadas a la abadía de Saint-Ghislain, en la actual Bélgica. Felipe el Hermoso y Juana de Castilla las veneraron allí y recuperaron una tibia para Toledo. Cuando la abadía fue arrasada en las guerras del siglo XVI, un jesuita de la provincia de Toledo, Miguel Hernández, encontró sus reliquias en 1583. Las llevó a Roma en 1586. En abril de 1587, Felipe II de España presidió una solemne ceremonia que marcó su retorno definitivo a Toledo.",
+   "Hoy Leocadia es la patrona de Toledo, y en 2004 la archidiócesis la nombró patrona de su juventud. Hay iglesias en la ciudad que llevan su nombre, y un pequeño pueblo del norte de Portugal lleva el suyo. Los artistas la representan con la palma del martirio, una torre y a veces cadenas. Su vida nos recuerda que la historia de la Iglesia no la sostienen solo los nombres famosos, sino también quienes permanecieron fieles en el anonimato."
   ],
   "prayer": "Santa Leocadia, ruega por nosotros.",
   "patronages": [
-   "Toledo"
+   "Toledo",
+   "jóvenes"
   ],
   "places": [
    "Toledo",
    "Oviedo",
-   "Saint-Ghislain"
+   "Saint-Ghislain",
+   "río Tajo"
   ]
  },
  "books": [],
- "caption": "Three councils of bishops met in a church built over her grave.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint Juan Diego, meet a martyr of Toledo the world forgot.\n\nSaint Leocadia · Feast day: December 9\nSaint Leocadia of Toledo, a Christian who remained faithful in prison under Diocletian, is honored in a basilica that later hosted the Councils of Toledo.\n\nSaint Leocadia, pray for us. 🕯\n\nKnow someone named Leocadia? Send them their saint.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintleocadia #toledo",
+ "caption": "A prisoner who died in a cell, and a church where bishops later met.\n✝ A forgotten saint, every morning. Follow along.\n\nOn her feast, December 9, meet a martyr of Toledo the world forgot.\n\nSaint Leocadia · Feast day: December 9\nSaint Leocadia of Toledo, a Christian who died in prison during the Diocletianic persecution, is honored by a basilica built over her grave, where Spain's bishops later met in council.\n\nSaint Leocadia, pray for us. 🕯\n\nKnow someone from Toledo? Send them their patron saint.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintleocadia #toledo",
  "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/video.mp4",
@@ -332,9 +342,5 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/art.jpg"
  },
- "review_message_id": 369,
- "redo": {
-  "new_saint": false,
-  "note": "Stronger hook"
- }
+ "review_message_id": 438
 }
