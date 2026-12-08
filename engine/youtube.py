@@ -8,7 +8,7 @@ Uploads from unverified API projects are no longer forced private (Google, 2026-
 import http.server, json, secrets, shutil, subprocess, urllib.parse, webbrowser
 from pathlib import Path
 from common import BRAND, ROOT, env, http as session, load_config, log
-from yt_meta import build_description, build_tags, build_title, localizations
+from yt_meta import build_description, build_tags, build_title, localizations, page_url
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
@@ -56,6 +56,50 @@ def set_localizations(ep):
         raise RuntimeError(f"YouTube localizations failed {r.status_code}: {r.text[:300]}")
     log(f"YouTube: Spanish title/description on {vid}")
     return True
+
+
+def _with_link(desc, line, url):
+    """desc with "line url" added above the sources (the "—" divider), or at the end; None if the url is already there."""
+    if url in desc:
+        return None
+    add = f"{line} {url}\n\n"
+    return (desc.replace("\n—\n", f"\n{add}—\n", 1) if "\n—\n" in desc else f"{desc.rstrip()}\n\n{add}").strip()[:4900]
+
+
+def fix_links(eps, dry=False):
+    """Every uploaded Short's description (and its Spanish one) links the saint's page on allholysaints.com.
+    Only adds the missing line; the rest of each description is left as it is. dry=True only lists them."""
+    eps = [e for e in eps if (e.get("youtube") or {}).get("id") and e.get("slug")]
+    token = _access_token()
+    _check_channel(token)
+    fixed = 0
+    for i in range(0, len(eps), 50):
+        batch = {e["youtube"]["id"]: e for e in eps[i:i + 50]}
+        r = session.get(f"{API}/videos", params={"part": "snippet,localizations", "id": ",".join(batch)},
+                        headers={"Authorization": f"Bearer {token}"}, timeout=30)
+        r.raise_for_status()
+        for item in r.json().get("items", []):
+            ep, sn, loc = batch[item["id"]], item["snippet"], item.get("localizations") or {}
+            en = _with_link(sn.get("description", ""), "Read the full story:", page_url(ep))
+            es_old = (loc.get("es") or {}).get("description")
+            es = _with_link(es_old, "Lee su historia completa:", page_url(ep, "es")) if es_old and (ep.get("es") or {}).get("slug") else None
+            if not en and not es:
+                continue
+            log(f"YouTube links: {ep['id']} {item['id']} missing {'EN ' if en else ''}{'ES' if es else ''}")
+            fixed += 1
+            if dry:
+                continue
+            keep = ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage")
+            body = {"id": item["id"], "snippet": {"description": en or sn.get("description", ""), **{k: sn[k] for k in keep if k in sn}}}
+            parts = "snippet"
+            if es:
+                loc["es"]["description"] = es
+                body["localizations"], parts = loc, "snippet,localizations"
+            u = session.put(f"{API}/videos", params={"part": parts}, json=body, headers={"Authorization": f"Bearer {token}"}, timeout=30)
+            if u.status_code != 200:
+                log(f"YouTube links: {item['id']} update failed {u.status_code}: {u.text[:200]}")
+    log(f"YouTube links: {fixed} of {len(eps)} Shorts {'need' if dry else 'got'} a site link")
+    return fixed
 
 
 def set_title(ep):

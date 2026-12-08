@@ -67,6 +67,8 @@ def main():
     ya = sub.add_parser("yt-auth")
     ya.add_argument("client_secret", help="OAuth client JSON downloaded from Google Cloud (Desktop app)")
     sub.add_parser("yt-whoami")
+    sub.add_parser("yt-links", help="add the saint-page link to any uploaded Short's description that lacks it (EN + ES)")
+    sub.add_parser("yt-links-check", help="list Shorts whose description lacks the saint-page link; changes nothing")
     yr = sub.add_parser("yt-retitle", help="re-set the title of uploaded Shorts from the current build_title (fixes)")
     yr.add_argument("episodes", nargs="+")
     ga = sub.add_parser("gsc-auth", help="one-time: Search Console access for the dashboard (pick Luis's own Google account)")
@@ -138,8 +140,10 @@ def main():
         import youtube
         youtube.authorize(a.client_secret, scopes=youtube.GSC_SCOPE, refresh_key="GSC_REFRESH_TOKEN")
     elif a.cmd == "metrics":
-        import metrics
+        import metrics, indexnow
         metrics.run(a.out, a.report)
+        if not a.out:
+            indexnow.ping()  # nightly: new saint pages to Bing & co. (never raises)
     elif a.cmd == "dash-key":
         import metrics
         metrics.setup_key()
@@ -204,6 +208,9 @@ def main():
     elif a.cmd == "yt-cover":
         for ep_id in a.episodes:
             youtube_cover(load_episode(ep_id))
+    elif a.cmd in ("yt-links", "yt-links-check"):
+        import youtube
+        youtube.fix_links(list(load_episodes().values()), dry=a.cmd == "yt-links-check")
     elif a.cmd == "yt-retitle":
         import youtube
         for ep_id in a.episodes:

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "refresh-token | build-calendar | metrics | whoami | yt-whoami | fb-whoami | tt-whoami | th-whoami | post <id>"
+        description: "refresh-token | build-calendar | metrics | whoami | yt-whoami | yt-links-check | yt-links | fb-whoami | tt-whoami | th-whoami | post <id>"
         required: true
         default: whoami
 permissions:

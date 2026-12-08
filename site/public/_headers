@@ -16,3 +16,5 @@
 /dash/
   X-Robots-Tag: noindex, nofollow
   Cache-Control: private, no-store
+/icons/*
+  Cache-Control: public, max-age=86400

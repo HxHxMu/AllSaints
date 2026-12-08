@@ -104,6 +104,8 @@ for (const pick of [(s: Saint) => s as Text, (s: Saint) => s.es] as ((s: Saint) 
 }
 
 export const saints = all;
+// the plain-JPEG icon address (pages/icons/[file].ts), always the English slug
+export const iconPath = (slug: string) => `/icons/${slug}-icon.jpg`;
 export const saintsIn = (lang: Lang) => all.map((s) => inLang(s, lang)).filter((s): s is Saint & Text => !!s);
 export const latest = (lang: Lang = "en") => saintsIn(lang).at(-1);
 export const neighbors = (s: Saint, lang: Lang = "en") => {
