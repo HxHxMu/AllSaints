@@ -23,7 +23,7 @@ export type Text = {
 export type Saint = Text & {
   id: string; date: string; martyr: boolean; es: Text | null;
   youtubeId: string | null; uploaded: string | null; duration: number | null; sources: { title: string; url?: string }[];
-  credits: string[]; cover: string | null; art: ImageMetadata | null;
+  credits: string[]; cover: string | null; art: ImageMetadata | null; corrected: boolean; publishedOn: string | null;
   continent: string | null; books: { title: string; author: string; isbn: string }[];
   qid: string | null; sameAs: string[];
 };
@@ -74,6 +74,7 @@ function toSaint(ep: any): Saint {
     // full ISO 8601 with seconds and zone (stored as "2026-11-04T07:33-05:00"); Google rejects a bare date
     uploaded: ep.youtube?.id ? new Date(ep.youtube.published_at || `${ep.date}T12:30:00Z`).toISOString() : null,
     duration: ep.duration || null, sources: (ep.sources || []).map(readableSource), credits: [...new Set<string>(ep.art_credits || [])],
+    corrected: ep.factcheck?.verdict === "fixed", publishedOn: (ep.published_at || "").slice(0, 10) || null,
     cover: ep.assets?.["cover.jpg"] || null, art: art[`../assets/art/${ep.id}.jpg`]?.default || null,
     continent: ep.continent || null, books: ep.books || [],
     // the saint's Wikidata and Wikipedia entries: tells search engines which saint the page is about

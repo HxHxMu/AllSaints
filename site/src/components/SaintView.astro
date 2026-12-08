@@ -15,6 +15,7 @@ const T = t[lang], P = paths[lang];
 const { prev, next } = neighbors(saint, lang);
 const day = (iso: string) => lang === "es" ? `${Number(iso.slice(8, 10))} de ${monthName(iso, lang)}` : `${monthName(iso)} ${Number(iso.slice(8, 10))}`;
 const feast = day(saint.date);
+const publishedLong = (iso: string) => `${day(iso)}${lang === "es" ? " de" : ","} ${iso.slice(0, 4)}`;
 const books = booksFor(saint);
 const enSlug = saints.find((s) => s.id === saint.id)!.slug;
 // on a Spanish page saint.slug is the Spanish one (inLang), so look up the English address
@@ -90,6 +91,12 @@ const jsonld = {
         <ul>
           {saint.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}</li>)}
         </ul>
+        {saint.publishedOn && (
+          <p class="muted small checked">
+            {T.checked(saint.sources.length, saint.sources.filter((s) => !/^Wikipedia\b/.test(s.title)).length, saint.corrected, publishedLong(saint.publishedOn))}
+            {" "}<a href={P.method}>{T.method} ›</a> · <a href={`mailto:hello@allholysaints.com?subject=${encodeURIComponent(`Correction: ${saint.name}`)}&body=${encodeURIComponent(url)}`}>{T.correction}</a>
+          </p>
+        )}
         <p class="muted small">{T.art}: {saint.credits.map((c) => credit(c, lang)).join("; ") || T.publicDomain}. {disclosure(lang)}</p>
       </section>
 

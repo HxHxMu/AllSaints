@@ -32,7 +32,7 @@ const copy = {
     <h1 class="name">{copy.heading}</h1>
     <p class="devotional lead">{T.tagline}</p>
     <p>{copy.story}</p>
-    <p>{copy.truth}</p>
+    <p>{copy.truth} <a href={paths[lang].method}>{lang === "es" ? "Cómo verificamos ›" : "How we check ›"}</a></p>
     <h2 class="label">{copy.made}</h2>
     <p>{disclosure(lang)}</p>
     <h2 class="label">{copy.follow}</h2>
