@@ -30,7 +30,7 @@
 ## Search visibility (2026-12-08)
 - **Thin topic pages:** a patron/place page with one saint is `noindex, follow` and left out of the sitemap (`TopicView.astro`, `astro.config.mjs`); it rejoins on its own once a second saint shares the tag.
 - **Icons for Google Images:** each saint's art is also served as a plain JPEG at `/icons/<english-slug>-icon.jpg` (`pages/icons/[file].ts`); the saint page's Article `image` is an ImageObject pointing there. Alt text: "Byzantine-style icon of …".
-- **IndexNow (Bing, ChatGPT search, Copilot, DuckDuckGo):** `engine/indexnow.py` pings the last 3 days' saint and feast-day pages (EN + ES) after the nightly metrics job. The key file is `site/public/<key>.txt` (public by design). Bing Webmaster Tools: import the site from Google Search Console (Luis, one time).
+- **IndexNow (Bing, ChatGPT search, Copilot, DuckDuckGo):** `engine/indexnow.py` pings the last 3 days' saint and feast-day pages (EN + ES) after the nightly metrics job. The key file is `site/public/<key>.txt` (public by design). Bing Webmaster Tools has had the site since 2026-11-02 (property `www.allholysaints.com`, which covers the apex; sitemap-index.xml crawled fine). Its IndexNow page shows the pings.
 - **YouTube → site links:** new descriptions carry "Read the full story" (EN) / "Lee su historia completa" (ES). `pipeline.py yt-links-check` lists Shorts missing it; `yt-links` adds just that line (maintenance task; tokens live in GitHub).
 
 ## Private dashboard (/dash/, built 2026-11-05)
