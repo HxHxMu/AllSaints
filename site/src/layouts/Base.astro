@@ -42,7 +42,9 @@ const nav = [
   { href: "/music/", label: T.music, on: here.startsWith("/music/") },
   { href: P.about, label: T.about, on: here.startsWith(P.about) },
 ];
-const fullTitle = title === "All Saints" ? `All Saints · ${T.tagline}` : `${title} · All Saints`;
+// titles carry the searchable name (All Holy Saints, like the domain and handles); the page copy keeps "All Saints"
+const SITE_NAME = "All Holy Saints";
+const fullTitle = title === "All Saints" ? `${SITE_NAME} · ${T.tagline}` : `${title} · ${SITE_NAME}`;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -52,7 +54,7 @@ const fullTitle = title === "All Saints" ? `All Saints · ${T.tagline}` : `${tit
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
   <meta name="robots" content={noindex ? "noindex, follow" : "max-image-preview:large, max-snippet:-1"}>
-  <link rel="alternate" type="application/rss+xml" title={lang === "es" ? "All Saints (español)" : "All Saints"} href={lang === "es" ? "/es/rss.xml" : "/rss.xml"}>
+  <link rel="alternate" type="application/rss+xml" title={lang === "es" ? "All Holy Saints (español)" : "All Holy Saints"} href={lang === "es" ? "/es/rss.xml" : "/rss.xml"}>
   <link rel="canonical" href={canonical}>
   {alt && <link rel="alternate" hreflang={lang} href={canonical}>}
   {alt && <link rel="alternate" hreflang={other} href={new URL(alt, Astro.site)}>}
@@ -60,7 +62,7 @@ const fullTitle = title === "All Saints" ? `All Saints · ${T.tagline}` : `${tit
   <meta name="p:domain_verify" content="cf3d25260e23ac6b8882cd54f7a486de">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:site_name" content="All Saints">
+  <meta property="og:site_name" content={SITE_NAME}>
   <meta property="og:type" content={type}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>

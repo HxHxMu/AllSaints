@@ -14,7 +14,7 @@ Automated devotional channel: **one ~60 s vertical video a day about a lesser-kn
 ## Decisions (don't re-ask)
 | Topic | Decision |
 |---|---|
-| Brand | **All Saints**, monogram **A.S.†**. Tagline: "The saints the world forgot. Heaven didn't." Support: "Help keep the forgotten remembered." / "Light a candle" (Ko-fi; never "donation"). |
+| Brand | **All Saints**, monogram **A.S.†**; searchable name **All Holy Saints** (site titles, og:site_name, RSS, schema, handles; decided 2026-12-08), page copy keeps "All Saints". Tagline: "The saints the world forgot. Heaven didn't." Support: "Help keep the forgotten remembered." / "Light a candle" (Ko-fi; never "donation"). |
 | Scope | Canonized saints (incl. pre-congregation), Eastern Catholic saints, early Church martyrs; venerated in the Catholic Church; lesser-known only. *Not* Blesseds/Venerables. |
 | Tone | Devotional story ending "Saint ___, pray for us."; history vs. tradition clearly separated. |
 | Art / voice / music | AI Byzantine icons (Gemini image) · **Gemini TTS "Riko"** (paid; ElevenLabs free tier = backup only) · music beds produced by Luis (`assets/music/`). |

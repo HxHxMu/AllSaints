@@ -59,7 +59,7 @@ export function boardFeed(slug: string, site: URL) {
 export function feed(lang: Lang, site: URL) {
   const T = t[lang];
   return rss({
-    title: lang === "es" ? "All Saints (español)" : "All Saints",
+    title: lang === "es" ? "All Holy Saints (español)" : "All Holy Saints",
     description: `${T.homeDesc} ${T.tagline}`,
     site,
     customData: `<language>${lang}</language>`,
