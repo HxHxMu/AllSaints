@@ -1,8 +1,8 @@
 {
  "id": "2026-12-09",
  "date": "2026-12-09",
- "status": "review",
- "updated": "2026-12-02T07:07:34+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-08T01:55:26+00:00",
  "saint": {
   "qid": "Q442235",
   "name": "Saint Leocadia",
@@ -332,5 +332,9 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/art.jpg"
  },
- "review_message_id": 369
+ "review_message_id": 369,
+ "redo": {
+  "new_saint": false,
+  "note": "Stronger hook"
+ }
 }
