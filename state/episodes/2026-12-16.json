@@ -1,0 +1,355 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "status": "review",
+ "updated": "2026-12-09T10:24:08+00:00",
+ "saint": {
+  "qid": "Q76802",
+  "name": "Saint Adelaide of Italy",
+  "display_name": "St. Adelaide of Italy",
+  "dates": "c. 931 – 999",
+  "region": "Lake Garda, Italy",
+  "feast": "December 16",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q76802",
+  "name": "Adelaide of Italy",
+  "links": 44,
+  "enwiki": "Adelaide_of_Italy",
+  "images": [
+   "30563-Mei%C3%9Fen-1985-Dom%2C%20Adelheid-Br%C3%BCck%20%26%20Sohn%20Kunstverlag.jpg",
+   "Abel%20Terral%20-%20Sainte%20Adelaide%20de%20France%2C%20reine%20d%27Italie%2C%20imperatrice%20d%27Allemagne.jpg",
+   "Meissner-dom-stifter.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Adelheid von Burgund",
+  "birth": 931,
+  "death": 999,
+  "lon": 8.106944444,
+  "lat": 48.894166666,
+  "selection_reason": "Adelaide's story is the most vivid and best documented: widowed young, she was imprisoned by Berengar at Lake Garda, escaped through a tunnel, and was rescued and married by Otto the Great. She later became empress and regent and was known for her charity and her work as a peacemaker. She also has the strongest Catholic sourcing (Catholic Encyclopedia, Santi e Beati, Nominis, Heiligenlexikon), and she brings a 10th-century Italian-German setting after a run of French and Spanish saints.",
+  "catholic_veneration": "Canonized saint (cult confirmed by Pope Urban II in 1097); listed in the Roman Martyrology with her feast on December 16."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Adelaide of Italy",
+   "display_name": "St. Adelaide of Italy",
+   "dates": "c. 931 – 999",
+   "region": "Lake Garda, Italy",
+   "feast": "December 16",
+   "martyr": false
+  },
+  "portrait": "A crowned empress in a long Ottonian tenth-century gown and mantle with jeweled borders, standing and facing the viewer. She holds a small model church in one hand and a sceptre in the other, with a simple Romanesque stone arcade and a gold ground behind her.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition holds a priest dug a tunnel to free a captive queen.",
+    "visual": "art",
+    "scene": "A priest in a plain dark tenth-century cassock kneels at the mouth of a narrow earthen passage beneath a stone fortress wall above a lake, helping a young veiled woman in a long gown climb out."
+   },
+   {
+    "role": "who",
+    "text": "Saint Adelaide, a tenth-century queen, imprisoned at Garda in Italy.",
+    "visual": "map",
+    "lat": 45.58,
+    "lon": 10.72,
+    "place": "Garda · Italy"
+   },
+   {
+    "role": "story",
+    "text": "Her husband, the king, had died. The new ruler wanted her to marry his son. She refused, and he locked her away.",
+    "visual": "art",
+    "scene": "A young widowed queen in a dark veil and gown stands calmly before a crowned nobleman and his son in a stone hall with round Romanesque arches, shaking her head, while guards wait at the door."
+   },
+   {
+    "role": "story",
+    "text": "Tradition says she hid in the woods, and the priest Martin fed her fish from the lake. The Duke of Canossa took her into his castle.",
+    "visual": "art",
+    "scene": "A priest hands a fish to a veiled young queen sheltering among trees at the edge of a lake, with a hilltop castle of Canossa rising in the distance."
+   },
+   {
+    "role": "story",
+    "text": "Otto the Great came south and married her at Pavia. In Rome, the pope crowned her empress beside him.",
+    "visual": "art",
+    "scene": "Emperor Otto and Adelaide, in jeweled Ottonian robes, kneel side by side before a pope in an early medieval Roman basilica, receiving their crowns."
+   },
+   {
+    "role": "turn",
+    "text": "When her son's court turned against her, she took no revenge. She founded monasteries, cared for the poor, and ruled as regent for her grandson. Real power is the strength to forgive.",
+    "visual": "art",
+    "scene": "An empress in a plain veil and mantle gives bread to poor villagers outside a new monastery with a bell tower, while monks look on from the doorway."
+   },
+   {
+    "role": "close",
+    "text": "Saint Adelaide, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Canossa": "Kah-NOS-sah",
+   "Garda": "GAR-dah",
+   "Pavia": "pah-VEE-ah",
+   "Adelaide": "AD-uh-layd"
+  },
+  "caption_hook": "A queen locked in a castle, a tunnel of legend, and a choice to forgive.",
+  "summary": "Saint Adelaide, a tenth-century queen imprisoned at Lake Garda, escaped, became empress, and answered injustice with mercy, charity and peacemaking.",
+  "youtube_title": "St. Adelaide: The Captive Queen Who Became an Empress",
+  "hashtags": [
+   "#saintadelaide",
+   "#lakegarda",
+   "#adelaideofitaly",
+   "#catholicsaints",
+   "#empress",
+   "#canossa",
+   "#otto",
+   "#cluny",
+   "#tenthcentury",
+   "#forgiveness",
+   "#allsaints",
+   "#catholic"
+  ],
+  "share_cta": "Know someone named Adelaide? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Adelaide was born around 931 in Burgundy and died on 16 December 999.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was married in 947 to Lothair, king of Italy, and was widowed in 950.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "After Lothair's death, Berengar wanted her to marry his son Adalbert; she refused and was imprisoned.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was held at the castle of Garda on Lake Garda.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A priest named Martin dug an underground passage by which she escaped; she hid in the woods and he fed her with fish from the lake.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The tunnel detail belongs to the narrative and hagiographic tradition and is not independently proven.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The Duke of Canossa, Alberto Uzzo, carried her to his castle.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Otto the Great married her at Pavia in 951, on Christmas Day according to the Catholic Encyclopedia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She was crowned empress in Rome in 962 by Pope John XII.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Under her son Otto II, her troubles began, chiefly from the jealousy of her daughter-in-law Theophano and possibly her great generosity in charity.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Abbot of Cluny, Saint Mayeul, reconciled her with the court.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She took no revenge on her enemies, multiplied monasteries and churches, and worked to convert the pagans of the North.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She acted as regent for her grandson Otto III after Theophanu died in 991, until he came of age in 994.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her administration as regent was marked by great wisdom.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She died at Seltz in Alsace on 16 December 999 while travelling to Burgundy to make peace.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Odilo of Cluny wrote her life and called her the most imperial of empresses.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Urban II canonized her in 1097.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "Some of her relics are kept in Hanover.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Pius XII named her patron of Seltz in 1949.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "The Roman Martyrology praises her pious care for the poor and generosity to the churches of God.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She died days short of the year 1000, which she thought would bring the Second Coming.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Seltz"
+  ],
+  "places": [
+   "Lake Garda",
+   "Canossa",
+   "Pavia",
+   "Seltz",
+   "Burgundy"
+  ],
+  "story": [
+   "Adelaide was born around the year 931 in the kingdom of Burgundy, the daughter of King Rudolf II and Bertha of Swabia. She grew up in a world where marriages, guardianships and crowns were bound tightly together. When her father died in 937, her mother married Hugh, the king of Italy, and Adelaide was promised to Hugh's son Lothair. The two were married in 947, and they had a daughter, Emma, who later became queen of the West Franks.",
+   "Her happiness did not last. Lothair died in November 950, still a young man. A tradition holds that he was poisoned by Berengar, a powerful lord who had risen beside him and wanted the crown. The sources do not prove this, but they agree that Berengar took the throne and tried to bind the young widow to his house by marrying her to his son Adalbert. Adelaide refused. For that refusal she lost her freedom and was held at the castle of Garda, on the lake of the same name, in northern Italy.",
+   "What follows has been told for a thousand years. According to tradition, a priest named Martin dug an underground passage that let her escape. She hid in the woods, and he kept her alive with fish from the lake. Some modern writers remind us that the tunnel belongs to the storytelling of the age rather than to proven fact, and that is why we say only that tradition holds it. What is secure is the imprisonment itself and her deliverance. The Duke of Canossa, Alberto Uzzo, took her into his castle, and from there she turned to Otto, the king who had come across the Alps.",
+   "Otto the Great married her at Pavia in 951. The Catholic Encyclopedia gives Christmas Day, though the sources differ on the exact date. In 962 Pope John XII crowned Otto emperor in Rome, and he crowned Adelaide empress at his side. She had come a long way from a prison by a lake, yet she did not become hard. The Roman Martyrology remembers her cheerful warmth with her household, her dignity with strangers, her tireless care for the poor, and her generosity to the churches of God.",
+   "The harder years came after Otto's death. Under her son Otto II, her troubles began, chiefly through the jealousy of her daughter-in-law Theophanu, and perhaps also because of her open-handed giving. Adelaide withdrew from court and lived for a time in Italy and Burgundy. In the end Saint Mayeul, the abbot of Cluny, helped reconcile her with her son. When Otto II died in 983 and her grandson Otto III was only a child, Adelaide and Theophanu for a time worked together. After Theophanu died in 991, Adelaide governed as regent until the young emperor came of age in 994. The Catholic Encyclopedia says her rule was marked by the greatest wisdom.",
+   "Through all of it, the sources agree on one striking fact: she took no revenge on her enemies. Her court was said to be like a religious house. She supported the reform of Cluny, founded and restored monasteries and churches, and worked for the conversion of the pagans of the North. Once she was free of the burdens of government, she gave herself wholly to works of charity and made her home in the monastery she had founded at Seltz in Alsace.",
+   "In December 999 she set out for Burgundy to make peace between her nephew King Rudolf III and his rebellious nobles. She died at Seltz on the way, on 16 December, only days before the year 1000, which she believed might bring the Second Coming of Christ. Abbot Odilo of Cluny wrote her life and called her the most imperial of empresses. Pope Urban II confirmed her veneration as a saint in 1097. Her monastery at Seltz was lost in the Reformation, but some of her relics are kept in Hanover, and in 1949 Pope Pius XII named her patron of Seltz. The Church keeps her feast on 16 December."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Hook scene described the queen as crowned and escaping 'into the night'. The sources give neither detail. Reworded to a veiled woman, with no crown and no night.",
+   "caption_hook said 'a priest with a shovel', an invented detail that also presents the tunnel as fact. Changed to 'a tunnel of legend'.",
+   "Story paragraph 5 said 'the court grew jealous of her influence'. The Catholic Encyclopedia names Theophano's jealousy as the chief cause and her generosity only as a possible one. Rewritten to match.",
+   "Story paragraph 5 said Adelaide and Theophanu 'eventually worked together'. Wikipedia says only 'for some time', and the Catholic sources record renewed conflict. Changed to 'for a time'.",
+   "Story paragraph 4 said 'a locked room above a lake'. The sources say only that she was held at the castle of Garda. Changed to 'a prison by a lake'."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Spoken beats total about 125 words and are source-consistent. Please confirm the hook's 'Tradition holds' framing of the tunnel is acceptable (Catholic Encyclopedia states it plainly; the Italian source calls it narrative tradition). The Christmas 951 wedding date follows the Catholic Encyclopedia rather than Wikipedia's 23 September."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2473,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 588,
+   "thinking": 340
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2071,
+   "cache_write": 16034,
+   "cache_read": 0,
+   "out": 8015,
+   "thinking": 4271
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4497,
+   "cache_write": 0,
+   "cache_read": 16034,
+   "out": 8464,
+   "thinking": 5513
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1765,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2984,
+   "thinking": 1032
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adelaide of Italy",
+   "url": "https://en.wikipedia.org/wiki/Adelaide_of_Italy"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Adelaide of Italy",
+   "url": "https://www.newadvent.org/cathen/01140c.htm"
+  },
+  {
+   "title": "Santi e Beati: Adelaide of Italy",
+   "url": "https://www.santiebeati.it/dettaglio/81650"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Adelaide of Italy",
+   "url": "https://nominis.cef.fr/contenus/saint/264/Sainte-Adelaide.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Adelaide of Italy",
+   "url": "https://www.heiligenlexikon.de/BiographienA/Adelheid.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.5,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Adelaida de Italia",
+  "display_name": "Santa Adelaida",
+  "region": "Lago de Garda, Italia",
+  "dates": "c. 931 – 999",
+  "hook": "Una reina encerrada en un castillo, un túnel de leyenda y la decisión de perdonar.",
+  "summary": "Santa Adelaida, reina del siglo X encarcelada en el castillo de Garda, a orillas del lago del mismo nombre, logró escapar, llegó a ser emperatriz y respondió a la injusticia con misericordia, caridad y afán de paz.",
+  "story": [
+   "Adelaida nació hacia el año 931 en el reino de Borgoña, hija del rey Rodolfo II y de Berta de Suabia. Creció en un mundo donde los matrimonios, las tutelas y las coronas estaban estrechamente unidos. Cuando su padre murió en 937, su madre se casó con Hugo, rey de Italia, y Adelaida fue prometida a Lotario, hijo de Hugo. Los dos se casaron en 947 y tuvieron una hija, Emma, que más tarde llegaría a ser reina de los francos occidentales.",
+   "Su felicidad no duró. Lotario murió en noviembre de 950, siendo todavía un hombre joven. Según la tradición, fue envenenado por Berengario, un poderoso señor que había ascendido a su lado y deseaba la corona. Las fuentes no prueban esto, pero coinciden en que Berengario tomó el trono e intentó atar a la joven viuda a su casa, casándola con su hijo Adalberto. Adelaida se negó. Por esa negativa perdió su libertad y fue retenida en el castillo de Garda, a orillas del lago del mismo nombre, en el norte de Italia.",
+   "Lo que sigue se ha contado durante mil años. Según la tradición, un sacerdote llamado Martín excavó un pasadizo subterráneo que le permitió escapar. Ella se ocultó en el bosque, y él la mantuvo con vida con pescado del lago. Algunos autores modernos nos recuerdan que el túnel pertenece más a la narrativa de la época que a los hechos probados, por eso decimos solo que la tradición lo sostiene. Lo que está firmemente documentado es el encarcelamiento en sí y su liberación. El duque de Canossa, Alberto Uzzo, la acogió en su castillo, y desde allí ella recurrió a Otón, el rey que había cruzado los Alpes.",
+   "Otón el Grande se casó con ella en Pavía en 951. La Enciclopedia Católica señala el día de Navidad, aunque las fuentes difieren en la fecha exacta. En 962, el papa Juan XII coronó emperador a Otón en Roma, y coronó a Adelaida emperatriz a su lado. Había recorrido un largo camino desde una prisión junto a un lago, pero no se volvió dura. El Martirologio Romano recuerda su alegre calidez con su familia, su dignidad con los extraños, su incansable cuidado de los pobres y su generosidad con las iglesias de Dios.",
+   "Los años más difíciles llegaron tras la muerte de Otón. Bajo su hijo Otón II comenzaron sus problemas, sobre todo por los celos de su nuera Teofanu, y quizá también por su generosidad sin reservas. Adelaida se retiró de la corte y vivió un tiempo en Italia y en Borgoña. Finalmente, San Mayolo, abad de Cluny, ayudó a reconciliarla con su hijo. Cuando Otón II murió en 983 y su nieto Otón III era todavía un niño, Adelaida y Teofanu trabajaron juntas durante un tiempo. Tras la muerte de Teofanu en 991, Adelaida gobernó como regente hasta que el joven emperador alcanzó la mayoría de edad en 994. La Enciclopedia Católica dice que su gobierno se distinguió por la mayor sabiduría.",
+   "A lo largo de todo ello, las fuentes coinciden en un hecho llamativo: no se vengó de sus enemigos. Se decía que su corte parecía una casa religiosa. Apoyó la reforma de Cluny, fundó y restauró monasterios e iglesias, y trabajó por la conversión de los paganos del norte. Una vez libre de las cargas del gobierno, se entregó por completo a las obras de caridad y estableció su residencia en el monasterio que había fundado en Seltz, en Alsacia.",
+   "En diciembre de 999 partió hacia Borgoña para hacer la paz entre su sobrino, el rey Rodolfo III, y sus nobles rebeldes. Murió en Seltz, en el camino, el 16 de diciembre, pocos días antes del año 1000, que ella creía podría traer la Segunda Venida de Cristo. El abad Odilón de Cluny escribió su vida y la llamó la más imperial de las emperatrices. El papa Urbano II confirmó su veneración como santa en 1097. Su monasterio de Seltz se perdió en la Reforma, pero algunas de sus reliquias se conservan en Hannover, y en 1949 el papa Pío XII la nombró patrona de Seltz. La Iglesia celebra su fiesta el 16 de diciembre."
+  ],
+  "prayer": "Santa Adelaida, ruega por nosotros.",
+  "patronages": [
+   "Seltz"
+  ],
+  "places": [
+   "Lago de Garda",
+   "Canossa",
+   "Pavía",
+   "Seltz",
+   "Borgoña"
+  ]
+ },
+ "books": [],
+ "caption": "A queen locked in a castle, a tunnel of legend, and a choice to forgive.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adelaide of Italy · Feast day: December 16\nSaint Adelaide, a tenth-century queen imprisoned at Lake Garda, escaped, became empress, and answered injustice with mercy, charity and peacemaking.\n\nSaint Adelaide, pray for us. 🕯\n\nSave this to pray with again next December 16.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadelaide #lakegarda",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/art.jpg"
+ },
+ "review_message_id": 450
+}
