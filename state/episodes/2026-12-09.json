@@ -1,8 +1,8 @@
 {
  "id": "2026-12-09",
  "date": "2026-12-09",
- "status": "approved",
- "updated": "2026-12-09T02:22:54+00:00",
+ "status": "published",
+ "updated": "2026-12-09T12:34:27+00:00",
  "saint": {
   "qid": "Q442235",
   "name": "Saint Leocadia",
@@ -331,7 +331,8 @@
    "Oviedo",
    "Saint-Ghislain",
    "río Tajo"
-  ]
+  ],
+  "slug": "leocadia"
  },
  "books": [],
  "caption": "A prisoner who died in a cell, and a church where bishops later met.\n✝ A forgotten saint, every morning. Follow along.\n\nOn her feast, December 9, meet a martyr of Toledo the world forgot.\n\nSaint Leocadia · Feast day: December 9\nSaint Leocadia of Toledo, a Christian who died in prison during the Diocletianic persecution, is honored by a basilica built over her grave, where Spain's bishops later met in council.\n\nSaint Leocadia, pray for us. 🕯\n\nKnow someone from Toledo? Send them their patron saint.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintleocadia #toledo",
@@ -342,5 +343,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-09/art.jpg"
  },
- "review_message_id": 438
+ "review_message_id": 438,
+ "slug": "leocadia",
+ "published": {
+  "media_id": "18361389325169184",
+  "permalink": "https://www.instagram.com/reel/DgulYl5urRB/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-09T07:30-05:00",
+ "facebook": {
+  "id": "1861505148612394",
+  "url": "https://www.facebook.com/reel/1861505148612394/",
+  "published_at": "2026-12-09T07:32-05:00"
+ },
+ "threads": {
+  "id": "18142129510647512",
+  "url": "https://www.threads.com/@all.holy.saints/post/DguljvLzhhJ",
+  "published_at": "2026-12-09T07:33-05:00"
+ },
+ "youtube": {
+  "id": "yWxHZfBlPEg",
+  "url": "https://youtube.com/shorts/yWxHZfBlPEg",
+  "privacy": "public",
+  "published_at": "2026-12-09T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7717281342475749390",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-09T07:34-05:00"
+ }
 }
