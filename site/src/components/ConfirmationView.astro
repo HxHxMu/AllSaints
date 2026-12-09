@@ -1,0 +1,206 @@
+---
+// Confirmation-name guide: how to choose a Confirmation saint, a short FAQ (FAQPage schema), then every saint
+// we've told, by feast month, with filters (region, martyrs) and links to every patronage page.
+// Keep the FAQ to what's true everywhere; customs differ by country and parish, so it says to ask the parish.
+import { Picture } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import { saintsIn, monthName, type Lang } from "../lib/episodes";
+import { paths, t } from "../lib/i18n";
+import { topics } from "../lib/topics";
+
+interface Props { lang?: Lang }
+const { lang = "en" } = Astro.props;
+const T = t[lang], P = paths[lang];
+const other: Lang = lang === "en" ? "es" : "en";
+const list = saintsIn(lang);
+const patrons = topics(lang, "patron");
+const REGION_ES: Record<string, string> = { Africa: "África", Asia: "Asia", Europe: "Europa", "the Americas": "América", "the Middle East": "Oriente Medio", Oceania: "Oceanía" };
+const region = (c: string) => (lang === "es" ? REGION_ES[c] || c : c.replace(/^the /, "The "));
+const regions = [...new Set(list.map((s) => s.continent).filter((c): c is string => !!c))].sort();
+const months = Array.from({ length: 12 }, (_, m) => {
+  const mm = String(m + 1).padStart(2, "0");
+  const rows = list.filter((s) => s.date.slice(5, 7) === mm).sort((a, b) => a.date.slice(5).localeCompare(b.date.slice(5)));
+  return { mm, name: monthName(`2024-${mm}-01`, lang), rows };
+}).filter((m) => m.rows.length);
+const day = (iso: string) => lang === "es" ? `${Number(iso.slice(8, 10))} de ${monthName(iso, lang)}` : `${monthName(iso)} ${Number(iso.slice(8, 10))}`;
+const line = (h: string) => h.length > 110 ? h.slice(0, 108).replace(/\s+\S*$/, "") + "…" : h;
+
+const copy = {
+  en: {
+    title: "Choosing a Confirmation Saint · A Guide to Lesser-Known Catholic Saints",
+    description: `How to choose a Confirmation saint and name, with ${list.length} lesser-known Catholic saints to meet: their stories, patronages and feast days, each checked against Catholic sources.`,
+    heading: "Choosing a Confirmation saint",
+    lead: "A Confirmation saint is a companion for the rest of your life: someone whose story you know, whose example you follow, and who prays for you. The best-known saints are wonderful. A lesser-known one can become a friend no one else has introduced you to.",
+    howH: "How to choose",
+    how: [
+      ["Read their lives", "Pick two or three saints whose stories stay with you, and read each one in full. A name is only the start; the life is what you are taking on."],
+      ["Look for something shared", "Your work or studies, a gift, a struggle, your family's homeland. Many saints are patrons of a trade, a place or a need."],
+      ["Mind the feast day", "A saint whose feast falls on your birthday, your baptism or your Confirmation gives you a day each year to celebrate together."],
+      ["Pray about it", "Ask the Holy Spirit for help, and talk it over with your sponsor, a parent or your catechist."],
+    ],
+    faqH: "Questions",
+    faq: [
+      ["What is a Confirmation name?", "In many places, those being confirmed choose a saint as a patron and take that saint's name at Confirmation. The saint becomes a model to follow and an intercessor in heaven."],
+      ["Do I have to take a new name?", "No. Your baptismal name may already be a saint's name, and keeping it is a fine way to show that Confirmation completes your Baptism. Customs differ by country and parish, so ask your parish what they do."],
+      ["Can I choose a lesser-known saint?", "Yes. Every saint here is canonized or venerated by the Catholic Church. Some are known mostly in one country or one rite. Getting to know them is part of the gift."],
+      ["Where can I read about each saint?", "Every saint below has a full story, a prayer and the sources it was checked against. We list what history records apart from what tradition holds."],
+    ],
+    findH: "Find a saint",
+    patronsH: "By what they are patrons of",
+    allPatrons: "All patronages ›",
+    filterRegion: "Region", anyRegion: "Anywhere", onlyMartyrs: "Martyrs only", shown: (n: number) => `${n} ${n === 1 ? "saint" : "saints"}`,
+    byMonth: "Every saint, by feast month",
+    note: "New saints join every day on their feast day.",
+  },
+  es: {
+    title: "Elegir un santo de Confirmación · Guía de santos católicos poco conocidos",
+    description: `Cómo elegir un santo y un nombre de Confirmación, con ${list.length} santos católicos poco conocidos: sus historias, patronazgos y fiestas, verificados con fuentes católicas.`,
+    heading: "Elegir un santo de Confirmación",
+    lead: "Un santo de Confirmación es un compañero para toda la vida: alguien cuya historia conoces, cuyo ejemplo sigues y que reza por ti. Los santos más conocidos son maravillosos. Uno poco conocido puede volverse un amigo que nadie más te había presentado.",
+    howH: "Cómo elegir",
+    how: [
+      ["Lee sus vidas", "Elige dos o tres santos cuya historia se te quede, y lee cada una completa. El nombre es solo el comienzo; la vida es lo que asumes."],
+      ["Busca algo en común", "Tu trabajo o tus estudios, un don, una lucha, la tierra de tu familia. Muchos santos son patronos de un oficio, un lugar o una necesidad."],
+      ["Fíjate en la fiesta", "Un santo cuya fiesta cae en tu cumpleaños, tu bautizo o tu Confirmación te da un día al año para celebrar juntos."],
+      ["Ora por ello", "Pide ayuda al Espíritu Santo y háblalo con tu padrino o madrina, tus padres o tu catequista."],
+    ],
+    faqH: "Preguntas",
+    faq: [
+      ["¿Qué es el nombre de Confirmación?", "En muchos lugares, quienes se confirman eligen un santo como patrono y toman su nombre en la Confirmación. El santo se vuelve un modelo a seguir y un intercesor en el cielo."],
+      ["¿Tengo que tomar un nombre nuevo?", "No. Tu nombre de bautismo puede ser ya el de un santo, y conservarlo es una buena manera de mostrar que la Confirmación completa el Bautismo. Las costumbres cambian según el país y la parroquia; pregunta en la tuya."],
+      ["¿Puedo elegir un santo poco conocido?", "Sí. Cada santo aquí está canonizado o es venerado por la Iglesia católica. Algunos son conocidos sobre todo en un país o un rito. Conocerlos es parte del regalo."],
+      ["¿Dónde leo sobre cada santo?", "Cada santo de abajo tiene su historia completa, una oración y las fuentes con que se verificó. Separamos lo que registra la historia de lo que sostiene la tradición."],
+    ],
+    findH: "Encuentra un santo",
+    patronsH: "Por su patronazgo",
+    allPatrons: "Todos los patronazgos ›",
+    filterRegion: "Región", anyRegion: "Cualquiera", onlyMartyrs: "Solo mártires", shown: (n: number) => `${n} ${n === 1 ? "santo" : "santos"}`,
+    byMonth: "Todos los santos, por mes de su fiesta",
+    note: "Cada día se suma un santo nuevo, en su fiesta.",
+  },
+}[lang];
+
+const schema = {
+  "@context": "https://schema.org", "@type": "FAQPage",
+  mainEntity: copy.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+};
+---
+<Base title={copy.title} description={copy.description} lang={lang} alt={paths[other].confirmation}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <article class="wrap guide">
+    <h1 class="name">{copy.heading}</h1>
+    <p class="devotional lead">{copy.lead}</p>
+
+    <section>
+      <h2 class="label">{copy.howH}</h2>
+      <ol class="how">
+        {copy.how.map(([h, body], i) => (
+          <li><span class="numeral">{["I", "II", "III", "IV"][i]}</span><div><b>{h}</b><p>{body}</p></div></li>
+        ))}
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="label">{copy.faqH}</h2>
+      {copy.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+      <p class="muted"><a href={P.method}>{T.method} ›</a></p>
+    </section>
+
+    <section>
+      <h2 class="label">{copy.findH}</h2>
+      {patrons.length > 0 && (
+        <>
+          <p class="sub">{copy.patronsH}</p>
+          <p class="chips">{patrons.map((x) => <a href={P.patron(x.slug)}>{x.name}</a>)}</p>
+          <p class="muted"><a href={P.patrons}>{copy.allPatrons}</a></p>
+        </>
+      )}
+      <form class="filters" data-filters hidden>
+        <label>{copy.filterRegion}
+          <select name="region">
+            <option value="">{copy.anyRegion}</option>
+            {regions.map((c) => <option value={c}>{region(c)}</option>)}
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" name="martyr" /> {copy.onlyMartyrs}</label>
+        <output class="muted" data-count>{copy.shown(list.length)}</output>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="label">{copy.byMonth}</h2>
+      {months.map((m) => (
+        <div class="month" data-month>
+          <h3 class="numeral">{m.name}</h3>
+          <ol class="rows">
+            {m.rows.map((s) => (
+              <li data-region={s.continent || ""} data-martyr={s.martyr ? "1" : ""}>
+                <a href={P.saint(s.slug)}>
+                  {s.art ? <Picture src={s.art} alt="" formats={["avif", "webp"]} widths={[96, 192]} sizes="96px" loading="lazy" />
+                         : <span class="noart" aria-hidden="true"></span>}
+                  <span class="n">{s.display}
+                    <span class="l devotional">{line(s.hook)}</span>
+                    <span class="f label">{T.feast}: {day(s.date)}{s.martyr ? ` · ${T.martyr}` : ""}{s.patronages.length ? ` · ${T.patron} ${s.patronages.slice(0, 3).join(", ")}` : ""}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+      <p class="muted">{copy.note} <a href={P.calendar}>{T.theCalendar} ›</a></p>
+    </section>
+  </article>
+</Base>
+
+<script define:vars={{ one: lang === "es" ? "santo" : "saint", many: lang === "es" ? "santos" : "saints" }}>
+  // filters work without a server: hide rows (and empty months). Without JavaScript the full list shows.
+  const form = document.querySelector("[data-filters]");
+  if (form) {
+    form.hidden = false;
+    const apply = () => {
+      const r = form.region.value, m = form.martyr.checked;
+      let n = 0;
+      for (const month of document.querySelectorAll("[data-month]")) {
+        let k = 0;
+        for (const li of month.querySelectorAll("li")) {
+          const show = (!r || li.dataset.region === r) && (!m || li.dataset.martyr === "1");
+          li.hidden = !show; if (show) k++;
+        }
+        month.hidden = k === 0; n += k;
+      }
+      form.querySelector("[data-count]").textContent = `${n} ${n === 1 ? one : many}`;
+    };
+    form.addEventListener("change", apply);
+  }
+</script>
+
+<style>
+  .guide { max-width: 46rem; display: grid; gap: 16px; padding-top: 16px; }
+  .lead { font-size: 1.4375rem; color: var(--gilt-light); }
+  h2 { color: var(--gilt); font-weight: 400; margin: 24px 0 8px; }
+  .how { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .how li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 8px; }
+  .how p { margin: 2px 0 0; }
+  details { border-bottom: 1px solid var(--divider); padding: 12px 0; }
+  summary { cursor: pointer; color: var(--vellum); }
+  details p { margin: 8px 0 0; }
+  .sub { margin: 4px 0; color: var(--ash); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+  .chips a { border: 1px solid var(--divider); padding: 6px 12px; text-decoration: none; color: var(--vellum); }
+  .chips a:hover { border-color: var(--gilt); color: var(--gilt-light); }
+  .filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 14px; }
+  .filters[hidden] { display: none; }
+  .filters label { display: flex; gap: 8px; align-items: center; }
+  select { background: transparent; color: var(--vellum); border: 1px solid var(--divider); padding: 6px 8px; font: inherit; }
+  select option { color: #000; }
+  .month[hidden], .rows li[hidden] { display: none; }
+  h3 { font-weight: 400; font-size: 1.25rem; margin: 22px 0 4px; }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows a { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--divider); text-decoration: none; color: var(--vellum); }
+  .rows a:hover .n { color: var(--gilt-light); }
+  .rows :global(img), .noart { width: 64px; height: 80px; object-fit: cover; display: block; background: var(--divider); }
+  .n { display: grid; gap: 3px; font-size: 1.2rem; }
+  .l { font-size: 1.05rem; color: var(--ash); }
+  .f { font-size: .95rem; }
+</style>
