@@ -2,7 +2,10 @@
 
 Each entry: {"id", "at": ISO time with offset, "platform": "facebook" | "instagram" | "facebook_reel" | "facebook_video" (a 16:9 Page video; needs "title") | "tiktok" | "youtube", "message",
 "link", "status": "pending"}; an Instagram entry may set "share_to_feed": false (Reels tab only, off the grid); an Instagram or facebook_reel entry also has "video" (and optionally "cover"), URLs of a
-Reel uploaded ahead of time, and posts it as a Reel with "message" as the caption ("link" is only checked, since
+Reel uploaded ahead of time, and posts it as a Reel with "message" as the caption; "trial": "MANUAL" makes it a Trial
+Reel, shown only to non-followers and never moved to the grid unless Luis does it in the app (the back-catalog test,
+Luis 2026-12-08: an earlier saint's Reel re-posted to reach new people; pair it with "share_to_feed": false so a refused
+trial lands in the Reels tab, not on the grid) ("link" is only checked, since
 Instagram captions can't carry links). A tiktok entry sends "video" to the TikTok inbox as a draft and Telegram carries
 "message" for Luis to paste when he posts it (the series teaser and parts, 2026-11). A youtube entry uploads "video"
 publicly at its time with "title" and "message" as the description (a Short when it is vertical and under 3 min).
@@ -35,8 +38,9 @@ def _post(s):
         import instagram, storage
         res = instagram.publish_reel(s["message"], video_url=storage.resolve_direct(s["video"]),
                                      cover_url=storage.resolve_direct(s["cover"]) if s.get("cover") else None,
-                                     share_to_feed=s.get("share_to_feed", True))
-        return "Instagram", res, res.get("permalink") or ""
+                                     share_to_feed=s.get("share_to_feed", True), trial=s.get("trial"))
+        name = "Instagram" + (" (Trial Reel)" if res.get("trial") else " (trial refused: posted to the Reels tab)" if s.get("trial") else "")
+        return name, res, res.get("permalink") or ""
     import facebook, storage
     if s["platform"] == "facebook_reel":
         res = facebook.publish_reel(s["message"], video_url=storage.resolve_direct(s["video"]),

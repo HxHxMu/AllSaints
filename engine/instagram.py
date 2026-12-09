@@ -95,8 +95,13 @@ def find_reel(caption, hours=36):
     return None
 
 
-def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = None, location_id=None, share_to_feed=True):
-    """share_to_feed=False: the Reel shows in the Reels tab and Reels feed but not on the profile grid."""
+def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = None, location_id=None, share_to_feed=True,
+                 trial=None):
+    """share_to_feed=False: the Reel shows in the Reels tab and Reels feed but not on the profile grid.
+    trial="SS_PERFORMANCE" | "MANUAL": a Trial Reel, shown to non-followers first (SS_PERFORMANCE: Instagram moves it to
+    followers and the grid if it does well; MANUAL: only Luis can, in the app). If Instagram refuses the trial, it posts
+    as a normal Reel; the result's "trial" says which happened."""
+    import json as _json
     tok = get_token()
     uid = _uid()
     errors = []
@@ -106,7 +111,15 @@ def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = Non
             data["cover_url"] = cover_url
         if location_id:
             data["location_id"] = location_id
+        if trial:
+            data["trial_params"] = _json.dumps({"graduation_strategy": trial})
         r = http.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)
+        if not r.ok and trial:  # not eligible for trials (or the API changed): a normal Reel beats a missed day
+            log("Trial Reel refused, posting a normal Reel:", r.text[:300])
+            errors.append("trial refused")
+            data.pop("trial_params")
+            trial = None
+            r = http.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)
         if not r.ok and location_id:  # a bad place ID fails the container, not the post: drop the tag and try again
             log("Location rejected, posting without it:", r.text[:300])
             errors.append(f"location {location_id} rejected")
@@ -116,7 +129,7 @@ def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = Non
         if r.ok:
             ok, st = _wait(r.json()["id"], tok)
             if ok:
-                return {**_publish(r.json()["id"], tok), "location_id": location_id}
+                return {**_publish(r.json()["id"], tok), "location_id": location_id, "trial": trial}
             errors.append(f"video_url container failed: {st}")
         else:
             errors.append(f"video_url create failed: {r.text[:300]}")
@@ -128,7 +141,14 @@ def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = Non
             data["cover_url"] = cover_url
         if location_id:
             data["location_id"] = location_id
+        if trial:
+            data["trial_params"] = _json.dumps({"graduation_strategy": trial})
         r = http.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)
+        if not r.ok and trial:
+            log("Trial Reel refused, posting a normal Reel:", r.text[:300])
+            data.pop("trial_params")
+            trial = None
+            r = http.post(f"{GRAPH}/{uid}/media", data=data, timeout=60)
         if not r.ok and location_id:
             log("Location rejected, posting without it:", r.text[:300])
             data.pop("location_id")
@@ -143,7 +163,7 @@ def publish_reel(caption, video_url=None, cover_url=None, video_path: Path = Non
             if up.ok:
                 ok, st = _wait(js["id"], tok)
                 if ok:
-                    return {**_publish(js["id"], tok), "location_id": location_id}
+                    return {**_publish(js["id"], tok), "location_id": location_id, "trial": trial}
                 errors.append(f"resumable container failed: {st}")
             else:
                 errors.append(f"rupload failed: {up.status_code} {up.text[:300]}")
