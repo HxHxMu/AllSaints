@@ -43,12 +43,27 @@ def _music_skip(day):
     return great.get((day - _easter(day.year)).days)
 
 
+def _clashes(x):
+    """A Lives of the Saints teaser/reminder (lots-…) shares the Sunday unless it is within an hour of the music slot
+    (Luis, 2026-12-03); any other post takes the whole Sunday."""
+    if not x["id"].startswith("lots-"):
+        return True
+    hm = (load_config().get("music_story") or "Sun 15:00").split()[-1]
+    h, m = map(int, hm.split(":"))
+    try:
+        t = dt.datetime.fromisoformat(x["at"])
+    except ValueError:
+        return True
+    return abs(t.hour * 60 + t.minute - (h * 60 + m)) < 60
+
+
 def _other_post(day, stories=None):
     """Another queued Story or post (a sung-prayer release, a seasonal card) on `day`: it takes the Sunday (Luis, 2026-11-15)."""
     d = day.isoformat()
     for f, items in (("stories.json", stories), ("shares.json", None)):
         for x in (load_json(f, []) if items is None else items):
-            if not x["id"].startswith("music-") and x.get("status") != "skipped" and x["at"][:10] == d:
+            if (not x["id"].startswith("music-") and x.get("status") != "skipped" and x["at"][:10] == d
+                    and _clashes(x)):
                 return x["id"]
     return None
 

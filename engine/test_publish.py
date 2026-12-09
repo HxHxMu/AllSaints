@@ -257,6 +257,10 @@ class Stories(unittest.TestCase):
         sung = [{"id": "veni-facebook", "at": "2026-11-29T07:45:00-05:00", "status": "pending"}]
         with mock.patch.object(story_music, "load_json", side_effect=lambda f, d: sung if f == "shares.json" else []):
             self.assertIn("veni-facebook", story_music._why_not(dt.date(2026, 11, 29)))
+            lots = [{"id": "lots-john-tomorrow-story", "at": "2026-12-13T20:30:00-05:00", "status": "pending"}]
+            self.assertFalse(story_music._why_not(dt.date(2026, 12, 13), lots))   # a Lives reminder at 8:30 PM shares the Sunday
+            lots[0]["at"] = "2026-12-13T15:30:00-05:00"
+            self.assertIn("lots-john", story_music._why_not(dt.date(2026, 12, 13), lots))  # within an hour of 3 PM: it holds the track
             pick = lambda d: story_music._music_pick(d)[1]
             self.assertEqual(pick(dt.date(2026, 11, 15)), 3)   # Veritatis, as posted
             self.assertEqual(pick(dt.date(2026, 12, 6)), 4)    # Christ the King and Advent I held track IV, not skipped it
