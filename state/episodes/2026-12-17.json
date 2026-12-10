@@ -1,0 +1,336 @@
+{
+ "id": "2026-12-17",
+ "date": "2026-12-17",
+ "status": "review",
+ "updated": "2026-12-10T10:25:32+00:00",
+ "saint": {
+  "qid": "Q470597",
+  "name": "Saint John of Matha",
+  "display_name": "St. John of Matha",
+  "dates": "c. 1154 – 1213",
+  "region": "Cerfroid, France",
+  "feast": "December 17",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q470597",
+  "name": "John of Matha",
+  "links": 26,
+  "enwiki": "John_of_Matha",
+  "images": [
+   "GiovMatha%20big.jpg",
+   "Sv%20Jan%20z%20Malty.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "John of Matha",
+  "birth": 1160,
+  "death": 1213,
+  "lon": 12.482777777,
+  "lat": 41.893055555,
+  "selection_reason": "Pinned by the editor for this date.",
+  "catholic_veneration": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint John of Matha",
+   "display_name": "St. John of Matha",
+   "dates": "c. 1154 – 1213",
+   "region": "Cerfroid, France",
+   "feast": "December 17",
+   "martyr": false
+  },
+  "portrait": "A priest of the early thirteenth century in the white Trinitarian habit with a red and blue cross on the breast, standing and facing the viewer. He holds a pair of broken chains in one hand. Behind him is a plain Romanesque stone arch and a pale sky.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "At his first Mass, tradition holds, a priest saw Christ holding two captives.",
+    "visual": "art",
+    "scene": "Inside a plain twelfth-century Romanesque church, a young priest in Mass vestments stands at the altar. Beside him, Christ in a luminous robe holds by the hand two men in chains, one in the clothing of a Christian and one in the clothing of a Moor."
+   },
+   {
+    "role": "who",
+    "text": "Saint John of Matha, a twelfth-century priest, founded his order at Cerfroid, France.",
+    "visual": "map",
+    "lat": 49.07,
+    "lon": 3.15,
+    "place": "Cerfroid · France"
+   },
+   {
+    "role": "story",
+    "text": "In that vision both men were in chains. After Mass, John resolved to ransom Christians held as slaves.",
+    "visual": "art",
+    "scene": "The priest kneels before the altar of a Romanesque chapel after Mass, hands joined, his face lifted. Behind him, two chained captives stand in soft golden light."
+   },
+   {
+    "role": "story",
+    "text": "In eleven ninety-eight, Pope Innocent the Third approved his new order, dedicated to the Holy Trinity.",
+    "visual": "art",
+    "scene": "In a medieval Roman hall, Pope Innocent III in papal vestments sits enthroned and extends a sealed document. John kneels before him in a priest's dark cassock, and a hermit companion stands behind."
+   },
+   {
+    "role": "story",
+    "text": "Its members set aside a share of their goods for ransom. John himself travelled to Tunisia, and brought many captives home.",
+    "visual": "art",
+    "scene": "On a North African quay in the early thirteenth century, John in a white habit with a red and blue cross leads a line of freed men with fallen chains at their feet. A wooden sailing ship waits at the harbor behind them."
+   },
+   {
+    "role": "story",
+    "text": "John died in Rome in twelve thirteen, worn out by his labors.",
+    "visual": "art",
+    "scene": "In a simple monastic cell on the Caelian Hill in Rome, John lies on a plain bed in his white habit. Trinitarian brothers kneel around him in prayer, and a candle burns beside a crucifix."
+   },
+   {
+    "role": "turn",
+    "text": "His holiness was practical: prayer, a rule, and money set aside to open prison doors. Mercy lasts when it is built into daily life.",
+    "visual": "art",
+    "scene": "Trinitarian friars in white habits with red and blue crosses gather in a stone cloister. One friar counts coins from a chest into a pouch while another kneels in prayer nearby."
+   },
+   {
+    "role": "close",
+    "text": "Saint John of Matha, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Matha": "MAH-tah",
+   "Cerfroid": "sair-FRWAH"
+  },
+  "caption_hook": "A priest, a vision of two chained men, and an order built to set captives free.",
+  "summary": "Saint John of Matha, a twelfth-century priest, founded the Trinitarians to ransom Christians held as slaves and made that mercy a lasting part of their common life.",
+  "youtube_title": "St. John of Matha: The Priest Who Ransomed Captives",
+  "hashtags": [
+   "#saintjohnofmatha",
+   "#trinitarians",
+   "#cerfroid",
+   "#france",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#holytrinity",
+   "#medievalsaints",
+   "#worksofmercy",
+   "#catholicreels",
+   "#allsaints",
+   "#december17"
+  ],
+  "share_cta": "Know someone named John? Send them their saint.",
+  "claims": [
+   {
+    "claim": "John of Matha was a French priest who co-founded the Order of the Most Holy Trinity to ransom Christian captives.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "At his first Mass, according to Trinitarian tradition, John saw Christ with two chained captives, one a Moor and one a Christian.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The vision cannot be verified as a historical event through independent contemporary testimony, and versions of the account differ.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After that Mass, John decided to devote himself to ransoming Christian captives.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "John studied theology in Paris and was ordained a priest.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Innocent III approved the Trinitarian rule on 17 December 1198 with the bull Operante divinae dispositionis clementia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The order was dedicated to the Holy Trinity for the redemption of captives.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The first monastery was at Cerfroid, north of Paris.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Trinitarian rule reserved a share of the community's goods, traditionally one third, for freeing prisoners.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "John travelled to Tunisia to free captives and brought back many Christian slaves.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "John died in Rome on 17 December 1213, at San Tommaso in Formis on the Caelian Hill.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He died exhausted by his labors, having given his life to prayer and to prisoners.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "The order's work was unarmed, unlike the military orders that arose during the Crusades.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "John's veneration was approved in 1665 and extended to the whole Church in 1694.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "His feast day is December 17.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "His iconographic attributes include the Trinitarian habit with a red and blue cross, and Christ with two prisoners.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Trinitarian order is active on five continents.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "John of Matha was born in Faucon, in the Provençal region of the Ubaye, in the middle of the twelfth century. Trinitarian tradition places his birth around 1154, while some twentieth-century reference works give 23 June 1160. One reference admits that the date cannot be settled. Tradition also describes him as the son of a noble family, though the details of his parents and rank rest on later biographies that are not all equally documented.",
+   "The biographies place his early schooling at Aix-en-Provence and his study of theology in Paris. He became a priest, probably in the early 1190s, though the exact dates of his ordination and first Mass are uncertain. What is historically sound is that he was a priest and that, in the years before 1198, he had conceived a form of religious life unlike any then existing.",
+   "The Mediterranean world of his day was crossed by trade, war and raiding. People of different faiths were seized, and Christians were taken by raiders from North Africa. Ransoming captives was already counted among the works of mercy. John's idea was to make that mercy permanent, entrusting it to a community with a rule and with goods set apart for the purpose.",
+   "According to the best-known Trinitarian tradition, the idea came at his first Mass. He saw Christ standing between two chained captives, one a Christian and one a Moor. Tradition adds that the Christian carried a staff marked with a red and blue cross, and that on another day, as John walked with a hermit, he saw a white stag with the same cross between its antlers. The sources are careful here. They note that the versions of the vision differ, and that it cannot be verified through independent contemporary witnesses. It expresses how the order understood its own origin, and the image of the Redeemer between two prisoners became central to Trinitarian art.",
+   "Tradition names the hermit Felix of Valois as John's companion and co-founder. Some historians consider his personal role late and unproven, though his memory is dear to the order. The first community gathered at Cerfroid, north of Paris, on the site of Felix's old hermitage. The hours of prayer and the common life taken up there were meant to support the work of redemption.",
+   "John and his companions went to Rome to seek the Pope's blessing. On 17 December 1198, Pope Innocent III approved the rule in the bull Operante divinae dispositionis clementia. That document is the firm historical ground of the whole story. The rule dedicated the community to the Holy Trinity, and it made the mission a structural part of daily life. Tradition holds that the order's goods were divided into three parts, one reserved to free prisoners. The order also differed from the military orders of the Crusades, for its work was unarmed. Its first redemptions are dated to 1201. The order received full approval in 1209, and its second house was at San Tommaso in Formis in Rome.",
+   "John did not only send others. The sources record that he travelled to Tunisia himself and brought many captives back to Christian lands. He also journeyed through France, Italy and Spain, founding houses and gaining support for the work.",
+   "He died in Rome on 17 December 1213, at San Tommaso in Formis on the Caelian Hill. The date was the same as that of the papal approval fifteen years earlier, a coincidence the order has long remembered. A French reference describes him as worn out by his labors, free of everything, having given his life to prayer and to prisoners.",
+   "The veneration of John was approved in 1665 and extended to the whole Church in 1694. His relics were carried to Madrid. In art he is shown in the Trinitarian habit with its red and blue cross, often with broken chains or with Christ and two captives. The order he founded is active on five continents today. A village in Quebec and a Catholic high school in Maryland bear his name. His feast is kept on 17 December."
+  ],
+  "patronages": [],
+  "places": [
+   "Cerfroid",
+   "Rome",
+   "Paris",
+   "Tunisia"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Spoken beats (about 124 words) match the sources: hook, 1198 approval, Tunisia, death in 1213 and the 'tradition holds' framing for the vision all check out. No change needed to the beats.",
+   "Story paragraph 1: 'The Church's own sources admit' overstates the source, since only the Santi e Beati entry says the birth date cannot be settled. Softened to 'One reference'.",
+   "Story paragraph 2: 'a city whose schools were then among the most important in Europe' is not in the sources. Removed.",
+   "Story paragraph 3: 'Men and women of every faith were seized and sold' and 'could languish for years' go beyond the sources. Reworded to what they say: people of different faiths were captured, and North African raiders took Christians.",
+   "Story paragraph 4: the staff with the red and blue cross is part of the first-Mass vision, not a separate 'later account'. The stag was a separate vision of John's while walking with Felix, and the source does not say the hermit saw it. Rewritten to match.",
+   "Story paragraph 6: 'it took up its second house' after 1209 implies a chronology the sources do not give. Heiligenlexikon dates the San Tommaso grant to 1203. Reworded to 'its second house was at'.",
+   "Story paragraph 9: 'relics were later carried to Madrid' implies a date after 1694, but the sources date the translation to 1655 or 1665. Dropped 'later'.",
+   "Story paragraph 9: 'white' Trinitarian habit is not stated in any source, which only describe a habit with a red and blue cross. Removed from the story text.",
+   "Source conflict: Heiligenlexikon says John went to Morocco, while Wikipedia and Nominis (the Catholic reference) say Tunisia. The script follows Tunisia, which is correct under the rules."
+  ],
+  "confidence": 85,
+  "reviewer_note": "Check the Cerfroid map pin (near Brumetz, Aisne). The image prompts still say 'white' habit and 'young priest', which no source states. The meaning line sits in the turn beat, so the close beat holds only the prayer."
+ },
+ "usage": [
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 1858,
+   "cache_write": 12969,
+   "cache_read": 0,
+   "out": 10374,
+   "thinking": 6762
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4327,
+   "cache_write": 0,
+   "cache_read": 12969,
+   "out": 7481,
+   "thinking": 6369
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1691,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2799,
+   "thinking": 885
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: John of Matha",
+   "url": "https://en.wikipedia.org/wiki/John_of_Matha"
+  },
+  {
+   "title": "Santi e Beati: John of Matha",
+   "url": "https://www.santiebeati.it/dettaglio/35750"
+  },
+  {
+   "title": "Nominis (Église catholique en France): John of Matha",
+   "url": "https://nominis.cef.fr/contenus/saint/595/Saint-Jean-de-Matha.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: John of Matha",
+   "url": "https://www.heiligenlexikon.de/BiographienJ/Johannes_von_Matha.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.1,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Juan de Mata",
+  "display_name": "San Juan de Mata",
+  "region": "Cerfroid, Francia",
+  "dates": "c. 1154 – 1213",
+  "hook": "Un sacerdote, la visión de dos cautivos encadenados y una orden fundada para liberar a los prisioneros.",
+  "summary": "San Juan de Mata, sacerdote del siglo XII, fundó a los trinitarios para rescatar a cristianos retenidos como esclavos e hizo de esa misericordia una parte duradera de su vida común.",
+  "story": [
+   "Juan de Mata nació en Faucon, en la región provenzal de Ubaye, a mediados del siglo XII. La tradición trinitaria sitúa su nacimiento hacia 1154, mientras que algunas obras de referencia del siglo XX dan como fecha el 23 de junio de 1160. Una de esas obras reconoce que la fecha no puede determinarse. La tradición también lo describe como hijo de una familia noble, aunque los detalles sobre sus padres y su condición descansan en biografías posteriores que no están todas igualmente documentadas.",
+   "Las biografías sitúan su primera formación en Aix-en-Provence y sus estudios de teología en París. Se hizo sacerdote, probablemente a comienzos de la década de 1190, aunque las fechas exactas de su ordenación y de su primera misa son inciertas. Lo que está históricamente bien fundado es que era sacerdote y que, en los años anteriores a 1198, había concebido una forma de vida religiosa distinta a cualquiera de las existentes.",
+   "El mundo mediterráneo de su tiempo estaba recorrido por el comercio, la guerra y las incursiones. Personas de distintas religiones eran capturadas, y los cristianos eran tomados por piratas del norte de África. El rescate de cautivos ya se contaba entre las obras de misericordia. La idea de Juan era hacer permanente esa misericordia, confiándola a una comunidad con una regla y con bienes destinados a ese fin.",
+   "Según la tradición trinitaria más conocida, la idea surgió durante su primera misa. Vio a Cristo de pie entre dos cautivos encadenados, uno cristiano y otro moro. La tradición añade que el cristiano llevaba un bastón marcado con una cruz roja y azul, y que en otra ocasión, mientras Juan caminaba con un ermitaño, vio un ciervo blanco con la misma cruz entre las astas. Las fuentes son cuidadosas en este punto. Señalan que las versiones de la visión difieren y que no puede comprobarse mediante testigos contemporáneos independientes. La visión expresa cómo la orden entendió su propio origen, y la imagen del Redentor entre dos prisioneros llegó a ser central en el arte trinitario.",
+   "La tradición nombra al ermitaño Félix de Valois como compañero y cofundador de Juan. Algunos historiadores consideran que su papel personal es tardío y no está probado, aunque su memoria es querida por la orden. La primera comunidad se reunió en Cerfroid, al norte de París, en el lugar de la antigua ermita de Félix. Las horas de oración y la vida común que se adoptaron allí tenían como fin sostener la obra de la redención.",
+   "Juan y sus compañeros fueron a Roma para pedir la bendición del Papa. El 17 de diciembre de 1198, el papa Inocencio III aprobó la regla en la bula Operante divinae dispositionis clementia. Ese documento es el terreno histórico firme de toda la historia. La regla dedicó la comunidad a la Santísima Trinidad y convirtió la misión en una parte estructural de la vida diaria. Según la tradición, los bienes de la orden se dividían en tres partes, una de ellas reservada para liberar prisioneros. La orden también se distinguió de las órdenes militares de las Cruzadas, pues su labor era desarmada. Sus primeros rescates se fechan en 1201. La orden recibió la aprobación plena en 1209, y su segunda casa estuvo en San Tommaso in Formis, en Roma.",
+   "Juan no se limitó a enviar a otros. Las fuentes registran que viajó él mismo a Túnez y trajo de vuelta a muchos cautivos a tierras cristianas. También recorrió Francia, Italia y España, fundando casas y reuniendo apoyos para la obra.",
+   "Murió en Roma el 17 de diciembre de 1213, en San Tommaso in Formis, en el monte Celio. La fecha coincidía con la de la aprobación papal quince años antes, una coincidencia que la orden ha recordado durante mucho tiempo. Una obra de referencia francesa lo describe como agotado por sus trabajos, desprendido de todo y entregado su vida a la oración y a los prisioneros.",
+   "La veneración de Juan fue aprobada en 1665 y extendida a toda la Iglesia en 1694. Sus reliquias fueron llevadas a Madrid. En el arte se le representa con el hábito trinitario y su cruz roja y azul, a menudo con cadenas rotas o junto a Cristo y dos cautivos. La orden que fundó está activa hoy en cinco continentes. Un pueblo de Quebec y un instituto católico de Maryland llevan su nombre. Su fiesta se celebra el 17 de diciembre."
+  ],
+  "prayer": "San Juan de Mata, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Cerfroid",
+   "Roma",
+   "París",
+   "Túnez"
+  ]
+ },
+ "books": [
+  {
+   "title": "Stolen Bones of St. John of Matha",
+   "author": "A. Katie Harris",
+   "isbn": "9780271095363",
+   "year": 2025
+  }
+ ],
+ "caption": "A priest, a vision of two chained men, and an order built to set captives free.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint John of Matha · Feast day: December 17\nSaint John of Matha, a twelfth-century priest, founded the Trinitarians to ransom Christians held as slaves and made that mercy a lasting part of their common life.\n\nSaint John of Matha, pray for us. 🕯\n\nHad you ever heard of St. John of Matha before today?\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintjohnofmatha #trinitarians",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/art.jpg"
+ },
+ "review_message_id": 459
+}
