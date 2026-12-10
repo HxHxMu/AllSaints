@@ -1,8 +1,8 @@
 {
  "id": "2026-12-10",
  "date": "2026-12-10",
- "status": "approved",
- "updated": "2026-12-03T13:23:24+00:00",
+ "status": "published",
+ "updated": "2026-12-10T12:34:14+00:00",
  "saint": {
   "qid": "Q2067236",
   "name": "Saint Edmund Gennings",
@@ -322,7 +322,8 @@
    "Londres",
    "Reims",
    "Willenhall"
-  ]
+  ],
+  "slug": "edmundo-gennings"
  },
  "books": [],
  "caption": "A priest came home in secret and searched London for the brother who did not want to be found.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Edmund Gennings · Feast day: December 10\nEdmund Gennings, raised Protestant in Lichfield, became a Catholic priest, returned to Elizabethan England in secret, and was hanged in London in 1591, a death that brought his brother John to the faith.\n\nSaint Edmund Gennings, pray for us. 🕯\n\nSave this to pray with again next December 10.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintedmundgennings #lichfield",
@@ -333,5 +334,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-10/art.jpg"
  },
- "review_message_id": 380
+ "review_message_id": 380,
+ "slug": "edmund-gennings",
+ "published": {
+  "media_id": "17974476351196366",
+  "permalink": "https://www.instagram.com/reel/DgxKIviBy_a/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-10T07:30-05:00",
+ "facebook": {
+  "id": "1653722395648436",
+  "url": "https://www.facebook.com/reel/1653722395648436/",
+  "published_at": "2026-12-10T07:32-05:00"
+ },
+ "threads": {
+  "id": "17870377197675909",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgxKWiDM94a",
+  "published_at": "2026-12-10T07:33-05:00"
+ },
+ "youtube": {
+  "id": "UCFRQOzhxtg",
+  "url": "https://youtube.com/shorts/UCFRQOzhxtg",
+  "privacy": "public",
+  "published_at": "2026-12-10T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7717652523146070029",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-10T07:34-05:00"
+ }
 }
