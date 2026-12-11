@@ -1,0 +1,375 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "status": "review",
+ "updated": "2026-12-11T10:25:13+00:00",
+ "saint": {
+  "qid": "Q316600",
+  "name": "Saint Winibald",
+  "display_name": "St. Winibald",
+  "dates": "c. 701 – 761",
+  "region": "Heidenheim am Hahnenkamm, Germany",
+  "feast": "December 18",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q316600",
+  "name": "Winibald",
+  "links": 10,
+  "enwiki": "Winibald",
+  "images": [
+   "Wunibald%20Pontifikale%20Gundekarianum%2011.%20Jahrhundert.jpg",
+   "Wunibald.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Saint Wunibald",
+  "birth": 702,
+  "death": 761,
+  "lon": 10.75,
+  "lat": 49.016666666,
+  "selection_reason": "Winibald has a documented life, written by his kinswoman, the nun Hugeburc of Heidenheim, and he is the only candidate who is both well sourced (Santi e Beati) and from a region and era not recently covered: 8th-century Franconia and the Anglo-Saxon mission with Boniface. His story is a family of saints, with his brother Willibald and sister Walpurga, and includes a pilgrimage to Rome and a double monastery at Heidenheim. Gatianus is too legendary, and Flannán, Rufus and Zosimus, and Michael Syncellus are thinly sourced for Catholic veneration or are Orthodox-leaning.",
+  "catholic_veneration": "Saint listed in the Roman Martyrology on 18 December; venerated in the Latin Church, especially in the Diocese of Eichstätt, as abbot of Heidenheim am Hahnenkamm and brother of Saints Willibald and Walpurga."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Winibald",
+   "display_name": "St. Winibald",
+   "dates": "c. 701 – 761",
+   "region": "Heidenheim am Hahnenkamm, Germany",
+   "feast": "December 18",
+   "martyr": false
+  },
+  "portrait": "An Anglo-Saxon Benedictine abbot in a black habit and cowl, with a golden halo. He holds an abbot's crozier in one hand and a bricklayer's trowel in the other. Behind him a simple stone monastery rises in a clearing among wooded Franconian hills.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A frail monk clears wild ground to build a monastery.",
+    "visual": "art",
+    "scene": "A thin, pale monk in a dark Benedictine habit stands in a forest clearing, pointing with his staff while a few companions clear brush and carry stones. Eighth-century Franconian woodland, a ploughed field and the first rough walls of a monastery are behind them."
+   },
+   {
+    "role": "who",
+    "text": "Saint Winibald, eighth century, an Englishman, abbot of Heidenheim in Germany.",
+    "visual": "map",
+    "lat": 49.0525,
+    "lon": 10.7378,
+    "place": "Heidenheim am Hahnenkamm · Germany"
+   },
+   {
+    "role": "story",
+    "text": "As a young man he set out for Rome with his father and brother. His father died on the road, at Lucca.",
+    "visual": "art",
+    "scene": "Two young Anglo-Saxon pilgrims in travelling cloaks, with staffs and satchels, kneel beside an older pilgrim resting at a roadside. Tuscan hills and the gate of a walled town are behind them."
+   },
+   {
+    "role": "story",
+    "text": "Winibald stayed in Rome to study, while his brother went on to the Holy Land. Years later his kinsman Boniface called him to the mission in Germany and ordained him a priest.",
+    "visual": "art",
+    "scene": "The bishop Boniface, in eighth-century vestments, lays his hands on the bowed head of young Winibald, who kneels in a monk's habit. They are in a modest timber-and-stone church in Thuringia, with a few clergy looking on."
+   },
+   {
+    "role": "story",
+    "text": "The land lay near Eichstätt, bought with his brother the bishop's agreement. With a few companions he began to farm it, and to build.",
+    "visual": "art",
+    "scene": "Monks and local labourers raise stone walls and work the soil in a clearing, with timber scaffolds and ox-carts. The frail abbot Winibald stands leaning on a staff and directs them. Wooded hills of Franconia rise behind."
+   },
+   {
+    "role": "turn",
+    "text": "He became first abbot of Heidenheim. Though gravely ill, he still travelled to support his monastery. Weak hands can still build what lasts.",
+    "visual": "art",
+    "scene": "The abbot Winibald, thin and tired, walks a country road with a staff, supported by a monk at his side. In the distance stands his plain stone monastery with a small church tower among the fields."
+   },
+   {
+    "role": "close",
+    "text": "Saint Winibald, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Winibald": "WIN-ih-bald",
+   "Heidenheim": "HIGH-den-hime",
+   "Eichstätt": "EYEK-shtet",
+   "Lucca": "LOO-ka"
+  },
+  "caption_hook": "He was never strong. He built a monastery anyway.",
+  "summary": "Saint Winibald, an English-born monk often ill from childhood, helped carry the Gospel to Germany and became the first abbot of Heidenheim.",
+  "youtube_title": "St. Winibald: The Frail Monk Who Built a Monastery",
+  "hashtags": [
+   "#saintwinibald",
+   "#heidenheim",
+   "#eichstatt",
+   "#benedictine",
+   "#boniface",
+   "#willibald",
+   "#walpurga",
+   "#anglosaxonsaints",
+   "#saintsofgermany",
+   "#catholicsaints",
+   "#lesserknownsaints",
+   "#monasticlife",
+   "#allsaints"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "Winibald was born around 701 in Wessex, England.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Later tradition names his father as a king called Richard and his mother as Wunna.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "His brother was Willibald, bishop of Eichstätt, and his sister was Walpurga.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 721 he set out for Rome on pilgrimage with his father and brother Willibald.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His father died on the journey at Lucca.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Winibald stayed in Rome to study while Willibald continued to the Holy Land.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was not of strong constitution from childhood.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Around 729-30 he returned briefly to Britain, persuaded another brother to join him, and went back to Rome.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In Rome he met his kinsman Boniface, was drawn to the mission, and went to Thuringia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Boniface ordained him a priest and entrusted him with seven churches.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Willibald was consecrated bishop of Eichstätt in 742 by Boniface.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Called by Duke Odilo, Winibald worked in Bavaria for about three years from 744, then returned to Boniface at Mainz.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was drawn to monastic life and solitude, and with his bishop brother's agreement bought isolated land near Eichstätt.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 752, with companions, he began to cultivate the land and to build the monastery of Heidenheim.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He became the first abbot of Heidenheim and entrusted it to the Rule of Saint Benedict.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Heidenheim was a double monastery, a centre of learning and mission, where his sister Walpurga led the nuns.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was admired but also resented for his zeal and austerity.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In his last years, gravely ill, he travelled to Würzburg and to Fulda to sustain his monastery.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He wished to end his life at Monte Cassino, but his brother Willibald dissuaded him because of his illness.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He died at Heidenheim on 18 December 761, attended by his brother, and was buried there.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 776 Willibald built a larger church and in 777 solemnly moved his brother's body to the new crypt.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Tradition holds that when Willibald had the remains exhumed in 777, they were found intact.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Eichstätt has counted Willibald, Winibald and Walpurga among its patron saints since at least 1075.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Since about 1500 he has been shown in art with a trowel, a symbol of building the monastery.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He is a patron of married couples and miners.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Roman Martyrology remembers him on 18 December.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Adelbert of Heidenheim wrote a biography of him in the twelfth century.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "married couples",
+   "miners"
+  ],
+  "places": [
+   "Heidenheim am Hahnenkamm",
+   "Eichstätt",
+   "Wessex",
+   "Thuringia",
+   "Rome"
+  ],
+  "story": [
+   "Winibald was born around the year 701 in Wessex, in the south of England, into a family that would give the Church several saints. Later tradition names his father as a king called Richard and his mother as Wunna. His brother Willibald became the great bishop of Eichstätt, and his sister Walpurga became a leader of nuns. His kinsman Boniface, the Anglo-Saxon monk who carried the Gospel into Germany, would call Winibald and Willibald to the work of his life. From childhood Winibald was not strong, and weakness would be his companion to the end.",
+   "In the summer of 721, Winibald set out for Rome with his father and his brother Willibald. A pilgrimage to Rome in those days was a real undertaking. His father did not complete it, for he died on the road at Lucca. The two sons went on. Willibald continued to the Holy Land, one of the great goals of medieval pilgrims. Winibald stayed in Rome and studied in a monastery there, a contemplative life.",
+   "Around 729 or 730 he returned briefly to Britain. He persuaded another brother, whose name is not known, to share his ideals, and the two went back to Rome together. Around 738, in Rome, he met his kinsman Boniface. The older man's missionary zeal drew Winibald out of the contemplative life of the Roman monastery. He travelled to Thuringia, in central Germany, where Boniface ordained him a priest and entrusted him with the care of seven churches. His base was south of Erfurt. There he was reunited with Willibald, who was consecrated bishop of Eichstätt in 742.",
+   "In 744 Duke Odilo called Winibald to Bavaria, and for about three years he preached and served in the region along the river Vils. In 747 he returned to Boniface, who was by then archbishop of Mainz. But Winibald, unlike his brother, was always drawn to monastic life and solitude. With his brother the bishop agreeing, he bought a plot of isolated land near Eichstätt. In 752, together with a few companions, he began to cultivate it and, at the same time, to build the monastery of Heidenheim.",
+   "When the monastery was finished he became its first abbot and placed it under the Rule of Saint Benedict. Heidenheim was a double monastery. Winibald led the monks, and his sister Walpurga, called from England by Willibald, led the nuns. It became a centre of learning and mission. Winibald worked to restore the faith among people who had fallen back into paganism. The sources say he was admired, and also resented, for his zeal and his strict way of life.",
+   "The last years of his life were marked by grave illness. Even so, he made hard journeys to Würzburg, to meet the bishop there, and to Fulda, where Boniface lay buried after his death in 755. The journeys had one purpose: to keep his monastery alive and supported. He longed to end his days at Monte Cassino, beside the tomb of Saint Benedict, where he was already expected. His brother Willibald, seeing how ill he was, persuaded him not to go. Winibald died at Heidenheim on 18 December 761, with his brother beside him, and was buried there.",
+   "Devotion began soon after his death. In 776 Willibald built a larger church, and the next year he solemnly moved his brother's body into its new crypt. Tradition holds that when the remains were uncovered, they were found intact. Most of the relics were scattered after the Reformation, but some are kept in various German cities. Eichstätt has counted the three siblings among its patron saints since at least 1075. In art Winibald is shown in a monk's habit, sometimes with an abbot's crozier or the book of the Rule. Since about 1500 he has also held a trowel, the sign of the monastery he built. The Roman Martyrology remembers him on 18 December. He is a patron of married couples and of miners."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story paragraph 1 said Boniface would call 'all three' siblings to his work. The sources say Boniface recruited Winibald (and Willibald), but Walpurga was called to Heidenheim by Willibald. Corrected by find/replace.",
+   "Story paragraph 2 said Winibald's Roman monastery life was 'a quiet life of prayer and books that he came to love'. The sources only say he studied there and that it was contemplative. The invented feeling was removed.",
+   "The pronunciation 'IKE-shtet' for Eichstätt would be read as 'ike'. Changed to 'EYEK-shtet' (German ei sounds like 'eye') for the TTS line.",
+   "In the visual scene for the third story beat, the bishop brother standing beside Winibald at the building site is not in the sources. The brother's agreement to the land purchase is sourced, but his presence on site is not. Removed from the scene text.",
+   "The spoken beats total about 126 words, within range. Every spoken sentence is supported: Lucca, the Rome study, Boniface's call and ordination, the land near Eichstätt bought with his brother's agreement, the first abbacy, and the travels while gravely ill. The map pin for Heidenheim am Hahnenkamm is correct, and 'Saint' is right for a pre-congregation saint in the Roman Martyrology. The 777 incorrupt-remains claim is already framed as tradition."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Check the Eichstätt pronunciation in the TTS output. The sources disagree on dates (Wikipedia has Heidenheim founded in 742, Santi e Beati has building from 752), and the script follows the Catholic reference (752). 'Kinsman' for Boniface is deliberate, since the sources differ between uncle and relative."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1615,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 610,
+   "thinking": 280
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2149,
+   "cache_write": 4399,
+   "cache_read": 0,
+   "out": 12464,
+   "thinking": 8293
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4972,
+   "cache_write": 0,
+   "cache_read": 4399,
+   "out": 7383,
+   "thinking": 4024
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1751,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3127,
+   "thinking": 1095
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Winibald",
+   "url": "https://en.wikipedia.org/wiki/Winibald"
+  },
+  {
+   "title": "Santi e Beati: Winibald",
+   "url": "https://www.santiebeati.it/dettaglio/91528"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.9,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Winibaldo",
+  "display_name": "San Winibaldo",
+  "region": "Heidenheim am Hahnenkamm, Alemania",
+  "dates": "c. 701 – 761",
+  "hook": "Nunca fue fuerte. Aun así, fundó un monasterio.",
+  "summary": "San Winibaldo, monje nacido en Inglaterra y con frecuencia enfermo desde la infancia, ayudó a llevar el Evangelio a Alemania y llegó a ser el primer abad de Heidenheim.",
+  "story": [
+   "Winibaldo nació hacia el año 701 en Wessex, en el sur de Inglaterra, en una familia que daría a la Iglesia varios santos. Una tradición posterior nombra a su padre como un rey llamado Ricardo, y a su madre como Wunna. Su hermano Willibaldo llegó a ser el gran obispo de Eichstätt, y su hermana Walburga se convirtió en una dirigente de religiosas. Su pariente Bonifacio, el monje anglosajón que llevó el Evangelio a Alemania, llamaría a Winibaldo y a Willibaldo a la obra de su vida. Desde niño Winibaldo no fue fuerte, y la debilidad sería su compañera hasta el final.",
+   "En el verano del año 721, Winibaldo partió hacia Roma con su padre y su hermano Willibaldo. En aquellos tiempos, una peregrinación a Roma era una empresa real y ardua. Su padre no llegó a completarla, pues murió en el camino, en Lucca. Los dos hijos siguieron adelante. Willibaldo continuó hasta Tierra Santa, una de las grandes metas de los peregrinos medievales. Winibaldo se quedó en Roma y estudió en un monasterio de la ciudad, una vida contemplativa.",
+   "Hacia el año 729 o 730 regresó brevemente a Britania. Persuadió a otro hermano, cuyo nombre se desconoce, a compartir sus ideales, y ambos volvieron juntos a Roma. Hacia el año 738, en Roma, conoció a su pariente Bonifacio. El celo misionero del hombre mayor sacó a Winibaldo de la vida contemplativa del monasterio romano. Viajó a Turingia, en el centro de Alemania, donde Bonifacio lo ordenó sacerdote y le encomendó el cuidado de siete iglesias. Su base estaba al sur de Erfurt. Allí se reunió con Willibaldo, que fue consagrado obispo de Eichstätt en 742.",
+   "En 744 el duque Odilón llamó a Winibaldo a Baviera, y durante unos tres años predicó y sirvió en la región a lo largo del río Vils. En 747 regresó junto a Bonifacio, que para entonces era arzobispo de Maguncia. Pero Winibaldo, a diferencia de su hermano, se sintió siempre atraído por la vida monástica y la soledad. Con el acuerdo de su hermano, el obispo, compró un terreno aislado cerca de Eichstätt. En 752, junto con algunos compañeros, comenzó a cultivarlo y, al mismo tiempo, a construir el monasterio de Heidenheim.",
+   "Cuando el monasterio estuvo terminado, Winibaldo se convirtió en su primer abad y lo puso bajo la Regla de San Benito. Heidenheim era un monasterio doble. Winibaldo dirigía a los monjes, y su hermana Walburga, llamada desde Inglaterra por Willibaldo, dirigía a las religiosas. Llegó a ser un centro de formación y de misión. Winibaldo trabajó para devolver la fe a personas que habían recaído en el paganismo. Las fuentes dicen que era admirado, y también resentido, por su celo y por su vida austera.",
+   "Los últimos años de su vida estuvieron marcados por una grave enfermedad. Aun así, emprendió duros viajes a Würzburg, para reunirse con el obispo de allí, y a Fulda, donde yacía sepultado Bonifacio tras su muerte en 755. Los viajes tenían un único propósito: mantener vivo y sostenido su monasterio. Anhelaba terminar sus días en Montecasino, junto a la tumba de San Benito, donde ya lo esperaban. Su hermano Willibaldo, al ver lo enfermo que estaba, lo persuadió de no ir. Winibaldo murió en Heidenheim el 18 de diciembre de 761, con su hermano a su lado, y fue sepultado allí.",
+   "La devoción comenzó poco después de su muerte. En 776 Willibaldo construyó una iglesia más grande, y al año siguiente trasladó solemnemente el cuerpo de su hermano a la nueva cripta. Según la tradición, cuando se abrió la tumba, los restos fueron hallados intactos. La mayoría de las reliquias se dispersaron después de la Reforma, pero algunas se conservan en distintas ciudades alemanas. Eichstätt cuenta a los tres hermanos entre sus patronos desde al menos 1075. En el arte, Winibaldo aparece con el hábito monacal, a veces con el báculo abacial o el libro de la Regla. Desde hacia 1500 sostiene también una paleta de albañil, signo del monasterio que fundó. El Martirologio Romano lo recuerda el 18 de diciembre. Es patrono de los matrimonios y de los mineros."
+  ],
+  "prayer": "San Winibaldo, ruega por nosotros.",
+  "patronages": [
+   "matrimonios",
+   "mineros"
+  ],
+  "places": [
+   "Heidenheim am Hahnenkamm",
+   "Eichstätt",
+   "Wessex",
+   "Turingia",
+   "Roma"
+  ]
+ },
+ "books": [],
+ "caption": "He was never strong. He built a monastery anyway.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Winibald · Feast day: December 18\nSaint Winibald, an English-born monk often ill from childhood, helped carry the Gospel to Germany and became the first abbot of Heidenheim.\n\nSaint Winibald, pray for us. 🕯\n\nSave this to pray with again next December 18.\n\n—\nSources: Wikipedia · Santi e Beati\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintwinibald #heidenheim",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/art.jpg"
+ },
+ "review_message_id": 471
+}
