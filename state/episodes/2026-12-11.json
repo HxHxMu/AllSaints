@@ -1,8 +1,8 @@
 {
  "id": "2026-12-11",
  "date": "2026-12-11",
- "status": "approved",
- "updated": "2026-12-05T13:32:51+00:00",
+ "status": "published",
+ "updated": "2026-12-11T12:34:37+00:00",
  "saint": {
   "qid": "Q269696",
   "name": "Saint Maravillas de Jesús",
@@ -297,7 +297,8 @@
    "La Aldehuela",
    "Madrid",
    "Las Batuecas"
-  ]
+  ],
+  "slug": "maravillas-de-jesus"
  },
  "books": [],
  "caption": "She prayed for decades on three hours of sleep, and helped build homes for the poor.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Maravillas de Jesús · Feast day: December 11\nMaravillas de Jesús was a Spanish Carmelite nun who founded monasteries across Spain, led her sisters through the Civil War, and joined a hidden life of prayer to practical charity for the poor.\n\nSaint Maravillas de Jesús, pray for us. 🕯\n\nHad you ever heard of St. Maravillas de Jesús before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintmaravillasdejesus #cerrodelosangeles",
@@ -308,5 +309,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-11/art.jpg"
  },
- "review_message_id": 391
+ "review_message_id": 391,
+ "slug": "maravillas-de-jesus",
+ "published": {
+  "media_id": "18123988141750877",
+  "permalink": "https://www.instagram.com/reel/Dgzu7a0IJ11/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-11T07:30-05:00",
+ "facebook": {
+  "id": "1502898161800597",
+  "url": "https://www.facebook.com/reel/1502898161800597/",
+  "published_at": "2026-12-11T07:32-05:00"
+ },
+ "threads": {
+  "id": "18604565662075048",
+  "url": "https://www.threads.com/@all.holy.saints/post/DgzvLAlCRqk",
+  "published_at": "2026-12-11T07:33-05:00"
+ },
+ "youtube": {
+  "id": "Z20QRp45aaM",
+  "url": "https://youtube.com/shorts/Z20QRp45aaM",
+  "privacy": "public",
+  "published_at": "2026-12-11T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7718023457967179789",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-11T07:34-05:00"
+ }
 }
