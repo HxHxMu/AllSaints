@@ -1,0 +1,335 @@
+{
+ "id": "2026-12-19",
+ "date": "2026-12-19",
+ "status": "review",
+ "updated": "2026-12-12T10:24:17+00:00",
+ "saint": {
+  "qid": "Q1278739",
+  "name": "Saint Samthann",
+  "display_name": "St. Samthann",
+  "dates": "d. 739",
+  "region": "Clonbroney, Ireland",
+  "feast": "December 19",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q1278739",
+  "name": "Samthann",
+  "links": 4,
+  "enwiki": "Samthann",
+  "images": [],
+  "religions": [],
+  "birth": null,
+  "death": 739,
+  "selection_reason": "Samthann, the 8th-century Irish abbess of Clonbroney, has a surviving Latin Life with vivid episodes and sayings, and she brings a new region, era and type after a run of continental bishops and abbots (Berardo would repeat Italy, Boniface's Catholic feast is May 14, and Gregentius's dossier is largely legendary).",
+  "catholic_veneration": "Commemorated on 19 December in the Roman Martyrology as a virgin and abbess of Clonbroney, Ireland; also listed by Nominis and the Ökumenisches Heiligenlexikon."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Samthann",
+   "display_name": "St. Samthann",
+   "dates": "d. 739",
+   "region": "Clonbroney, Ireland",
+   "feast": "December 19",
+   "martyr": false
+  },
+  "portrait": "An Irish abbess of the eighth century in a plain dark tunic and a long veil, with a simple cloak over her shoulders. She holds a small wooden staff in one hand and a closed book in the other. Behind her stands a low early Irish monastic enclosure of wattle and stone under a green hillside.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "The wind died at sea, and the captain called out to the nun.",
+    "visual": "art",
+    "scene": "On the deck of a small wooden sailing ship, the sail hangs slack over a flat grey sea. A bearded captain calls out to a veiled nun in a plain dark habit, who stands calmly among bales of wool."
+   },
+   {
+    "role": "who",
+    "text": "Saint Samthann, eighth century, an abbess whose convent stood near Ballinalee, Ireland.",
+    "visual": "map",
+    "lat": 53.78,
+    "lon": -7.8,
+    "place": "Clonbroney · Ireland"
+   },
+   {
+    "role": "story",
+    "text": "She was a nun at Urney when, the Life says, an abbess foresaw her greatness in a vision. So Samthann came south and inherited the convent.",
+    "visual": "art",
+    "scene": "At an early Irish monastic enclosure of round stone huts and a small timber oratory, an older abbess in a veil gazes at a tongue of flame above a young nun. The young nun stands with bowed head, a green hillside behind them."
+   },
+   {
+    "role": "story",
+    "text": "Tradition holds she once sailed on a ship carrying wool from Scotland. The wind fell, and there was nothing to eat.",
+    "visual": "art",
+    "scene": "On the deck of a becalmed wooden ship, sailors in plain wool tunics sit among bales of wool and look at an empty provision barrel. The sail hangs limp and the sea is still."
+   },
+   {
+    "role": "story",
+    "text": "The captain asked the old woman if she would let them starve. She prayed, and the wind returned.",
+    "visual": "art",
+    "scene": "A veiled nun kneels on the ship's deck with folded hands while the captain and sailors look on. The sail above her swells with wind and the sea begins to move."
+   },
+   {
+    "role": "turn",
+    "text": "On shore she said being called old was no crime, but they must also pray. From that day the captain prayed daily.",
+    "visual": "art",
+    "scene": "On a rocky shore beside the moored ship, the nun speaks gently to the captain, who kneels with joined hands. Sailors stand nearby with bowed heads, with the sea and bales of wool behind them."
+   },
+   {
+    "role": "close",
+    "text": "Mercy can answer a sharp word with a call to prayer. Saint Samthann, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Samthann": "SAV-un",
+   "Ballinalee": "Bal-in-a-LEE",
+   "Urney": "UR-nee"
+  },
+  "caption_hook": "A becalmed ship, a hungry crew, and one old nun who would not scold.",
+  "summary": "Saint Samthann, an eighth-century Irish abbess, is remembered for her mercy, including a tradition of calling the wind back for a ship's crew and then asking them to pray.",
+  "youtube_title": "St. Samthann: The Abbess Who Prayed the Wind Back",
+  "hashtags": [
+   "#saintsamthann",
+   "#clonbroney",
+   "#ireland",
+   "#irishsaints",
+   "#abbess",
+   "#celticchristianity",
+   "#lesserknownsaints",
+   "#catholicsaints",
+   "#saintoftheday",
+   "#december19",
+   "#allsaints",
+   "#catholic"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "Samthann died on 19 December 739, as listed in the Annals of Ulster.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her feast is on 19 December.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She is one of four female Irish saints with surviving Latin Lives (Brigit, Íte, Monenna, Samthann), and chronologically the latest.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She began at the monastery of Urney in Tyrone, in the north of Ireland.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Nominis calls her a nun and then prioress of Urney.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to her Life, Fuinnech, the founder and abbess of Clonbroney, had a fiery prophetic vision of Samthann's greatness, and Samthann moved south to inherit the convent.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Clonbroney lies near modern Ballinalee, County Longford.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Tripartite Life of Patrick says Clonbroney was founded by Patrick for two sisters named Emer; the story is literally implausible, but Samthann travelled to Granard.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her family is tied by tradition to Patrick, and she has an Ulster origin.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Samthann is associated with the Céli Dé reform movement and appears in a document recording her dealings with Maelruain.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Martyrology of Tallaght includes a hymn to her reflecting her teaching on peregrinatio; the German reference reads it as reflecting her work as a wandering preacher.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "According to her Life, a monk who tried to seduce one of the nuns was seized by a giant eel as he crossed the river, and it held him until he returned and was forgiven by Samthann.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Tradition holds she sailed on a ship carrying wool from Scotland; the wind fell, the ship stopped and there was nothing to eat.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The captain called her old woman and asked if she would let them die of hunger; she prayed and the wind returned.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "On land she told the sailors it was no crime to call her the Old Woman, but they must also pray, and they would have been lost had she not.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "From that day the captain recited his prayers daily.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Her Life survives in three manuscripts, the most complete from the early fourteenth century (Bodleian Library, Oxford).",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Life was probably first composed within a few generations of her death, in the late eighth or early ninth century.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Clonbroney appears in records from the mid eighth to the early ninth century and only rarely after.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Urney today is a ruin in a graveyard near Clady, near Omagh.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her name is said to mean 'dove of the church' in Celtic.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Clonbroney",
+   "Urney",
+   "Ballinalee",
+   "Ireland"
+  ],
+  "story": [
+   "Samthann was an Irish nun and abbess of the eighth century. She died on 19 December 739, the day on which the Church remembers her. The German Heiligenlexikon gives her name's meaning as \"dove of the church.\" Four early Irish women have surviving Latin Lives: Brigit, Íte, Monenna and Samthann. She is the last of the four in time, and the others lived in the sixth century.",
+   "Her beginnings were in the north. Tradition connects her family to the family of Saint Patrick, and the genealogies tie them closely to him in the Tripartite Life. She began at the monastery of Urney in Tyrone, in the north of Ireland. One French Catholic reference describes her as a nun and then prioress there, and another source says she served as the community's stewardess. Today Urney is a ruin in a graveyard near Clady, close to Omagh.",
+   "According to her Life, a vision changed her path. The abbess Fuinnech, who had founded the convent at Clonbroney, had a fiery prophetic vision of Samthann's greatness. Samthann was not the founder of Clonbroney, then. She travelled south and inherited it. Clonbroney stood near the modern town of Ballinalee in County Longford. The Tripartite Life says that Patrick himself founded it for two sisters named Emer, but the sources call that story implausible as it stands. A link between Samthann and Granard does seem real, since her Life has her travel there.",
+   "She became a name in the monastic reform of her day. The reformers, known as the Céli Dé, pressed for stricter monastic rules, and one record shows Samthann dealing with their chief leader, Maelruain. A hymn to her appears in the margins of the Martyrology of Tallaght. It reflects her teaching on peregrinatio, a word for religious pilgrimage. The German reference reads the hymn as describing her work as a wandering preacher.",
+   "The stories told of her are about mercy. According to her Life, a monk once visited her convent and tried to lead one of the nuns astray. As he crossed the river to meet her, a giant eel rose from the water and wrapped itself around him. It stayed there until he went back to the convent, begged forgiveness, and received it from Samthann. The tale is told as a legend, and it ends in forgiveness.",
+   "Another story comes from the French Catholic reference Nominis, which says that tradition reports many miracles from her life. Once she sailed on a ship carrying wool from Scotland. The wind fell, the ship stood still, and there was nothing to eat. The captain called out, \"Old woman, will you let us die of hunger?\" She prayed, and the wind returned. On shore she told the sailors that it was no crime to call her old. But that was not enough, she said. They must also pray, and they would have been lost if she had not. From that day on, the captain said his prayers every day. She did not rebuke the insult. She turned it into an invitation.",
+   "Her Life survives in three manuscripts, the fullest from the early fourteenth century, now in the Bodleian Library in Oxford. Scholars judge it was first written within a few generations of her death, in the late eighth or early ninth century. Clonbroney itself appears in records from the mid eighth century to the early ninth, and then only rarely. An older, mistaken tradition places her in the sixth century. Her convent has faded, but her Life remains, and with it a quiet picture of holiness: a woman of mercy who forgave those who erred and taught a ship's crew to pray."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Beat 3 stated Fuinnech's prophetic vision as plain fact. It is reported in her Life, so I attributed it ('the Life says'). Spoken length is now about 126 words.",
+   "Story: 'early eighth century' does not fit a saint who died in 739 and whose monastery is attested from the mid eighth century. Changed to 'eighth century'.",
+   "Story: 'Her life changed because of a vision' presented the vision as fact. Attributed to her Life.",
+   "Story: 'nearby Granard' is not in the sources. Removed 'nearby'.",
+   "Story: 'a word the sources use for going out in pilgrimage' is a gloss the sources do not give. Replaced with a plain description.",
+   "Story: 'it was not enough... to speak' misreads Nominis. Her point is that not being offended is not enough; they must also pray. Corrected.",
+   "Story: 'listened for what God was asking' and 'rough crew' are unsourced inner-life and colour details. Replaced with sourced content (mercy, forgiveness, a ship's crew taught to pray)."
+  ],
+  "confidence": 88,
+  "reviewer_note": "The ship story rests only on Nominis, which is thin, and is labelled 'tradition' in the beats. The vision is now attributed to her Life. Check that 'SAV-un' is the pronunciation you want for Samthann."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1945,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 992,
+   "thinking": 780
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2031,
+   "cache_write": 5334,
+   "cache_read": 0,
+   "out": 10636,
+   "thinking": 6875
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4500,
+   "cache_write": 0,
+   "cache_read": 5334,
+   "out": 7510,
+   "thinking": 4335
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1640,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3067,
+   "thinking": 1215
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Samthann",
+   "url": "https://en.wikipedia.org/wiki/Samthann"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Samthann",
+   "url": "https://nominis.cef.fr/contenus/saint/9728/Sainte-Samthann.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Samthann",
+   "url": "https://www.heiligenlexikon.de/BiographienS/Samthann_von_Clonbroney.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 62.3,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Samthann",
+  "display_name": "Santa Samthann",
+  "region": "Clonbroney, Irlanda",
+  "dates": "m. 739",
+  "hook": "Un barco sin viento, una tripulación hambrienta y una anciana monja que no quiso reprender.",
+  "summary": "Santa Samthann, abadesa irlandesa del siglo VIII, es recordada por su misericordia, y según la tradición hizo que el viento volviera para una tripulación y luego le pidió que rezara.",
+  "story": [
+   "Samthann fue una monja irlandesa y abadesa del siglo VIII. Murió el 19 de diciembre de 739, día en que la Iglesia la recuerda. El Heiligenlexikon alemán da a su nombre el significado de «paloma de la Iglesia». Cuatro mujeres irlandesas de los primeros tiempos tienen Vidas en latín conservadas: Brígida, Íte, Monenna y Samthann. Ella es la última de las cuatro en el tiempo, pues las otras vivieron en el siglo VI.",
+   "Sus comienzos estuvieron en el norte. La tradición relaciona a su familia con la de San Patricio, y las genealogías la unen estrechamente a él en la Vida tripartita. Empezó en el monasterio de Urney, en Tyrone, en el norte de Irlanda. Una referencia católica francesa la describe primero como monja y luego como priora allí, y otra fuente dice que sirvió a la comunidad como encargada de las provisiones. Hoy Urney es una ruina en un cementerio cerca de Clady, próxima a Omagh.",
+   "Según su Vida, una visión cambió su camino. La abadesa Fuinnech, que había fundado el convento de Clonbroney, tuvo una visión profética y ardiente de la grandeza de Samthann. Entonces Samthann no fue la fundadora de Clonbroney. Viajó al sur y lo heredó. Clonbroney estaba cerca de la actual localidad de Ballinalee, en el condado de Longford. La Vida tripartita afirma que el propio San Patricio la fundó para dos hermanas llamadas Emer, pero las fuentes consideran inverosímil esa historia tal como se narra. Sí parece real la relación entre Samthann y Granard, pues su Vida la hace viajar hasta allí.",
+   "Llegó a ser un nombre importante en la reforma monástica de su tiempo. Los reformadores, conocidos como los Céli Dé, impulsaban reglas monásticas más estrictas, y un documento muestra a Samthann tratando con su líder principal, Maelruain. Un himno en su honor aparece en los márgenes del Martirologio de Tallaght. Refleja su enseñanza sobre la peregrinatio, término que designa la peregrinación religiosa. La referencia alemana interpreta el himno como una descripción de su labor como predicadora itinerante.",
+   "Las historias que se cuentan de ella tratan de la misericordia. Según su Vida, un monje visitó una vez su convento e intentó apartar a una de las monjas del buen camino. Al cruzar el río para encontrarse con ella, una anguila gigante salió del agua y se le enroscó alrededor del cuerpo. Allí permaneció hasta que él volvió al convento, pidió perdón y lo recibió de manos de Samthann. El relato se narra como una leyenda, y termina en el perdón.",
+   "Otra historia procede de la referencia católica francesa Nominis, que dice que según la tradición se relatan muchos milagros de su vida. Una vez navegó en un barco que transportaba lana desde Escocia. El viento cesó, la nave quedó inmóvil y no había nada que comer. El capitán gritó: «Vieja, ¿vas a dejar que muramos de hambre?». Ella rezó, y el viento regresó. En tierra les dijo a los marineros que no era ningún delito llamarla anciana. Pero eso no bastaba, dijo: también debían rezar, y se habrían perdido si ella no lo hubiera hecho. Desde aquel día, el capitán rezó sus oraciones cada jornada. Ella no reprendió el insulto. Lo convirtió en una invitación.",
+   "Su Vida se conserva en tres manuscritos, el más completo de comienzos del siglo XIV, hoy en la Biblioteca Bodleiana de Oxford. Los estudiosos consideran que se escribió por primera vez pocas generaciones después de su muerte, a finales del siglo VIII o a comienzos del IX. Clonbroney aparece en documentos desde mediados del siglo VIII hasta comienzos del IX, y después solo rara vez. Una tradición más antigua y errónea la sitúa en el siglo VI. Su convento se ha desvanecido, pero su Vida permanece, y con ella un retrato sereno de la santidad: una mujer de misericordia que perdonó a quienes se equivocaron y enseñó a rezar a la tripulación de un barco."
+  ],
+  "prayer": "La misericordia puede responder a una palabra dura con una invitación a la oración. Santa Samthann, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Clonbroney",
+   "Urney",
+   "Ballinalee",
+   "Irlanda"
+  ]
+ },
+ "books": [],
+ "caption": "A becalmed ship, a hungry crew, and one old nun who would not scold.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Samthann · Feast day: December 19\nSaint Samthann, an eighth-century Irish abbess, is remembered for her mercy, including a tradition of calling the wind back for a ship's crew and then asking them to pray.\n\nMercy can answer a sharp word with a call to prayer. Saint Samthann, pray for us. 🕯\n\nHad you ever heard of St. Samthann before today?\n\n—\nSources: Wikipedia · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintsamthann #clonbroney",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/art.jpg"
+ },
+ "review_message_id": 480
+}
