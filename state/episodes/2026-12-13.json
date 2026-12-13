@@ -1,8 +1,8 @@
 {
  "id": "2026-12-13",
  "date": "2026-12-13",
- "status": "approved",
- "updated": "2026-12-06T13:38:22+00:00",
+ "status": "published",
+ "updated": "2026-12-13T12:34:04+00:00",
  "saint": {
   "qid": "Q269867",
   "name": "Saint Odile",
@@ -285,7 +285,8 @@
    "Mont Sainte-Odile",
    "Alsacia",
    "Baume-les-Dames"
-  ]
+  ],
+  "slug": "odilia"
  },
  "books": [],
  "caption": "A girl sent away as a baby, tradition says, later opened a hospital at the foot of her mountain.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint Lucy, meet another patroness of sight the world forgot.\n\nSaint Odile · Feast day: December 13\nSaint Odile, a duke's daughter in seventh-century Alsace, traditionally born blind and given sight at baptism, became the first abbess of Hohenburg on the mountain now called Mont Sainte-Odile.\n\nShe was sent away, and she made a home for others. Saint Odile, pray for us. 🕯\n\nSave this to pray with again next December 13.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintodile #alsace",
@@ -296,5 +297,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-13/art.jpg"
  },
- "review_message_id": 413
+ "review_message_id": 413,
+ "slug": "odile",
+ "published": {
+  "media_id": "18107581217567576",
+  "permalink": "https://www.instagram.com/reel/Dg44hDIz_mA/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-13T07:30-05:00",
+ "facebook": {
+  "id": "2118214608881226",
+  "url": "https://www.facebook.com/reel/2118214608881226/",
+  "published_at": "2026-12-13T07:32-05:00"
+ },
+ "threads": {
+  "id": "18204709984391608",
+  "url": "https://www.threads.com/@all.holy.saints/post/Dg44uXACfIt",
+  "published_at": "2026-12-13T07:33-05:00"
+ },
+ "youtube": {
+  "id": "mw06NcLrbaU",
+  "url": "https://youtube.com/shorts/mw06NcLrbaU",
+  "privacy": "public",
+  "published_at": "2026-12-13T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7718765707424745485",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-13T07:34-05:00"
+ }
 }
