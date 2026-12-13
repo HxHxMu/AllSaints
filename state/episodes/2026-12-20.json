@@ -1,0 +1,367 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "status": "review",
+ "updated": "2026-12-13T10:24:01+00:00",
+ "saint": {
+  "qid": "Q4013502",
+  "name": "Saint Vincenzo Romano",
+  "display_name": "St. Vincenzo Romano",
+  "dates": "1751 – 1831",
+  "region": "Torre del Greco, Italy",
+  "feast": "December 20",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q4013502",
+  "name": "Vicenç Romano",
+  "links": 12,
+  "enwiki": "Vincent_Romano",
+  "images": [
+   "Vinzenz%20Dominikus%20Romano.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Vincent Romano",
+  "birth": 1751,
+  "death": 1831,
+  "lon": 14.395277777,
+  "lat": 40.785277777,
+  "selection_reason": "Vincenzo Romano, canonized in 2018, has a well-sourced story (Dicastery for the Causes of Saints, Santi e Beati, Nominis): the 'Worker Priest' of Torre del Greco cleared rubble with his own hands after Vesuvius's 1794 eruption, cared for orphans and the poor, and was harassed by invaders. He is also a modern diocesan priest, which contrasts with the recent run of medieval monastics and abbots.",
+  "catholic_veneration": "Canonized by Pope Francis on 14 October 2018 (beatified by Paul VI in 1963); listed in the Roman Martyrology with a feast day on 20 December, and venerated especially in Torre del Greco and the Archdiocese of Naples."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Vincenzo Romano",
+   "display_name": "St. Vincenzo Romano",
+   "dates": "1751 – 1831",
+   "region": "Torre del Greco, Italy",
+   "feast": "December 20",
+   "martyr": false
+  },
+  "portrait": "A middle-aged Italian parish priest in a plain black eighteenth-century cassock and white surplice, holding a crucifix in one hand and a simple brick in the other, with a kind, weathered face. Behind him, the Bay of Naples with fishing boats, a rebuilt church, and Mount Vesuvius in the distance.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "On Sundays, a town carried bricks from the sea, singing a priest's song.",
+    "visual": "art",
+    "scene": "A line of men, women and boys in eighteenth-century southern Italian peasant dress climb from a rocky shore with bricks on their shoulders, a small sailing boat unloading below. A priest in a black cassock walks among them, and the Bay of Naples and Vesuvius fill the background."
+   },
+   {
+    "role": "who",
+    "text": "Saint Vincenzo Romano was born in the eighteenth century, in Torre del Greco, Italy.",
+    "visual": "map",
+    "lat": 40.79,
+    "lon": 14.37,
+    "place": "Torre del Greco · Italy"
+   },
+   {
+    "role": "story",
+    "text": "In June of seventeen ninety-four, Vesuvius sent a river of lava over his town. Most people escaped. The town was nearly destroyed, and its church with it.",
+    "visual": "art",
+    "scene": "Mount Vesuvius erupts in the background, with glowing lava flowing down toward a seaside town of low stone houses. Townspeople in eighteenth-century dress flee along the road toward the shore, and a ruined church stands among the flames."
+   },
+   {
+    "role": "story",
+    "text": "The old pastor chose him to lead the rebuilding. The cardinal allowed work on Sundays, and Vincenzo wrote the song they sang.",
+    "visual": "art",
+    "scene": "A priest in a black cassock stands among a crowd of townspeople rebuilding a church with stone scaffolding and stacks of brick. An elderly pastor beside him gestures toward the work, and the Neapolitan coast lies behind them."
+   },
+   {
+    "role": "story",
+    "text": "For thirty years he was their pastor, preaching simply, even at crossroads, like a fisherman casting a net.",
+    "visual": "art",
+    "scene": "A priest holding a crucifix preaches in a small piazza at a crossroads to fishermen, farmers and women with baskets. Whitewashed Neapolitan houses and a fishing net hung to dry frame the scene."
+   },
+   {
+    "role": "turn",
+    "text": "He blessed the coral boats, provided for their families, and gave one poor woman his own mattress. Do good, and do it well.",
+    "visual": "art",
+    "scene": "A priest in a black cassock blesses coral-fishing boats with raised hand on a harbor quay, while families watch from shore. In a corner of the scene, he hands a rolled mattress to a poor woman at her doorway."
+   },
+   {
+    "role": "close",
+    "text": "Saint Vincenzo Romano, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Vincenzo": "Vin-CHEN-tso",
+   "Romano": "ro-MAH-no",
+   "Torre del Greco": "TOR-ray-del-GRAY-ko",
+   "Vesuvius": "veh-SOO-vee-us"
+  },
+  "caption_hook": "A priest who turned a ruined town's heaviest labor into a Sunday song.",
+  "summary": "After Vesuvius nearly destroyed Torre del Greco in 1794, Saint Vincenzo Romano led its rebuilding, then spent thirty years as a pastor of the poor, the young and the coral fishermen.",
+  "youtube_title": "St. Vincenzo Romano: The Priest Who Rebuilt a Town",
+  "hashtags": [
+   "#saintvincenzoromano",
+   "#torredelgreco",
+   "#naples",
+   "#vesuvius",
+   "#catholicsaints",
+   "#allsaints",
+   "#diocesanpriest",
+   "#parishpriest",
+   "#orphans",
+   "#sailors",
+   "#catholic",
+   "#saintoftheday",
+   "#lesserknownsaints"
+  ],
+  "share_cta": "Know someone named Vincent or Vincenzo? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Vincenzo Romano was born in Torre del Greco on 3 June 1751 to poor parents, Nicola and Grazia Rivieccio, and died there on 20 December 1831.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His father had wanted him to be a goldsmith but relented.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He entered the Naples seminary around age fourteen, after repeated requests, because there were already many seminarians and priests in Torre del Greco.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His spiritual guide was Mariano Arciero, and he was taught by Alphonsus Maria de' Liguori.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was ordained on 10 June 1775 in the basilica of Santa Restituta.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On weekdays he taught poor boys in his own home; on feast days he went to the countryside to celebrate Mass and teach the faith.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His favorite motto was 'we must do good well'.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On 15 June 1794, after a warning earthquake, a river of lava from Vesuvius nearly destroyed Torre del Greco and its church of Santa Croce, though most people escaped.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The old pastor, Gennaro Falanga, judged Don Vincenzo the right priest for the rebuilding.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The church was rebuilt with the offerings of the faithful and the sacrifice of the people; he recruited volunteer workers.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He obtained permission from the Cardinal of Naples to work on feast days.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "On Sunday mornings the townspeople carried bricks from the shore, brought by boat, on their shoulders, singing a song Don Vincenzo composed to ease the labor and revive hope.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He cleared rubble himself with his own hands.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was nicknamed 'the worker priest' in Neapolitan dialect.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He became pastor of Santa Croce on 28 December 1799 and led the parish for over thirty years.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He preached daily and five times on Sundays, in simple language; his nephew Felice testified that people came gladly to hear him.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He preached outdoors at crossroads in what he called the 'sciabica', the fishermen's dragnet, to gather those far from the faith.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He blessed the coral-fishing boats when they left, and during their nine-month absence provided for their families as a father would.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He gave a poor woman his own mattress, and caught typhus from a sick person he tended.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He fell on New Year's Day 1825, fracturing his femur, and never recovered; he died on 20 December 1831.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "French invaders and various Italian political groups oppressed him and his work.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was declared Venerable on 25 March 1895, beatified by Paul VI on 17 November 1963, and canonized by Pope Francis on 14 October 2018.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His body rests in the basilica of Santa Croce in Torre del Greco; John Paul II visited his tomb on 11 November 1990.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He is patron of the priests of Naples and Campania, Torre del Greco, orphans, sailors, and against throat tumors.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "priests of Campania",
+   "orphans",
+   "sailors"
+  ],
+  "places": [
+   "Torre del Greco",
+   "Naples",
+   "Mount Vesuvius"
+  ],
+  "story": [
+   "Vincenzo Romano was born on 3 June 1751 in Torre del Greco, a seaside town on the Bay of Naples, in the shadow of Mount Vesuvius. His parents, Nicola and Grazia Rivieccio, were poor but deeply religious, and the family was large. They lived on Via Piscopia, in one of the busiest quarters of the town. His father had hoped Vincenzo would become a goldsmith, but he saw his son's leaning toward the Church and relented.",
+   "At about fourteen Vincenzo asked to enter the seminary in Naples. He was not accepted at first: there were already too many seminarians and priests in Torre del Greco, and only after repeated requests did the door open. In Naples he was guided by Mariano Arciero, now Blessed, and taught by Alphonsus Maria de' Liguori. He was ordained on 10 June 1775 at the basilica of Santa Restituta, at the age of twenty-four.",
+   "His priesthood turned at once toward the least of his neighbors. On weekdays he taught the poor boys of the town in his own house. On feast days he went out into the countryside to celebrate Mass and teach the faith to rural families. His favorite motto was simple: we must do good well. He kept to it for the rest of his life.",
+   "On 15 June 1794, after a warning earthquake, a river of lava poured from Vesuvius over Torre del Greco. Most of the people escaped, but the town was nearly destroyed, and so was its great parish church of Santa Croce, the center of its religious and social life. The elderly pastor, Gennaro Falanga, faced a huge task of rebuilding and chose Don Vincenzo as the priest best suited to take it on. He became the soul of the town's recovery. He recruited volunteers, and one source adds that he cleared rubble with his own hands. The church was rebuilt from the offerings of the faithful and the sacrifice of the whole population. He won permission from the Cardinal of Naples to work even on feast days, so on Sunday mornings the townspeople went down to the shore, shouldered the bricks a boat had carried over the sea, and climbed back singing a song Don Vincenzo himself had written to ease their fatigue and renew their hope. The people called him, in their Neapolitan dialect, the worker priest.",
+   "When the old pastor died, the whole town asked the archbishop to name Vincenzo in his place. He took possession of the parish on 28 December 1799, praying that he was nothing and knew nothing and that the work belonged to the Lord. For more than thirty years he led the people of Santa Croce, which then included all of Torre del Greco. He drew his strength from prayer and Scripture, and he gave up rest at night to prepare sermons that were plain and clear in an age of ornate speech. He preached every day, and five times on Sundays. His nephew Felice, also a priest, recalled that people came gladly to hear their pastor. He also took his preaching outdoors to the crossroads, where he gathered those far from the faith. He called it the sciabica, after the dragnet of the local fishermen, for he was a fisher of souls.",
+   "The coral fishermen of Torre del Greco, whose trade was the town's greatest industry, held a special place in his care. He blessed their boats as they left to face the dangers of the sea, and during their months away, about nine, he provided for their families as a father would. He sat beside the dying and the sick, and caught typhus from one of them, which nearly killed him. His generosity was proverbial: his relatives had to watch that he did not run out of linen, and he once gave a poor woman his own mattress. According to one source, he also suffered the opposition of French invaders and of some Italian political groups.",
+   "On New Year's Day 1825 he fell and fractured his thigh bone, and he never fully recovered. Painful sores formed and he was kept immobile. For some years his parishioners called him a man of sorrows, until pneumonia took him on 20 December 1831. He left his priests, as a kind of spiritual testament, the call to live brotherly charity. Pope Leo XIII declared him Venerable in 1895, and Pope Paul VI beatified him in 1963 after two healings attributed to his intercession. Pope Francis canonized him in Saint Peter's Square on 14 October 2018. His body rests in the basilica of Santa Croce in Torre del Greco, the church he rebuilt, where Pope John Paul II prayed at his tomb in 1990. He is patron of the priests of Naples, of Torre del Greco, of orphans and sailors, and is invoked against throat tumors."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Hook was 15 words; the brief requires under 14. Cut 'whole' and 'up' (now 13 words) without changing the image or meaning.",
+   "Who line said he 'lived in the eighteenth century', but he died in 1831. Changed to 'was born in the eighteenth century' (now 14 words, under the 15 limit).",
+   "Summary said Vesuvius 'destroyed' Torre del Greco; the sources say it was nearly destroyed. Changed to 'nearly destroyed'.",
+   "Portrait prompt gave the rebuilt church a dome, which no source mentions. Removed the dome.",
+   "Everything else in the spoken beats and the website story is supported by the sources. This includes the 1794 eruption, the cardinal's permission for Sunday work, the bricks carried from the shore, the song he wrote, the sciabica, the coral boats, the mattress, the dates and titles, and the Torre del Greco coordinates. Legend is not presented as history. The French and political opposition is correctly hedged as 'according to one source'. Total spoken length is about 123 words."
+  ],
+  "confidence": 88,
+  "reviewer_note": "The close beat has only the 'pray for us' line; the motto 'Do good, and do it well' at the end of the turn does the job of the short closing line, so move it if you want strict structure. The sources say Alphonsus Liguori 'taught' him, which is dated oddly because Alphonsus was a bishop by 1762. I kept the Catholic reference's wording. The display name and YouTube title still use 'St.', which is fine for metadata but not for the TTS line."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2236,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1003,
+   "thinking": 736
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2091,
+   "cache_write": 13617,
+   "cache_read": 0,
+   "out": 9495,
+   "thinking": 4947
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5328,
+   "cache_write": 0,
+   "cache_read": 13617,
+   "out": 8349,
+   "thinking": 4985
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 2032,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3480,
+   "thinking": 1124
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Vincent Romano",
+   "url": "https://en.wikipedia.org/wiki/Vincent_Romano"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Vicenç Romano",
+   "url": "https://www.causesanti.va/it/santi-e-beati/vincenzo-romano.html"
+  },
+  {
+   "title": "Santi e Beati: Vicenç Romano",
+   "url": "https://www.santiebeati.it/dettaglio/90197"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Vicenç Romano",
+   "url": "https://nominis.cef.fr/contenus/saint/10624/Bienheureux-Vincent-Romano.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.2,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Vicente Romano",
+  "display_name": "San Vicente",
+  "region": "Torre del Greco, Italia",
+  "dates": "1751 – 1831",
+  "hook": "Un sacerdote que convirtió el trabajo más pesado de una ciudad en ruinas en un canto dominical.",
+  "summary": "Después de que el Vesubio casi destruyera Torre del Greco en 1794, San Vicente Romano dirigió su reconstrucción y pasó treinta años como pastor de los pobres, los jóvenes y los pescadores de coral.",
+  "story": [
+   "Vicente Romano nació el 3 de junio de 1751 en Torre del Greco, una ciudad costera de la bahía de Nápoles, a la sombra del monte Vesubio. Sus padres, Nicola y Grazia Rivieccio, eran pobres pero profundamente religiosos, y la familia era numerosa. Vivían en la Vía Piscopia, en uno de los barrios más concurridos de la ciudad. Su padre había esperado que Vicente se hiciera orfebre, pero al ver la inclinación de su hijo hacia la Iglesia, cedió.",
+   "A los catorce años aproximadamente, Vicente pidió ingresar en el seminario de Nápoles. Al principio no fue aceptado: ya había demasiados seminaristas y sacerdotes en Torre del Greco, y solo después de repetidas súplicas se le abrió la puerta. En Nápoles fue guiado por Mariano Arciero, hoy beato, y tuvo como maestro a Alfonso María de Ligorio. Fue ordenado el 10 de junio de 1775 en la basílica de Santa Restituta, a la edad de veinticuatro años.",
+   "Su sacerdocio se volcó desde el principio hacia los más humildes de sus vecinos. Entre semana enseñaba en su propia casa a los niños pobres de la ciudad. En las fiestas salía al campo para celebrar la Misa y enseñar la fe a las familias rurales. Su lema preferido era sencillo: debemos hacer bien el bien. Se mantuvo fiel a él durante el resto de su vida.",
+   "El 15 de junio de 1794, tras un terremoto de aviso, un río de lava descendió del Vesubio sobre Torre del Greco. La mayoría de la gente logró escapar, pero la ciudad quedó casi destruida, y con ella la gran parroquia de Santa Croce, centro de su vida religiosa y social. El anciano párroco, Gennaro Falanga, se enfrentó a la enorme tarea de la reconstrucción y eligió a don Vicente como el sacerdote más adecuado para asumirla. Se convirtió en el alma de la recuperación de la ciudad. Reclutó voluntarios, y una fuente añade que retiraba los escombros con sus propias manos. La iglesia se reconstruyó con las ofrendas de los fieles y el sacrificio de toda la población. Obtuvo permiso del cardenal de Nápoles para trabajar incluso en días festivos, de modo que los domingos por la mañana los habitantes bajaban a la orilla, cargaban sobre sus hombros los ladrillos que una barca había traído por mar y subían de nuevo cantando una canción que el propio don Vicente había compuesto para aliviar su cansancio y renovar su esperanza. El pueblo lo llamaba, en su dialecto napolitano, el sacerdote obrero.",
+   "Cuando murió el anciano párroco, toda la ciudad pidió al arzobispo que nombrara a Vicente en su lugar. Tomó posesión de la parroquia el 28 de diciembre de 1799, rezando para considerarse nada y no saber nada, y para que la obra perteneciera al Señor. Durante más de treinta años dirigió al pueblo de Santa Croce, que entonces abarcaba todo Torre del Greco. Extraía su fuerza de la oración y de la Escritura, y renunciaba al descanso nocturno para preparar sermones sencillos y claros en una época de lenguaje ornamentado. Predicaba todos los días, y cinco veces los domingos. Su sobrino Felice, también sacerdote, recordaba que la gente acudía con gusto a escuchar a su pastor. Llevó además su predicación al aire libre, a los cruces de caminos, donde reunía a quienes estaban lejos de la fe. La llamó sciabica, por la red de arrastre de los pescadores locales, pues era un pescador de almas.",
+   "Los pescadores de coral de Torre del Greco, cuyo oficio era la mayor industria de la ciudad, ocupaban un lugar especial en su cuidado. Bendecía sus barcos cuando partían para afrontar los peligros del mar, y durante sus meses de ausencia, unos nueve, cuidaba de sus familias como lo haría un padre. Se sentaba junto a los moribundos y los enfermos, y contrajo el tifus de uno de ellos, lo que casi le costó la vida. Su generosidad era proverbial: sus familiares tenían que vigilar que no se quedara sin ropa de cama, y en una ocasión entregó a una mujer pobre su propio colchón. Según una fuente, también sufrió la oposición de los invasores franceses y de algunos grupos políticos italianos.",
+   "El día de Año Nuevo de 1825 se cayó y se fracturó el fémur, y nunca se recuperó por completo. Se formaron llagas dolorosas y quedó inmovilizado. Durante algunos años sus feligreses lo llamaron un hombre de dolores, hasta que una neumonía se lo llevó el 20 de diciembre de 1831. Dejó a sus sacerdotes, como una especie de testamento espiritual, el llamado a vivir la caridad fraterna. El papa León XIII lo declaró venerable en 1895, y el papa Pablo VI lo beatificó en 1963 tras dos curaciones atribuidas a su intercesión. El papa Francisco lo canonizó en la plaza de San Pedro el 14 de octubre de 2018. Su cuerpo descansa en la basílica de Santa Croce, en Torre del Greco, la iglesia que reconstruyó, donde el papa Juan Pablo II oró ante su tumba en 1990. Es patrono de los sacerdotes de Nápoles, de Torre del Greco, de los huérfanos y de los marineros, e invocado contra los tumores de garganta."
+  ],
+  "prayer": "San Vicente Romano, ruega por nosotros.",
+  "patronages": [
+   "sacerdotes de Campania",
+   "huérfanos",
+   "marineros"
+  ],
+  "places": [
+   "Torre del Greco",
+   "Nápoles",
+   "monte Vesubio"
+  ]
+ },
+ "books": [],
+ "caption": "A priest who turned a ruined town's heaviest labor into a Sunday song.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Vincenzo Romano · Feast day: December 20\nAfter Vesuvius nearly destroyed Torre del Greco in 1794, Saint Vincenzo Romano led its rebuilding, then spent thirty years as a pastor of the poor, the young and the coral fishermen.\n\nSaint Vincenzo Romano, pray for us. 🕯\n\nHad you ever heard of St. Vincenzo Romano before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France)\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintvincenzoromano #torredelgreco",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/art.jpg"
+ },
+ "review_message_id": 490
+}
