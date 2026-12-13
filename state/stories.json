@@ -181,8 +181,16 @@
   "at": "2026-12-12T19:30:00-05:00",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/teaser-story.mp4",
   "facebook_video": true,
-  "status": "pending",
-  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Dec 14, 7:30 PM) by hand."
+  "status": "posted",
+  "note": "Series teaser as a Story. Luis adds Instagram's countdown sticker (Mon Dec 14, 7:30 PM) by hand.",
+  "posted": {
+   "media_id": "18027904601948791",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4050873969102488562"
+  },
+  "posted_at": "2026-12-12T19:30-05:00",
+  "facebook": {
+   "id": "1526657859658596"
+  }
  },
  {
   "id": "lots-john-tomorrow-story",
