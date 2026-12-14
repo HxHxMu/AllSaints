@@ -324,7 +324,11 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/tomorrow.mp4",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "jZHG2TbpaiA"
+  },
+  "posted_at": "2026-12-14T01:30+00:00"
  },
  {
   "id": "lots-john-part1-youtube",

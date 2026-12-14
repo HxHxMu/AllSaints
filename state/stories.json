@@ -197,8 +197,16 @@
   "at": "2026-12-13T20:30:00-05:00",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/tomorrow-story.mp4",
   "facebook_video": true,
-  "status": "pending",
-  "note": "Reminder: Lives of the Saints begins tomorrow evening."
+  "status": "posted",
+  "note": "Reminder: Lives of the Saints begins tomorrow evening.",
+  "posted": {
+   "media_id": "17918566947508690",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4051629199600345222"
+  },
+  "posted_at": "2026-12-13T20:30-05:00",
+  "facebook": {
+   "id": "1676566367247238"
+  }
  },
  {
   "id": "lots-marguerite-teaser-story",
