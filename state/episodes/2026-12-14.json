@@ -1,8 +1,8 @@
 {
  "id": "2026-12-14",
  "date": "2026-12-14",
- "status": "approved",
- "updated": "2026-12-07T14:30:27+00:00",
+ "status": "published",
+ "updated": "2026-12-14T12:34:10+00:00",
  "saint": {
   "qid": "Q379262",
   "name": "Saint Nimatullah Kassab",
@@ -341,7 +341,8 @@
    "Hardine",
    "Qozhaya",
    "Líbano"
-  ]
+  ],
+  "slug": "nimatullah-kassab"
  },
  "books": [],
  "caption": "A monk who refused to lead his order, and taught a future saint.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint John of the Cross, meet a Lebanese monk the world forgot.\n\nSaint Nimatullah Kassab · Feast day: December 14\nSaint Nimatullah Kassab was a Lebanese Maronite monk and teacher of Saint Charbel who found holiness in patient life among his brothers.\n\nHoliness is often quiet gentleness. Saint Nimatullah Kassab, pray for us. 🕯\n\nSave this to pray with again next December 14.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintnimatullahkassab #kfifan",
@@ -352,5 +353,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-14/art.jpg"
  },
- "review_message_id": 423
+ "review_message_id": 423,
+ "slug": "nimatullah-kassab",
+ "published": {
+  "media_id": "18140598286664671",
+  "permalink": "https://www.instagram.com/reel/Dg7dTIRyzBm/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-14T07:30-05:00",
+ "facebook": {
+  "id": "1157868566955182",
+  "url": "https://www.facebook.com/reel/1157868566955182/",
+  "published_at": "2026-12-14T07:32-05:00"
+ },
+ "threads": {
+  "id": "17920669041552859",
+  "url": "https://www.threads.com/@all.holy.saints/post/Dg7diKivV-Y",
+  "published_at": "2026-12-14T07:33-05:00"
+ },
+ "youtube": {
+  "id": "nJLV8tJSt_k",
+  "url": "https://youtube.com/shorts/nJLV8tJSt_k",
+  "privacy": "public",
+  "published_at": "2026-12-14T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of the Middle East"
+  ],
+  "playlists_done": true
+ },
+ "continent": "the Middle East",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7719136788933052429",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-14T07:34-05:00"
+ }
 }
