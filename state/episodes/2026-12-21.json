@@ -1,0 +1,405 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "status": "review",
+ "updated": "2026-12-14T10:24:14+00:00",
+ "saint": {
+  "qid": "Q44624",
+  "name": "Saint Peter Canisius",
+  "display_name": "St. Peter Canisius",
+  "dates": "1521 – 1597",
+  "region": "Augsburg, Germany",
+  "feast": "December 21",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q44624",
+  "name": "Peter Canisius",
+  "links": 42,
+  "enwiki": "Peter_Canisius",
+  "images": [
+   "Saint%20Petrus%20Canisius.jpg"
+  ],
+  "religions": [
+   "Catholic Church",
+   "Catholicism"
+  ],
+  "commonscat": "Petrus Canisius",
+  "birth": 1521,
+  "death": 1597,
+  "lon": 7.15,
+  "lat": 46.8,
+  "selection_reason": "Peter Canisius's feast is December 21 itself, and his story is richly documented in Catholic sources (Catholic Encyclopedia, Dicastery for the Causes of Saints, Santi e Beati). He was a Jesuit Doctor of the Church who helped restore the faith in Germany, and he is not a household name. Juliana's feast is February 16, and Anastasius II's feast is in April.",
+  "catholic_veneration": "Canonized in 1925 and declared a Doctor of the Church; his memorial is December 21 in the Roman Martyrology and General Roman Calendar."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Peter Canisius",
+   "display_name": "St. Peter Canisius",
+   "dates": "1521 – 1597",
+   "region": "Augsburg, Germany",
+   "feast": "December 21",
+   "martyr": false
+  },
+  "portrait": "A Jesuit priest in a plain black cassock, standing and facing the viewer, holding a small book of the catechism in one hand and a crucifix in the other. Behind him is a sixteenth-century German cathedral with a Gothic doorway and a quiet town square.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Three times an emperor offered him a bishopric. Three times he said no.",
+    "visual": "art",
+    "scene": "A sixteenth-century Habsburg court hall with stone arches. A Jesuit priest in a black cassock gently raises a hand to decline as a crowned emperor in rich robes, seated on a carved chair, holds out a bishop's staff. Courtiers look on."
+   },
+   {
+    "role": "who",
+    "text": "Saint Peter Canisius, a Dutch Jesuit of the sixteenth century, who preached in Augsburg.",
+    "visual": "map",
+    "lat": 48.37,
+    "lon": 10.9,
+    "place": "Augsburg · Germany"
+   },
+   {
+    "role": "story",
+    "text": "He lost his mother as a baby. At twenty-two he joined the young Society of Jesus.",
+    "visual": "art",
+    "scene": "A young man in a student's dark gown kneels in a plain chamber in Mainz, guided by a Jesuit priest in a black cassock. A small crucifix hangs on a whitewashed wall, and a candle burns on a wooden table."
+   },
+   {
+    "role": "story",
+    "text": "He was sent to German lands, where the faith seemed to be fading. He turned down high office to keep teaching and traveling. In Augsburg, crowds surrounded his confessional.",
+    "visual": "art",
+    "scene": "The interior of a Gothic cathedral in Augsburg. A Jesuit priest in a black cassock sits at a wooden confessional, and townspeople in sixteenth-century German dress wait in a line that fills the nave."
+   },
+   {
+    "role": "story",
+    "text": "He wrote catechisms in plain questions and answers, without sharp attacks. Together they reached two hundred editions in his lifetime.",
+    "visual": "art",
+    "scene": "A Jesuit priest in a black cassock sits at a desk with a quill, beside a stack of printed books and a window onto a German town. A young boy stands at his side, holding an open small book."
+   },
+   {
+    "role": "turn",
+    "text": "He rejected attacks on Calvin and Melanchthon. \"With words like these,\" he said, \"we don't cure patients, we make them incurable.\"",
+    "visual": "art",
+    "scene": "A Jesuit priest in a black cassock sits at a table in a sixteenth-century hall, speaking calmly with a few men in scholars' robes. The mood is quiet, and open books lie between them."
+   },
+   {
+    "role": "close",
+    "text": "Truth told gently travels further than anger. Saint Peter Canisius, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Canisius": "Kuh-NEE-zee-us",
+   "Melanchthon": "Muh-LANK-thon",
+   "Augsburg": "OWGZ-burg",
+   "Nijmegen": "NY-may-gun"
+  },
+  "caption_hook": "He kept refusing a bishop's throne so he could keep teaching.",
+  "summary": "Saint Peter Canisius, a Dutch Jesuit and Doctor of the Church, helped renew the Catholic faith in Germany through gentle preaching and plain catechisms.",
+  "youtube_title": "St. Peter Canisius: The Gentle Teacher Who Refused a Bishopric",
+  "hashtags": [
+   "#saintpetercanisius",
+   "#augsburg",
+   "#catechism",
+   "#jesuits",
+   "#doctorofthechurch",
+   "#germany",
+   "#catholicsaints",
+   "#catholicreels",
+   "#allsaints",
+   "#lesserknownsaints",
+   "#sacredart",
+   "#december21"
+  ],
+  "share_cta": "Know someone named Peter? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Peter Canisius was offered the Bishopric of Vienna three times by Ferdinand I and refused.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He declined the bishopric in order to continue his traveling and teaching.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was a Dutch Jesuit priest of the sixteenth century, born in Nijmegen in 1521.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He preached as cathedral preacher in Augsburg from 1559.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "His mother died shortly after his birth.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He joined the Society of Jesus on 8 May 1543, his twenty-second birthday, after making the Spiritual Exercises under Peter Faber.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "The Society of Jesus had been canonically established only three years earlier.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "He was sent to German-speaking lands at a time when Catholic faith there seemed to be dying out.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "In the Augsburg cathedral, crowds surrounded his confessional and the altar where he said Mass.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His three catechisms set out Catholic doctrine in questions and answers, briefly, with clarity and without polemic.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "The catechisms went through 200 editions in his lifetime.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He rejected attacks against John Calvin and Philip Melanchthon, saying 'With words like these, we don't cure patients, we make them incurable.'",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was ordained a priest in Cologne in June 1546.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He attended the Council of Trent as a theologian of Cardinal Otto Truchsess von Waldburg in 1547 and again in 1562.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Ignatius sent him to Messina, where he did humble domestic service and also taught rhetoric.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He taught at Ingolstadt, serving as rector and vice-chancellor of the university.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "In Vienna he preached at Saint Stephen's and ministered in hospitals and prisons.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He became the first provincial superior of Upper Germany in 1556 and founded colleges, including Prague.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "At Straubing he stayed six weeks, preaching three or four times a day, and by his gentleness undid much harm.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He took part in the Colloquy of Worms in 1557.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He founded the Collège Saint-Michel in Fribourg in 1580 and spent his last years there.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1591 he suffered a stroke that left him partly paralyzed, yet continued to preach and write with a secretary's help.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He died in Fribourg on 21 December 1597 and was buried in the Jesuit college church.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was beatified by Pius IX in 1864, canonized and declared a Doctor of the Church by Pius XI on 21 May 1925; his memorial is 21 December.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Benedict XVI said Canisius avoided harshness of speech and the rhetoric of violence.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "He is patron of Germany, catechists, the Catholic press and students.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "He prayed at Saint Peter's in 1549 and wrote in his diary that he felt entrusted with Germany.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Germany",
+   "catechists",
+   "Catholic press",
+   "students"
+  ],
+  "places": [
+   "Augsburg",
+   "Ingolstadt",
+   "Fribourg",
+   "Nijmegen",
+   "Vienna"
+  ],
+  "story": [
+   "Peter Canisius was born on 8 May 1521 in Nijmegen, then part of the Duchy of Guelders within the Holy Roman Empire and now in the Netherlands. His father, Jacob, was the town's burgomaster. His mother, Ægidia van Houweningen, died shortly after his birth. Born into a prosperous and educated household, Peter was sent to study at Cologne, one of the great university cities of the German-speaking world, and received his master's degree in 1540.",
+   "In Cologne he came to know the Carthusian monks of Saint Barbara and others who lived by the spirit of the devotio moderna, a way of faith marked by quiet prayer, examination of conscience and works of charity. His father wished him to make a wealthy marriage. According to the Catholic Encyclopedia, Peter instead pledged himself to celibacy in February 1540.",
+   "In 1543 he traveled to Mainz to meet Peter Faber, one of the first companions of Ignatius of Loyola. Under Faber's guidance he made the Spiritual Exercises, and on 8 May 1543, his twenty-second birthday, he entered the Society of Jesus, which had been recognized only three years before. He was ordained a priest in Cologne in June 1546. The next year he went to the Council of Trent as a theologian of the Bishop of Augsburg, Cardinal Otto Truchsess von Waldburg.",
+   "Ignatius himself shaped the young priest. He had Peter complete his formation in Rome, then sent him to Messina, where he taught rhetoric and was also given humble domestic duties. In 1549, before leaving for Germany, he prayed in Saint Peter's Basilica. He received his doctorate in theology at Bologna on the journey north. In his diary he wrote that he felt Germany had been entrusted to him, and that he wished to live and die for it.",
+   "The Church he found there was in real difficulty. The Reformation had great appeal, and in the German-speaking lands the Catholic faith seemed to be dying out. Canisius taught at Ingolstadt in Bavaria, where he served as rector and vice-chancellor of the university. In Vienna he preached at Saint Stephen's and ministered in hospitals and prisons. Emperor Ferdinand I three times offered him the bishopric of Vienna, and each time he refused, choosing to keep traveling and teaching. In 1556 he became the first provincial superior of Upper Germany, and he built up a network of Jesuit colleges, among them Prague. He also took part in the Colloquy of Worms in 1557.",
+   "His preaching drew crowds. At Straubing, where the preachers had fled, he stayed six weeks, preaching three or four times a day, and by his gentleness, the Catholic Encyclopedia says, he undid much harm. From 1559 he was cathedral preacher at Augsburg, where people gathered around his confessional and the altar where he said Mass. Not everyone welcomed this. Some of the cathedral clergy resented the Jesuits, and Canisius had to accept an agreement that left him the pulpit but not the administration of the sacraments there.",
+   "His best-known work was his three catechisms, written between 1555 and 1558 for students, for ordinary children and for older pupils. They set out Catholic doctrine in short questions and answers, in the language of the Bible, with great clarity and without polemic. During his own lifetime they went through two hundred editions. He urged the same spirit on others. Of the harsh attacks on Calvin and Melanchthon he said, \"With words like these, we don't cure patients, we make them incurable.\" Pope Benedict XVI later praised how Canisius avoided harsh speech and the rhetoric of violence at a time when it was common among Christians.",
+   "In his last years he lived in Fribourg, Switzerland, where in 1580 he founded the Collège Saint-Michel. In 1591 a stroke left him partly paralyzed, but with a secretary's help he went on writing and preaching. He died there on 21 December 1597 and was buried in the Jesuit college church. The room where he spent his last months is now a chapel. He was beatified by Pius IX in 1864, and on 21 May 1925 Pius XI canonized him and declared him a Doctor of the Church. Saint John Paul II called him God's ambassador, sent at a time when the Catholic voice in the German lands risked falling silent."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story paragraph 4 put the Saint Peter's prayer after the Bologna doctorate. Per Benedict XVI the prayer was on 2 September 1549 and the doctorate came on 4 October 1549, on the journey north. Fixed with a find/replace.",
+   "Turn beat said he 'would not attack' Calvin or Melanchthon. The source says he 'rejected attacks' on them, and he did debate Melanchthon at Worms. Reworded to match the source.",
+   "The close had no short line of meaning before the invocation. Moved 'Truth told gently travels further than anger.' from the turn to the close. The turn still ends on the quote, and the total is about 126 words."
+  ],
+  "confidence": 88,
+  "reviewer_note": "Ferdinand I was not yet emperor in 1554, when the Vienna bishopric was first offered (he became emperor in 1558), though the sources call him Emperor Ferdinand I. The hook keeps 'an emperor' for punch; consider 'a king' if you want strict precision. The 'Truth told gently...' line is an editorial summary, not a quote."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1814,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1023,
+   "thinking": 814
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2030,
+   "cache_write": 18798,
+   "cache_read": 0,
+   "out": 9490,
+   "thinking": 5041
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5251,
+   "cache_write": 0,
+   "cache_read": 18798,
+   "out": 7819,
+   "thinking": 4183
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1978,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3283,
+   "thinking": 1084
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Peter Canisius",
+   "url": "https://en.wikipedia.org/wiki/Peter_Canisius"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Peter Canisius",
+   "url": "https://www.newadvent.org/cathen/11756c.htm"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Peter Canisius",
+   "url": "https://www.causesanti.va/it/santi-e-beati/pietro-canisio.html"
+  },
+  {
+   "title": "Santi e Beati: Peter Canisius",
+   "url": "https://www.santiebeati.it/dettaglio/30450"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Peter Canisius",
+   "url": "https://nominis.cef.fr/contenus/saint/294/Saint-Pierre-Canisius.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.5,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Pedro Canisio",
+  "display_name": "San Pedro Canisio",
+  "region": "Augsburgo, Alemania",
+  "dates": "1521 – 1597",
+  "hook": "Rechazó una y otra vez un obispado para poder seguir enseñando.",
+  "summary": "San Pedro Canisio, jesuita neerlandés y Doctor de la Iglesia, ayudó a renovar la fe católica en Alemania mediante una predicación amable y catecismos sencillos.",
+  "story": [
+   "Pedro Canisio nació el 8 de mayo de 1521 en Nimega, entonces parte del Ducado de Güeldres dentro del Sacro Imperio Romano Germánico, y hoy en los Países Bajos. Su padre, Jacob, era el alcalde de la ciudad. Su madre, Ægidia van Houweningen, murió poco después de su nacimiento. Criado en una familia próspera y culta, Pedro fue enviado a estudiar a Colonia, una de las grandes ciudades universitarias del mundo de habla alemana, y obtuvo el grado de maestro en 1540.",
+   "En Colonia conoció a los monjes cartujos de Santa Bárbara y a otros que vivían según el espíritu de la devotio moderna, una manera de fe marcada por la oración silenciosa, el examen de conciencia y las obras de caridad. Su padre deseaba que contrajera un matrimonio ventajoso. Según la Enciclopedia Católica, Pedro, en cambio, se comprometió al celibato en febrero de 1540.",
+   "En 1543 viajó a Maguncia para encontrarse con Pedro Fabro, uno de los primeros compañeros de san Ignacio de Loyola. Bajo la guía de Fabro hizo los Ejercicios Espirituales y, el 8 de mayo de 1543, en su vigésimo segundo cumpleaños, ingresó en la Compañía de Jesús, que apenas tres años antes había sido reconocida. Fue ordenado sacerdote en Colonia en junio de 1546. Al año siguiente acudió al Concilio de Trento como teólogo del obispo de Augsburgo, el cardenal Otto Truchses von Waldburg.",
+   "San Ignacio mismo dio forma al joven sacerdote. Le hizo completar su formación en Roma y luego lo envió a Mesina, donde enseñó retórica y también recibió humildes tareas domésticas. En 1549, antes de partir hacia Alemania, oró en la basílica de San Pedro. Obtuvo el doctorado en teología en Bolonia, de camino al norte. En su diario escribió que sentía que Alemania le había sido encomendada y que deseaba vivir y morir por ella.",
+   "La Iglesia que encontró allí atravesaba una verdadera dificultad. La Reforma tenía gran atractivo, y en las tierras de habla alemana la fe católica parecía extinguirse. Canisio enseñó en Ingolstadt, en Baviera, donde ejerció como rector y vicecanciller de la universidad. En Viena predicó en San Esteban y atendió hospitales y prisiones. El emperador Fernando I le ofreció tres veces el obispado de Viena, y en las tres ocasiones él lo rechazó, prefiriendo seguir viajando y enseñando. En 1556 se convirtió en el primer superior provincial de la Alta Alemania y levantó una red de colegios jesuitas, entre ellos el de Praga. También participó en el Coloquio de Worms en 1557.",
+   "Su predicación atraía a multitudes. En Straubing, donde los predicadores habían huido, permaneció seis semanas, predicando tres o cuatro veces al día y, según dice la Enciclopedia Católica, con su mansedumbre deshizo buena parte del daño causado. Desde 1559 fue predicador de la catedral de Augsburgo, donde la gente se reunía junto a su confesionario y al altar en el que celebraba la misa. No a todos les agradó. Algunos miembros del clero catedralicio resentían a los jesuitas, y Canisio tuvo que aceptar un acuerdo que le dejaba el púlpito, pero no la administración de los sacramentos allí.",
+   "Su obra más conocida son sus tres catecismos, escritos entre 1555 y 1558 para estudiantes, para niños en general y para alumnos mayores. Exponen la doctrina católica en preguntas y respuestas breves, con el lenguaje de la Biblia, con gran claridad y sin polémica. Durante su propia vida alcanzaron doscientas ediciones. Animaba a otros a seguir el mismo espíritu. Sobre los duros ataques contra Calvino y Melanchthon dijo: \"Con palabras como estas, no curamos a los enfermos, sino que los hacemos incurables.\" El papa Benedicto XVI elogió más tarde cómo Canisio evitó el lenguaje duro y la retórica de la violencia en una época en que era común entre los cristianos.",
+   "En sus últimos años vivió en Friburgo, Suiza, donde en 1580 fundó el Colegio de San Miguel. En 1591 un derrame lo dejó parcialmente paralizado, pero con la ayuda de un secretario siguió escribiendo y predicando. Murió allí el 21 de diciembre de 1597 y fue sepultado en la iglesia del colegio jesuita. La habitación donde pasó sus últimos meses es hoy una capilla. Fue beatificado por Pío IX en 1864, y el 21 de mayo de 1925 Pío XI lo canonizó y lo declaró Doctor de la Iglesia. San Juan Pablo II lo llamó embajador de Dios, enviado en un tiempo en que la voz católica en las tierras germánicas corría el riesgo de callar."
+  ],
+  "prayer": "La verdad dicha con suavidad llega más lejos que la ira. San Pedro Canisio, ruega por nosotros.",
+  "patronages": [
+   "Alemania",
+   "catequistas",
+   "prensa católica",
+   "estudiantes"
+  ],
+  "places": [
+   "Augsburgo",
+   "Ingolstadt",
+   "Friburgo",
+   "Nimega",
+   "Viena"
+  ]
+ },
+ "books": [
+  {
+   "title": "Saint Peter Canisius",
+   "author": "James Brodrick",
+   "isbn": "9780829400083",
+   "year": 1962
+  },
+  {
+   "title": "Catechism of St. Peter Canisius",
+   "author": "St Peter Canisius",
+   "isbn": "9781329063181",
+   "year": 2015
+  }
+ ],
+ "caption": "He kept refusing a bishop's throne so he could keep teaching.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Peter Canisius · Feast day: December 21\nSaint Peter Canisius, a Dutch Jesuit and Doctor of the Church, helped renew the Catholic faith in Germany through gentle preaching and plain catechisms.\n\nTruth told gently travels further than anger. Saint Peter Canisius, pray for us. 🕯\n\nKnow someone named Peter? Send them their saint.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France)\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintpetercanisius #augsburg",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/art.jpg"
+ },
+ "review_message_id": 501
+}
