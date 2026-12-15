@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "status": "review",
+ "updated": "2026-12-15T06:53:28+00:00",
+ "saint": {
+  "qid": "Q2327351",
+  "name": "Saint Chrysogonus",
+  "display_name": "St. Chrysogonus",
+  "dates": "d. c. 303",
+  "region": "Aquileia, Italy",
+  "feast": "December 22",
+  "martyr": true
+ },
+ "saint_pick": {
+  "qid": "Q2327351",
+  "name": "Saint Chrysogonus",
+  "links": 23,
+  "enwiki": "Saint_Chrysogonus",
+  "images": [
+   "San%20Trovaso%20%28Venice%29%20-%20San%20Cris%C3%B3gono%20a%20caballo%20-%20Michele%20Giambono.jpg"
+  ],
+  "religions": [
+   "Christianity"
+  ],
+  "commonscat": "Chrysogonus",
+  "birth": 250,
+  "death": 303,
+  "lon": 13.366666666,
+  "lat": 45.766666666,
+  "selection_reason": "Jutta von Sponheim is only Blessed (never formally canonized), so she is rejected. Chrysogonus is a pre-congregation martyr who refused Diocletian's offer of a provincial prefecture, has three Catholic references to check against, and is named in the Roman Canon, though the editor should note his Roman Martyrology date is 24 November rather than 22 December.",
+  "catholic_veneration": "Pre-congregation martyr of Aquileia, listed in the Roman Martyrology (24 November) and named in the Roman Canon of the Mass; patron saint of Zadar, with the titular church San Crisogono in Rome."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Chrysogonus",
+   "display_name": "St. Chrysogonus",
+   "dates": "d. c. 303",
+   "region": "Aquileia, Italy",
+   "feast": "December 22",
+   "martyr": true
+  },
+  "portrait": "A Roman soldier-martyr standing and facing the viewer, in a plain red military tunic and a dark cloak pinned at the shoulder, holding a martyr's palm in one hand and resting the other on his sword belt. Behind him, a simple gold-ground icon background with the arches of a late-Roman basilica and a strip of sea.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition holds an emperor offered a soldier a province, and he refused.",
+    "visual": "art",
+    "scene": "Inside a Roman imperial hall, Emperor Diocletian in purple robes and diadem sits enthroned and extends a rolled scroll of office. Before him a soldier in a tunic and cloak stands upright and gently turns his open hand away. Guards in Roman armor stand behind them between marble columns."
+   },
+   {
+    "role": "who",
+    "text": "Saint Chrysogonus, a martyr of the fourth century, at Aquileia in Italy.",
+    "visual": "map",
+    "lat": 45.77,
+    "lon": 13.37,
+    "place": "Aquileia · Italy"
+   },
+   {
+    "role": "story",
+    "text": "According to tradition, he served in the Roman army. He taught the faith to a noblewoman named Anastasia.",
+    "visual": "art",
+    "scene": "A Roman soldier in a tunic and cloak sits in a modest Roman household room and teaches a young noblewoman in a long veiled stola. She listens attentively. A lamp and a few scrolls rest on a low table."
+   },
+   {
+    "role": "story",
+    "text": "When Diocletian's persecution began, he was thrown into prison. There he wrote letters to comfort Anastasia in her suffering.",
+    "visual": "art",
+    "scene": "In a dim Roman prison chamber, a soldier-saint sits by a small lamp with a scroll on his knee and writes a letter. Barred light falls across a stone wall, and an old woman waits at the doorway to carry the letter."
+   },
+   {
+    "role": "story",
+    "text": "Brought before the emperor at Aquileia, he held to Christ and was condemned to death.",
+    "visual": "art",
+    "scene": "In a Roman tribunal at Aquileia, the emperor sits enthroned and points toward the door. The soldier-saint stands calm and bound before him with his head lifted, while Roman guards flank him beneath a marble arch."
+   },
+   {
+    "role": "story",
+    "text": "Tradition says his body was cast into the sea, then washed ashore. An old priest named Zoilus buried him.",
+    "visual": "art",
+    "scene": "On a quiet shore at dawn, an elderly white-haired priest in a plain tunic and cloak kneels beside a body wrapped in cloth that lies on the sand at the water's edge. He prepares to carry it to burial. Low waves and a simple tiled-roof house stand in the distance."
+   },
+   {
+    "role": "turn",
+    "text": "His holiness was plain: comfort for a sufferer, and no price for his faith. The Church still speaks his name at the altar.",
+    "visual": "art",
+    "scene": "In a fourth-century basilica, pilgrims in simple tunics and cloaks gather at a stone sarcophagus under an arch and lay their hands on it in prayer. Lamps burn around it, and a mosaic of a saint with a palm shines on the wall behind."
+   },
+   {
+    "role": "close",
+    "text": "Saint Chrysogonus, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Chrysogonus": "Kriss-OG-oh-nus",
+   "Aquileia": "Ah-kwih-LAY-ah",
+   "Zoilus": "ZOY-lus",
+   "Anastasia": "An-ah-STAY-zhah",
+   "Diocletian's": "Dye-oh-KLEE-shunz"
+  },
+  "caption_hook": "Tradition says he was offered a province to give up Christ. He chose Christ.",
+  "summary": "Saint Chrysogonus, a martyr of Aquileia, is remembered in tradition as a Roman soldier who comforted a suffering friend by letter and refused the emperor's offer of high office.",
+  "youtube_title": "St. Chrysogonus: The Soldier Who Refused a Province",
+  "hashtags": [
+   "#saintchrysogonus",
+   "#zadar",
+   "#aquileia",
+   "#martyr",
+   "#romancanon",
+   "#diocletian",
+   "#trastevere",
+   "#earlychurch",
+   "#catholicsaints",
+   "#saints",
+   "#catholic",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone from Zadar? Send them their patron saint.",
+  "claims": [
+   {
+    "claim": "Chrysogonus was an early Christian martyr who suffered at Aquileia, probably during the persecution of Diocletian.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was buried at Aquileia and publicly venerated by the faithful of that region.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to holy tradition he was a soldier in the Roman army.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "According to the legend he was the Christian teacher of Anastasia, daughter of the noble Roman Praetextatus.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Thrown into prison during Diocletian's persecution, he comforted the afflicted Anastasia by his letters.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "By order of Diocletian he was brought before the emperor at Aquileia, condemned to death, and beheaded.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Diocletian offered him high office (the post of prefect of a province) if he abandoned Christianity, and he refused.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The emperor offered him the prefecture and consulship on condition that he renounce his faith, and he refused.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "His body was thrown into the sea, washed ashore, and was buried by the aged priest Zoilus.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In another telling his body was left on the shore, and Zoilus gathered the body and severed head and buried him in a niche under his house.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "A fourth-century sarcophagus at San Canzian d'Isonzo bears the inscription 'Beatissimo Martyri Chrysogono'.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "His tomb was a pilgrimage site visited by crowds from the fourth century.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "His name is included in the Roman Canon of the Mass.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "A titular church in Trastevere, Rome, bears his name and is first mentioned in 499, though it probably dates from the fourth century.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Roman Catholic feast is 24 November, the anniversary of the dedication of the Roman church that bears his name.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The Eastern Orthodox Church celebrates him on 22 December together with Saint Anastasia of Sirmium.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He is the patron saint of Zadar, where relics are kept in the cathedral.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The legend linking him to Anastasia arose about the sixth century.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Anastasia's husband Publius opposed the faith and confined her; she secretly helped imprisoned Christians and exchanged letters with Chrysogonus through an old woman.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He converted Rufinus and his family, in whose house he was confined.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He was beheaded at Aquae Gradatae, about twelve miles from Aquileia, in 303 according to one account.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Other accounts call him a friend of the Aquileian saints Cantius, Cantianus and Cantianilla, or a bishop of Aquileia; a bishop Chrysogonus is not firmly confirmed by the records.",
+    "source": 3,
+    "kind": "tradition"
+   },
+   {
+    "claim": "It is uncertain whether the Chrysogonus of the Roman church is the martyr of Aquileia or a Roman of the same name.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He appears in sixth-century mosaics at Sant'Apollinare Nuovo in Ravenna.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "A Roman church relic, a hand and a skullcap, was stolen in the 1960s and found days later at Santa Maria in Trastevere; it is now at the high altar of San Crisogono.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Relics were taken in the eleventh century to Verona and then, with those of Castorius, to Tegernsee.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "His name is Greek and means a dear or precious birth.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "A painting by Michele Giambono (made before 1450) in San Trovaso, Venice, shows him as a knight riding through a shady wood.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Zadar"
+  ],
+  "places": [
+   "Aquileia",
+   "Rome",
+   "Zadar",
+   "San Canzian d'Isonzo"
+  ],
+  "story": [
+   "The name Chrysogonus comes from the Greek and means, in one reading, a dear or precious birth. It belongs to a martyr of northern Italy about whom the Church knows little with certainty and has remembered a great deal.",
+   "What history can say is simple. A Christian named Chrysogonus suffered martyrdom at Aquileia, probably in the persecution under the Emperor Diocletian, which ran from 303 to 311. He was buried there, and the faithful of that region honored him publicly. The old martyrology attributed to Saint Jerome lists him with the note \"in Aquileia\". At San Canzian d'Isonzo there is a fourth-century stone coffin, now empty, carved with the words \"Beatissimo Martyri Chrysogono\": to the most blessed martyr Chrysogonus. Crowds of pilgrims are said to have come to his tomb from the fourth century onward.",
+   "His honor spread quickly to Rome. In the Trastevere district stands a church that bears his name, first mentioned in the year 499 but probably older, from the fourth century. Scholars cannot say for certain whether it was named for the martyr of Aquileia or for a Roman of the same name. Either way, the Church placed him among the saints named in the Roman Canon of the Mass, where he is still remembered today. That church keeps a relic of a hand and a skullcap. The skullcap was stolen in the 1960s and found a few days later, and it can now be seen at the high altar.",
+   "About the sixth century a legend grew up to explain his place in Rome. Tradition holds that he was a soldier and an official of the city's administration, and that he taught the faith to Anastasia, the daughter of a noble Roman named Praetextatus. One account says her husband Publius hated the new religion and kept her shut in the house, yet she secretly helped imprisoned Christians. Chrysogonus, himself imprisoned in the persecution, wrote to her through an old woman who carried the letters, and Anastasia received his words of comfort and courage. The same account says he converted Rufinus, in whose house he was held, and Rufinus's family.",
+   "Then, according to the legend, the emperor ordered him brought to Aquileia. One telling says Diocletian, recognizing his worth, offered him the prefecture and the consulship if he would renounce Christ. Another speaks of the post of prefect of a province. Chrysogonus refused. He was condemned and beheaded, by one account at a place called Aquae Gradatae, some twelve miles from the city, in the year 303. The tellings of what followed differ. In one, his body was thrown into the sea and washed ashore. In another, it was left on the shore. In both, an aged priest named Zoilus laid him to rest with dignity. In the second telling, Zoilus lived there with three Christian women, Chione, Agape and Irene, and buried him in a niche beneath his own house.",
+   "Other traditions place him differently. One calls him a friend of the Aquileian martyrs Cantius, Cantianus and Cantianilla. Another remembers him as a bishop of Aquileia, though the records do not firmly confirm a bishop of that name. The Church does not need to settle every detail to honor him.",
+   "His relics are kept in the cathedral of Zadar, in Croatia, which counts him as its patron. In the eleventh century, other relics were carried to Verona and then, with those of Saint Castorius, to the monastery of Tegernsee. Artists remembered him as well: he appears in sixth-century mosaics at Sant'Apollinare Nuovo in Ravenna, and the painter Michele Giambono, before 1450, showed him as a knight riding unhurried through a shaded wood. The Roman Catholic Church keeps his feast on 24 November, and the Orthodox Church keeps it on 22 December together with Saint Anastasia.",
+   "What shines through the uncertainty is a holiness of two plain acts. In prison, he is remembered for writing words of comfort to a suffering friend. Before the emperor, he is remembered for refusing honor at the price of his faith."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story, paragraph 5: the death date '24 November 303' is stated for the beheading. The Catholic Encyclopedia and Wikipedia place the legend's death on 23 November, and 24 November is the church-dedication feast. Changed to 'in the year 303'. The matching claim is updated too.",
+   "Story, paragraph 5: 'the governorship of a province' is not what the sources say. Source 0 says 'prefect of a province', so it now reads 'the post of prefect of a province'.",
+   "Story, paragraph 6: 'no bishop of that name can be shown from the records' is too flat. Santi e Beati lists a bishop Chrysogonus in the Aquileian episcopal catalogue, while the Heiligenlexikon finds none. Softened to say the records do not firmly confirm one.",
+   "Story, paragraph 7: 'a fifteenth-century painter' is not in the sources. Source 2 says only that the painting predates 1450. Changed to 'the painter Michele Giambono, before 1450'.",
+   "caption_hook stated the refused offer as plain fact. The sources give it only as tradition or legend, so 'Tradition says' was added.",
+   "Claims list: the beheading claim no longer carries the disputed 24 November date.",
+   "Spoken beats checked: 122 words, hook 12 words, who-line 12 words. Legend is hedged ('Tradition holds', 'According to tradition', 'Tradition says'). Saint and martyr titles are correct. Aquileia map coordinates (45.77, 13.37) are right. No changes needed to the beats."
+  ],
+  "confidence": 86,
+  "reviewer_note": "The close beat is only the prayer line, with no separate meaning line under 12 words as the format asks. The script is 122 words, so a meaning line would need a trim elsewhere. Also confirm the hook, which presents the offer of a province as tradition; Source 0 says 'prefect of a province' and Source 2 says 'prefecture and consulship'."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1575,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 504,
+   "thinking": 280
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2049,
+   "cache_write": 9756,
+   "cache_read": 0,
+   "out": 10418,
+   "thinking": 5696
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 5536,
+   "cache_write": 0,
+   "cache_read": 9756,
+   "out": 11625,
+   "thinking": 7629
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1838,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 5074,
+   "thinking": 3084
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Saint Chrysogonus",
+   "url": "https://en.wikipedia.org/wiki/Saint_Chrysogonus"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Saint Chrysogonus",
+   "url": "https://www.newadvent.org/cathen/03742b.htm"
+  },
+  {
+   "title": "Santi e Beati: Saint Chrysogonus",
+   "url": "https://www.santiebeati.it/dettaglio/90980"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Saint Chrysogonus",
+   "url": "https://www.heiligenlexikon.de/BiographienC/Chrysogonus.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.7,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Crisógono",
+  "display_name": "San Crisógono",
+  "region": "Aquileya, Italia",
+  "dates": "m. c. 303",
+  "hook": "La tradición cuenta que se le ofreció una provincia a cambio de renunciar a Cristo. Él eligió a Cristo.",
+  "summary": "San Crisógono, mártir de Aquileya, es recordado por la tradición como un soldado romano que consoló por carta a una amiga que sufría y rechazó la oferta del emperador de un alto cargo.",
+  "story": [
+   "El nombre Crisógono procede del griego y significa, según una interpretación, un nacimiento querido o precioso. Pertenece a un mártir del norte de Italia del que la Iglesia sabe poco con certeza, pero del que ha recordado mucho.",
+   "Lo que la historia puede decir es sencillo. Un cristiano llamado Crisógono sufrió el martirio en Aquileya, probablemente durante la persecución del emperador Diocleciano, que se extendió del año 303 al 311. Fue sepultado allí, y los fieles de aquella región lo honraron públicamente. El antiguo martirologio atribuido a San Jerónimo lo incluye con la nota «in Aquileia». En San Canzian d'Isonzo hay un sarcófago de piedra del siglo IV, hoy vacío, grabado con las palabras «Beatissimo Martyri Chrysogono»: al beatísimo mártir Crisógono. Se dice que desde el siglo IV en adelante acudieron multitudes de peregrinos a su tumba.",
+   "Su veneración se extendió rápidamente a Roma. En el barrio de Trastévere se alza una iglesia que lleva su nombre, mencionada por primera vez en el año 499 pero probablemente más antigua, del siglo IV. Los historiadores no pueden afirmar con certeza si recibió su nombre del mártir de Aquileya o de un romano del mismo nombre. En cualquier caso, la Iglesia lo incluyó entre los santos nombrados en el Canon Romano de la Misa, donde todavía se le recuerda hoy. Esa iglesia conserva una reliquia de una mano y un solideo. El solideo fue robado en la década de 1960 y encontrado unos días después, y hoy puede verse en el altar mayor.",
+   "Hacia el siglo VI surgió una leyenda para explicar su lugar en Roma. Según la tradición, fue soldado y funcionario de la administración de la ciudad, y enseñó la fe a Anastasia, hija de un noble romano llamado Pretextato. Un relato cuenta que su esposo Publio odiaba la nueva religión y la mantenía encerrada en casa, pero ella ayudaba en secreto a los cristianos encarcelados. Crisógono, también encarcelado durante la persecución, le escribió a través de una anciana que llevaba las cartas, y Anastasia recibió sus palabras de consuelo y de valor. El mismo relato dice que convirtió a Rufino, en cuya casa estaba retenido, y a la familia de este.",
+   "Luego, según la leyenda, el emperador ordenó que lo llevaran a Aquileya. Según una versión, Diocleciano, reconociendo su valía, le ofreció la prefectura y el consulado si renunciaba a Cristo. Otra habla del cargo de prefecto de una provincia. Crisógono se negó. Fue condenado y decapitado, según un relato, en un lugar llamado Aquae Gradatae, a unas doce millas de la ciudad, en el año 303. Las versiones de lo que siguió difieren. En una, su cuerpo fue arrojado al mar y llegó a la orilla. En otra, quedó abandonado en la playa. En ambas, un anciano sacerdote llamado Zoilo le dio sepultura con dignidad. En la segunda versión, Zoilo vivía allí con tres mujeres cristianas, Quione, Ágape e Irene, y lo enterró en un nicho bajo su propia casa.",
+   "Otras tradiciones lo sitúan de otra manera. Una lo llama amigo de los mártires de Aquileya Cancio, Canciano y Cancianila. Otra lo recuerda como obispo de Aquileya, aunque los registros no confirman con firmeza a un obispo de ese nombre. La Iglesia no necesita resolver todos los detalles para honrarlo.",
+   "Sus reliquias se conservan en la catedral de Zadar, en Croacia, que lo tiene por patrón. En el siglo XI otras reliquias fueron llevadas a Verona y luego, junto con las de San Castorio, al monasterio de Tegernsee. Los artistas también lo recordaron: aparece en mosaicos del siglo VI en Sant'Apollinare Nuovo de Rávena, y el pintor Michele Giambono, antes de 1450, lo representó como un caballero que cabalga sin prisa por un bosque sombreado. La Iglesia católica romana celebra su fiesta el 24 de noviembre, y la Iglesia ortodoxa la celebra el 22 de diciembre junto con Santa Anastasia.",
+   "Lo que brilla a través de la incertidumbre es una santidad de dos actos sencillos. En la prisión se le recuerda por escribir palabras de consuelo a una amiga que sufría. Ante el emperador, se le recuerda por rechazar el honor a cambio de su fe."
+  ],
+  "prayer": "San Crisógono, ruega por nosotros.",
+  "patronages": [
+   "Zadar"
+  ],
+  "places": [
+   "Aquileya",
+   "Roma",
+   "Zadar",
+   "San Canzian d'Isonzo"
+  ]
+ },
+ "books": [],
+ "caption": "Tradition says he was offered a province to give up Christ. He chose Christ.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Chrysogonus · Feast day: December 22\nSaint Chrysogonus, a martyr of Aquileia, is remembered in tradition as a Roman soldier who comforted a suffering friend by letter and refused the emperor's offer of high office.\n\nSaint Chrysogonus, pray for us. 🕯\n\nSave this to pray with again next December 22.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintchrysogonus #zadar",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-22/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-22/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-22/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-22/art.jpg"
+ },
+ "review_message_id": 512
+}
