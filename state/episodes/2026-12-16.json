@@ -1,8 +1,8 @@
 {
  "id": "2026-12-16",
  "date": "2026-12-16",
- "status": "approved",
- "updated": "2026-12-15T17:07:43+00:00",
+ "status": "published",
+ "updated": "2026-12-16T12:34:09+00:00",
  "saint": {
   "qid": "Q76802",
   "name": "Saint Adelaide of Italy",
@@ -340,7 +340,8 @@
    "Pavía",
    "Seltz",
    "Borgoña"
-  ]
+  ],
+  "slug": "adelaida-de-italia"
  },
  "books": [],
  "caption": "A queen locked in a castle, a tunnel of legend, and a choice to forgive.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adelaide of Italy · Feast day: December 16\nSaint Adelaide, a tenth-century queen imprisoned at Lake Garda, escaped, became empress, and answered injustice with mercy, charity and peacemaking.\n\nSaint Adelaide, pray for us. 🕯\n\nSave this to pray with again next December 16.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadelaide #lakegarda",
@@ -351,5 +352,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-16/art.jpg"
  },
- "review_message_id": 450
+ "review_message_id": 450,
+ "slug": "adelaide-of-italy",
+ "published": {
+  "media_id": "18120748856160796",
+  "permalink": "https://www.instagram.com/reel/DhAm5aZO2tp/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-16T07:30-05:00",
+ "facebook": {
+  "id": "2192876771310058",
+  "url": "https://www.facebook.com/reel/2192876771310058/",
+  "published_at": "2026-12-16T07:32-05:00"
+ },
+ "threads": {
+  "id": "18125338421056320",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhAnG-uzPpA",
+  "published_at": "2026-12-16T07:33-05:00"
+ },
+ "youtube": {
+  "id": "Bb-5tcQMH0U",
+  "url": "https://youtube.com/shorts/Bb-5tcQMH0U",
+  "privacy": "public",
+  "published_at": "2026-12-16T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7719879021986760717",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-16T07:34-05:00"
+ }
 }
