@@ -13,7 +13,22 @@ def build_title(ep):
     words = [w for w in name.replace(",", " ").split() if w.rstrip(".") not in ("St", "Saint", "Saints", "Sts")]
     if words and words[0] not in title:
         title = f"{name}: {title}"
+    tag = _feast_tag(s["saint"].get("feast"))
+    if tag:  # people search "<month day> feast day catholic"; the date was only in the description
+        room = 100 - len(f" · {tag} #Shorts")
+        if len(title) > room:
+            title = title[:room].rsplit(" ", 1)[0].rstrip(",;:—-·")
+        return f"{title} · {tag} #Shorts"
     return (title[:90].rstrip() + " #Shorts")[:100]
+
+
+def _feast_tag(feast):
+    """"December 15" -> "Dec 15"; anything else (missing, "Dec 15 and 16", a season) -> "" so the title stays as it was."""
+    parts = (feast or "").split()
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    if len(parts) == 2 and parts[0] in months and parts[1].isdigit():
+        return f"{parts[0][:3]} {parts[1]}"
+    return ""
 
 
 def build_description(ep):
