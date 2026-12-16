@@ -1,0 +1,357 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "status": "review",
+ "updated": "2026-12-16T10:24:43+00:00",
+ "saint": {
+  "qid": "Q335609",
+  "name": "Saint Thorlak",
+  "display_name": "St. Thorlak",
+  "dates": "1133 – 1193",
+  "region": "Skálholt, Iceland",
+  "feast": "December 23",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q335609",
+  "name": "Saint Thorlak",
+  "links": 23,
+  "enwiki": "Saint_Thorlak",
+  "images": [
+   "Saint%20Thorlakur.JPG"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Saint Thorlak",
+  "birth": 1133,
+  "death": 1193,
+  "lon": -20.5247,
+  "lat": 64.1256,
+  "selection_reason": "Thorlak, the Icelandic bishop of Skálholt, died on 23 December 1193 and his feast is that day. He was canonized in 1984, and his life is well documented in the sagas and in his translation of relics. His story is vivid (a reforming bishop who defended the Church's independence in a remote northern land), and it is a new region and era after a run of Italian, German and French saints.",
+  "catholic_veneration": "Canonized by Pope John Paul II on 14 January 1984 and declared patron saint of Iceland; his feast on 23 December is in the Roman Martyrology, and his Mass is celebrated in Iceland."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Thorlak",
+   "display_name": "St. Thorlak",
+   "dates": "1133 – 1193",
+   "region": "Skálholt, Iceland",
+   "feast": "December 23",
+   "martyr": false
+  },
+  "portrait": "A bishop in a green and gold chasuble and mitre, holding a pastoral staff, his face calm and firm as he looks out at the viewer. Behind him are a small timber church with a turf roof and snow-covered Icelandic hills.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A bishop stood before a new church and refused to consecrate it.",
+    "visual": "art",
+    "scene": "A twelfth-century Icelandic bishop in mitre and chasuble, holding a crozier, stands before a small timber church with a turf roof. He raises one hand in refusal. A landowner in a wool tunic and cloak and a young priest watch him, with grey hills behind."
+   },
+   {
+    "role": "who",
+    "text": "Saint Thorlak, twelfth-century bishop of Skalholt, is the patron of Iceland.",
+    "visual": "map",
+    "lat": 64.1275,
+    "lon": -20.5258,
+    "place": "Skálholt · Iceland"
+   },
+   {
+    "role": "story",
+    "text": "A farmer's son, Thorlak became a priest young and studied in Paris and Lincoln.",
+    "visual": "art",
+    "scene": "A young priest in a dark cassock sits at a desk with an open book in a stone Romanesque study hall of a twelfth-century French abbey. Other students sit with books around him, and a narrow arched window lets in light."
+   },
+   {
+    "role": "story",
+    "text": "Back home, he became prior of Iceland's first Augustinian monastery, where many came, drawn by his holiness.",
+    "visual": "art",
+    "scene": "Canons in black Augustinian habits walk in procession between low turf-roofed buildings of an Icelandic monastery. Thorlak leads them, and green hills and a cloudy northern sky lie behind."
+   },
+   {
+    "role": "story",
+    "text": "As bishop, he found that families who built churches kept every right over them. Their priests could seldom rebuke the owners.",
+    "visual": "art",
+    "scene": "Inside a plain timber church, a priest in simple vestments stands with bowed head beside an Icelandic landowner in a rich cloak. The landowner gestures toward the bare altar, and Thorlak looks on in mitre and cope."
+   },
+   {
+    "role": "story",
+    "text": "In some cases, he refused to consecrate a church until its rights passed to the bishop. The dispute lasted until his death in eleven ninety-three.",
+    "visual": "art",
+    "scene": "Thorlak in bishop's vestments stands calmly at the unadorned altar of a timber church, one hand raised in a gesture of refusal. Before him a landowner and his household stand with troubled faces."
+   },
+   {
+    "role": "turn",
+    "text": "Yet the people honored him at once. Faithfulness is sometimes slow work, finished by others.",
+    "visual": "art",
+    "scene": "Clergy and townspeople in medieval Icelandic dress carry a reliquary shrine into the turf-and-timber cathedral at Skálholt. Candles burn, and the people kneel along the path."
+   },
+   {
+    "role": "close",
+    "text": "Saint Thorlak, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Thorlak": "THOR-lahk",
+   "Skalholt": "SKOWL-holt"
+  },
+  "caption_hook": "In some cases he would not consecrate a church until the Church was free.",
+  "summary": "Saint Thorlak, twelfth-century bishop of Skálholt and patron of Iceland, worked for Church reform and in some cases refused to consecrate churches whose rights were held by private owners.",
+  "youtube_title": "St. Thorlak: The Bishop Who Refused to Consecrate a Church",
+  "hashtags": [
+   "#saintthorlak",
+   "#iceland",
+   "#skalholt",
+   "#thorlaksmessa",
+   "#patronsaint",
+   "#catholicbishop",
+   "#augustinian",
+   "#medievalsaints",
+   "#catholic",
+   "#saints",
+   "#allsaints",
+   "#lesserknownsaints",
+   "#catholicreels"
+  ],
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "Thorlak was born in 1133 into a farming family in southern Iceland.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was ordained a priest in his late teens.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He studied in Paris and then in Lincoln, England.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In Paris he came into contact with the Victorine canons and learned the Rule of Saint Augustine.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "After returning to Iceland he became prior of the first Augustinian monastery in Iceland, at Thykkvabaer, founded in 1168.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The saga says many Icelanders and foreigners entered the monastery, drawn by the fame of the abbot's holiness.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1178 Thorlak was consecrated bishop of Skálholt at Nidaros by Archbishop Eystein.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Families who built churches in twelfth-century Iceland kept all rights over them, so their priests could seldom rebuke them.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In some cases Thorlak refused to consecrate a church unless all rights over it were transferred to him as bishop.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The dispute lasted until his death on 23 December 1193 at Skálholt.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The people venerated him right after his death.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "He was canonized by Pope John Paul II in January 1984 and declared patron saint of Iceland.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Thorlak worked to improve the training of the Icelandic clergy and promoted priestly celibacy.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The deacon Jon Loptsson, restorer of the church of Hofdabraeck, quarrelled with Thorlak; the Italian source says he tried three times to kill the bishop.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His successor Paul, son of Jon and Ragneid, reconciled his father with the Church.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His relics were translated to the cathedral at Skálholt in 1198.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The saga of Saint Thorlak describes dozens of his miracles.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In the Middle Ages at least 56 churches in Iceland were dedicated to him.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His shrine was destroyed in the Reformation, and a bone fragment survives in Saint Magnus Cathedral in the Faroe Islands.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "His feast, Þorláksmessa, is kept on 23 December and has become part of Christmas preparations in Iceland.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He is listed as patron of Iceland and of fishermen.",
+    "source": 3,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Iceland",
+   "fishermen"
+  ],
+  "places": [
+   "Skálholt",
+   "Iceland",
+   "Paris",
+   "Lincoln"
+  ],
+  "story": [
+   "Thorlak Thorhallsson was born in 1133 in the south of Iceland, in the Fljotshlid region, into a farming family. He was ordained a priest while still in his late teens. He then left Iceland to study. In Paris he came into contact with the canons of the abbey of Saint Victor and learned the Rule of Saint Augustine. He went on to Lincoln, in England, where he studied canon law.",
+   "When he came home, he served as rector of a church at Kirkjubaer and later founded a community of canonesses. According to the Italian life, the Gregorian reform was still unknown in Iceland, and his family expected him to marry. Instead he joined the canons regular of Saint Augustine. In 1168 a monastery was founded at Thykkvabaer, the first Augustinian house in Iceland, and Thorlak became its first prior. Two years later the bishop of Skálholt confirmed him in the office and gave him the abbatial blessing. The saga written soon after his death says that many Icelanders and foreigners entered the monastery, drawn by the fame of his holiness.",
+   "In 1178 he was named bishop of Skálholt. He was consecrated at Nidaros, in Norway, by Archbishop Eystein, who was working to bring the Gregorian reform to Iceland. Thorlak set about improving the training of the Icelandic clergy and promoted priestly celibacy. He is also remembered for a penitential book, a strict guide to the conduct of Christian life, written in a time of great confusion. In 1180 the king banished Archbishop Eystein, and Thorlak himself is said to have suffered much.",
+   "The heart of his struggle was a question of who owned the Church. In twelfth-century Iceland, families who had promoted the building of churches kept every right over them. The priests they appointed had little chance of correcting their lords, even when those lords acted against Christian morals. In some cases, Thorlak refused to consecrate a church unless all rights over it were handed over to him as bishop. This brought him into a long dispute with the deacon Jon Loptsson, who had restored the church of Hofdabraeck. According to the Italian source, the quarrel grew bitter, and Jon three times tried to kill the bishop.",
+   "The dispute lasted until Thorlak died at Skálholt on 23 December 1193. His death seemed to mark the end of his hopes for reform. Yet the people honored him as a saint almost at once. His successor, Páll, was the son of Jon and Ragneid, Thorlak's sister. According to the Italian life, Páll reconciled his father with the Church. In 1198 Thorlak's relics were translated to the cathedral at Skálholt, after Páll announced at the Althing that vows could be made to him. The saga of Saint Thorlak, which tells of dozens of miracles, was written down in the Icelandic tradition.",
+   "In the Middle Ages at least fifty-six churches in Iceland were dedicated to him, and one even in Constantinople. He was also honored in England and Scandinavia. In the Reformation his shrine at Skálholt was destroyed and his remains were scattered about the cathedral grounds. The one known relic is a small bone fragment kept in a lead box in Saint Magnus Cathedral in the Faroe Islands. Yet the Icelandic people never lost his memory.",
+   "In January 1984, Pope John Paul II canonized Thorlak and declared him patron saint of Iceland. His feast, Þorláksmessa, is still kept on 23 December, and in Iceland it has become the last day of preparation before Christmas. It is kept in the Faroe Islands too. He is also listed as a patron of fishermen. He was a bishop who would not trade the Church's freedom for peace, and his work was finished by others."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "caption_hook said he would not bless 'the church' until the Church was free. The sources say only that in some cases he refused to consecrate a church unless its rights passed to the bishop. Reworded to 'some churches'.",
+   "summary said he refused to consecrate churches still held by private owners, as if always. Added 'in some cases'.",
+   "youtube_title said 'Bless a Church', but the source word is consecrate. Changed to match.",
+   "Story: the canonization date is 14 January 1984 in Wikipedia but 17 January in the Heiligenlexikon. The sources disagree and the spoken beats do not use it, so the story now says 'In January 1984'.",
+   "Story: 'families who had paid to build churches' goes beyond the Italian source, which says families who promoted the building of churches. Reworded.",
+   "Spoken beats checked: about 119 words, hook under 14 words. All facts are supported, nothing is presented as legend, and the map coordinates for Skálholt are correct. The turn line carries the meaning, and the close is only 'pray for us'."
+  ],
+  "confidence": 85,
+  "reviewer_note": "Sources disagree on the canonization date (14 vs 17 January 1984), so the story now says only 'January 1984'. Jon Loptsson's three attempts on the bishop's life come from the Italian source alone and are attributed to it. The spoken script leaves them out, and the story keeps the attribution."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2263,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 645,
+   "thinking": 424
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2043,
+   "cache_write": 8020,
+   "cache_read": 0,
+   "out": 11498,
+   "thinking": 7625
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4634,
+   "cache_write": 0,
+   "cache_read": 8020,
+   "out": 6947,
+   "thinking": 3918
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1729,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2933,
+   "thinking": 1021
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Saint Thorlak",
+   "url": "https://en.wikipedia.org/wiki/Saint_Thorlak"
+  },
+  {
+   "title": "Santi e Beati: Saint Thorlak",
+   "url": "https://www.santiebeati.it/dettaglio/92233"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Saint Thorlak",
+   "url": "https://nominis.cef.fr/contenus/saint/302/Saint-Thorlak-Thorhallson.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Saint Thorlak",
+   "url": "https://www.heiligenlexikon.de/BiographienT/Thorlak_Thorhallson.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 59.4,
+ "narrator": "gemini:Riko",
+ "es": {
+  "display_name": "San Torlaco",
+  "name": "San Torlaco",
+  "region": "Skálholt, Islandia",
+  "dates": "1133 – 1193",
+  "hook": "En algunos casos no quiso consagrar una iglesia hasta que la Iglesia fuera libre.",
+  "summary": "San Torlaco, obispo de Skálholt en el siglo XII y patrono de Islandia, trabajó por la reforma de la Iglesia y, en algunos casos, se negó a consagrar iglesias cuyos derechos estaban en manos de propietarios privados.",
+  "story": [
+   "Torlaco Thorhallsson nació en 1133 en el sur de Islandia, en la región de Fljotshlid, en una familia de agricultores. Fue ordenado sacerdote siendo todavía muy joven, a finales de su adolescencia. Después salió de Islandia para estudiar. En París entró en contacto con los canónigos de la abadía de San Víctor y aprendió la Regla de San Agustín. Luego viajó a Lincoln, en Inglaterra, donde estudió derecho canónico.",
+   "Al regresar a casa, sirvió como rector de una iglesia en Kirkjubaer y más tarde fundó una comunidad de canonesas. Según la vida italiana, la reforma gregoriana todavía era desconocida en Islandia, y su familia esperaba que se casara. En cambio, ingresó entre los canónigos regulares de San Agustín. En 1168 se fundó en Thykkvabaer un monasterio, la primera casa agustiniana de Islandia, y Torlaco fue su primer prior. Dos años después, el obispo de Skálholt lo confirmó en el cargo y le concedió la bendición abacial. La saga escrita poco después de su muerte afirma que muchos islandeses y extranjeros ingresaron en el monasterio, atraídos por la fama de su santidad.",
+   "En 1178 fue nombrado obispo de Skálholt. Fue consagrado en Nidaros, en Noruega, por el arzobispo Eystein, quien trabajaba para llevar la reforma gregoriana a Islandia. Torlaco se dedicó a mejorar la formación del clero islandés y promovió el celibato sacerdotal. También se le recuerda por un libro penitencial, una guía estricta para la conducta de la vida cristiana, escrito en una época de gran confusión. En 1180 el rey desterró al arzobispo Eystein, y se dice que el propio Torlaco sufrió mucho.",
+   "El núcleo de su lucha fue una cuestión de quién poseía la Iglesia. En el Islandia del siglo XII, las familias que habían promovido la construcción de iglesias conservaban todos los derechos sobre ellas. Los sacerdotes que nombraban tenían pocas posibilidades de corregir a sus señores, incluso cuando estos actuaban contra la moral cristiana. En algunos casos, Torlaco se negó a consagrar una iglesia si no le entregaban como obispo todos los derechos sobre ella. Esto lo llevó a una larga disputa con el diácono Jon Loptsson, que había restaurado la iglesia de Hofdabraeck. Según la fuente italiana, la disputa se volvió amarga, y Jon intentó matar al obispo en tres ocasiones.",
+   "La disputa duró hasta la muerte de Torlaco en Skálholt, el 23 de diciembre de 1193. Su fallecimiento pareció marcar el fin de sus esperanzas de reforma. Sin embargo, el pueblo lo honró como santo casi de inmediato. Su sucesor, Páll, era hijo de Jon y de Ragneid, hermana de Torlaco. Según la vida italiana, Páll reconcilió a su padre con la Iglesia. En 1198, tras anunciar Páll en el Althing que se podían hacer votos en su nombre, las reliquias de Torlaco fueron trasladadas a la catedral de Skálholt. La saga de San Torlaco, que narra decenas de milagros, fue puesta por escrito en la tradición islandesa.",
+   "En la Edad Media, al menos cincuenta y seis iglesias de Islandia le estaban dedicadas, y una incluso en Constantinopla. También fue venerado en Inglaterra y en Escandinavia. En la Reforma, su santuario de Skálholt fue destruido y sus restos quedaron dispersos por los terrenos de la catedral. La única reliquia conocida es un pequeño fragmento de hueso que se conserva en una caja de plomo en la catedral de San Magnus, en las Islas Feroe. Aun así, el pueblo islandés nunca perdió su recuerdo.",
+   "En enero de 1984, el papa Juan Pablo II canonizó a Torlaco y lo declaró patrono de Islandia. Su fiesta, Þorláksmessa, se sigue celebrando el 23 de diciembre, y en Islandia se ha convertido en el último día de preparación antes de la Navidad. También se celebra en las Islas Feroe. Asimismo, figura como patrono de los pescadores. Fue un obispo que no cambió la libertad de la Iglesia por la paz, y su obra fue concluida por otros."
+  ],
+  "prayer": "San Torlaco, ruega por nosotros.",
+  "patronages": [
+   "Islandia",
+   "pescadores"
+  ],
+  "places": [
+   "Skálholt",
+   "Islandia",
+   "París",
+   "Lincoln"
+  ]
+ },
+ "books": [],
+ "caption": "In some cases he would not consecrate a church until the Church was free.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Thorlak · Feast day: December 23\nSaint Thorlak, twelfth-century bishop of Skálholt and patron of Iceland, worked for Church reform and in some cases refused to consecrate churches whose rights were held by private owners.\n\nSaint Thorlak, pray for us. 🕯\n\nHad you ever heard of St. Thorlak before today?\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintthorlak #iceland",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/art.jpg"
+ },
+ "review_message_id": 523
+}
