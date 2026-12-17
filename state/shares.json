@@ -390,7 +390,11 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/part3.mp4",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "_aMQSZNp0cg"
+  },
+  "posted_at": "2026-12-17T00:30+00:00"
  },
  {
   "id": "lots-john-part4-youtube",
