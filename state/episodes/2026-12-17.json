@@ -1,8 +1,8 @@
 {
  "id": "2026-12-17",
  "date": "2026-12-17",
- "status": "approved",
- "updated": "2026-12-10T13:53:19+00:00",
+ "status": "published",
+ "updated": "2026-12-17T12:34:14+00:00",
  "saint": {
   "qid": "Q470597",
   "name": "Saint John of Matha",
@@ -314,7 +314,8 @@
    "Roma",
    "París",
    "Túnez"
-  ]
+  ],
+  "slug": "juan-de-mata"
  },
  "books": [
   {
@@ -332,5 +333,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-17/art.jpg"
  },
- "review_message_id": 459
+ "review_message_id": 459,
+ "slug": "john-of-matha",
+ "published": {
+  "media_id": "18002814924113233",
+  "permalink": "https://www.instagram.com/reel/DhDLsZwIPpB/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-17T07:30-05:00",
+ "facebook": {
+  "id": "1924375418919142",
+  "url": "https://www.facebook.com/reel/1924375418919142/",
+  "published_at": "2026-12-17T07:32-05:00"
+ },
+ "threads": {
+  "id": "18099377687167826",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhDL5-nseXZ",
+  "published_at": "2026-12-17T07:33-05:00"
+ },
+ "youtube": {
+  "id": "I9aQwFO1GLs",
+  "url": "https://youtube.com/shorts/I9aQwFO1GLs",
+  "privacy": "public",
+  "published_at": "2026-12-17T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7720250034704615437",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-17T07:34-05:00"
+ }
 }
