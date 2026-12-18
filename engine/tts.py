@@ -100,17 +100,29 @@ def _align(display_tokens, heard):
     return times
 
 
+def _spoken_ok(display, heard):
+    """The words heard match the line: about the same count, and it starts and ends on the line's own words
+    (catches the model reading the director's notes, or any instruction, aloud before or after the line)."""
+    if not heard or not 0.8 <= len(heard) / len(display) <= 1.25:
+        return False
+    a, b = [_norm(t) for t in display], [_norm(w[0]) for w in heard]
+    return a[0] == b[0] and a[-1] == b[-1]
+
+
 def _gemini_beat(beat, pron, path):
     g = BRAND["voice"]["gemini"]
     names = "; ".join(f"{k} is pronounced {v}" for k, v in (pron or {}).items())
-    prompt = (f"# AUDIO PROFILE: {g['profile']}\n\n## THE SCENE\n{g['scene']}\n\n### DIRECTOR'S NOTES\n{g['notes']} "
-              f"{g['beats'].get(beat['role'], '')}" + (f"\nPronunciation: {names}." if names else "") +
-              f"\n\n#### TRANSCRIPT\n{beat['text'].strip()}")
-    body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"],
-                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voice"]}}}}}
-    display = beat["text"].strip().split()
-    for attempt in range(3):
+    text = beat["text"].strip()
+    directed = (f"# AUDIO PROFILE: {g['profile']}\n\n## THE SCENE\n{g['scene']}\n\n### DIRECTOR'S NOTES\n{g['notes']} "
+                f"{g['beats'].get(beat['role'], '')}" + (f"\nPronunciation: {names}." if names else "") +
+                f"\n\n#### TRANSCRIPT\n{text}")
+    display = text.split()
+    # Since 2026-12-18 the model sometimes reads any instruction aloud (the notes, even "Say calmly: …"), and it
+    # refuses a system instruction. So: one try with the director's notes, then the bare line (same voice, no notes).
+    for attempt, prompt in enumerate([directed, text, text]):
+        body = {"contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"],
+                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voice"]}}}}}
         r = http.post(GEMINI_API.format(model=g["model"]), json=body, timeout=180,
                       headers={"x-goog-api-key": env("GEMINI_API_KEY", required=True)})
         if not r.ok:
@@ -122,8 +134,9 @@ def _gemini_beat(beat, pron, path):
         fmt = [] if raw.read_bytes()[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1"]  # WAV, or bare 24 kHz PCM
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *fmt, "-i", str(raw), "-b:a", "192k", str(path)], check=True)
         heard = _whisper_words(path)
-        # guard against the model reading the director's notes aloud or skipping text
-        if heard and 0.7 <= len(heard) / len(display) <= 1.35:
+        if _spoken_ok(display, heard):
+            if prompt is text:
+                log(f"Gemini TTS beat '{beat['role']}': voiced from the bare line (no director's notes)")
             return [(tok, s, e) for tok, (s, e) in zip(display, _align(display, heard))]
         log(f"Gemini TTS beat '{beat['role']}': heard {len(heard)} words for {len(display)}; retrying")
     raise RuntimeError("Gemini TTS failed")
