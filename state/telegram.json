@@ -1,7 +1,4 @@
 {
- "offset": 234758623,
- "pending": {
-  "kind": "redo",
-  "ep": "2026-12-25"
- }
+ "offset": 234758624,
+ "pending": null
 }
