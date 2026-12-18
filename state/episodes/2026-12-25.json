@@ -1,0 +1,340 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "status": "review",
+ "updated": "2026-12-18T10:28:02+00:00",
+ "saint": {
+  "qid": "Q949461",
+  "name": "Saint Eugenia",
+  "display_name": "St. Eugenia",
+  "dates": "died c. 258",
+  "region": "Rome, Italy",
+  "feast": "December 25",
+  "martyr": true
+ },
+ "saint_pick": {
+  "qid": "Q949461",
+  "name": "Eugenia of Rome",
+  "links": 20,
+  "enwiki": "Eugenia_of_Rome",
+  "images": [
+   "Eugenia%20von%20Rom%20Griech%20Ikone.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Saint Eugenia",
+  "birth": null,
+  "death": 262,
+  "lon": 12.482777777,
+  "lat": 41.893055555,
+  "selection_reason": "Eugenia's story is vivid, with her disguise as a monk, the false accusation and her dramatic self-revelation, and she is a canonized early Roman martyr whose Roman Martyrology feast falls on December 25, unlike Albert Chmielowski (whose liturgical feast is June 17) and Peter the Venerable (only Blessed).",
+  "catholic_veneration": "Saint and virgin martyr in the Roman Martyrology (feast December 25); in the Eastern Catholic calendars she is kept on December 24 (Julian calendar, January 6 New Style).",
+  "major_feast": "Christmas Day",
+  "feast_link": "Her ancient feast is kept on December 25, and her traditional Acts place her martyrdom on the day of Christ's Nativity, though the historical reliability of those Acts is uncertain."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Eugenia",
+   "display_name": "St. Eugenia",
+   "dates": "died c. 258",
+   "region": "Rome, Italy",
+   "feast": "December 25",
+   "martyr": true
+  },
+  "portrait": "A young Roman woman in a plain dark monastic tunic and mantle, standing and facing the viewer, a martyr's palm in one hand and a small cross in the other. Behind her is a simple gold icon background with a low Roman arch and a cypress tree.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition says a monk on trial was the judge's own daughter.",
+    "visual": "art",
+    "scene": "In a Roman provincial amphitheater in Alexandria, a young monk in a plain dark tunic stands before a Roman governor seated on a raised tribunal. Soldiers and onlookers fill the stone arches behind, and the governor leans forward in astonishment."
+   },
+   {
+    "role": "who",
+    "text": "Saint Eugenia, martyr of the third century, remembered in Rome.",
+    "visual": "map",
+    "lat": 41.856,
+    "lon": 12.536,
+    "place": "Rome · Italy"
+   },
+   {
+    "role": "story",
+    "text": "According to the old Passion, she grew up in Alexandria, a Roman governor's daughter. She read Paul's letters and sought baptism.",
+    "visual": "art",
+    "scene": "A young Roman noblewoman in a long tunic and palla sits reading a scroll in the colonnaded courtyard of an Alexandrian villa. Whitewashed walls, a fountain and a distant harbor lighthouse stand behind her."
+   },
+   {
+    "role": "story",
+    "text": "Tradition holds she joined a monastery dressed as a man, and the monks chose her abbot.",
+    "visual": "art",
+    "scene": "A young monk in a coarse dark robe stands among a circle of bearded monks outside a mud-brick monastery at the edge of the Egyptian desert. The monks gesture toward the young monk as their chosen abbot, with palms and a plain wooden cross behind."
+   },
+   {
+    "role": "story",
+    "text": "Falsely accused by a woman, she was brought before the governor, her father. There she revealed herself, and her family was reunited.",
+    "visual": "art",
+    "scene": "Inside an Alexandrian amphitheater, a Roman governor in a toga embraces the young monk in a dark robe. A mother and several brothers in Roman dress hurry forward with open arms while the crowd looks on."
+   },
+   {
+    "role": "story",
+    "text": "Years later, in Rome, she was martyred for the faith.",
+    "visual": "art",
+    "scene": "A woman in a plain white tunic and veil stands in prayer holding a martyr's palm, beside the arched entrance to a catacomb on a Roman road lined with cypress trees. The scene is dignified and calm, with a gold sky."
+   },
+   {
+    "role": "turn",
+    "text": "The tale is later legend, but her veneration in Rome is ancient. Tradition shows her choosing Christ over rank, and leading only reluctantly. Faith may ask us to set aside what is expected.",
+    "visual": "art",
+    "scene": "The young abbot in a dark monastic robe stands in a simple stone chapel holding an open book, while monks kneel around her in respect. A small lamp hangs from the ceiling and a plain cross is on the wall."
+   },
+   {
+    "role": "close",
+    "text": "Saint Eugenia, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Eugenia": "yoo-JEE-nee-uh"
+  },
+  "caption_hook": "Tradition says a monk stood accused in court, and the judge was her father.",
+  "summary": "Saint Eugenia of Rome is a venerated early martyr, whose legend tells of a governor's daughter who lived as a monk and was falsely accused before her own father.",
+  "youtube_title": "St. Eugenia: The Monk Who Was the Judge's Daughter",
+  "hashtags": [
+   "#sainteugenia",
+   "#rome",
+   "#vialatina",
+   "#catacombs",
+   "#virginmartyr",
+   "#martyr",
+   "#earlychurch",
+   "#christmas",
+   "#catholicsaints",
+   "#catholic",
+   "#saints",
+   "#hiddensaints",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Eugenia? Send them their saint.",
+  "feast_line": "On Christmas Day, the ancient feast of Saint Eugenia, meet a martyr the world forgot.",
+  "claims": [
+   {
+    "claim": "Eugenia is a martyr venerated in Rome and listed in the Roman Martyrology with burial in the cemetery of Apronianus on the Via Latina.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her feast is kept on December 25 in the Latin Church.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She is remembered as a martyr of the third century, with a traditional date around 257 to 258 that is not certain.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her cult in Rome is ancient, shown by a church dedicated to her on the Via Latina and her image among the virgins in the sixth-century mosaics of Sant'Apollinare Nuovo in Ravenna.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The story of her life comes from a later, novel-like Latin Passion and is not a verifiable chronicle.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "According to the Passion, she was the daughter of a Roman governor, Philip, and his wife Claudia, and grew up in Alexandria.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She was educated and read the letters of Paul, which led her toward Christianity, and she asked to be baptized.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She rejected marriage and entered a men's monastery dressed as a man, taking the name Eugene.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The monks chose her as abbot; she at first refused the honor.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "A woman whose advances she rejected falsely accused her, and she was brought before her father's tribunal.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "At the tribunal she revealed her identity as the governor's daughter, and her brothers and mother embraced her.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Years later in Rome, in a persecution under Valerian and Gallienus, she was condemned and martyred.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "In the legend her mother Claudia and brothers Avitus and Sergius survive her and go on to evangelise Rome.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The legend's account of the Passion's earlier events is doubtful; Baronius noted that her father's bishopric in Alexandria does not fit the lists of bishops.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her name is absent from the Depositio martyrum of 354, which urges caution but does not prove she did not exist.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A basilica was built over her tomb on the Via Latina and restored by the popes in the eighth century; nothing of it survives.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Avitus of Vienne and Venantius Fortunatus knew of the martyr.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "The legend tells that she appeared in Diana's temple and the idol crumbled, that she was thrown into the Tiber with a stone but floated, and that Christ told her she would die on the Feast of the Nativity.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "She is invoked against deafness and possession.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "deafness"
+  ],
+  "places": [
+   "Rome",
+   "Via Latina",
+   "Alexandria"
+  ],
+  "story": [
+   "Saint Eugenia is one of the early Roman martyrs. Her feast has been kept on December 25 in the Latin Church for many centuries. The Roman Martyrology says simply that in Rome, in the cemetery of Apronianus on the Via Latina, Saint Eugenia, martyr, is remembered. Almost everything else we are told about her comes from a legend.",
+   "That legend is a long Latin Passion, written in late antiquity, centuries after her death. It reads like a novel, full of hidden identities, sudden conversions and family recognitions. Scholars do not treat it as a record of what happened. The Church's own historians have said so for centuries. Cesare Baronio, for example, noted that it does not fit the lists of the bishops of Alexandria.",
+   "Tradition holds that Eugenia was the daughter of Philip and Claudia, a Roman family of high rank. Her father was sent to govern in Alexandria, and she grew up there. She was well educated and refused the marriages her father proposed. According to the story, she read the letters of Saint Paul, and they led her to Christ. She asked to be baptized.",
+   "Tradition holds that she then entered a monastery of men, dressed as a man and using the name Eugene. Her brothers in the community admired her, and when the abbot died, they chose her to succeed him. She at first refused the honor. A passage of Scripture, opened by chance, changed her mind.",
+   "The next part of the story is the best known. A woman who came to the monastery for healing came to love the abbot, and was rejected. She then accused the abbot before the governor. The governor was Philip, who did not know that the accused was his own daughter. Before his tribunal, according to the legend, Eugenia revealed who she was. Her brothers and her mother embraced her, and the family was reunited.",
+   "Tradition then carries her back to Rome, many years later, in a time of persecution under the emperors Valerian and Gallienus. It tells of miracles on the way to her martyrdom: an idol crumbling to dust, a stone that would not sink in the Tiber. It also says Christ foretold that she would die on the feast of his Nativity. One German source says she was beheaded, but the sources disagree on such details. Even the date of her death, traditionally about 257 or 258, is not certain.",
+   "What can be said with confidence is that the veneration of Eugenia is very old. A basilica was built over her tomb on the Via Latina, and the popes restored it in the eighth century. Nothing of it remains today. She appears among the virgins in the sixth-century mosaics of Sant'Apollinare Nuovo in Ravenna. Avitus of Vienne and Venantius Fortunatus knew of her. Her name is missing from the oldest Roman list of martyrs, from the year 354, but that absence does not prove she never lived.",
+   "Whatever the details, the Church has kept her memory for well over a thousand years. The tradition remembers a woman who chose Christ over rank, took up leadership only reluctantly, and stayed faithful to the end. She is invoked against deafness and possession."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story beat 3 scene put the Alexandrian villa in 'the third century'. The legend places her youth under Commodus (about 185-192), which is the second century. Removed the century from the scene.",
+   "caption_hook stated the courtroom reversal as plain fact. Added 'Tradition says' so legend is not presented as history.",
+   "Story paragraph 8 says the Church has kept her memory for 'sixteen centuries'. No source supports a date that early (the earliest evidence is fifth and sixth century). Changed to 'well over a thousand years'.",
+   "Story paragraph 8 says she chose Christ over 'rank and comfort'. 'Comfort' is not in the sources. Removed it.",
+   "Spoken beats total about 129 words, within range. Hedging ('Tradition says', 'Tradition holds', 'According to the old Passion') is adequate, and the turn beat states the legend/history distinction. Map point on the Via Latina near the Aproniano cemetery is acceptable. 'Saint' and 'martyr' are correct."
+  ],
+  "confidence": 88,
+  "reviewer_note": "The YouTube title still states the monk/judge's-daughter tale without a hedge. Consider 'Tradition' wording if you want it consistent. Also check that the map pin (41.856, 12.536) sits near the Via Latina, close to the Aproniano catacombs."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1517,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1045,
+   "thinking": 774
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2210,
+   "cache_write": 10478,
+   "cache_read": 0,
+   "out": 9202,
+   "thinking": 5447
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4489,
+   "cache_write": 0,
+   "cache_read": 10478,
+   "out": 7280,
+   "thinking": 4188
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1470,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2416,
+   "thinking": 840
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Eugenia of Rome",
+   "url": "https://en.wikipedia.org/wiki/Eugenia_of_Rome"
+  },
+  {
+   "title": "Santi e Beati: Eugenia of Rome",
+   "url": "https://www.santiebeati.it/dettaglio/90625"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Eugenia of Rome",
+   "url": "https://www.heiligenlexikon.de/BiographienE/Eugenia_von_Rom.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 59.8,
+ "narrator": "elevenlabs",
+ "es": {
+  "name": "Santa Eugenia",
+  "display_name": "Santa Eugenia",
+  "region": "Roma, Italia",
+  "dates": "murió c. 258",
+  "hook": "Según la tradición, un monje compareció ante un tribunal acusado, y el juez era su padre.",
+  "summary": "Santa Eugenia de Roma es una mártir antigua y venerada, cuya leyenda narra la historia de la hija de un gobernador que vivió como monje y fue falsamente acusada ante su propio padre.",
+  "story": [
+   "Santa Eugenia es una de las primeras mártires romanas. Su fiesta se ha celebrado el 25 de diciembre en la Iglesia latina durante muchos siglos. El Martirologio Romano dice sencillamente que en Roma, en el cementerio de Apronciano en la Vía Latina, se recuerda a santa Eugenia, mártir. Casi todo lo demás que se nos transmite sobre ella procede de una leyenda.",
+   "Esa leyenda es una larga Pasión en latín, escrita en la antigüedad tardía, siglos después de su muerte. Se lee como una novela, llena de identidades ocultas, conversiones repentinas y reconocimientos familiares. Los estudiosos no la consideran un testimonio de lo que sucedió. Los historiadores de la propia Iglesia lo han afirmado durante siglos. César Baronio, por ejemplo, observó que no encaja con las listas de los obispos de Alejandría.",
+   "Según la tradición, Eugenia era hija de Felipe y Claudia, una familia romana de alto rango. Su padre fue enviado a gobernar en Alejandría, y ella creció allí. Recibió una buena educación y rechazó los matrimonios que su padre le propuso. Según el relato, leyó las cartas de san Pablo, y estas la condujeron a Cristo. Pidió ser bautizada.",
+   "Según la tradición, entró entonces en un monasterio de hombres, vestida como varón y con el nombre de Eugenio. Sus hermanos de comunidad la admiraban, y cuando murió el abad, la eligieron para sucederle. Al principio rehusó el honor. Un pasaje de la Escritura, abierto al azar, le hizo cambiar de opinión.",
+   "La parte siguiente de la historia es la más conocida. Una mujer que acudió al monasterio en busca de curación se enamoró del abad y fue rechazada. Entonces acusó al abad ante el gobernador. El gobernador era Felipe, quien no sabía que el acusado era su propia hija. Ante su tribunal, según la leyenda, Eugenia reveló quién era. Sus hermanos y su madre la abrazaron, y la familia quedó reunida.",
+   "Según la tradición, muchos años después regresó a Roma, en una época de persecución bajo los emperadores Valeriano y Galieno. Se narran milagros en el camino hacia su martirio: un ídolo que se deshacía en polvo y una piedra que no se hundía en el Tíber. También se dice que Cristo le anunció que moriría en la fiesta de su Natividad. Una fuente alemana afirma que fue decapitada, pero las fuentes discrepan en detalles como este. Incluso la fecha de su muerte, tradicionalmente hacia el 257 o el 258, no es segura.",
+   "Lo que puede afirmarse con seguridad es que la veneración de Eugenia es muy antigua. Se construyó una basílica sobre su tumba en la Vía Latina, y los papas la restauraron en el siglo VIII. Hoy no queda nada de ella. Aparece entre las vírgenes en los mosaicos del siglo VI de Sant'Apollinare Nuovo en Rávena. Avito de Vienne y Venancio Fortunato tuvieron noticia de ella. Su nombre no figura en la lista romana de mártires más antigua, que data del año 354, pero esa ausencia no demuestra que nunca existiera.",
+   "Sea como fuere, la Iglesia ha conservado su memoria durante más de mil años. La tradición recuerda a una mujer que eligió a Cristo antes que el rango, que asumió el liderazgo solo a regañadientes y que permaneció fiel hasta el final. Se la invoca contra la sordera y la posesión."
+  ],
+  "prayer": "Santa Eugenia, ruega por nosotros.",
+  "patronages": [
+   "sordera"
+  ],
+  "places": [
+   "Roma",
+   "Vía Latina",
+   "Alejandría"
+  ]
+ },
+ "books": [],
+ "caption": "Tradition says a monk stood accused in court, and the judge was her father.\n✝ A forgotten saint, every morning. Follow along.\n\nOn Christmas Day, the ancient feast of Saint Eugenia, meet a martyr the world forgot.\n\nSaint Eugenia · Feast day: December 25\nSaint Eugenia of Rome is a venerated early martyr, whose legend tells of a governor's daughter who lived as a monk and was falsely accused before her own father.\n\nSaint Eugenia, pray for us. 🕯\n\nSave this to pray with again next December 25.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainteugenia #rome",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/art.jpg"
+ },
+ "review_message_id": 544
+}
