@@ -1,8 +1,8 @@
 {
  "id": "2026-12-18",
  "date": "2026-12-18",
- "status": "approved",
- "updated": "2026-12-14T13:55:40+00:00",
+ "status": "published",
+ "updated": "2026-12-18T12:34:45+00:00",
  "saint": {
   "qid": "Q316600",
   "name": "Saint Winibald",
@@ -360,7 +360,8 @@
    "Wessex",
    "Turingia",
    "Roma"
-  ]
+  ],
+  "slug": "winibaldo"
  },
  "books": [],
  "caption": "He was never strong. He built a monastery anyway.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Winibald · Feast day: December 18\nSaint Winibald, an English-born monk often ill from childhood, helped carry the Gospel to Germany and became the first abbot of Heidenheim.\n\nSaint Winibald, pray for us. 🕯\n\nSave this to pray with again next December 18.\n\n—\nSources: Wikipedia · Santi e Beati\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintwinibald #heidenheim",
@@ -371,5 +372,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-18/art.jpg"
  },
- "review_message_id": 471
+ "review_message_id": 471,
+ "slug": "winibald",
+ "published": {
+  "media_id": "18103216739419247",
+  "permalink": "https://www.instagram.com/reel/DhFwglyodBx/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-18T07:30-05:00",
+ "facebook": {
+  "id": "2388906285219867",
+  "url": "https://www.facebook.com/reel/2388906285219867/",
+  "published_at": "2026-12-18T07:32-05:00"
+ },
+ "threads": {
+  "id": "17881285851635688",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhFwv5gs7fh",
+  "published_at": "2026-12-18T07:33-05:00"
+ },
+ "youtube": {
+  "id": "ziBAFGgdvME",
+  "url": "https://youtube.com/shorts/ziBAFGgdvME",
+  "privacy": "public",
+  "published_at": "2026-12-18T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7720621210471761934",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-18T07:34-05:00"
+ }
 }
