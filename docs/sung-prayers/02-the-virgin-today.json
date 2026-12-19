@@ -123,10 +123,10 @@
   "youtube": {
     "id": "Evh8c2Td6P8",
     "url": "https://youtu.be/Evh8c2Td6P8",
-    "privacy": "private",
+    "privacy": "public",
     "uploaded": "2026-11-03",
     "category": "10 (Music)",
-    "publish_at": "2026-12-24T07:30 America/New_York (YouTube scheduled)"
+    "publish_at": "2026-12-19 (released early by hand; feast-day promo stays Dec 24)"
   },
   "teaser": {
     "from": 206.5,

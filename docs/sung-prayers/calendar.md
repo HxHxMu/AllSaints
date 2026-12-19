@@ -12,6 +12,8 @@ Draft, 2026-11-03. Pieces come from [catalogue.md](catalogue.md) (numbers in **#
 | R − 7 days | Video rendered, uploaded **private** with `publish_at`; teaser rendered; both rows queued in `state/shares.json` |
 | R | YouTube goes public at 7:30; teaser + Facebook at 7:45 |
 
+**Changed 2026-12-19 (Luis):** on a small channel holding a video back gains nothing, so the YouTube video now goes public **about two weeks before R** (search interest builds before a feast and YouTube needs time to find its audience); the teaser, Story and Facebook post stay on R. Undated pieces (albums) go public as soon as they're ready. Current dates: 02 The Virgin Today and Blue Chant Vol. II public Dec 19 · 03 Dec 28 · 04 Jan 27 · 05 Mar 3 · 06 Mar 11 (all 7:30 AM ET).
+
 ## Core releases
 
 | # | Release (R) | Occasion | Piece | Saint | Translation work | Lyrics locked by | Music by |
