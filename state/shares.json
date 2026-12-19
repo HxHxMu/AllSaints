@@ -481,7 +481,8 @@
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/film.mp4",
   "status": "pending",
-  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok)."
+  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok).",
+  "playlist": "films"
  },
  {
   "id": "lots-marguerite-teaser-youtube",
@@ -634,7 +635,8 @@
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-marguerite-bourgeoys/film.mp4",
   "status": "pending",
-  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok)."
+  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok).",
+  "playlist": "films"
  },
  {
   "id": "lots-margaret-part1-instagram",
@@ -972,7 +974,8 @@
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-peter-damian/film.mp4",
   "status": "pending",
-  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok)."
+  "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok).",
+  "playlist": "films"
  },
  {
   "id": "lots-peter-film-facebook",
