@@ -350,7 +350,8 @@
   "posted": {
    "id": "l5Q3oW6g1M0"
   },
-  "posted_at": "2026-12-15T00:30+00:00"
+  "posted_at": "2026-12-15T00:30+00:00",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-part2-youtube",
@@ -372,7 +373,8 @@
   "posted": {
    "id": "2_MdEurzS9M"
   },
-  "posted_at": "2026-12-16T00:30+00:00"
+  "posted_at": "2026-12-16T00:30+00:00",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-part3-youtube",
@@ -394,7 +396,8 @@
   "posted": {
    "id": "_aMQSZNp0cg"
   },
-  "posted_at": "2026-12-17T00:30+00:00"
+  "posted_at": "2026-12-17T00:30+00:00",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-part4-youtube",
@@ -416,7 +419,8 @@
   "posted": {
    "id": "Dhf4uAymCGQ"
   },
-  "posted_at": "2026-12-18T00:30+00:00"
+  "posted_at": "2026-12-18T00:30+00:00",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-part5-youtube",
@@ -438,7 +442,8 @@
   "posted": {
    "id": "Hto0HyHo-Zw"
   },
-  "posted_at": "2026-12-19T00:30+00:00"
+  "posted_at": "2026-12-19T00:30+00:00",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-part6-youtube",
@@ -456,7 +461,8 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/part6.mp4",
-  "status": "pending"
+  "status": "pending",
+  "playlist": "john-of-god"
  },
  {
   "id": "lots-john-film-youtube",

@@ -1,6 +1,6 @@
 """YouTube channel Home tab shelves (channelSections). `python pipeline.py yt-home` lists them; `yt-home apply` rebuilds the layout."""
 import datetime as dt
-from common import log, http as session
+from common import BRAND, log, http as session
 from youtube import API, _access_token, _check_channel
 
 
@@ -50,7 +50,10 @@ def apply():
     token = _access_token()
     _check_channel(token)
     pls = {v: k for k, v in playlists(token).items()}
-    series, music = pls["Lives of the Saints · St. Margaret of Cortona"], pls["Gregorian Jazz & Sacred Chant"]
+    # the series that leads Home: brand.json youtube.home_series (a series_playlists key); its shelf replaces any earlier series
+    yt = BRAND["youtube"]
+    series, music = pls[yt["series_playlists"][yt["home_series"]]["title"]], pls["Gregorian Jazz & Sacred Chant"]
+    series_ids = {pls[c["title"]] for c in yt["series_playlists"].values() if c["title"] in pls}
     month = pls.get(f"Saints of {dt.date.today().strftime('%B')}")
     secs = list_sections(token)
 
@@ -59,7 +62,7 @@ def apply():
 
     def pl_of(s):
         return (s.get("contentDetails", {}).get("playlists") or [None])[0]
-    series_s = find(lambda s: s["snippet"]["type"] == "singleplaylist" and pl_of(s) == series)
+    series_s = find(lambda s: s["snippet"]["type"] == "singleplaylist" and pl_of(s) in series_ids)
     music_s = find(lambda s: s["snippet"]["type"] == "singleplaylist" and pl_of(s) == music)
     region_s = find(lambda s: s["snippet"]["type"] == "multipleplaylists")
     popular_s = find(lambda s: s["snippet"]["type"] == "popularuploads")
