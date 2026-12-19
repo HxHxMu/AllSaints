@@ -1,8 +1,8 @@
 {
  "id": "2026-12-19",
  "date": "2026-12-19",
- "status": "approved",
- "updated": "2026-12-14T13:54:15+00:00",
+ "status": "published",
+ "updated": "2026-12-19T12:34:23+00:00",
  "saint": {
   "qid": "Q1278739",
   "name": "Saint Samthann",
@@ -320,7 +320,8 @@
    "Urney",
    "Ballinalee",
    "Irlanda"
-  ]
+  ],
+  "slug": "samthann"
  },
  "books": [],
  "caption": "A becalmed ship, a hungry crew, and one old nun who would not scold.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Samthann · Feast day: December 19\nSaint Samthann, an eighth-century Irish abbess, is remembered for her mercy, including a tradition of calling the wind back for a ship's crew and then asking them to pray.\n\nMercy can answer a sharp word with a call to prayer. Saint Samthann, pray for us. 🕯\n\nHad you ever heard of St. Samthann before today?\n\n—\nSources: Wikipedia · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintsamthann #clonbroney",
@@ -331,5 +332,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-19/art.jpg"
  },
- "review_message_id": 480
+ "review_message_id": 480,
+ "slug": "samthann",
+ "published": {
+  "media_id": "18078565493668188",
+  "permalink": "https://www.instagram.com/reel/DhIVTHvve0v/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-19T07:30-05:00",
+ "facebook": {
+  "id": "1140046025497808",
+  "url": "https://www.facebook.com/reel/1140046025497808/",
+  "published_at": "2026-12-19T07:32-05:00"
+ },
+ "threads": {
+  "id": "17933124384186403",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhIVhARBpwI",
+  "published_at": "2026-12-19T07:33-05:00"
+ },
+ "youtube": {
+  "id": "uP5X8mwlo5o",
+  "url": "https://youtube.com/shorts/uP5X8mwlo5o",
+  "privacy": "public",
+  "published_at": "2026-12-19T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7720992241858414606",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-19T07:34-05:00"
+ }
 }
