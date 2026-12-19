@@ -1,0 +1,339 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "status": "review",
+ "updated": "2026-12-19T10:26:26+00:00",
+ "saint": {
+  "qid": "Q3092268",
+  "name": "Saint Nicodemus of Tismana",
+  "display_name": "St. Nicodemus of Tismana",
+  "dates": "c. 1320 – c. 1406",
+  "region": "Tismana, Romania",
+  "feast": "December 26",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q3092268",
+  "name": "Nicodemus of Tismana",
+  "links": 10,
+  "enwiki": "Nicodemus_of_Tismana",
+  "images": [
+   "Reverend%20Nicodemus%20Prilepsky%20and%20Tismanski.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Nicodemus of Tismana",
+  "birth": 1320,
+  "death": 1406,
+  "lon": 22.927,
+  "lat": 45.080572,
+  "selection_reason": "The only candidate, Nicodemus of Tismana, was glorified by the Serbian Orthodox Church in 1767 and the Romanian Orthodox Church in 1955, and I can't verify any canonization or liturgical cult in the Roman Martyrology or an Eastern Catholic calendar, so he is out of scope; the Nominis and Heiligenlexikon entries don't establish Catholic veneration.",
+  "catholic_veneration": "None verified: venerated as a saint only in the Orthodox Churches, not documented in the Roman Martyrology or an Eastern Catholic calendar.",
+  "major_feast": "the feast of Saint Stephen",
+  "feast_link": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Nicodemus of Tismana",
+   "display_name": "St. Nicodemus of Tismana",
+   "dates": "c. 1320 – c. 1406",
+   "region": "Tismana, Romania",
+   "feast": "December 26",
+   "martyr": false
+  },
+  "feast_line": "On the feast of Saint Stephen, remember also a quiet monk of the Danube: Nicodemus of Tismana, whom the world forgot.",
+  "portrait": "A monk in the black habit and hood of a Byzantine-Slavic monastic, with a long beard, standing and facing the viewer. He holds a small model of a monastery church in one hand and a closed Gospel book in the other. Behind him are the wooded hills of Oltenia and a simple stone monastery wall.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A prince offered him high office. The monk crossed the Danube instead.",
+    "visual": "art",
+    "scene": "A Serbian prince in fourteenth-century court robes and a jeweled cap extends a hand in offering. A monk in a black habit turns away from him toward a broad river and a far bank of green hills."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Nicodemus of Tismana, a fourteenth-century monk in Romania.",
+    "visual": "map",
+    "lat": 45.0475,
+    "lon": 22.9361,
+    "place": "Tismana · Romania"
+   },
+   {
+    "role": "story",
+    "text": "As a young man, he followed travelling monks to Mount Athos. There he prayed, studied, and worked with patience. His brothers there later chose him as abbot.",
+    "visual": "art",
+    "scene": "A young monk in a dark habit walks beside two older travelling monks along a rocky path toward a Byzantine-style monastery with stone walls and a domed church on the slopes of Mount Athos."
+   },
+   {
+    "role": "story",
+    "text": "Prince Lazar of Serbia wished to give him a high spiritual office. Nicodemus refused, and settled by the Danube.",
+    "visual": "art",
+    "scene": "A monk in a black habit kneels before a Serbian prince in medieval dress and gently declines a ceremonial staff held out to him. Behind them stands a stone hall with arched windows."
+   },
+   {
+    "role": "story",
+    "text": "Monks gathered around him, and a monastery rose. Then he crossed the river and built again, later founding Tismana, dedicated to the Virgin Mary.",
+    "visual": "art",
+    "scene": "Monks in black habits raise the stone walls of a church with wooden scaffolding in a forested Carpathian foothill valley. An abbot stands among them, pointing to the work, while the Danube shines in the distance."
+   },
+   {
+    "role": "turn",
+    "text": "He taught his monks the quiet way of prayer he had learned on Athos. In his last years, he copied the four Gospels by hand. Quiet faithfulness outlasts every title.",
+    "visual": "art",
+    "scene": "An elderly monk sits at a wooden desk in a plain stone cell lit by a small window and a candle, copying a large Gospel book with a quill. Shelves with a few manuscripts and a small icon of the Virgin hang on the wall."
+   },
+   {
+    "role": "close",
+    "text": "Saint Nicodemus, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Nicodemus": "Nick-oh-DEE-mus",
+   "Tismana": "TEES-mah-nah",
+   "Athos": "AT-hoss"
+  },
+  "caption_hook": "He turned down a high office, and built monasteries instead.",
+  "summary": "Saint Nicodemus of Tismana, a fourteenth-century monk, refused high office, crossed the Danube, and founded monasteries in Romania.",
+  "youtube_title": "St. Nicodemus of Tismana: The Monk Who Refused High Office",
+  "hashtags": [
+   "#saintnicodemusoftismana",
+   "#tismana",
+   "#romania",
+   "#mountathos",
+   "#danube",
+   "#hesychasm",
+   "#monk",
+   "#serbia",
+   "#orthodoxsaints",
+   "#lesserknownsaints",
+   "#saintoftheday",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Nicodemus? Send them their saint.",
+  "claims": [
+   {
+    "claim": "He was born most probably in Prilep, c. 1320, and died at Tismana on 26 December 1406.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Sources dispute his ethnic origin (Greek-Serbian, Serbian, Aromanian), and several sources say he was related to Prince Lazar of Serbia.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "As a youth he met travelling monks from Hilandar and went with them to Mount Athos, where he studied and labored patiently.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "After the death of the abbot of Hilandar, the monks chose him as his successor.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He became a monk at Hilandar in 1335, was ordained deacon in 1341 and priest in 1343, and lived as a hermit on Athos practicing hesychastic inner prayer.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "As abbot he opened Hilandar to monks from Greece, Bulgaria and Romania.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Prince Lazar wanted to appoint him to a high spiritual function; he refused and settled near Kladovo on the Danube.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Nominis says he refused to become patriarch of the Serbian Church and fled to Romania, where he founded many monasteries.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Monks gathered around him at Manastirica, where they founded a monastery of the Holy Trinity, and he introduced the hesychast way of life he had learned on the Holy Mountain.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He crossed the Danube, settled in northern Oltenia and built Vodice Monastery, dedicated to Anthony the Great.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1375 he took part in a diplomatic and ecclesiastical mission to Constantinople led by Isaija the Monk.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "After returning from Constantinople he built Tismana Monastery, dedicated to the Most Holy Virgin.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Frescoes made by Nicodemus can still be seen at Tismana.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He copied the four Gospels in Church Slavonic in 1405 at Prislop Monastery.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He rebuilt Visina and Prislop monasteries and corresponded with Patriarch Euthymius of Tarnovo about defending the faith against the Bogomil heresy.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Prince Mircea the Old called him 'my prayerful father Nicodemus'.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was buried in the narthex of the church at Tismana; his relics were later hidden because of hostilities, and only his right forefinger and lead pectoral cross remained.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He was glorified as a saint by the Eastern Orthodox Church in 1767 and by the Romanian Orthodox Church in 1955; his Orthodox commemoration is 26 December.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Nominis lists him as Saint Nicodème de Tismana with a local feast on 26 December, and says his tomb at Tismana is a much-visited place of pilgrimage.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Tismana",
+   "Mount Athos",
+   "Prilep",
+   "Romania",
+   "Serbia"
+  ],
+  "story": [
+   "Nicodemus of Tismana, known in Serbian as Nikodim, was born around 1320, most probably in Prilep, in what is now North Macedonia. It was then part of the Byzantine Empire. Writers still disagree about his family. One account gives him a Greek father from Kastoria and a Serbian mother. Others call him Serbian, and some call him Aromanian. Several sources agree that he was related to Prince Lazar of Serbia.",
+   "While still young, he met travelling monks from the Serbian monastery of Hilandar and went with them to Mount Athos. There, according to the sources, he studied and labored with patience. One German reference gives the details: he became a monk at Hilandar in 1335, a deacon in 1341 and a priest in 1343. He then spent years as a hermit on the Holy Mountain, practicing the inner prayer of the hesychast tradition. When the abbot of Hilandar died, the monks chose Nicodemus to succeed him. He opened the monastery to monks from Greece, Bulgaria and Romania.",
+   "His holiness drew the notice of princes. Prince Lazar wished to appoint him to a high spiritual office. The French Catholic directory Nominis says it was the leadership of the Serbian Church. Nicodemus refused. He went east to the Danube, near the town of Kladovo. Monks soon gathered around him, and together they founded the monastery of the Holy Trinity at Manastirica. There he introduced the quiet, prayerful life he had learned on Athos.",
+   "Then he crossed the Danube into what is now Romania. He settled in northern Oltenia and built Vodice Monastery, dedicated to Anthony the Great, the father of monasticism. Sources differ on exact dates and patrons for these foundations, so only the broad outline is certain. In 1375, Prince Lazar sent a mission to Constantinople to resolve a dispute between the Serbian Church and the Patriarchate. Nicodemus travelled with it, under Isaija the Monk. On his return he built Tismana Monastery, dedicated to the Most Holy Virgin. Frescoes painted by Nicodemus are said to survive there still. Nominis adds that the monasteries he founded later became strongholds of the Christian faith during the troubles of the age.",
+   "The princes of the region came to rely on him. Rulers such as Radu I, Dan I and Mircea I of Wallachia supported Tismana. Mircea called him \"my prayerful father Nicodemus.\" The same source says King Sigismund of Hungary, who had Nicodemus as his confessor, was impressed by his gift of working miracles. Nicodemus also rebuilt the monasteries of Visina and Prislop. He wrote to Patriarch Euthymius of Tarnovo about defending the faith against the Bogomil heresy.",
+   "Between 1399 and 1405 he withdrew to Prislop Monastery in Transylvania. There, in 1405, he copied the four Gospels by hand in Church Slavonic. He returned to Wallachia in 1406 and died at Tismana on 26 December of that year. Nominis gives 1404 instead. He was buried in the narthex of the monastery church. Because of the hostilities of the time, his relics were later hidden in a place no one now knows. Only the forefinger of his right hand and his lead pectoral cross remained at Tismana.",
+   "Nicodemus is a saint of the Orthodox Churches. He was glorified in 1767 by the Eastern Orthodox Church and again in 1955 by the Romanian Orthodox Church. He is remembered on 26 December, the same day as Saint Stephen. The Catholic Church in France lists him in its directory of saints, with a local feast on that day. The grave at Tismana is still a place of pilgrimage. A monk who refused honors left behind churches, a hand-copied Gospel, and a tomb at Tismana where pilgrims still come."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Beat 'story' 3 ran the Danube crossing straight into 'founding Tismana', which skips Vodice and the 1375 Constantinople mission. Sources say Tismana was built after his return from Constantinople. Fixed by adding 'later', which keeps the word count.",
+   "Story paragraph 1 says Prilep was 'a land where Greek, Serbian and Slavic Christians lived close together'. No source says this, and 'Serbian and Slavic' is redundant. Replaced with the sourced fact that it was then part of the Byzantine Empire.",
+   "Story final paragraph says 'a monastery where prayer goes on'. No source says the monastery is active today. Replaced with the sourced fact that the tomb is still a place of pilgrimage.",
+   "Checked and fine: the hook, the 'who' line and the turn are supported. The Nominis patriarch claim is attributed to Nominis. The conflicting death years (1406 vs 1404) are both shown. The map coordinates fit Tismana. Spoken length is about 127 words. No martyrdom or legend is presented as fact."
+  ],
+  "confidence": 85,
+  "reviewer_note": "He is an Orthodox saint, glorified 1767 and 1955. The only Catholic source is Nominis, which lists him as Saint with a local feast on 26 December. Confirm you are comfortable using 'Saint' on that basis. Sources conflict on his death year (1406 vs 1404) and on the dates of his foundations."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 1291,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 465,
+   "thinking": 230
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2166,
+   "cache_write": 5705,
+   "cache_read": 0,
+   "out": 10784,
+   "thinking": 6705
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4804,
+   "cache_write": 0,
+   "cache_read": 5705,
+   "out": 7626,
+   "thinking": 4097
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1778,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2802,
+   "thinking": 853
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Nicodemus of Tismana",
+   "url": "https://en.wikipedia.org/wiki/Nicodemus_of_Tismana"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Nicodemus of Tismana",
+   "url": "https://nominis.cef.fr/contenus/saint/316/Saint-Nicodeme-de-Tismana.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Nicodemus of Tismana",
+   "url": "https://www.heiligenlexikon.de/BiographienN/Nikodemos_von_Tismana.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.3,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Nicodemo de Tismana",
+  "display_name": "San Nicodemo",
+  "region": "Tismana, Rumanía",
+  "dates": "c. 1320 – c. 1406",
+  "hook": "Rechazó un alto cargo y, en cambio, fundó monasterios.",
+  "summary": "San Nicodemo de Tismana, monje del siglo XIV, rechazó un alto cargo, cruzó el Danubio y fundó monasterios en Rumanía.",
+  "story": [
+   "Nicodemo de Tismana, conocido en serbio como Nikodim, nació hacia 1320, muy probablemente en Prilep, en lo que hoy es Macedonia del Norte. Entonces formaba parte del Imperio bizantino. Los autores aún no se ponen de acuerdo sobre su familia. Según una versión, su padre era griego, de Kastoria, y su madre serbia. Otros lo llaman serbio, y algunos, aromuno. Varias fuentes coinciden en que estaba emparentado con el príncipe Lázaro de Serbia.",
+   "Siendo todavía joven, conoció a monjes itinerantes del monasterio serbio de Hilandar y los acompañó hasta el Monte Athos. Allí, según las fuentes, estudió y trabajó con paciencia. Una referencia alemana ofrece los detalles: se hizo monje en Hilandar en 1335, diácono en 1341 y sacerdote en 1343. Después pasó años como ermitaño en el Monte Santo, practicando la oración interior de la tradición hesicasta. Cuando murió el abad de Hilandar, los monjes eligieron a Nicodemo para sucederle. Abrió el monasterio a monjes de Grecia, Bulgaria y Rumanía.",
+   "Su santidad llamó la atención de los príncipes. El príncipe Lázaro quiso nombrarlo para un alto cargo espiritual. El directorio católico francés Nominis afirma que se trataba de la dirección de la Iglesia serbia. Nicodemo lo rechazó. Se dirigió hacia el este, al Danubio, cerca de la ciudad de Kladovo. Pronto se reunieron monjes a su alrededor, y juntos fundaron el monasterio de la Santísima Trinidad en Manastirica. Allí introdujo la vida tranquila y orante que había aprendido en el Athos.",
+   "Luego cruzó el Danubio hacia lo que hoy es Rumanía. Se estableció en el norte de Oltenia y construyó el monasterio de Vodița, dedicado a san Antonio Abad, padre del monacato. Las fuentes difieren en las fechas exactas y en los patronos de estas fundaciones, así que solo el esquema general es seguro. En 1375, el príncipe Lázaro envió una misión a Constantinopla para resolver una disputa entre la Iglesia serbia y el Patriarcado. Nicodemo viajó con ella, bajo la dirección de Isaías el Monje. A su regreso construyó el monasterio de Tismana, dedicado a la Santísima Virgen. Se dice que todavía se conservan allí frescos pintados por Nicodemo. Nominis añade que los monasterios que fundó se convirtieron más tarde en baluartes de la fe cristiana durante las turbulencias de la época.",
+   "Los príncipes de la región llegaron a depender de él. Gobernantes como Radu I, Dan I y Mircea I de Valaquia apoyaron Tismana. Mircea lo llamaba «mi padre orante Nicodemo». La misma fuente dice que el rey Segismundo de Hungría, que tenía a Nicodemo como confesor, quedó impresionado por su don para obrar milagros. Nicodemo también reconstruyó los monasterios de Vișina y Prislop. Escribió al patriarca Eutimio de Tărnovo sobre la defensa de la fe frente a la herejía bogomila.",
+   "Entre 1399 y 1405 se retiró al monasterio de Prislop, en Transilvania. Allí, en 1405, copió a mano los cuatro Evangelios en eslavo eclesiástico. Regresó a Valaquia en 1406 y murió en Tismana el 26 de diciembre de ese mismo año. Nominis da 1404 en su lugar. Fue enterrado en el nártex de la iglesia del monasterio. Debido a las hostilidades de la época, sus reliquias fueron escondidas más tarde en un lugar que hoy nadie conoce. Solo se conservaron en Tismana el dedo índice de su mano derecha y su cruz pectoral de plomo.",
+   "Nicodemo es un santo de las Iglesias ortodoxas. Fue glorificado en 1767 por la Iglesia ortodoxa oriental y de nuevo en 1955 por la Iglesia ortodoxa rumana. Se le recuerda el 26 de diciembre, el mismo día que san Esteban. La Iglesia católica en Francia lo incluye en su directorio de santos, con una fiesta local en esa fecha. La tumba de Tismana sigue siendo un lugar de peregrinación. Un monje que rechazó honores dejó tras de sí iglesias, un Evangelio copiado a mano y una tumba en Tismana a la que los peregrinos siguen acudiendo."
+  ],
+  "prayer": "San Nicodemo, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Tismana",
+   "Monte Athos",
+   "Prilep",
+   "Rumanía",
+   "Serbia"
+  ]
+ },
+ "books": [
+  {
+   "title": "Akathist to Saint Nicodemus of Tismana",
+   "author": "Nun Christina",
+   "isbn": "9781471617775",
+   "year": 2022
+  }
+ ],
+ "caption": "He turned down a high office, and built monasteries instead.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint Stephen, remember also a quiet monk of the Danube: Nicodemus of Tismana, whom the world forgot.\n\nSaint Nicodemus of Tismana · Feast day: December 26\nSaint Nicodemus of Tismana, a fourteenth-century monk, refused high office, crossed the Danube, and founded monasteries in Romania.\n\nSaint Nicodemus, pray for us. 🕯\n\nHad you ever heard of St. Nicodemus of Tismana before today?\n\n—\nSources: Wikipedia · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintnicodemusoftismana #romania",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-26/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-26/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-26/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-26/art.jpg"
+ },
+ "review_message_id": 562
+}
