@@ -1,8 +1,8 @@
 {
  "id": "2026-12-20",
  "date": "2026-12-20",
- "status": "approved",
- "updated": "2026-12-14T13:53:09+00:00",
+ "status": "published",
+ "updated": "2026-12-20T12:34:49+00:00",
  "saint": {
   "qid": "Q4013502",
   "name": "Saint Vincenzo Romano",
@@ -352,7 +352,8 @@
    "Torre del Greco",
    "Nápoles",
    "monte Vesubio"
-  ]
+  ],
+  "slug": "vicente-romano"
  },
  "books": [],
  "caption": "A priest who turned a ruined town's heaviest labor into a Sunday song.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Vincenzo Romano · Feast day: December 20\nAfter Vesuvius nearly destroyed Torre del Greco in 1794, Saint Vincenzo Romano led its rebuilding, then spent thirty years as a pastor of the poor, the young and the coral fishermen.\n\nSaint Vincenzo Romano, pray for us. 🕯\n\nHad you ever heard of St. Vincenzo Romano before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France)\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintvincenzoromano #torredelgreco",
@@ -363,5 +364,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-20/art.jpg"
  },
- "review_message_id": 490
+ "review_message_id": 490,
+ "slug": "vincenzo-romano",
+ "published": {
+  "media_id": "18031967777698354",
+  "permalink": "https://www.instagram.com/reel/DhK6K9ShVUI/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-20T07:30-05:00",
+ "facebook": {
+  "id": "1876142053499344",
+  "url": "https://www.facebook.com/reel/1876142053499344/",
+  "published_at": "2026-12-20T07:33-05:00"
+ },
+ "threads": {
+  "id": "18011250746791526",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhK6YBLNtZC",
+  "published_at": "2026-12-20T07:34-05:00"
+ },
+ "youtube": {
+  "id": "_4kAMely2fQ",
+  "url": "https://youtube.com/shorts/_4kAMely2fQ",
+  "privacy": "public",
+  "published_at": "2026-12-20T07:34-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7721363450500515854",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-20T07:34-05:00"
+ }
 }
