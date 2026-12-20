@@ -105,13 +105,15 @@ def fix_links(eps, dry=False):
 def set_title(ep):
     """Re-set an uploaded Short's title from build_title (e.g. after a title fix); the rest of the snippet is kept."""
     vid = (ep.get("youtube") or {}).get("id")
-    if not vid:
-        return False
+    return bool(vid) and set_video_title(vid, build_title(ep))
+
+
+def set_video_title(vid, new):
+    """Re-set any channel video's title; the rest of the snippet is kept."""
     token = _access_token()
     _check_channel(token)
     r = session.get(f"{API}/videos", params={"part": "snippet", "id": vid}, headers={"Authorization": f"Bearer {token}"}, timeout=30)
     sn = r.json()["items"][0]["snippet"]
-    new = build_title(ep)
     if sn["title"] == new:
         log(f"YouTube: {vid} title already right")
         return False

@@ -71,6 +71,9 @@ def main():
     sub.add_parser("yt-links-check", help="list Shorts whose description lacks the saint-page link; changes nothing")
     yr = sub.add_parser("yt-retitle", help="re-set the title of uploaded Shorts from the current build_title (fixes)")
     yr.add_argument("episodes", nargs="+")
+    yt_t = sub.add_parser("yt-set-title", help="set any channel video's title: yt-set-title <video_id> <title words…>")
+    yt_t.add_argument("video_id")
+    yt_t.add_argument("title", nargs="+")
     ga = sub.add_parser("gsc-auth", help="one-time: Search Console access for the dashboard (pick Luis's own Google account)")
     ga.add_argument("client_secret")
     mp = sub.add_parser("metrics", help="collect the dashboard's numbers and send them to allholysaints.com/dash/")
@@ -215,6 +218,9 @@ def main():
         import youtube
         for ep_id in a.episodes:
             youtube.set_title(load_episode(ep_id))
+    elif a.cmd == "yt-set-title":
+        import youtube
+        youtube.set_video_title(a.video_id, " ".join(a.title))
     elif a.cmd == "post":
         cmd_post(a.post_id)
     elif a.cmd == "refresh-token":
