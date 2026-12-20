@@ -54,6 +54,7 @@ poll (every 10 min): telegram.process_updates → publish_due
 
 ## Captions
 Instagram: 5 hashtags max (`#AllHolySaints` + `caption.hashtags_base` + 2 saint tags) and one rotating CTA (`caption.ctas` + the script's `share_cta`). CTAs live in captions/descriptions only, never in the narration. Links aren't clickable in IG captions; the Ko-fi link is in the bio.
+Facebook Reels get their own short caption (`build_fb_caption`: hook, name, prayer, AI label, saint page link, 3 hashtags, ≤400 chars, Facebook's caption-quality check); it falls back to the IG caption if building fails.
 
 ## Details (read when relevant)
 | Topic | Doc |

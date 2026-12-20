@@ -57,3 +57,17 @@ def build_caption(ep):
     credits = "; ".join(dict.fromkeys(ep.get("art_credits", [])))
     cap = f"{body}\n\n{pick_cta(ep)}\n\n—\nSources: {srcs}\nArt: {credits or 'public domain'}\n\n{' '.join(tags)}"
     return cap[:2150]
+
+
+def build_fb_caption(ep, page_url=None):
+    """Facebook Reel caption: Facebook's quality check wants 10–400 characters and under 6 hashtags, so the Page gets
+    the hook, name, prayer, AI label and a link to the sources (the saint's site page) instead of the full Instagram text."""
+    s = ep["script"]
+    saint = s["saint"]
+    prayer = next((b["text"] for b in s["beats"] if b["role"] == "close"), f"{saint['name']}, pray for us.")
+    hook = (ep.get("caption_hook_override") or s.get("caption_hook", "")).strip().split("\n")[0]
+    feast = f" · Feast day: {saint['feast']}" if saint.get("feast") else ""
+    link = f"Story and sources: {page_url}" if page_url else "Sources at allholysaints.com"
+    tags = " ".join([CAP["hashtag_brand"]] + CAP["hashtags_base"])
+    cap = f"{hook}\n{saint['name']}{feast}\n\n{prayer} 🕯\n\nArt: AI-generated · {link}\n\n{tags}".strip()
+    return cap if len(cap) <= 400 else f"{saint['name']}{feast}\n\n{prayer} 🕯\n\nArt: AI-generated · {link}\n\n{tags}"

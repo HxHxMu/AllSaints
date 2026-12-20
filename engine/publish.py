@@ -129,8 +129,15 @@ def publish_facebook(ep, video=None):
     import facebook, storage
     if not facebook.configured():
         return
+    from captions import build_fb_caption
+    from yt_meta import page_url
+    try:
+        cap = build_fb_caption(ep, page_url(ep))
+    except Exception as e:  # never let the short caption block the post
+        log("Facebook caption fell back to the Instagram one:", str(e)[:160])
+        cap = ep["caption"]
     res = publish_once(ep, "facebook", "Facebook post", lambda: facebook.publish_reel(
-        ep["caption"], video_url=storage.resolve_direct(ep["assets"]["video.mp4"]), video_path=video,
+        cap, video_url=storage.resolve_direct(ep["assets"]["video.mp4"]), video_path=video,
         cover_url=storage.resolve_direct(ep["assets"]["cover.jpg"]) if ep["assets"].get("cover.jpg") else None))
     if res:
         _notify(f"📘 On Facebook: {ep['saint']['display_name']}\n{res['url']}")
