@@ -16,7 +16,8 @@ Built 2026-11-29 (all under `work/blue-chant/vol2/`, gitignored; rebuild with th
 
 ## YouTube draft
 
-**Title:** Blue Chant, Volume II · Hymns of the Saints · Gregorian chant played as jazz (full album, twice)
+**Title (live, set 2026-12-19, video `zU_5PdGzlJw`):** Blue Chant II · 2 Hours of Gregorian Jazz Hymns of the Saints for Prayer, Study and the Quiet Hours
+(Same pattern as Vol. I. Was "…Gregorian chant played as jazz", which overstated it: the melodies are new, not the chant.)
 
 **Description:**
 > Ten Latin hymns written by saints, sung to new melodies over a Gregorian-jazz band. The album plays twice, so you can leave it on.
