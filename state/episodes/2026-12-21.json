@@ -1,8 +1,8 @@
 {
  "id": "2026-12-21",
  "date": "2026-12-21",
- "status": "approved",
- "updated": "2026-12-14T13:51:58+00:00",
+ "status": "published",
+ "updated": "2026-12-21T12:34:01+00:00",
  "saint": {
   "qid": "Q44624",
   "name": "Saint Peter Canisius",
@@ -377,7 +377,8 @@
    "Friburgo",
    "Nimega",
    "Viena"
-  ]
+  ],
+  "slug": "pedro-canisio"
  },
  "books": [
   {
@@ -401,5 +402,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-21/art.jpg"
  },
- "review_message_id": 501
+ "review_message_id": 501,
+ "slug": "peter-canisius",
+ "published": {
+  "media_id": "17975529276196987",
+  "permalink": "https://www.instagram.com/reel/DhNe4jihVzL/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-21T07:30-05:00",
+ "facebook": {
+  "id": "1228514942935268",
+  "url": "https://www.facebook.com/reel/1228514942935268/",
+  "published_at": "2026-12-21T07:32-05:00"
+ },
+ "threads": {
+  "id": "18159357871538103",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhNfFAABqfQ",
+  "published_at": "2026-12-21T07:33-05:00"
+ },
+ "youtube": {
+  "id": "Z7euQjairnA",
+  "url": "https://youtube.com/shorts/Z7euQjairnA",
+  "privacy": "public",
+  "published_at": "2026-12-21T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7721734352509372429",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-21T07:34-05:00"
+ }
 }
