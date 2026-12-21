@@ -76,7 +76,9 @@ const line = (s: (typeof rows)[number]) => s.hook.length > 90 ? s.hook.slice(0, 
     for (const m of document.querySelectorAll<HTMLElement>("[data-month]")) {
       let any = false;
       for (const li of m.querySelectorAll<HTMLElement>("li")) {
-        const hit = !q || li.dataset.text!.normalize("NFD").replace(/[̀-ͯ]/g, "").includes(q);
+        // every word must appear somewhere (name, place, patronage, story): "sailors naples" narrows, not empties
+        const text = li.dataset.text!.normalize("NFD").replace(/[̀-ͯ]/g, "");
+        const hit = !q || q.split(/\s+/).every((w) => text.includes(w));
         li.hidden = !hit;
         any ||= hit;
         shown += hit ? 1 : 0;
