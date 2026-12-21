@@ -273,8 +273,12 @@ function render(all: Any) {
   if (!S) { $("search-tiles").innerHTML = `<p class="empty">Search Console isn't connected yet.</p>`; }
   else {
     const clicks = S.daily.reduce((a: number, d: Any) => a + d.clicks, 0), imp = S.daily.reduce((a: number, d: Any) => a + d.impressions, 0);
+    const placed = (S.page || []).filter((p: Any) => p.position != null);
+    const placedImp = placed.reduce((a: number, p: Any) => a + p.impressions, 0);
+    const avgPos = placedImp ? placed.reduce((a: number, p: Any) => a + p.position * p.impressions, 0) / placedImp : null;
     $("search-tiles").innerHTML = tile(num(clicks), "Google clicks, 28 days") + tile(num(imp), "times shown in Google results")
-      + tile(imp ? `${((100 * clicks) / imp).toFixed(1)}%` : "—", "click-through rate");
+      + tile(imp ? `${((100 * clicks) / imp).toFixed(1)}%` : "—", "click-through rate")
+      + (avgPos ? tile(`#${avgPos.toFixed(0)}`, "average place of the pages below, when shown") : "");
     if (S.daily.length) {
       $("gsc-fig").hidden = false; $("gsc-imp-fig").hidden = false;
       bars($("gsc-clicks"), S.daily.map((d: Any) => ({ label: short(d.date), value: d.clicks, tip: `${short(d.date)}: ${num(d.clicks)} clicks` })));
@@ -295,9 +299,10 @@ function render(all: Any) {
         + (ytEs != null ? tile(`${ytEs}%`, "of YouTube views from Spanish-speaking countries", ytEs / 100) : "");
     }
     const path = (u: string) => { try { return decodeURI(new URL(u).pathname); } catch { return u; } };
-    $("search-lists").innerHTML = rank("What people searched · clicks · shown", S.query.map((q: Any) => ({ k: q.key, v: `${num(q.clicks)} · ${num(q.impressions)}` })))
-      + rank("Pages found · clicks · shown", S.page.map((q: Any) => ({ k: path(q.key), v: `${num(q.clicks)} · ${num(q.impressions)}` })))
-      + rank("Countries · clicks · shown", S.country.map((q: Any) => ({ k: q.key.toUpperCase(), v: `${num(q.clicks)} · ${num(q.impressions)}` })));
+    const pos = (q: Any) => (q.position == null ? "" : ` · #${q.position}`);
+    $("search-lists").innerHTML = rank("What people searched · clicks · shown · place", S.query.map((q: Any) => ({ k: q.key, v: `${num(q.clicks)} · ${num(q.impressions)}${pos(q)}` })))
+      + rank("Pages found · clicks · shown · place", S.page.map((q: Any) => ({ k: path(q.key), v: `${num(q.clicks)} · ${num(q.impressions)}${pos(q)}` })))
+      + rank("Countries · clicks · shown · place", S.country.map((q: Any) => ({ k: q.key.toUpperCase(), v: `${num(q.clicks)} · ${num(q.impressions)}${pos(q)}` })));
   }
 
   // 4. support
