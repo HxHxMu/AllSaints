@@ -179,7 +179,7 @@ def post_photos(message, paths):
 
 def authorize():
     """One-time local setup: trades a short-lived user token (Graph API Explorer, with pages_show_list,
-    pages_read_engagement, pages_manage_posts) for a never-expiring Page token, then stores FB_PAGE_ID and
+    pages_read_engagement, pages_manage_posts, read_insights for the dashboard's Reel plays) for a never-expiring Page token, then stores FB_PAGE_ID and
     FB_PAGE_TOKEN in .env and (if `gh` is installed) as GitHub secrets in the Production environment.
     Everything is typed at hidden prompts; nothing is printed."""
     app_id = env("FB_APP_ID", APP_ID)
@@ -192,7 +192,7 @@ def authorize():
     pages = _check(http.get(f"{GRAPH}/me/accounts", params={"fields": "id,name,access_token", "access_token": long_user},
                             timeout=30), "page list").get("data", [])
     if not pages:
-        raise SystemExit("No Pages on this token: in Graph API Explorer, tick your Page when Facebook asks, and the three permissions.")
+        raise SystemExit("No Pages on this token: in Graph API Explorer, tick your Page when Facebook asks, and the four permissions.")
     for i, p in enumerate(pages, 1):
         print(f"{i}. {p['name']}")
     p = pages[int(input("Which Page? ").strip() or 1) - 1] if len(pages) > 1 else pages[0]
