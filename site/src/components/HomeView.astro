@@ -1,7 +1,8 @@
 ---
+import DayNumeral from "./DayNumeral.astro";
 import Base from "../layouts/Base.astro";
 import Poster from "./Poster.astro";
-import { latest, neighbors, manuscriptDate, minutes, shareCard, type Lang } from "../lib/episodes";
+import { latest, neighbors, plainDate, minutes, shareCard, type Lang } from "../lib/episodes";
 import { paths, t } from "../lib/i18n";
 
 interface Props { lang: Lang }
@@ -16,7 +17,7 @@ const alt = lang === "en" ? paths.es.home : paths.en.home;
     <article class="today">
       <div class="art"><Poster saint={today} eager lang={lang} /></div>
       <div class="info wrap rise">
-        <p class="numeral date"><time datetime={today.date}>{manuscriptDate(today.date, lang)}</time></p>
+        <p class="numeral date"><time datetime={today.date}><DayNumeral iso={today.date} lang={lang} /> · {plainDate(today.date, lang)}</time></p>
         <h1 class="name"><a href={P.saint(today.slug)}>{today.name}</a></h1>
         <p class="devotional hook">{today.hook}</p>
         {today.youtubeId

@@ -1,4 +1,5 @@
 ---
+import DayNumeral from "./DayNumeral.astro";
 import Base from "../layouts/Base.astro";
 import Poster from "./Poster.astro";
 import EmailBand from "./EmailBand.astro";
@@ -57,7 +58,7 @@ const jsonld = {
     <div class="art"><Poster saint={saint} eager height="page" lang={lang} /></div>
     <div class="text wrap">
       <header class="head rise">
-        <p class="numeral date"><time datetime={saint.date}>{manuscriptDate(saint.date, lang)}</time></p>
+        <p class="numeral date"><time datetime={saint.date}><DayNumeral iso={saint.date} lang={lang} /> · {feast}</time></p>
         <h1 class="name">{saint.name}</h1>
         <p class="meta muted">
           {saint.dates && <span class="numeral plain">{saint.dates}</span>}

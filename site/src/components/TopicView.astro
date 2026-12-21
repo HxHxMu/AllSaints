@@ -1,4 +1,5 @@
 ---
+import DayNumeral from "./DayNumeral.astro";
 // One patronage or place: its saints as litany rows (date, name, hook), newest first.
 // With one saint the page is thin: noindex (and out of the sitemap, astro.config.mjs) until a second joins.
 import Base from "../layouts/Base.astro";
@@ -22,7 +23,7 @@ const day = (iso: string) => lang === "es" ? `${Number(iso.slice(8, 10))} de ${m
       {rows.map((s) => (
         <li>
           <a href={P.saint(s.slug)}>
-            <span class="numeral d">{roman(Number(s.date.slice(8, 10)))}</span>
+            <DayNumeral iso={s.date} lang={lang} class="d" />
             <span class="n">{s.display}<span class="l devotional">{line(s.hook)}</span><span class="f label">{T.feast}: {day(s.date)}</span></span>
           </a>
         </li>

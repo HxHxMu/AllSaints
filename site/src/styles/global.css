@@ -89,3 +89,11 @@ main:focus { outline: none; }
   @view-transition { navigation: none; }
 }
 .rubric .numeral { color: inherit; }
+
+/* DayNumeral: XX ⇄ 20 crossfade, stacked in one grid cell so the width never jumps */
+.dn { display: inline-grid; justify-items: inherit; }
+.dn > .r, .dn > .a { grid-area: 1 / 1; transition: opacity 160ms ease; }
+.dn > .a { opacity: 0; user-select: none; }
+a:hover .dn > .r, a:focus-visible .dn > .r, .dn:hover > .r { opacity: 0; }
+a:hover .dn > .a, a:focus-visible .dn > .a, .dn:hover > .a { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .dn > .r, .dn > .a { transition: none; } }

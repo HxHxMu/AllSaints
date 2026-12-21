@@ -38,6 +38,8 @@ const MONTHS = {
   es: ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
 };
 export const monthName = (iso: string, lang: Lang = "en") => MONTHS[lang][Number(iso.slice(5, 7)) - 1];
+// "December 20" / "20 de diciembre": the plain date beside the numeral (phones have no hover)
+export const plainDate = (iso: string, lang: Lang = "en") => lang === "es" ? `${Number(iso.slice(8, 10))} de ${monthName(iso, lang)}` : `${monthName(iso, lang)} ${Number(iso.slice(8, 10))}`;
 export const manuscriptDate = (iso: string, lang: Lang = "en") => `${roman(Number(iso.slice(8, 10)))} · ${monthName(iso, lang)}`;
 // the saint's 1200×630 link-preview card (scripts/share-cards.mjs); the Spanish edition has its own
 export const shareCard = (s: Saint, lang: Lang) => `/og/${s.id}${lang === "es" && s.es ? "-es" : ""}.jpg`;

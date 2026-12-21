@@ -170,6 +170,7 @@ Nearly square: rubrics 3px, inputs 0px (an underline only), play button round. N
 - Do make every action a rubric and nothing else red.
 - Do put the prayer before any support, book or email request.
 - Do use real numerals in Junicode for dates and durations.
+- Day numerals are `DayNumeral`: XX crossfades to 20 on hover or keyboard focus (same font, color and cell), screen readers hear "December 20", and the saint and home pages print the plain date beside it ("XX · December 20") because phones have no hover.
 - Do test every page at 390×844 with the main action above the fold.
 - Don't add a sans-serif, a card, a chip or a badge.
 - Don't use martyr red as text on soot, or gilt as a background behind text.
@@ -196,3 +197,4 @@ Nearly square: rubrics 3px, inputs 0px (an underline only), play button round. N
 | 2026-11-02 | The library (/library/): every recommended book on one page, by theme (Lives of the saints · The early Church and the desert · Saints of the world · On a single saint), same cover shelf as "Go deeper", with up to 3 saint links under each book. Linked from the footer and "Go deeper" | Luis: one page with all the titles. Browsing by theme, not search, while the shelf is small (add a filter past ~40 books). No book counter (silence rule). English only; the shelf markup is shared (`BookShelf.astro`) |
 | 2026-11-06 | Footer: site links on their own row, then a row of five monochrome brand marks in gilt (hover gilt-light), 22px in 44px tap targets, order YouTube · Instagram · TikTok · Facebook · Threads (`SocialLinks.astro`, list in `src/lib/socials.ts`, also the About Follow line and the Organization JSON-LD `sameAs`) | Luis: the social outlets were plain words mixed into the site links and TikTok/Threads were missing. Mockups in grey (ash) and gilt; Luis chose gilt. Brand colours stay out (the palette rule) |
 | 2026-11-11 | Pinterest added as the sixth mark in the footer row (after Threads), same gilt monochrome style | Luis linked the profile (pinterest.com/allholysaints); also in the About Follow line and the Organization `sameAs` |
+| 2026-12-20 | Day numerals turn into plain digits on hover/focus (XX → 20); the saint and home pages show "XX · December 20"; the calendar search matches every word | Luis: some readers can't read Roman numerals. Hover alone misses phones, so the plain date sits beside the numeral where people read |

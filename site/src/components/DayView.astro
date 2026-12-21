@@ -1,4 +1,5 @@
 ---
+import DayNumeral from "./DayNumeral.astro";
 // One day of the year: the saints All Saints told on this date (litany rows to their pages), then the
 // other Catholic saints of the feast as plain lines (name to Wikipedia, the Catholic source beside it).
 import Base from "../layouts/Base.astro";
@@ -31,7 +32,7 @@ const jsonld = {
       alt={lang === "en" ? paths.es.day(daySlug(dayKey, "es")) : paths.en.day(daySlug(dayKey, "en"))}>
   <div class="wrap dayp">
     <p class="label crumb"><a href={P.calendar}>{T.litany}</a></p>
-    <p class="numeral date">{roman(Number(dayKey.slice(3)))} · {monthName(`2024-${dayKey}`, lang)}</p>
+    <p class="numeral date"><DayNumeral iso={`2024-${dayKey}`} lang={lang} /> · {monthName(`2024-${dayKey}`, lang)}</p>
     <h1 class="title">{T.daySaints(label)}</h1>
 
     {d.ours.length > 0 && (

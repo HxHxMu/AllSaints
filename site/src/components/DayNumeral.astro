@@ -1,0 +1,10 @@
+---
+// The day as a manuscript numeral (XX) that turns into "20" on hover or keyboard focus of its row, for readers who
+// don't read Roman numerals; screen readers hear the full date ("December 20") instead of the letters. DESIGN.md.
+import { roman, plainDate, type Lang } from "../lib/episodes";
+interface Props { iso: string; lang: Lang; class?: string }
+const { iso, lang, class: cls = "" } = Astro.props;
+const n = Number(iso.slice(8, 10));
+const label = plainDate(iso, lang);
+---
+<span class:list={["numeral", "dn", cls]} role="img" aria-label={label}><span class="r" aria-hidden="true">{roman(n)}</span><span class="a" aria-hidden="true">{n}</span></span>

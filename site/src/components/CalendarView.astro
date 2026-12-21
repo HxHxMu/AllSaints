@@ -1,4 +1,5 @@
 ---
+import DayNumeral from "./DayNumeral.astro";
 import Base from "../layouts/Base.astro";
 import { saintsIn, roman, monthName, type Lang } from "../lib/episodes";
 import { paths, t } from "../lib/i18n";
@@ -43,7 +44,7 @@ const line = (s: (typeof rows)[number]) => s.hook.length > 90 ? s.hook.slice(0, 
           {m.items.map((s) => (
             <li data-text={`${s.name} ${s.region} ${s.places.join(" ")} ${s.patronages.join(" ")} ${s.hook} ${s.summary}`.toLowerCase()}>
               <a href={P.saint(s.slug)}>
-                <span class="numeral d">{roman(Number(s.date.slice(8, 10)))}</span>
+                <DayNumeral iso={s.date} lang={lang} class="d" />
                 <span class="n">{s.display}<span class="l devotional">{line(s)}</span></span>
               </a>
             </li>
