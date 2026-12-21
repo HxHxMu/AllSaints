@@ -26,7 +26,7 @@ import "../../styles/dash.css";
     </header>
     <h1 class="name">The Ledger</h1>
     <p class="sample" id="sample" hidden>Local test file, not live numbers.</p>
-    <ul class="notes" id="notes" hidden></ul>
+    <div class="notes" id="notes" hidden></div>
     <p class="muted" id="error" hidden></p>
 
     <section aria-labelledby="h-pipe">
@@ -37,12 +37,12 @@ import "../../styles/dash.css";
           <button type="button" class="cal-nav" id="cal-prev" aria-label="Previous month">‹</button>
           <p class="label" id="cal-month"></p>
           <button type="button" class="cal-nav" id="cal-next" aria-label="Next month">›</button>
+          <p class="cal-key small muted" id="cal-key"></p>
         </div>
         <div class="cal-grid" id="cal-grid" role="grid"></div>
-        <p class="cal-key small muted" id="cal-key"></p>
         <div class="cal-day" id="cal-day" hidden></div>
       </div>
-      <h3 class="sub">Coming up</h3>
+      <div class="up-head"><h3 class="sub">Coming up</h3><button type="button" class="act-toggle" id="act-toggle" aria-pressed="false" hidden></button></div>
       <ol class="sched" id="upcoming"></ol>
       <details class="later" id="later" hidden><summary class="label" id="later-sum"></summary><ol class="sched" id="later-list"></ol></details>
       <div class="tiles" id="cost"></div>
@@ -67,7 +67,7 @@ import "../../styles/dash.css";
       </figure>
       <div class="table-wrap">
         <table id="episodes">
-          <caption class="label">Every published saint, newest first</caption>
+          <caption class="label">Every published saint · click a heading to sort</caption>
           <thead><tr>
             <th scope="col">Feast</th><th scope="col">Saint</th>
             <th scope="col" class="n">YT views</th><th scope="col" class="n">Avg viewed</th><th scope="col" class="n" title="Shorts views not swiped away in the first seconds (Studio: stayed to watch)">Stayed</th><th scope="col" class="n">YT shares</th><th scope="col" class="n">Subs</th>
@@ -83,6 +83,7 @@ import "../../styles/dash.css";
     <section aria-labelledby="h-search">
       <h2 class="sec" id="h-search">Found by search</h2>
       <div class="tiles" id="search-tiles"></div>
+      <div id="lang" hidden><h3 class="sub">English and Spanish</h3><div class="tiles lang" id="lang-tiles"></div></div>
       <figure class="chart" id="gsc-fig" hidden>
         <figcaption class="label">Google clicks per day</figcaption>
         <div id="gsc-clicks"></div>

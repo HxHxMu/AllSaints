@@ -24,6 +24,15 @@ document.addEventListener("pointermove", (e) => {
   tip.style.left = `${x}px`; tip.style.top = `${e.clientY - tip.offsetHeight - 12}px`;
 });
 
+// notes: `pipeline.py cmd` becomes code plus a Copy button with the full command
+const withCmd = (t: string) => esc(t).replace(/`([^`]+)`/g, (_, c: string) =>
+  `<code>${c}</code> <button type="button" class="copy" data-copy="${c.startsWith("pipeline.py") ? ".venv/bin/python engine/" + c : c}">Copy</button>`);
+document.addEventListener("click", (e) => {
+  const b = (e.target as Element).closest?.<HTMLButtonElement>("button.copy");
+  if (!b) return;
+  navigator.clipboard.writeText(b.dataset.copy!).then(() => { b.textContent = "Copied"; setTimeout(() => (b.textContent = "Copy"), 1500); });
+});
+
 // single-series bars: 2px gaps, rounded data end, a few gridlines
 function bars(el: HTMLElement, rows: { label: string; value: number; tip: string }[]) {
   const W = 720, H = 180, L = 36, B = 24, max = Math.max(1, ...rows.map((r) => r.value));
@@ -67,6 +76,9 @@ const SWORD: Record<string, [string, string]> = { posted: ["posted", "ok"], publ
 const MARK: Record<string, string> = { posted: "✓", draft: "✓", failed: "✗", skipped: "–" };
 const hhmm = (at: string) => { const [h, mi] = at.slice(11, 16).split(":").map(Number); return `${((h + 11) % 12) + 1}:${String(mi).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`; };
 
+const ACT = new Set(["review", "waiting", "partial", "failed", "missing"]);
+const needsMe = (it: Any) => ACT.has(it.status) || (it.platforms || []).some((p: Any) => p.s === "failed" || p.s === "waiting");
+
 function row(it: Any, today: string, withDate = true) {
   const [kw, glyph] = KIND[it.kind] || [it.kind, "·"];
   const [word, cls] = SWORD[it.status] || [it.status, ""];
@@ -75,8 +87,8 @@ function row(it: Any, today: string, withDate = true) {
     const label = `${MARK[p.s] || "·"} ${PLAT[p.p] || p.p}${p.p === "tiktok" && p.s === "draft" ? " draft" : ""}`;
     return p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener" class="p ${p.s}">${esc(label)}</a>` : `<span class="p ${p.s}">${esc(label)}</span>`;
   }).join("");
-  return `<li class="${it.date === today ? "today" : ""} k-${it.kind}">
-    <span class="d">${withDate ? dLabel(it.date) : ""}<span class="t">${hhmm(it.at)}</span></span>
+  return `<li class="${it.date === today ? "today" : ""} ${withDate ? "" : "rep"} k-${it.kind}"${needsMe(it) ? " data-act" : ""}>
+    <span class="d"><span class="dl">${dLabel(it.date)}</span><span class="t">${hhmm(it.at)}</span></span>
     <span class="who"><span class="kind" title="${esc(kw)}">${glyph} ${esc(kw)}</span>${title}${it.note ? `<span class="note">${esc(it.note)}</span>` : ""}</span>
     <span class="st ${cls}">${word}</span>
     <span class="plat">${plats}</span></li>`;
@@ -88,7 +100,7 @@ function list(el: HTMLElement, items: Any[], today: string) {
     || `<li><span></span><span class="empty">Nothing scheduled.</span></li>`;
 }
 
-function schedule(S: Any, today: string) {
+function schedule(S: Any, today: string, eps: Any[]) {
   const items: Any[] = S.items;
   const future = items.filter((i) => i.date >= today), past = items.filter((i) => i.date < today).reverse();
   const cut = new Date(today + "T12:00:00"); cut.setDate(cut.getDate() + 21);
@@ -100,17 +112,32 @@ function schedule(S: Any, today: string) {
     $("later-sum").textContent = `Later: ${later.length} more, through ${short(later[later.length - 1].date)}`;
     list($("later-list"), later, today);
   }
-  list($("history"), past.filter((i) => i.status !== "skipped"), today);
-  calendar(items, today, new Set(S.warnings.map((w: Any) => w.date)));
+  const hist = past.filter((i) => i.status !== "skipped");
+  list($("history"), hist, today);
+  const acts = [...future, ...hist].filter(needsMe).length;
+  if (acts) {
+    const b = $("act-toggle") as HTMLButtonElement, word = `Only what needs you · ${acts}`;
+    b.hidden = false; b.textContent = word;
+    b.onclick = () => {
+      const on = document.body.classList.toggle("only-act");
+      b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "Show everything" : word;
+      if (on && later.some(needsMe)) ($("later") as HTMLDetailsElement).open = true;
+    };
+  }
+  calendar(items, today, new Set(S.warnings.map((w: Any) => w.date)), eps);
 }
 
-function calendar(items: Any[], today: string, warned: Set<string>) {
+function calendar(items: Any[], today: string, warned: Set<string>, eps: Any[]) {
   const byDay: Record<string, Any[]> = {};
   for (const it of items) (byDay[it.date] ||= []).push(it);
+  // days before the schedule's 14: the published saints, from the episode rows
+  for (const e of eps) if (e.date < today && !byDay[e.date])
+    byDay[e.date] = [{ kind: "saint", date: e.date, at: `${e.date}T07:30`, title: e.saint, status: "posted", cover: e.cover, slug: e.slug, platforms: [] }];
   let [y, mo] = today.split("-").map(Number);
-  const first = items[0]?.date.slice(0, 7), lastM = items[items.length - 1]?.date.slice(0, 7);
+  const days = Object.keys(byDay).sort(), first = days[0]?.slice(0, 7), lastM = days[days.length - 1]?.slice(0, 7);
   $("cal").hidden = false;
-  $("cal-key").textContent = Object.values(KIND).filter(([k]) => k !== "Saint").map(([k, g]) => `${g} ${k}`).join("   ");
+  $("cal-key").innerHTML = Object.values(KIND).filter(([k]) => k !== "Saint").map(([k, g]) => `<span>${g} ${k}</span>`).join("")
+    + `<span><i class="kw"></i>needs a look</span>`;
   const show = (iso: string) => {
     const day = byDay[iso] || [];
     const box = $("cal-day"); box.hidden = false;
@@ -143,6 +170,46 @@ function calendar(items: Any[], today: string, warned: Set<string>) {
   draw();
 }
 
+// every published saint: a number cell keeps its raw value in data-v (for sorting, bars and empty columns)
+const BARS = new Set([2, 3, 9]);  // YT views, Avg viewed, TikTok views
+function table(eps: Any[], best: number | null) {
+  const n = (v: Any, text = num(v), cls = "") => `<td class="n ${cls}" data-v="${v ?? ""}">${text}</td>`;
+  const pct = (v: Any) => (v != null ? v + "%" : "—");
+  const el = $("episodes") as HTMLTableElement, tb = el.tBodies[0];
+  tb.innerHTML = eps.map((e: Any) => `<tr>
+    <td class="numeral" data-v="${e.date}">${dLabel(e.date)}</td>
+    <td data-v="${esc(e.saint)}">${e.slug ? `<a href="/saints/${esc(e.slug)}/">${esc(e.saint)}</a>` : esc(e.saint)}</td>
+    ${n(e.yt?.views)}${n(e.yt?.avg_pct, pct(e.yt?.avg_pct), e.yt?.avg_pct === best ? "best" : "")}${n(e.yt?.stayed_pct, pct(e.yt?.stayed_pct))}
+    ${n(e.yt?.shares)}${n(e.yt?.subs)}${n(e.ig?.views)}${n(e.fb?.plays)}${n(e.tt?.views)}${n(e.th?.views)}${n(e.ig?.shares)}${n(e.ig?.saved)}
+    ${n(e.duration ? Math.round(e.duration) : null, e.duration ? Math.round(e.duration) + " s" : "—")}${n(e.who_words)}</tr>`).join("");
+  const rows = [...tb.rows], ths = [...el.tHead!.rows[0].cells];
+  ths.forEach((th, i) => {
+    const vals = rows.map((r) => r.cells[i].dataset.v!);
+    if (i > 1 && vals.every((v) => v === "")) { th.hidden = true; rows.forEach((r) => (r.cells[i].hidden = true)); return; }
+    if (!th.querySelector("button")) th.innerHTML = `<button type="button" class="sort">${th.innerHTML}</button>`;
+    if (BARS.has(i)) {
+      // counts from zero; Avg viewed from its lowest to its highest, or every bar looks full
+      const got = vals.filter((v) => v !== "").map(Number), max = Math.max(0, ...got), lo = i === 3 ? Math.min(...got) : 0;
+      const w = (v: number) => (i === 3 ? 8 + (92 * (v - lo)) / Math.max(1e-9, max - lo) : (100 * v) / max);
+      if (max > 0) rows.forEach((r) => { const v = r.cells[i].dataset.v; if (v) { r.cells[i].classList.add("bar"); r.cells[i].style.setProperty("--w", `${w(Number(v))}%`); } });
+    }
+  });
+  ths[0].setAttribute("aria-sort", "descending");
+  el.tHead!.onclick = (e) => {
+    const th = (e.target as Element).closest("th");
+    if (!th?.querySelector("button")) return;
+    const i = th.cellIndex, dir = th.getAttribute("aria-sort") === "descending" ? "ascending" : "descending";
+    ths.forEach((h) => h.removeAttribute("aria-sort")); th.setAttribute("aria-sort", dir);
+    const key = (r: HTMLTableRowElement) => r.cells[i].dataset.v!, sign = dir === "ascending" ? 1 : -1;
+    const sorted = [...tb.rows].sort((a, b) => {
+      const x = key(a), y = key(b);
+      if (x === "" || y === "") return x === y ? 0 : x === "" ? 1 : -1;  // empty cells always last
+      return sign * (i > 1 ? Number(x) - Number(y) : x.localeCompare(y));
+    });
+    tb.append(...sorted);
+  };
+}
+
 function render(all: Any) {
   const m = all.metrics;
   if (!m) { $("updated").textContent = "No numbers yet"; $("error").hidden = false; $("error").textContent = "The nightly metrics run hasn't sent anything yet."; return; }
@@ -151,7 +218,7 @@ function render(all: Any) {
   const notes = [...(m.notes || [])];
   if (all.email?.error) notes.push(all.email.error);
   if (Date.now() - when.getTime() > 36 * 3600e3) notes.unshift("These numbers are more than a day old: check the Maintenance workflow.");
-  if (notes.length) { $("notes").hidden = false; $("notes").innerHTML = notes.map((n: string) => `<li>${esc(n)}</li>`).join(""); }
+  if (notes.length) { $("notes").hidden = false; $("notes").innerHTML = `<p class="label">To set up</p>` + notes.map((n: string) => `<p>${withCmd(n)}</p>`).join(""); }
 
   // 1. schedule (dash_schedule.py) + the old problem list
   const P = m.pipeline, today = P.now.slice(0, 10);
@@ -162,7 +229,7 @@ function render(all: Any) {
     $("problems").hidden = false;
     $("problems").innerHTML = `<p class="label">Needs a look</p>` + [...new Set(probs)].map((p) => `<p>${p}</p>`).join("");
   }
-  if (SCH) schedule(SCH, today);
+  if (SCH) schedule(SCH, today, m.episodes);
   else $("upcoming").innerHTML = `<li><span></span><span class="empty">The schedule arrives with tonight's update.</span></li>`;
   const C = P.cost, [lo, hi] = C.budget;
   $("cost").innerHTML = tile(`$${C.per_30_days.toFixed(2)}`, `a month at today's rate ($${C.per_episode.toFixed(2)} a saint). Budget $${lo}–${hi}.`, C.per_30_days / hi)
@@ -191,18 +258,13 @@ function render(all: Any) {
   }
   const pts = eps.filter((e: Any) => e.yt?.avg_pct != null).map((e: Any) => ({ x: e.who_words, y: e.yt.avg_pct, tip: `${esc(e.saint)}<br>${e.who_words} words · ${e.yt.avg_pct}% viewed` }));
   if (pts.length >= 3) { $("scatter-fig").hidden = false; scatter($("scatter"), pts); }
-  const best = pcts.length ? Math.max(...pcts) : null;
-  $("episodes").querySelector("tbody")!.innerHTML = eps.map((e: Any) => `<tr>
-    <td class="numeral">${dLabel(e.date)}</td>
-    <td>${e.slug ? `<a href="/saints/${esc(e.slug)}/">${esc(e.saint)}</a>` : esc(e.saint)}</td>
-    <td class="n">${num(e.yt?.views)}</td><td class="n ${e.yt?.avg_pct === best ? "best" : ""}">${e.yt?.avg_pct != null ? e.yt.avg_pct + "%" : "—"}</td><td class="n">${e.yt?.stayed_pct != null ? e.yt.stayed_pct + "%" : "—"}</td>
-    <td class="n">${num(e.yt?.shares)}</td><td class="n">${num(e.yt?.subs)}</td>
-    <td class="n">${num(e.ig?.views)}</td><td class="n">${num(e.fb?.plays)}</td><td class="n">${num(e.tt?.views)}</td><td class="n">${num(e.th?.views)}</td><td class="n">${num(e.ig?.shares)}</td><td class="n">${num(e.ig?.saved)}</td>
-    <td class="n">${e.duration ? Math.round(e.duration) + " s" : "—"}</td><td class="n">${e.who_words}</td></tr>`).join("");
+  table(eps, pcts.length ? Math.max(...pcts) : null);
+  let ytEs: number | null = null;
   if (yt.countries?.length) {
     const tot = yt.countries.reduce((a: number, c: Any) => a + c.views, 0);
     const es = yt.countries.filter((c: Any) => SPANISH.has(c.country)).reduce((a: number, c: Any) => a + c.views, 0);
-    $("countries").innerHTML = rank(`YouTube views by country · ${Math.round((100 * es) / Math.max(1, tot))}% Spanish-speaking`,
+    ytEs = Math.round((100 * es) / Math.max(1, tot));
+    $("countries").innerHTML = rank(`YouTube views by country · ${ytEs}% Spanish-speaking`,
       yt.countries.map((c: Any) => ({ k: c.country, v: num(c.views) })));
   }
 
@@ -218,6 +280,20 @@ function render(all: Any) {
       bars($("gsc-clicks"), S.daily.map((d: Any) => ({ label: short(d.date), value: d.clicks, tip: `${short(d.date)}: ${num(d.clicks)} clicks` })));
       bars($("gsc-imp"), S.daily.map((d: Any) => ({ label: short(d.date), value: d.impressions, tip: `${short(d.date)}: ${num(d.impressions)} impressions` })));
     }
+    // English vs Spanish pages (metrics sends lang over every page; older files: the top pages only)
+    const top = !S.lang, L = S.lang || ["en", "es"].reduce((a: Any, k) => {
+      const ps = S.page.filter((p: Any) => p.key.includes("/es/") === (k === "es"));
+      a[k] = { clicks: ps.reduce((s: number, p: Any) => s + p.clicks, 0), impressions: ps.reduce((s: number, p: Any) => s + p.impressions, 0) };
+      return a; }, {});
+    const allImp = L.en.impressions + L.es.impressions;
+    if (allImp) {
+      $("lang").hidden = false;
+      const share = L.es.impressions / allImp;
+      $("lang-tiles").innerHTML = tile(`${Math.round(100 * share)}%`, `of Google impressions are Spanish pages${top ? " (top pages only)" : ""}`, share)
+        + tile(num(L.es.clicks), `clicks on Spanish pages (shown ${num(L.es.impressions)} times)`)
+        + tile(num(L.en.clicks), `clicks on English pages (shown ${num(L.en.impressions)} times)`)
+        + (ytEs != null ? tile(`${ytEs}%`, "of YouTube views from Spanish-speaking countries", ytEs / 100) : "");
+    }
     const path = (u: string) => { try { return decodeURI(new URL(u).pathname); } catch { return u; } };
     $("search-lists").innerHTML = rank("What people searched · clicks · shown", S.query.map((q: Any) => ({ k: q.key, v: `${num(q.clicks)} · ${num(q.impressions)}` })))
       + rank("Pages found · clicks · shown", S.page.map((q: Any) => ({ k: path(q.key), v: `${num(q.clicks)} · ${num(q.impressions)}` })))
@@ -229,11 +305,15 @@ function render(all: Any) {
   const by = (list: Any[]) => Object.entries(list.reduce((a: Any, c: Any) => ((a[c.currency] = (a[c.currency] || 0) + c.amount), a), {}))
     .map(([cur, v]) => `${Number(v).toFixed(2)} ${cur}`).join(" + ") || "0";
   const thisMonth = K.filter((c) => c.at.slice(0, 7) === month);
+  if (!K.length) {
+    $("support").hidden = true; $("candles").hidden = true;
+    $("support").insertAdjacentHTML("afterend", `<p class="empty">No candles recorded yet. If one was lit on Ko-fi, check its webhook (<a href="https://ko-fi.com/manage/webhooks" target="_blank" rel="noopener">Ko-fi → Webhooks</a>). A month costs $${C.per_30_days.toFixed(0)} to run.</p>`);
+    return;
+  }
   $("support").innerHTML = tile(num(thisMonth.length), `candles this month (${by(thisMonth)})`)
     + tile(num(K.length), `all time (${by(K)})`) + tile(num(K.filter((c) => c.monthly).length), "monthly supporter payments")
     + tile(`$${C.per_30_days.toFixed(0)}`, "what a month costs to run, for comparison");
-  $("candles").innerHTML = K.length ? K.slice(-10).reverse().map((c) => `<li><span class="d">${dLabel(c.at.slice(0, 10))}</span><span class="who">${c.amount.toFixed(2)} ${esc(c.currency)}</span><span class="st">${esc(c.type)}${c.monthly ? " · monthly" : ""}</span></li>`).join("")
-    : `<li><span></span><span class="empty">No candles recorded yet. They appear here once the Ko-fi webhook is set.</span></li>`;
+  $("candles").innerHTML = K.slice(-10).reverse().map((c) => `<li><span class="d">${dLabel(c.at.slice(0, 10))}</span><span class="who">${c.amount.toFixed(2)} ${esc(c.currency)}</span><span class="st">${esc(c.type)}${c.monthly ? " · monthly" : ""}</span></li>`).join("");
 }
 
 // local check only: /dash/?src=/some.json on localhost

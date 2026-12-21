@@ -80,6 +80,7 @@ def episode_rows(eps):
             continue
         beats = ep["script"]["beats"]
         rows.append({"date": ep["date"], "saint": ep["saint"]["name"], "slug": ep.get("slug"),
+                     "cover": (ep.get("assets") or {}).get("cover.jpg"),  # the dashboard calendar, before the schedule's 14 days
                      "duration": ep.get("duration"), "words": sum(_words(b["text"]) for b in beats),
                      "who_words": sum(_words(b["text"]) for b in beats if b.get("role") == "who"),
                      "close_words": sum(_words(b["text"]) for b in beats if b.get("role") in ("turn", "close")),
@@ -291,9 +292,14 @@ def search(notes):
         r.raise_for_status()
         return r.json().get("rows", [])
     out = {"daily": [{"date": x["keys"][0], "clicks": x["clicks"], "impressions": x["impressions"]} for x in q(["date"])]}
-    for dim, limit in (("query", 15), ("page", 15), ("country", 8)):
+    for dim, limit, keep in (("query", 15, 15), ("page", 1000, 15), ("country", 8, 8)):
+        rows = q([dim], limit)
         out[dim] = [{"key": x["keys"][0], "clicks": x["clicks"], "impressions": x["impressions"], "position": round(x["position"], 1)}
-                    for x in q([dim], limit)]
+                    for x in rows[:keep]]
+        if dim == "page":  # English vs Spanish pages, over every page Google showed
+            out["lang"] = {k: {"clicks": sum(x["clicks"] for x in rows if ("/es/" in x["keys"][0]) == (k == "es")),
+                               "impressions": sum(x["impressions"] for x in rows if ("/es/" in x["keys"][0]) == (k == "es"))}
+                           for k in ("en", "es")}
     if not out["daily"]:
         notes.append("Search Console: no rows yet (Google shows data a few days after pages first appear in results).")
     return out
