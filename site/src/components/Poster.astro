@@ -16,7 +16,7 @@ const label = t[lang].play(saint.display);
         sizes="(min-width: 1024px) 60vw, 100vw" loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : "auto"} />
     : <div class="noart" role="img" aria-label={t[lang].icon(saint.display)}></div>}
   {saint.youtubeId && (
-    <button class="play" type="button" aria-label={label}>
+    <button class="play" type="button" aria-label={label} data-tap="play-icon">
       <span class="tri" aria-hidden="true"></span>
     </button>
   )}

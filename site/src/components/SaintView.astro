@@ -10,10 +10,16 @@ import BookShelf from "./BookShelf.astro";
 import { topicSlug } from "../lib/topics";
 import { daySlug } from "../lib/feasts";
 import { related } from "../lib/related";
+import { SOCIALS } from "../lib/socials";
 
 interface Props { saint: Saint; lang: Lang }
 const { saint, lang } = Astro.props;
 const T = t[lang], P = paths[lang];
+// The YouTube channel is the one place a follow counts toward everything else (Shorts reach, the Partner Program);
+// sub_confirmation opens YouTube's own subscribe prompt. The other outlets sit under it as plain links.
+const YT = SOCIALS.find((s) => s.name === "YouTube")!;
+const FOLLOW_URL = `${YT.href}?sub_confirmation=1`;
+const ALSO = SOCIALS.filter((s) => ["Instagram", "Facebook", "TikTok"].includes(s.name));
 const { prev, next } = neighbors(saint, lang);
 const day = (iso: string) => lang === "es" ? `${Number(iso.slice(8, 10))} de ${monthName(iso, lang)}` : `${monthName(iso)} ${Number(iso.slice(8, 10))}`;
 const feast = day(saint.date);
@@ -71,9 +77,13 @@ const jsonld = {
         {saint.patronages.length > 0 && <p class="meta muted">{T.patron} {saint.patronages.map((p, i) => <>{i > 0 && ", "}<a href={P.patron(topicSlug(p))}>{p}</a></>)}</p>}
         {saint.places.length > 0 && <p class="meta muted">{T.places}: {saint.places.map((p, i) => <>{i > 0 && " · "}<a href={P.place(topicSlug(p))}>{p}</a></>)}</p>}
         <p class="devotional hook">{saint.hook}</p>
-        {saint.youtubeId && (
-          <button class="rubric" type="button" data-play={saint.youtubeId}><span>{T.watch}</span><span class="numeral">{minutes(saint.duration)}</span></button>
-        )}
+        <div class="top-acts">
+          {saint.youtubeId && (
+            <button class="rubric" type="button" data-play={saint.youtubeId} data-tap="watch"><span>{T.watch}</span><span class="numeral">{minutes(saint.duration)}</span></button>
+          )}
+          <button class="rubric quiet" type="button" data-share data-tap="share-top" data-title={saint.name} data-text={saint.hook} data-url={url}><span data-share-note>{T.shareShort}</span></button>
+          <p class="visually-hidden" role="status" data-share-status></p>
+        </div>
       </header>
 
       <div class="story">
@@ -82,14 +92,27 @@ const jsonld = {
 
       <p class="prayer devotional">{saint.prayer}</p>
 
-      <div class="share">
-        <button class="rubric" type="button" data-share data-title={saint.name} data-text={saint.hook} data-url={url}>
-          <span>{T.share}<small data-share-note>{T.shareSub}</small></span><span aria-hidden="true">›</span>
-        </button>
-        <p class="visually-hidden" role="status" data-share-status></p>
-        <p class="label card"><a href={P.card(saint.slug)}>{T.card} ›</a> <span class="muted">{T.cardSub}</span></p>
-        <p class="label fb" hidden data-share-fb><a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{T.shareFb}</a></p>
-      </div>
+      {/* After the prayer, the one place the page asks for anything (DESIGN.md, 2026-12-21): Follow is the screen's
+          red rubric; Share, the prayer card and the candle are quiet rubrics under it. */}
+      <section class="acts" aria-label={T.otherWays}>
+        <a class="rubric" href={FOLLOW_URL} rel="noopener" data-tap="follow">
+          <span>{T.follow}<small>{T.followSub}</small></span><span aria-hidden="true">›</span>
+        </a>
+        <p class="label also">{T.followAlso} {ALSO.map((s, i) => <>{i > 0 && " · "}<a href={s.href} rel="noopener" data-tap={`follow-${s.name.toLowerCase()}`}>{s.name}</a></>)}</p>
+        <div class="pair">
+          <button class="rubric quiet" type="button" data-share data-tap="share" data-title={saint.name} data-text={saint.hook} data-url={url}>
+            <span>{T.share}<small data-share-note>{T.shareSub}</small></span><span aria-hidden="true">›</span>
+          </button>
+          <p class="visually-hidden" role="status" data-share-status></p>
+          <a class="rubric quiet" href={P.card(saint.slug)} data-tap="card"><span>{T.card}<small>{T.cardSub}</small></span><span aria-hidden="true">›</span></a>
+        </div>
+        <p class="label fb" hidden data-share-fb><a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener" data-tap="share-fb">{T.shareFb} ›</a></p>
+        {SUPPORT_URL && (
+          <a class="rubric quiet candle" href={SUPPORT_URL} rel="noopener" data-tap="candle">
+            <span>{T.candle}<small>{T.candleSub}</small></span><span aria-hidden="true">›</span>
+          </a>
+        )}
+      </section>
 
       <section class="sources" aria-labelledby="src-h">
         <h2 id="src-h" class="label">{T.sources}</h2>
@@ -124,14 +147,6 @@ const jsonld = {
               </a></li>
             ))}
           </ol>
-        </section>
-      )}
-
-      {SUPPORT_URL && (
-        <section class="support" aria-label="All Saints">
-          <a class="rubric" href={SUPPORT_URL} rel="noopener">
-            <span>{T.candle}<small>{T.candleSub}</small></span><span aria-hidden="true">›</span>
-          </a>
         </section>
       )}
 
@@ -189,16 +204,21 @@ const jsonld = {
     font-family: var(--display); color: var(--gilt); float: left; font-size: 3.6rem; line-height: .9; padding: 6px 8px 0 0;
   }
   .prayer { font-size: 1.875rem; line-height: 1.2; color: var(--gilt-light); margin: 40px 0 8px; }
-  .share { margin-top: 24px; max-width: 30rem; }
-  .share .fb { margin: 10px 0 0; }
+  .top-acts { display: flex; gap: 10px; }
+  .top-acts .rubric:first-child { flex: 1; }
+  .top-acts .quiet { width: auto; flex: none; justify-content: center; }
+  .acts { margin-top: 28px; max-width: 34rem; display: grid; gap: 12px; }
+  .acts .also { margin: -4px 0 4px; color: var(--ash); }
+  .acts .also a { color: var(--gilt); }
+  .acts .pair { display: grid; gap: 12px; }
+  .acts .fb { margin: -2px 0 0; }
+  @media (min-width: 560px) { .acts .pair { grid-template-columns: 1fr 1fr; } }
   .sources { margin-top: 48px; display: grid; gap: 8px; max-width: var(--measure); }
   .sources h2 { font-weight: 400; }
   .sources ul { margin: 0; padding-left: 1.1em; font-size: 1.0625rem; }
   .small { font-size: 1rem; line-height: 1.5; }
   .books { margin-top: 48px; display: grid; gap: 16px; max-width: var(--measure); }
   .books h2 { font-weight: 400; }
-  .share .card { margin: 14px 0 0; }
-  .share .card span { display: block; font-variant-caps: normal; font-size: .9375rem; }
   .like { margin-top: 48px; max-width: var(--measure); }
   .like h2 { font-weight: 400; margin-bottom: 4px; }
   .like ol { list-style: none; margin: 0; padding: 0; }
@@ -208,7 +228,6 @@ const jsonld = {
   .like .n { font-size: 1.25rem; line-height: 1.25; }
   .like .l { display: block; font-size: 1.125rem; color: var(--ash); margin-top: 2px; }
   .like .f { display: block; margin-top: 4px; font-size: .9375rem; color: var(--ash); }
-  .support { margin-top: 40px; max-width: 30rem; }
   .days { display: flex; justify-content: space-between; gap: 16px; margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--rule); }
   .days a { text-decoration: none; color: var(--vellum); display: grid; }
   .days a:hover b { color: var(--gilt-light); }

@@ -20,7 +20,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
       <div class="row">
         <label class="visually-hidden" for="signup-email">{T.bandEmail}</label>
         <input id="signup-email" type="email" name="email" required autocomplete="email" placeholder={T.bandEmail}>
-        <button class="rubric" type="submit">{T.bandButton}</button>
+        <button class="rubric" type="submit" data-tap="subscribe">{T.bandButton}</button>
       </div>
       <div class="cf-turnstile" data-sitekey={siteKey} data-theme="dark" data-appearance="interaction-only" data-language={lang}></div>
       <p class="fine">{T.bandFine}</p>

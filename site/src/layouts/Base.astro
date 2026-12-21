@@ -129,6 +129,14 @@ const fullTitle = title === "All Saints" ? `${SITE_NAME} · ${T.tagline}` : `${t
     });
     nav.addEventListener("click", (e) => { if ((e.target as Element).closest("a")) set(false); });
     matchMedia("(min-width: 768px)").addEventListener("change", () => set(false));
+
+    // Tap counts for the dashboard: the action's name only (data-tap), as a daily total in /api/tap. No cookie,
+    // no address, nothing about who tapped. sendBeacon survives the page leaving (links to YouTube, Ko-fi).
+    const lang = document.documentElement.lang === "es" ? "es" : "en";
+    document.addEventListener("click", (e) => {
+      const name = (e.target as Element).closest<HTMLElement>("[data-tap]")?.dataset.tap;
+      if (name) navigator.sendBeacon?.("/api/tap", `${name}:${lang}`);
+    }, { capture: true });
   </script>
 </body>
 </html>

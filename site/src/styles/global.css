@@ -79,6 +79,12 @@ main:focus { outline: none; }
 .rubric:hover { background: var(--martyr-hover); color: var(--vellum); }
 .rubric:active { transform: translateY(1px); }
 .rubric small { display: block; font-size: 1rem; opacity: .8; }
+/* Quiet rubric: every action after the screen's one red rubric (DESIGN.md, 2026-12-21). A gilt hairline on soot,
+   vellum label; hover fills umber. Still an action, never a card: no shadow, same 3px corner. */
+.rubric.quiet { background: transparent; box-shadow: inset 0 0 0 1px rgb(201 164 76 / 55%); padding: 13px 16px; }
+.rubric.quiet:hover { background: var(--umber); box-shadow: inset 0 0 0 1px var(--gilt-light); }
+.rubric.quiet small { color: var(--ash); opacity: 1; }
+.rubric.quiet > [aria-hidden="true"] { color: var(--gilt); }
 
 .rise { animation: rise 500ms var(--ease-out) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }

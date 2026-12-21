@@ -6,7 +6,7 @@ const { label } = Astro.props;
 ---
 <ul class="social" aria-label={label}>
   {SOCIALS.map((s) => (
-    <li><a href={s.href} rel="me noopener" aria-label={`All Saints on ${s.name}`} title={s.name}>
+    <li><a href={s.href} rel="me noopener" data-tap={`foot-${s.name.toLowerCase()}`} aria-label={`All Saints on ${s.name}`} title={s.name}>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d={s.d} /></svg>
     </a></li>
   ))}

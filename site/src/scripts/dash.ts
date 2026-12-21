@@ -305,6 +305,30 @@ function render(all: Any) {
       + rank("Countries · clicks · shown · place", S.country.map((q: Any) => ({ k: q.key.toUpperCase(), v: `${num(q.clicks)} · ${num(q.impressions)}${pos(q)}` })));
   }
 
+  // 3b. taps on the site's actions (functions/api/tap.ts), last 28 days
+  const T: Record<string, Record<string, number>> = all.taps || {};
+  const from = new Date(Date.parse(today) - 27 * 864e5).toISOString().slice(0, 10);
+  const sums: Record<string, { en: number; es: number }> = {};
+  for (const [d, row] of Object.entries(T)) if (d >= from && d <= today)
+    for (const [k, n] of Object.entries(row)) { const [a, l] = k.split(":"); (sums[a] ||= { en: 0, es: 0 })[l === "es" ? "es" : "en"] += n; }
+  const got = (...a: string[]) => a.reduce((t, k) => t + (sums[k] ? sums[k].en + sums[k].es : 0), 0);
+  if (!Object.keys(T).length) {
+    $("taps").innerHTML = `<p class="empty">No taps counted yet. They start once the site with the Follow block is live.</p>`;
+  } else {
+    $("taps").innerHTML = tile(num(got("follow")), "Follow on YouTube, 28 days")
+      + tile(num(got("share", "share-top", "share-fb")), `shares (${num(got("share-top"))} from the top of the page)`)
+      + tile(num(got("candle")), "Light a candle taps") + tile(num(got("subscribe")), "email Subscribe taps")
+      + tile(num(got("read-home")), `home → read the story (${num(got("watch-home"))} watched there instead)`);
+    const NAMES: Record<string, string> = {
+      "read-home": "Home: read the story", "watch-home": "Home: watch", "play-icon": "Play on the icon", watch: "Saint page: watch",
+      "share-top": "Share (top)", share: "Share (after the prayer)", "share-fb": "Share on Facebook", card: "Prayer card",
+      follow: "Follow on YouTube", "follow-instagram": "Also on Instagram", "follow-facebook": "Also on Facebook", "follow-tiktok": "Also on TikTok",
+      candle: "Light a candle", subscribe: "Email Subscribe",
+    };
+    const rows = Object.entries(sums).sort((x, y) => (y[1].en + y[1].es) - (x[1].en + x[1].es));
+    $("tap-lists").innerHTML = rank("Every action · English · Spanish", rows.map(([k, v]) => ({ k: NAMES[k] || `Footer: ${k.slice(5, 6).toUpperCase()}${k.slice(6)}`, v: `${num(v.en)} · ${num(v.es)}` })));
+  }
+
   // 4. support
   const K: Any[] = all.kofi || [], month = today.slice(0, 7);
   const by = (list: Any[]) => Object.entries(list.reduce((a: Any, c: Any) => ((a[c.currency] = (a[c.currency] || 0) + c.amount), a), {}))

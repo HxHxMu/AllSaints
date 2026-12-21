@@ -122,7 +122,7 @@ components:
 
 **Strategy:** Restrained. Soot owns about 80% of every screen; vellum carries all reading; gilt is the one accent; martyr red is reserved for actions; lapis appears once (the email band).
 **Light or dark:** Dark throughout, by use scene: a phone at 7:30 AM or at night, arriving from Instagram's dark UI, in a devotional moment. A bright page would break the hush (a light vellum reading page was mocked up and declined on 2026-10-29).
-- **Interaction:** every action (watch, light a candle, go deeper, subscribe) is a **rubric**: martyr-red fill with vellum text (about 9:1). Martyr red is never used as text on soot (it fails contrast).
+- **Interaction:** every action (watch, follow, share, light a candle, subscribe) is a **rubric**. Each screen has one red rubric (martyr fill, vellum text, about 9:1), its main action; every other action on that screen is a **quiet rubric** (gilt hairline on soot, vellum text). Martyr red is never used as text on soot (it fails contrast).
 - **Links** inside reading text are gilt (about 8.9:1 on soot), underlined with a 1px offset rule; hover goes gilt-light. Focus rings are 2px gilt-light with a 3px offset, on every focusable element.
 - **Muted text** is ash (about 6.6:1 on soot): sources, meta lines, "tradition holds" passages.
 - **Depth** comes from umber planes (the image fade, the background numeral), never from glows.
@@ -140,8 +140,8 @@ The faces come from the world the saints lived in: inscriptions, missals and boo
 
 ## Layout
 
-- **Phone (base, 390px design width):** 20px side gutter. Home order: top bar (monogram left; menu button right) → icon, full width, 400px tall, cropped so the face sits in the upper third, tap to play → numeral date → name → devotional hook → rubric "▶ Watch his story · 1:06" (must be above the fold on a 390×844 screen) → Yesterday / Tomorrow row.
-- **Saint page:** the icon fades into soot at the top (160px band), then name, meta line, story, prayer, sources, AI disclosure, books ("Go deeper"), "Saints like this one" (three litany rows: shared patronage, place, century or region, each with its reason), "Light a candle" rubric, Yesterday / Tomorrow, then the lapis email band. A "Print a prayer card" link sits under Share. Nothing asks for money or an email before the prayer.
+- **Phone (base, 390px design width):** 20px side gutter. Home order: top bar (monogram left; menu button right) → icon, full width, 400px tall, cropped so the face sits in the upper third, tap to play → numeral date → name → devotional hook → red rubric "Read the full story and prayer ›" (to the saint page; must be above the fold on a 390×844 screen) → quiet rubric "▶ Watch the story · 1:06" → Yesterday / Tomorrow row.
+- **Saint page:** the icon fades into soot at the top (160px band), then name, meta line, hook, a row of the red "Watch" rubric and a small quiet "Share", the story, the prayer, then the one action block: red "Follow on YouTube" (with "Also on Instagram · TikTok · Facebook" as small links), quiet "Share this saint" and "Print a prayer card" side by side, "Or share on Facebook" (computers only), quiet "Light a candle". Then sources, AI disclosure, books ("Go deeper"), "Saints like this one" (three litany rows: shared patronage, place, century or region, each with its reason), Yesterday / Tomorrow, then the lapis email band. Nothing asks for money or an email before the prayer.
 - **Calendar ("the litany"):** one long typeset list by month: Junicode date numeral in a 62px column, name in vellum, one italic line in ash. Today in gilt-light; future dates in ash. A search field ("Find a saint, a place, a patronage…") filters the list live; the list works without JavaScript. No thumbnails.
 - **Desktop (≥1024px):** max width 1200px. Home: icon on the right three-fifths, name/hook/rubric lower left, large soot silence. Saint page: icon sticky in a left column (5/12), story in the right column at 62ch.
 - **Rhythm:** small spacing (8/16px) inside a block, large (48/72px) between sections. One deliberate grid break: the icon bleeds to the screen edges on phones.
@@ -156,7 +156,8 @@ Nearly square: rubrics 3px, inputs 0px (an underline only), play button round. N
 
 ## Components
 
-- **Rubric (primary action):** martyr fill, vellum label, optional right-aligned numeral or second line in 16px at 80% opacity. Hover: #8C2626. Focus: gilt-light ring. Active: 1px down. Disabled: not used (hide unavailable actions instead).
+- **Rubric (primary action):** martyr fill, vellum label, optional right-aligned numeral or second line in 16px at 80% opacity. Hover: #8C2626. Focus: gilt-light ring. Active: 1px down. Disabled: not used (hide unavailable actions instead). One per screen.
+- **Quiet rubric (every other action):** transparent on soot, 1px gilt hairline at 55% (inset, so it lines up with the red one), vellum label, second line in ash, the › in gilt. Hover: umber fill and a gilt-light hairline. Same 3px corner; no shadow. It is a button, not a card: it never holds more than a label and one line.
 - **Play affordance on the icon:** 56px round, soot at 72% with a 1px gilt ring and a gilt-light triangle, bottom-left of the art. Tapping replaces the art with the YouTube player (no iframe until tapped; `youtube-nocookie.com`).
 - **Top bar:** sticky (soot, 1px divider rule, 56px; approved by Luis 2026-10-30). Monogram (Cinzel, gilt) links home; labels in small caps; the current language in vellum, the other in ash. Desktop (≥768px): Calendar · Music · About · EN / ES inline. Phone: a three-line menu button (44px, turns to ✕) drops down Calendar, Music, About and EN / ES as 48px rows; Escape, a tap outside or a link closes it.
 - **Litany row:** date, name, line; the whole row is the link; hover/focus tints the name gilt-light. Empty search state: "No saint by that name yet. The calendar grows every day."
@@ -167,7 +168,7 @@ Nearly square: rubrics 3px, inputs 0px (an underline only), play button round. N
 ## Do's and Don'ts
 
 - Do keep text off the painting; the face is never covered.
-- Do make every action a rubric and nothing else red.
+- Do make every action a rubric and nothing else red; one red rubric per screen, the rest quiet.
 - Do put the prayer before any support, book or email request.
 - Do use real numerals in Junicode for dates and durations.
 - Day numerals are `DayNumeral`: XX crossfades to 20 on hover or keyboard focus (same font, color and cell), screen readers hear "December 20", and the saint and home pages print the plain date beside it ("XX · December 20") because phones have no hover.
@@ -186,16 +187,6 @@ Nearly square: rubrics 3px, inputs 0px (an underline only), play button round. N
 - **The one authored moment:** none on the home page for now (variant A). Candidate for later: a single soft band of light crossing the icon's gold once on load (3.2s, CSS mask, never loops), off under `prefers-reduced-motion`.
 - All motion is disabled under `prefers-reduced-motion: reduce`.
 
-## Decisions Log
-| Date | Decision | Rationale |
-|------|----------|-----------|
-| 2026-10-29 | Initial design system created ("The Night Office", variant A + litany calendar) | /design-consultation: product context, web research (Franciscan Media, Aleteia, Hallow, icon museums), independent proposals from a Claude agent ("The Night Office") and Codex ("The Daily Chapel"), HTML mockups of three variants; Luis chose A with C's litany calendar |
-| 2026-10-29 | Dark throughout; light vellum story page declined | Use scene (phone, morning/night, from Instagram); keeps the chapel feeling |
-| 2026-10-29 | Text never over the icon; poster image doubles as the video player | From Codex's proposal: protects the face and readability |
-| 2026-10-29 | Junicode 2 added for numerals | From the Claude agent's proposal: manuscript dates replace UI labels |
-| 2026-11-02 | "Go deeper" books show their covers (three across, like books on a shelf; cover + title one link; a typeset umber cover when none exists) | Luis: plain title links read like more sources; covers from Bookshop.org (Open Library fallback), fetched at build (`site/scripts/fetch-covers.mjs`). Covers are images, not cards: no frame, shadow or chip |
-| 2026-11-02 | The library (/library/): every recommended book on one page, by theme (Lives of the saints · The early Church and the desert · Saints of the world · On a single saint), same cover shelf as "Go deeper", with up to 3 saint links under each book. Linked from the footer and "Go deeper" | Luis: one page with all the titles. Browsing by theme, not search, while the shelf is small (add a filter past ~40 books). No book counter (silence rule). English only; the shelf markup is shared (`BookShelf.astro`) |
-| 2026-11-06 | Footer: site links on their own row, then a row of five monochrome brand marks in gilt (hover gilt-light), 22px in 44px tap targets, order YouTube · Instagram · TikTok · Facebook · Threads (`SocialLinks.astro`, list in `src/lib/socials.ts`, also the About Follow line and the Organization JSON-LD `sameAs`) | Luis: the social outlets were plain words mixed into the site links and TikTok/Threads were missing. Mockups in grey (ash) and gilt; Luis chose gilt. Brand colours stay out (the palette rule) |
-| 2026-11-11 | Pinterest added as the sixth mark in the footer row (after Threads), same gilt monochrome style | Luis linked the profile (pinterest.com/allholysaints); also in the About Follow line and the Organization `sameAs` |
-| 2026-12-20 | Day numerals turn into plain digits on hover/focus (XX → 20); the saint and home pages show "XX · December 20"; the calendar search matches every word | Luis: some readers can't read Roman numerals. Hover alone misses phones, so the plain date sits beside the numeral where people read |
-| 2026-12-20 | Reading on, not away: "Saints like this one" at the end of each saint page (litany rows, no thumbnails); /saints-by-name/ (A–Z of first names, one page); /start/ "New to the saints?" (seven saints across centuries and regions, Day I–VII); a printable holy card per saint (/card/, 2.75 × 4.5 in front and back, dark on screen, ink on white paper, AI label on the back, noindex). Footer links to the two new pages | Luis asked for more time on site; a news feed was declined (sends readers away, off-brand). Pages per visit is the measure (cookieless analytics) |
+## Decisions
+
+Every decision behind these rules, with its date and reason: `docs/design-decisions.md`. A change to a rule goes in both places.

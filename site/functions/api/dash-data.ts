@@ -52,8 +52,9 @@ async function beehiiv(env: Env) {
 export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
   if (!(await accessOk(request, env))) return json({ error: "forbidden" }, 403);
   if (!env.DASH) return json({ error: "KV binding DASH missing" }, 503);
-  const [metrics, kofi, email] = await Promise.all([
+  const [metrics, kofi, email, taps] = await Promise.all([
     env.DASH.get("metrics", "json"), env.DASH.get("kofi", "json"), beehiiv(env).catch((e) => ({ error: String(e) })),
+    env.DASH.get("taps", "json"),
   ]);
-  return json({ metrics, kofi: kofi || [], email, user: request.headers.get("Cf-Access-Authenticated-User-Email") });
+  return json({ metrics, kofi: kofi || [], email, taps: taps || {}, user: request.headers.get("Cf-Access-Authenticated-User-Email") });
 };
