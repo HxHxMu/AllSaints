@@ -1,13 +1,13 @@
 {
  "id": "2026-12-27",
  "date": "2026-12-27",
- "status": "redo_requested",
- "updated": "2026-12-21T05:02:54+00:00",
+ "status": "review",
+ "updated": "2026-12-21T10:41:28+00:00",
  "saint": {
   "qid": "Q7782265",
   "name": "Saint Theophanes the Branded",
   "display_name": "St. Theophanes the Branded",
-  "dates": "c. 778 – 845",
+  "dates": "c. 775 – 845",
   "region": "Istanbul, Turkey",
   "feast": "December 27",
   "martyr": false
@@ -34,57 +34,57 @@
   "saint": {
    "name": "Saint Theophanes the Branded",
    "display_name": "St. Theophanes the Branded",
-   "dates": "c. 778 – 845",
+   "dates": "c. 775 – 845",
    "region": "Istanbul, Turkey",
    "feast": "December 27",
    "martyr": false
   },
-  "feast_line": "On this feast day, meet a monk the world forgot, who defended the holy icons.",
-  "portrait": "A Byzantine monk-bishop with a dark beard and a solemn, gentle face, wearing a dark monastic habit under a bishop's white omophorion with crosses. He holds a small icon of Christ in one hand and a scroll of hymns in the other. Behind him is a plain gold background with a simple monastery wall.",
+  "feast_line": "On the feast of Saint John the Apostle, meet a monk and poet the world forgot.",
+  "portrait": "A Byzantine monk-bishop in a dark monastic habit with a bishop's omophorion across his shoulders, holding a scroll of hymns in one hand and blessing with the other. Behind him, a plain gold background with the dome of a Byzantine church.",
   "beats": [
    {
     "role": "hook",
-    "text": "An emperor had twelve lines of verse branded onto two monks' faces.",
+    "text": "An emperor had twelve lines of verse written on two monks' faces.",
     "visual": "art",
-    "scene": "In a stone prison hall of a ninth-century Byzantine palace, an emperor in a jeweled crown and purple robe stands over two kneeling monks in dark habits. Guards with iron tools stand by, and a small icon of Christ hangs on the wall."
+    "scene": "Inside a Byzantine palace prison in Constantinople, a crowned emperor in imperial robes stands over two kneeling monks in dark habits, while guards in Byzantine dress stand by. The monks bow their heads calmly."
    },
    {
     "role": "who",
-    "text": "Saint Theophanes, a ninth-century monk imprisoned in Istanbul.",
+    "text": "Saint Theophanes, a monk and poet of the ninth century, defended icons in Istanbul.",
     "visual": "map",
-    "lat": 41.0082,
-    "lon": 28.9784,
+    "lat": 41.01,
+    "lon": 28.98,
     "place": "Istanbul · Turkey"
    },
    {
     "role": "story",
-    "text": "He and his brother Theodore were monks from Mar Saba, near Bethlehem. In the emperor's own city, they defended the holy icons.",
+    "text": "He and his brother Theodore became monks together near Bethlehem. Later, in Constantinople, they defended the veneration of icons.",
     "visual": "art",
-    "scene": "Two monks in dark habits stand before an icon of Christ in a Byzantine church with domes and marble columns. One raises a hand in defense of the image while worshippers gather behind them."
+    "scene": "Two young monks in dark habits stand before a Byzantine church in Constantinople, one raising a hand toward a framed icon of Christ held up in front of them. Domes and a city wall rise behind."
    },
    {
     "role": "story",
-    "text": "Emperor Leo had them beaten and imprisoned. For nearly thirty years, they knew exile, prison and torture.",
+    "text": "The emperors opposed them. For nearly thirty years, they suffered exile, prison and torture.",
     "visual": "art",
-    "scene": "Two monks sit in a dim prison cell with a barred window and a stone floor. One leans on the other, and a faint light falls on a small icon they have kept."
+    "scene": "Two monks sit side by side in a dim stone prison cell with a barred window, one comforting the other. A small icon rests on the wall between them."
    },
    {
     "role": "story",
-    "text": "Later, Emperor Theophilus beat them with his own hand. The branding took two days.",
+    "text": "In eight thirty-six, Emperor Theophilus recalled them and had the verses put on their faces. The ordeal lasted two days.",
     "visual": "art",
-    "scene": "In a vaulted Byzantine prison, two bruised but calm monks kneel before an emperor in imperial robes. Soldiers stand along the wall and a scribe holds a scroll."
+    "scene": "Two monks in the Praetorium of Constantinople stand before a seated emperor in imperial robes, with soldiers beside them. Their faces are calm and lifted, and the stone hall has round arches."
    },
    {
     "role": "story",
-    "text": "Theodore died in prison of his wounds in eight forty-one. Theophanes lived to see the icons honored again.",
+    "text": "Theodore died in prison of his wounds in eight forty-one. Theophanes lived to see iconoclasm defeated in eight forty-two.",
     "visual": "art",
-    "scene": "A monk with a marked face kneels beside the body of his brother, laid out in a monastic habit on a plain bier. A single candle burns before a small icon of Christ."
+    "scene": "A wounded monk lies on a simple bed in a stone prison cell, a small icon beside him. Light falls from a small high window."
    },
    {
     "role": "turn",
-    "text": "Theophanes became Metropolitan of Nicaea. He wrote hymns, and a poem for his dead brother. Faithfulness can outlast the cruelest marks.",
+    "text": "He became Metropolitan of Nicaea and wrote many poems and hymns, one for his dead brother. Faithfulness outlasts every cruelty.",
     "visual": "art",
-    "scene": "A bishop in a white omophorion sits at a writing desk in a Byzantine church. He writes on a scroll by lamplight, with an icon of Christ beside him and a choir of monks in the background."
+    "scene": "A bishop in an omophorion sits at a desk in a monastery room, writing hymns on a scroll by lamplight. Icons hang on the wall behind him."
    },
    {
     "role": "close",
@@ -93,65 +93,57 @@
    }
   ],
   "pronunciations": {
-   "Theophanes": "Thee-AH-fuh-neez",
-   "Theophilus": "Thee-OFF-ih-lus",
-   "Theodore": "THEE-uh-dor",
+   "Theophanes": "thee-AH-fuh-neez",
+   "Theophilus": "thee-AH-fih-lus",
    "Nicaea": "ny-SEE-uh",
-   "Saba": "SAH-bah",
-   "Metropolitan": "met-ruh-POL-ih-tun"
+   "Theodore": "THEE-uh-dor"
   },
-  "caption_hook": "Two brothers, one emperor, and a verse written on the face that could not silence them.",
-  "summary": "Saint Theophanes the Branded, a monk of Mar Saba, suffered imprisonment and branding for defending holy icons, then became Metropolitan of Nicaea and a writer of hymns.",
-  "youtube_title": "St. Theophanes: The Monk Branded for Defending Icons",
+  "caption_hook": "He was branded with verses for loving holy images, and answered with hymns.",
+  "summary": "Saint Theophanes the Branded, a monk of Mar Saba, suffered for nearly thirty years under the iconoclast emperors for defending icons, and later became Metropolitan of Nicaea and a great writer of hymns.",
+  "youtube_title": "St. Theophanes the Branded: Monk Marked for Icons",
   "hashtags": [
-   "#sainttheophanes",
+   "#saintheophanes",
    "#theophanesthebranded",
-   "#istanbul",
+   "#constantinople",
    "#icons",
    "#iconoclasm",
-   "#byzantine",
    "#marsaba",
-   "#hymnographer",
-   "#confessor",
-   "#monk",
+   "#byzantine",
+   "#hymns",
    "#catholicsaints",
-   "#saints",
-   "#allsaints"
+   "#forgottensaints",
+   "#allsaints",
+   "#december27"
   ],
   "share_cta": "",
   "claims": [
    {
-    "claim": "Theophanes and his brother Theodore were natives of Jerusalem and grew up there.",
+    "claim": "Theophanes and his brother Theodore were natives of Jerusalem and sons of Jonah the Presbyter.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "The brothers entered the Monastery of Mar Sabba near Bethlehem and became disciples of Michael the Synkellos.",
+    "claim": "The brothers entered the monastery of Mar Sabba near Bethlehem together.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "They went to Constantinople and defended the veneration of images against Emperor Leo V.",
+    "claim": "In Constantinople they defended the veneration of images against Emperor Leo V.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "Emperor Leo V had them detained, interrogated, beaten and imprisoned in 815.",
+    "claim": "In 815 Leo V had them detained, interrogated, beaten and imprisoned.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "During nearly thirty years of the second iconoclast period they suffered exile, imprisonment and torture.",
+    "claim": "Over nearly thirty years of the second iconoclast period they suffered exile, imprisonment and torture.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "Emperor Theophilus recalled them in 836, imprisoned them, and had them scourged.",
-    "source": 0,
-    "kind": "history"
-   },
-   {
-    "claim": "Theophilus beat them with his own hand and ordered twelve lines of verse branded on their faces; the ordeal took two days.",
+    "claim": "In 836 Emperor Theophilus recalled them to the capital, imprisoned and scourged them, and had twelve lines of verse put on their faces; the ordeal took two days.",
     "source": 0,
     "kind": "history"
    },
@@ -161,22 +153,22 @@
     "kind": "history"
    },
    {
-    "claim": "Theophanes lived to see Orthodoxy triumph over Iconoclasm in 842.",
+    "claim": "Orthodoxy triumphed over Iconoclasm in 842 under Empress Theodora, and Theophanes lived to see it.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "Theophanes was consecrated Metropolitan of Nicaea by Patriarch Methodius in 842 and served until his death in 845.",
+    "claim": "Patriarch Methodius consecrated Theophanes Metropolitan of Nicaea in 842; he served until his death in 845.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "Theophanes wrote many religious poems, including one on his dead brother, and canons in the Parakletike.",
+    "claim": "Theophanes wrote many religious poems and hymns, including one on his dead brother.",
     "source": 0,
     "kind": "history"
    },
    {
-    "claim": "The Roman Church celebrates the feasts of both brothers on 27 December.",
+    "claim": "Theophanes lived c. 775 to 845 and is celebrated in the Roman Church on December 27.",
     "source": 0,
     "kind": "history"
    }
@@ -184,66 +176,62 @@
   "patronages": [],
   "places": [
    "Constantinople",
+   "Jerusalem",
    "Mar Saba",
    "Nicaea",
-   "Jerusalem"
+   "Bethlehem"
   ],
   "story": [
-   "Theophanes and his brother Theodore were born in Palestine near the end of the eighth century, sons of a man the sources call the Venerable Jonah the Presbyter. Both grew up in Jerusalem. Together they entered the Monastery of Mar Saba, near Bethlehem, and there they became disciples of a monk named Michael the Synkellos.",
-   "The Church of their day was divided over holy images. The Seventh Ecumenical Council had condemned Iconoclasm, the destruction and rejection of icons, as a heresy. Yet in the eastern empire, emperors still tried to forbid the veneration of images. Michael and his two disciples left Jerusalem on a journey toward Rome. They had been sent by the Patriarch of Jerusalem to support the Pope in a dispute over the filioque. On the way they came to Constantinople.",
-   "In the capital, the brothers defended the veneration of icons against Emperor Leo V. He had them detained, questioned, beaten and imprisoned in 815. That was only the beginning. During the whole of the second iconoclast period, nearly thirty years, they suffered exile, prison and torture at various times. Under Leo's successor, Michael II, they were placed in the monastery of Sosthenes on the Bosphorus.",
-   "The next emperor, Theophilus, was a firm iconoclast. He exiled them again, then recalled them to the capital in 836. He had them imprisoned in the Praetorium and scourged several times. According to the sources, he beat them with his own hand. He ordered twelve lines of verse branded on their faces, verses he himself called badly composed. The ordeal took two days. From these marks Theodore and Theophanes took the name the Grapti, a Greek word meaning \"written upon.\"",
-   "They were then thrown into prison at Apamea in Bithynia. There Theodore died of his wounds in 841. Theophanes and Michael lived on. In 842, under the Empress Theodora, the veneration of icons was restored. Michael became abbot of the Monastery of Chora, and Theophanes was consecrated Metropolitan of Nicaea by Patriarch Methodius.",
-   "Theophanes served Nicaea only a few years and died in 845. Michael followed him about two months later, in January 846. The years Theophanes had left were few, but they were not silent. He was a hymnographer in the tradition of Mar Saba, the same tradition as Andrew of Crete, Kosmas of Maïouma and John of Damascus. He wrote a large number of religious poems, among them one on his dead brother. He is also a major contributor to the Parakletike, the Eastern liturgical book, with sets of canons in all eight tones for the Angels and for the Departed. The printed service books still differ in how they assign some of these works, and the texts have never been critically edited.",
-   "Theodore's memory had nearly faded by the fourteenth century. Writers of that age quoted an anti-iconoclast work under his name, though it was actually written by Nikephoros of Constantinople. The brothers are venerated as saints. The Eastern Orthodox Church keeps the feast of Theophanes on 11 October and that of Theodore on 27 December. The Roman Church keeps both on 27 December."
+   "Theophanes was born in Jerusalem around the year 775, in the last decades of the eighth century. He and his brother Theodore were sons of a man remembered as the Venerable Jonah the Presbyter. Both grew up in Jerusalem, and together they entered the monastery of Mar Sabba near Bethlehem. There they became disciples of a monk named Michael the Synkellos.",
+   "Mar Sabba had a great tradition of sacred song. Some of the finest writers of Church hymns came from its community, among them Andrew of Crete, Kosmas of Maïouma and John of Damascus. Theophanes belonged to that tradition, and in time he would add his own voice to it.",
+   "Around the year 813, Michael and his two disciples left Jerusalem. The Patriarch of Jerusalem had sent them toward Rome, to support the Pope in a dispute with the Franks over the filioque. On the way, they came to Constantinople. There they entered a monastery and defended the veneration of holy images against Emperor Leo V.",
+   "The Church had already settled the question. The Seventh Ecumenical Council had condemned iconoclasm as a heresy. But the emperor would not accept it. In 815 Leo V had the brothers detained, questioned, beaten and imprisoned. It was the beginning of a long road. During the whole second iconoclast period, nearly thirty years, they suffered at various times exile, prison and torture.",
+   "Under Michael II, they were brought to the monastery of Sosthenes on the Bosphorus. The next emperor, Theophilus, was also an opponent of icons. He exiled them again, then recalled them to the capital in 836. He had them held in the Praetorium of Constantinople and scourged more than once. Then he ordered twelve lines of verse put on their faces. He beat them with his own hand, and he called the verses badly composed. The ordeal took two days. From it they received the name by which they are still remembered, the Grapti, or \"written upon.\"",
+   "They were then sent to prison in the town of Apamea in Bithynia. There Theodore died of his wounds in 841. Theophanes lived on. In 842, under the Empress Theodora, the long struggle ended, and icons were restored to their place. Michael the Synkellos lived to see it too. He became abbot of the Monastery of Chora and died there in January 846, only two months after Theophanes.",
+   "After the long years of suffering, Theophanes did not retire from the Church's service. In 842 Patriarch Methodius consecrated him Metropolitan of Nicaea, and he governed that see until his death in 845. He was also a hymn writer, and he wrote a great many religious poems, among them one for his dead brother. His canons for the angels and for the departed, in all eight tones of the Church's music, form part of the Parakletike, an Orthodox liturgical book. Some of them carry his name hidden in the opening letters of their verses. He is counted, next to Joseph the Hymnographer, as a major contributor to that book.",
+   "Both brothers are venerated as saints. In the Roman Church, their feast is celebrated on December 27. In the Eastern Orthodox Church, Theophanes is remembered on October 11 and Theodore on December 27. Theodore's memory faded over the centuries, and in the fourteenth century a work against iconoclasm was attributed to him, though it was actually written by Nikephoros of Constantinople. It is a small mercy that his name was kept alive, even by a mistake."
   ]
  },
  "factcheck": {
   "verdict": "fixed",
   "issues": [
-   "WHO line said Theophanes 'lived in Istanbul'. The sources show he lived in Jerusalem, Mar Saba, Constantinople, Bithynia and Nicaea. Changed to 'imprisoned in Istanbul', which the sources support (the Praetorium of Constantinople) and which fits the map pin. Word count is now 116.",
-   "feast_line mentioned Saint John the Apostle. That is not in the sources, so I replaced it with a neutral reference to the feast day.",
-   "The rest of the spoken beats and the story paragraphs match the sources. Legend is not presented as history, titles are correct, and no martyr claim is made."
+   "Turn beat: 'wrote hymns, one for his dead brother' presents the brother piece as a hymn, but the source calls it a poem. Also 'then' implied the writing came after Nicaea. Reworded to 'poems and hymns' without the timing claim, at about the same length (about 123 words).",
+   "Death scene art: showed Theophanes kneeling by Theodore's body, but the sources never say he was present. Changed to a wounded monk alone in the cell.",
+   "Story: 'older brother Theodore' is not supported. The sources give conflicting birth years (Theophanes 775 or 778). Removed 'older'.",
+   "Story: Theophilus called a 'harsher' opponent has no source support, since the source says only that he was iconoclastic and tyrannical. Softened.",
+   "Story: Theophanes' canons said to 'form a large part of' the Parakletike, which is 'still used in the Byzantine Church'. The sources say only that he contributed canons to an Orthodox liturgical book. Corrected.",
+   "Story: 'after Joseph the Hymnographer, the main contributor' misreads the source's 'next to Joseph... major contributor'. Corrected."
   ],
   "confidence": 70,
-  "reviewer_note": "⚠️ Wikipedia is the only source; check the facts before approving. The sources do not say Theophanes was present at Theodore's death, so the bier scene is artistic license. The source gives his birth year as both c. 775 and c. 778, and the Roman feast listing is from a 1913 reference, so check both against a current Catholic calendar."
+  "reviewer_note": "⚠️ Wikipedia is the only source; check the facts before approving. The sources give Theophanes' birth as c. 775 in one place and c. 778 in another. The feast_line's link to Saint John the Apostle on December 27 comes from the calendar, not the sources. The hook's 'written on' is softer than the source's 'branded'. Please confirm the tone is right."
  },
  "usage": [
   {
-   "step": "select",
-   "model": "claude-sonnet-5-5",
-   "in": 1090,
-   "cache_write": 0,
-   "cache_read": 0,
-   "out": 994,
-   "thinking": 740
-  },
-  {
    "step": "script",
    "model": "claude-sonnet-5-5",
-   "in": 2199,
-   "cache_write": 2846,
+   "in": 2285,
+   "cache_write": 2851,
    "cache_read": 0,
-   "out": 8492,
-   "thinking": 5150
+   "out": 8364,
+   "thinking": 5037
   },
   {
    "step": "factcheck",
    "model": "claude-sonnet-5-5",
-   "in": 4027,
+   "in": 4005,
    "cache_write": 0,
-   "cache_read": 2846,
-   "out": 6525,
-   "thinking": 4088
+   "cache_read": 2851,
+   "out": 6951,
+   "thinking": 4240
   },
   {
    "step": "translate_es",
    "model": "claude-haiku-5-5",
-   "in": 1559,
+   "in": 1652,
    "cache_write": 0,
    "cache_read": 0,
-   "out": 2724,
-   "thinking": 1101
+   "out": 3261,
+   "thinking": 1460
   }
  ],
  "sources": [
@@ -255,35 +243,37 @@
  "art_credits": [
   "Illustration in the Byzantine style, AI-generated (Google Gemini)"
  ],
- "duration": 58.4,
- "narrator": "gemini:Riko",
+ "duration": 65.9,
+ "narrator": "elevenlabs",
  "es": {
   "name": "San Teófanes el Marcado",
   "display_name": "San Teófanes",
   "region": "Estambul, Turquía",
-  "dates": "c. 778 – 845",
-  "hook": "Dos hermanos, un emperador y un verso escrito en el rostro que no logró silenciarlos.",
-  "summary": "San Teófanes el Marcado, monje de Mar Saba, sufrió encarcelamiento y marcado con hierro por defender los santos iconos. Después fue metropolitano de Nicea y escritor de himnos.",
+  "dates": "c. 775 – 845",
+  "hook": "Lo marcaron con versos por amar las imágenes sagradas, y respondió con himnos.",
+  "summary": "San Teófanes el Marcado, monje de Mar Saba, sufrió durante casi treinta años bajo los emperadores iconoclastas por defender los iconos, y más tarde llegó a ser metropolitano de Nicea y un gran escritor de himnos.",
   "story": [
-   "Teófanes y su hermano Teodoro nacieron en Palestina hacia finales del siglo VIII, hijos de un hombre que las fuentes llaman el venerable Jonás el presbítero. Ambos crecieron en Jerusalén. Juntos ingresaron en el monasterio de Mar Saba, cerca de Belén, y allí se hicieron discípulos de un monje llamado Miguel el Sincelo.",
-   "La Iglesia de su tiempo estaba dividida por las imágenes sagradas. El Séptimo Concilio Ecuménico había condenado el iconoclasmo, es decir, la destrucción y el rechazo de los iconos, como herejía. Sin embargo, en el imperio oriental, los emperadores seguían intentando prohibir la veneración de las imágenes. Miguel y sus dos discípulos salieron de Jerusalén rumbo a Roma. El patriarca de Jerusalén los había enviado para apoyar al Papa en una disputa sobre el filioque. En el camino llegaron a Constantinopla.",
-   "En la capital, los hermanos defendieron la veneración de los iconos ante el emperador León V. Este los hizo detener, interrogar, golpear y encarcelar en el año 815. Y eso fue solo el comienzo. Durante todo el segundo periodo iconoclasta, casi treinta años, sufrieron destierro, cárcel y tortura en diversos momentos. Bajo el sucesor de León, Miguel II, fueron recluidos en el monasterio de Sóstenes, en el Bósforo.",
-   "El siguiente emperador, Teófilo, era un iconoclasta firme. Los volvió a desterrar y después los llamó de nuevo a la capital en el año 836. Los hizo encarcelar en el Pretorio y azotar en varias ocasiones. Según las fuentes, los golpeó con su propia mano. Ordenó grabar en sus rostros doce versos que él mismo calificó de mal compuestos. El tormento duró dos días. Por estas marcas, Teodoro y Teófanes recibieron el nombre de los Grapti, palabra griega que significa «escritos sobre».",
-   "Después los arrojaron a una prisión en Apamea de Bitinia. Allí Teodoro murió de sus heridas en el año 841. Teófanes y Miguel siguieron con vida. En el año 842, bajo la emperatriz Teodora, se restauró la veneración de los iconos. Miguel llegó a ser abad del monasterio de Cora, y Teófanes fue consagrado metropolitano de Nicea por el patriarca Metodio.",
-   "Teófanes sirvió a Nicea solo unos pocos años y murió en el año 845. Miguel le siguió unos dos meses después, en enero del año 846. Los años que le quedaron a Teófanes fueron pocos, pero no fueron silenciosos. Fue un hímnografo en la tradición de Mar Saba, la misma tradición de Andrés de Creta, Cosme de Maiuma y Juan Damasceno. Escribió un gran número de poemas religiosos, entre ellos uno sobre su hermano difunto. También es un importante colaborador del Parakletike, el libro litúrgico oriental, con series de cánones en los ocho tonos para los Ángeles y para los Difuntos. Los libros de oficios impresos todavía difieren en la atribución de algunas de estas obras, y los textos nunca han sido editados críticamente.",
-   "La memoria de Teodoro casi se había desvanecido en el siglo XIV. Los escritores de esa época citaban una obra antiiconoclasta a su nombre, aunque en realidad había sido escrita por Nicéforo de Constantinopla. Los hermanos son venerados como santos. La Iglesia ortodoxa oriental celebra la fiesta de Teófanes el 11 de octubre y la de Teodoro el 27 de diciembre. La Iglesia romana celebra ambas el 27 de diciembre."
+   "Teófanes nació en Jerusalén hacia el año 775, en las últimas décadas del siglo VIII. Él y su hermano Teodoro eran hijos de un hombre recordado como el Venerable Jonás el Presbítero. Ambos crecieron en Jerusalén y juntos ingresaron en el monasterio de Mar Saba, cerca de Belén. Allí se hicieron discípulos de un monje llamado Miguel el Sincelo.",
+   "Mar Saba tenía una gran tradición de canto sagrado. De su comunidad salieron algunos de los mejores autores de himnos de la Iglesia, entre ellos Andrés de Creta, Cosme de Maiuma y Juan Damasceno. Teófanes formó parte de esa tradición y, con el tiempo, añadiría su propia voz a ella.",
+   "Hacia el año 813, Miguel y sus dos discípulos salieron de Jerusalén. El patriarca de Jerusalén los había enviado a Roma, para apoyar al Papa en una disputa con los francos sobre el filioque. En el camino llegaron a Constantinopla. Allí ingresaron en un monasterio y defendieron la veneración de las imágenes sagradas frente al emperador León V.",
+   "La Iglesia ya había resuelto la cuestión. El Séptimo Concilio Ecuménico había condenado la iconoclasia como herejía. Pero el emperador no lo aceptó. En 815, León V hizo detener a los hermanos, interrogarlos, golpearlos y encarcelarlos. Era el comienzo de un largo camino. Durante todo el segundo período iconoclasta, casi treinta años, sufrieron en distintos momentos el destierro, la cárcel y la tortura.",
+   "Bajo Miguel II fueron llevados al monasterio de Sóstenes, en el Bósforo. El siguiente emperador, Teófilo, también era opositor de los iconos. Los volvió a desterrar, y luego los hizo regresar a la capital en 836. Los mantuvo recluidos en el Pretorio de Constantinopla y los azotó más de una vez. Después ordenó que les grabaran en el rostro doce versos. Los golpeó con su propia mano y dijo que los versos estaban mal compuestos. El tormento duró dos días. De esa experiencia recibieron el nombre con el que aún se los recuerda, los Grapti, es decir, «escritos sobre».",
+   "Después fueron enviados a la prisión de la ciudad de Apamea, en Bitinia. Allí Teodoro murió de sus heridas en 841. Teófanes sobrevivió. En 842, bajo la emperatriz Teodora, la larga lucha terminó y los iconos fueron restituidos en su lugar. Miguel el Sincelo también llegó a verlo. Se convirtió en abad del Monasterio de Chora y murió allí en enero de 846, solo dos meses después de Teófanes.",
+   "Tras los largos años de sufrimiento, Teófanes no se retiró del servicio de la Iglesia. En 842, el patriarca Metodio lo consagró metropolitano de Nicea, y gobernó esa sede hasta su muerte en 845. También fue autor de himnos y escribió gran cantidad de poemas religiosos, entre ellos uno para su hermano difunto. Sus cánones para los ángeles y para los difuntos, en los ocho tonos de la música de la Iglesia, forman parte del Parakletiké, un libro litúrgico ortodoxo. Algunos de ellos llevan su nombre oculto en las letras iniciales de sus versos. Junto a José el Himnógrafo, es considerado uno de los principales colaboradores de ese libro.",
+   "Ambos hermanos son venerados como santos. En la Iglesia romana, su fiesta se celebra el 27 de diciembre. En la Iglesia ortodoxa oriental, Teófanes es recordado el 11 de octubre y Teodoro el 27 de diciembre. La memoria de Teodoro se fue desvaneciendo con los siglos, y en el siglo XIV se atribuyó a él una obra contra la iconoclasia, aunque en realidad fue escrita por Nicéforo de Constantinopla. Es una pequeña misericordia que su nombre se haya conservado, aunque fuera por un error."
   ],
   "prayer": "San Teófanes, ruega por nosotros.",
   "patronages": [],
   "places": [
    "Constantinopla",
+   "Jerusalén",
    "Mar Saba",
    "Nicea",
-   "Jerusalén"
+   "Belén"
   ]
  },
  "books": [],
- "caption": "Two brothers, one emperor, and a verse written on the face that could not silence them.\n✝ A forgotten saint, every morning. Follow along.\n\nOn this feast day, meet a monk the world forgot, who defended the holy icons.\n\nSaint Theophanes the Branded · Feast day: December 27\nSaint Theophanes the Branded, a monk of Mar Saba, suffered imprisonment and branding for defending holy icons, then became Metropolitan of Nicaea and a writer of hymns.\n\nSaint Theophanes, pray for us. 🕯\n\nHad you ever heard of St. Theophanes the Branded before today?\n\n—\nSources: Wikipedia\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainttheophanes #istanbul",
+ "caption": "He was branded with verses for loving holy images, and answered with hymns.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint John the Apostle, meet a monk and poet the world forgot.\n\nSaint Theophanes the Branded · Feast day: December 27\nSaint Theophanes the Branded, a monk of Mar Saba, suffered for nearly thirty years under the iconoclast emperors for defending icons, and later became Metropolitan of Nicaea and a great writer of hymns.\n\nSaint Theophanes, pray for us. 🕯\n\nHad you ever heard of St. Theophanes the Branded before today?\n\n—\nSources: Wikipedia\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintheophanes #constantinople",
  "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-27/video.mp4",
@@ -291,9 +281,5 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-27/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-27/art.jpg"
  },
- "review_message_id": 574,
- "redo": {
-  "new_saint": false,
-  "note": "Rewrite with the WHO line at 13-14 words (never under 12), per brand.json. The current one is eight words - the shortest the channel has published - and retention falls off below twelve. Keep the saint, the feast and the close."
- }
+ "review_message_id": 583
 }
