@@ -277,7 +277,7 @@ def tiktok(rows, notes):
 def search(notes):
     import youtube as yt
     if not env("GSC_REFRESH_TOKEN"):
-        return notes.append("Search Console isn't connected yet: run `pipeline.py gsc-auth <client_secret.json>`.") or None
+        return notes.append("Search Console: no token here (GSC_REFRESH_TOKEN lives in GitHub secrets; `pipeline.py gsc-auth` sets it).") or None
     r = http.post(yt.TOKEN_URL, data={"client_id": env("YT_CLIENT_ID", required=True), "client_secret": env("YT_CLIENT_SECRET", required=True),
                                       "refresh_token": env("GSC_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=30)
     if r.status_code != 200:
