@@ -1,0 +1,59 @@
+---
+// "New to the saints?": seven saints to begin with, one for each day of a week, in history's order
+// (lib/related.ts starters: spread across centuries, regions, women and men, martyrs and not).
+import Base from "../layouts/Base.astro";
+import { roman, plainDate, minutes, type Lang } from "../lib/episodes";
+import { paths, t } from "../lib/i18n";
+import { starters } from "../lib/related";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = t[lang], P = paths[lang];
+const seven = starters(lang);
+const C = lang === "es" ? {
+  title: "¿Primera vez con los santos? Siete para empezar",
+  desc: "Siete santos católicos poco conocidos para empezar, uno para cada día de la semana: a lo largo de los siglos y de todo el mundo. Cada historia se lee en unos minutos o se ve en uno.",
+  lead: "Los santos no son solo los de las estatuas. Fueron obispos y mercaderes, reinas y esclavos, monjas y soldados, y casi todos están olvidados. Empieza con siete, uno para cada día de la semana, a lo largo de los siglos.",
+  how: "Cada historia se lee en unos cinco minutos, o se ve en uno. Termina con una oración.",
+  then: "Después, la Letanía tiene a todos los demás, día a día.", cal: "Ir al calendario ›",
+  day: (n: number) => `Día ${roman(n)}`, watch: "video",
+} : {
+  title: "New to the Saints? Seven to Begin With",
+  desc: "Seven lesser-known Catholic saints to begin with, one for each day of a week: across the centuries and the world. Each story reads in a few minutes, or plays in one.",
+  lead: "The saints aren't only the ones in statues. They were bishops and merchants, queens and slaves, nuns and soldiers, and most are forgotten. Begin with seven, one for each day of a week, across the centuries.",
+  how: "Each story takes about five minutes to read, or one to watch. Each ends in a prayer.",
+  then: "After that, the Litany has every other saint, day by day.", cal: "Go to the calendar ›",
+  day: (n: number) => `Day ${roman(n)}`, watch: "video",
+};
+const line = (h: string) => h.length > 110 ? h.slice(0, 108).replace(/\s+\S*$/, "") + "…" : h;
+---
+<Base title={C.title} description={C.desc} lang={lang} alt={lang === "en" ? paths.es.start : paths.en.start}>
+  <div class="wrap start">
+    <h1 class="title">{T.start}</h1>
+    <p class="lead">{C.lead}</p>
+    <p class="muted">{C.how}</p>
+    <ol>
+      {seven.map((s, i) => (
+        <li><a href={P.saint(s.slug)}>
+          <span class="numeral d">{C.day(i + 1)}</span>
+          <span class="n">{s.display}<span class="l devotional">{line(s.hook)}</span><span class="f label">{[s.dates, s.region].filter(Boolean).join(" · ")}{s.duration ? ` · ${C.watch} ` : ""}{s.duration && <span class="numeral">{minutes(s.duration)}</span>}</span></span>
+        </a></li>
+      ))}
+    </ol>
+    <p class="muted then">{C.then} <a href={P.calendar}>{C.cal}</a></p>
+  </div>
+</Base>
+
+<style>
+  .start { max-width: 46rem; padding-top: 8px; padding-bottom: 32px; }
+  .title { font-family: var(--display); font-weight: 600; letter-spacing: .06em; font-size: 1.75rem; line-height: 1.2; margin: 6px 0 12px; }
+  .lead { max-width: var(--measure); margin: 0 0 12px; }
+  ol { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--divider); }
+  li a { display: grid; grid-template-columns: 5.2rem 1fr; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--divider); text-decoration: none; color: var(--vellum); }
+  li a:hover .n { color: var(--gilt-light); }
+  .d { font-size: 1.1875rem; color: var(--gilt); }
+  .n { font-size: 1.3125rem; line-height: 1.25; }
+  .l { display: block; font-size: 1.125rem; color: var(--ash); margin-top: 2px; }
+  .f { display: block; margin-top: 4px; font-size: .9375rem; color: var(--ash); }
+  .then { margin-top: 32px; }
+</style>

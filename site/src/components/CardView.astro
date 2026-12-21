@@ -1,0 +1,62 @@
+---
+// A printable holy card: the icon, name and feast on the front; the summary, the prayer and the page address
+// on the back. Two 2.75 × 4.5 in panels side by side (the usual holy-card size): print, cut on the line, fold.
+// On screen it keeps the site's dark ground; on paper it prints dark ink on white. noindex: the saint page is the page.
+import { getImage } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import { plainDate, type Saint, type Lang } from "../lib/episodes";
+import { paths, t } from "../lib/i18n";
+
+interface Props { saint: Saint; lang: Lang }
+const { saint, lang } = Astro.props;
+const T = t[lang], P = paths[lang];
+// 2.75 in at 300 dpi is about 825 px wide; a JPEG every printer takes
+const img = saint.art ? (await getImage({ src: saint.art, width: 900, format: "jpeg", quality: 85 })).src : saint.cover;
+const page = `allholysaints.com${P.saint(saint.slug)}`.replace(/\/$/, "");
+const ai = lang === "es" ? "Icono creado con IA" : "Icon made with AI";
+---
+<Base title={`${T.card} · ${saint.name}`} description={saint.summary || saint.hook} lang={lang} noindex>
+  <div class="wrap holy">
+    <p class="label crumb noprint"><a href={P.saint(saint.slug)}>‹ {T.cardBack}</a></p>
+    <div class="sheet">
+      <section class="panel front">
+        {img && <img src={img} alt={T.icon(saint.display)} />}
+        <h1 class="name">{saint.name}</h1>
+        <p class="feast numeral">{plainDate(saint.date, lang)}</p>
+      </section>
+      <section class="panel back">
+        {saint.summary && <p class="sum">{saint.summary}</p>}
+        <p class="prayer devotional">{saint.prayer}</p>
+        <p class="foot">{page}<br />{ai}</p>
+      </section>
+    </div>
+    <p class="noprint act"><button class="rubric" type="button" onclick="window.print()"><span>{T.cardPrint}<small>{T.cardSub}</small></span><span aria-hidden="true">›</span></button></p>
+  </div>
+</Base>
+
+<style>
+  .holy { padding-top: 8px; padding-bottom: 48px; }
+  .crumb a { color: var(--ash); }
+  .sheet { display: flex; flex-wrap: wrap; gap: 24px; margin: 16px 0 28px; }
+  .panel { width: 2.75in; height: 4.5in; box-sizing: border-box; padding: .16in; display: flex; flex-direction: column; border: 1px solid var(--rule); }
+  .front img { width: 100%; height: 3.15in; object-fit: cover; object-position: 50% 20%; display: block; }
+  .name { font-family: var(--display); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .95rem; line-height: 1.2; margin: .12in 0 0; text-align: center; }
+  .feast { text-align: center; margin: .05in 0 0; font-size: .85rem; color: var(--ash); }
+  .back { justify-content: center; text-align: center; gap: .14in; }
+  .sum { font-size: .82rem; line-height: 1.45; margin: 0; }
+  .prayer { font-size: 1.05rem; line-height: 1.25; color: var(--gilt-light); margin: 0; }
+  .back > :first-child { margin-top: auto; }
+  .foot { font-size: .62rem; line-height: 1.5; color: var(--ash); margin: auto 0 0; letter-spacing: .02em; }
+  .act { max-width: 30rem; }
+  @media print {
+    @page { size: letter portrait; margin: .5in; }
+    :global(.bar), :global(.foot.wrap), :global(.skip), .noprint { display: none !important; }
+    :global(html), :global(body) { background: #fff !important; color: #1C1712 !important; }
+    .holy { padding: 0; }
+    .sheet { gap: 0; margin: 0; }
+    .panel { border: .5pt dashed #9A9183; color: #1C1712; }
+    .prayer { color: #1C1712; }
+    .feast, .foot { color: #5a5247; }
+    :global(*) { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>

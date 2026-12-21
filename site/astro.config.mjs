@@ -26,7 +26,7 @@ export default defineConfig({
   site: "https://allholysaints.com",
   trailingSlash: "always",
   integrations: [sitemap({
-    filter: (page) => !/\/(check-email|subscribed|dash|today|hoy)\/$/.test(page) && !empty.some((p) => new URL(page).pathname === p) && !thin.has(new URL(page).pathname),
+    filter: (page) => !/\/(check-email|subscribed|dash|today|hoy|card|tarjeta)\/$/.test(page) && !empty.some((p) => new URL(page).pathname === p) && !thin.has(new URL(page).pathname),
   })],
   build: { inlineStylesheets: "always" },
   vite: { server: { fs: { allow: [".."] } } },

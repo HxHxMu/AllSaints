@@ -5,9 +5,9 @@ import brand from "../../../brand/brand.json";
 
 export const paths = {
   en: { home: "/", calendar: "/calendar/", saint: (slug: string) => `/saints/${slug}/`,
-        patrons: "/patrons/", patron: (slug: string) => `/patrons/${slug}/`, places: "/places/", place: (slug: string) => `/places/${slug}/`, about: "/about/", method: "/how-we-check/", confirmation: "/confirmation-saints/", day: (slug: string) => `/calendar/${slug}/`, today: "/today/" },
+        patrons: "/patrons/", patron: (slug: string) => `/patrons/${slug}/`, places: "/places/", place: (slug: string) => `/places/${slug}/`, about: "/about/", method: "/how-we-check/", confirmation: "/confirmation-saints/", day: (slug: string) => `/calendar/${slug}/`, today: "/today/", byName: "/saints-by-name/", start: "/start/", card: (slug: string) => `/saints/${slug}/card/` },
   es: { home: "/es/", calendar: "/es/calendario/", saint: (slug: string) => `/es/santos/${slug}/`,
-        patrons: "/es/patronos/", patron: (slug: string) => `/es/patronos/${slug}/`, places: "/es/lugares/", place: (slug: string) => `/es/lugares/${slug}/`, about: "/es/acerca/", method: "/es/como-verificamos/", confirmation: "/es/santos-de-confirmacion/", day: (slug: string) => `/es/calendario/${slug}/`, today: "/es/hoy/" },
+        patrons: "/es/patronos/", patron: (slug: string) => `/es/patronos/${slug}/`, places: "/es/lugares/", place: (slug: string) => `/es/lugares/${slug}/`, about: "/es/acerca/", method: "/es/como-verificamos/", confirmation: "/es/santos-de-confirmacion/", day: (slug: string) => `/es/calendario/${slug}/`, today: "/es/hoy/", byName: "/es/santos-por-nombre/", start: "/es/empieza/", card: (slug: string) => `/es/santos/${slug}/tarjeta/` },
 };
 
 export const t = {
@@ -42,6 +42,8 @@ export const t = {
     yearDays: "Every day of the year",
     checked: (n: number, cath: number, fixed: boolean, on: string) => `Checked against ${n} ${n === 1 ? "source" : "sources"}${cath ? ` (${cath} Catholic ${cath === 1 ? "reference" : "references"})` : ""}, fact-checked a second time${fixed ? " and corrected" : ""}, and approved by our editor before it was published on ${on}.`,
     correction: "Report a correction", today: "Today's saints", todayGo: "Going to today's saints…",
+    like: "Saints like this one", card: "Print a prayer card", cardSub: "Holy-card size, for a missal or a wallet", cardPrint: "Print", cardBack: "Back to the story",
+    byName: "Saints by name", start: "New to the saints?", startLink: "Start with seven ›",
     bandFine: "Sundays. Confirm by email; unsubscribe anytime.", bandError: "That didn't go through. Check the address and try again.",
   },
   es: {
@@ -75,6 +77,8 @@ export const t = {
     yearDays: "Todos los días del año",
     checked: (n: number, cath: number, fixed: boolean, on: string) => `Comprobado con ${n} ${n === 1 ? "fuente" : "fuentes"}${cath ? ` (${cath} ${cath === 1 ? "referencia católica" : "referencias católicas"})` : ""}, verificado por segunda vez${fixed ? " y corregido" : ""}, y aprobado por nuestro editor antes de publicarse el ${on}.`,
     correction: "Señalar un error", today: "Los santos de hoy", todayGo: "Abriendo los santos de hoy…",
+    like: "Santos afines", card: "Imprime una estampa", cardSub: "Del tamaño de una estampa, para el misal o la cartera", cardPrint: "Imprimir", cardBack: "Volver a la historia",
+    byName: "Santos por nombre", start: "¿Primera vez con los santos?", startLink: "Empieza con siete ›",
     bandFine: "Los domingos. Confirma por correo; puedes darte de baja cuando quieras.", bandError: "No se pudo completar. Revisa el correo e inténtalo de nuevo.",
   },
 } satisfies Record<Lang, Record<string, unknown>>;

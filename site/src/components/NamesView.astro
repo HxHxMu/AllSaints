@@ -1,0 +1,69 @@
+---
+// Saints by first name (A–Z): for "saints named Margaret", Confirmation and baptism names, name days.
+// One page while the calendar is small (single-name pages would be thin); each name has an anchor (#laurence).
+import Base from "../layouts/Base.astro";
+import DayNumeral from "./DayNumeral.astro";
+import { plainDate, type Lang } from "../lib/episodes";
+import { paths, t } from "../lib/i18n";
+import { byName } from "../lib/related";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = t[lang], P = paths[lang];
+const letters = byName(lang);
+const count = letters.reduce((n, l) => n + l.names.length, 0);
+const C = lang === "es" ? {
+  title: "Santos por nombre · Santos católicos poco conocidos de la A a la Z",
+  desc: `Santos católicos poco conocidos ordenados por nombre de pila, de la A a la Z: ${count} nombres para el bautismo, la Confirmación o el día del santo, cada uno con su historia, su fiesta y una oración.`,
+  lead: "Para buscar el santo de un nombre: el tuyo, el de un hijo o el que vas a tomar en la Confirmación. Cada santo tiene su historia completa, su fiesta y una oración.",
+  more: "Cada día se suma un santo nuevo, en su fiesta.", conf: "Cómo elegir un santo de Confirmación ›",
+} : {
+  title: "Saints by Name · Lesser-Known Catholic Saints, A to Z",
+  desc: `Lesser-known Catholic saints by first name, A to Z: ${count} names for Baptism, Confirmation or a name day, each with the saint's story, feast day and a prayer.`,
+  lead: "To find the saint behind a name: your own, a child's, or the one you will take at Confirmation. Each saint has the full story, the feast day and a prayer.",
+  more: "New saints join every day on their feast day.", conf: "How to choose a Confirmation saint ›",
+};
+---
+<Base title={C.title} description={C.desc} lang={lang} alt={lang === "en" ? paths.es.byName : paths.en.byName}>
+  <div class="wrap names">
+    <h1 class="title">{T.byName}</h1>
+    <p class="lead">{C.lead}</p>
+    <p class="label az" aria-label="A–Z">{letters.map((l, i) => <>{i > 0 && " · "}<a href={`#${l.letter}`}>{l.letter}</a></>)}</p>
+    {letters.map((l) => (
+      <section aria-labelledby={l.letter}>
+        <h2 class="letter" id={l.letter}>{l.letter}</h2>
+        <dl>
+          {l.names.map((g) => (
+            <div class="g" id={g.slug}>
+              <dt class="label">{g.name}</dt>
+              {g.saints.map((s) => (
+                <dd><a href={P.saint(s.slug)}><DayNumeral iso={s.date} lang={lang} class="d" /><span class="n">{s.display}<span class="f label">{T.feast}: {plainDate(s.date, lang)}</span></span></a></dd>
+              ))}
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p class="muted more">{C.more} <a href={P.confirmation}>{C.conf}</a></p>
+  </div>
+</Base>
+
+<style>
+  .names { max-width: 46rem; padding-top: 8px; padding-bottom: 32px; }
+  .title { font-family: var(--display); font-weight: 600; letter-spacing: .06em; font-size: 1.75rem; line-height: 1.2; margin: 6px 0 12px; }
+  .lead { max-width: var(--measure); margin: 0 0 20px; }
+  .az { line-height: 2; margin: 0 0 8px; }
+  .az a { color: var(--gilt); padding: 4px 2px; }
+  .letter { font-family: var(--display); font-weight: 600; color: var(--gilt); font-size: 1.5rem; margin: 40px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  dl { margin: 0; }
+  .g { padding: 12px 0 6px; scroll-margin-top: calc(var(--bar-h) + 16px); }
+  dt { color: var(--ash); font-size: 1.0625rem; }
+  dd { margin: 0; }
+  dd a { display: grid; grid-template-columns: 4.2rem 1fr; gap: 6px; padding: 8px 0; text-decoration: none; color: var(--vellum); }
+  dd a:hover .n { color: var(--gilt-light); }
+  .d { font-size: 1.1875rem; }
+  .n { font-size: 1.25rem; line-height: 1.25; }
+  .f { display: block; margin-top: 2px; font-size: .9375rem; color: var(--ash); }
+  section { scroll-margin-top: calc(var(--bar-h) + 8px); }
+  .more { margin-top: 40px; }
+</style>

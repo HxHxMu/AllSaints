@@ -1,0 +1,9 @@
+---
+import CardView from "../../../components/CardView.astro";
+import { saintsIn } from "../../../lib/episodes";
+
+export function getStaticPaths() {
+  return saintsIn("en").map((saint) => ({ params: { slug: saint.slug }, props: { saint } }));
+}
+---
+<CardView saint={Astro.props.saint} lang="en" />
