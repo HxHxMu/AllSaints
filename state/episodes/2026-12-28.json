@@ -1,8 +1,8 @@
 {
  "id": "2026-12-28",
  "date": "2026-12-28",
- "status": "review",
- "updated": "2026-12-21T10:48:45+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-21T12:09:56+00:00",
  "saint": {
   "qid": "Q3620392",
   "name": "Saint Anthony of Lérins",
@@ -329,5 +329,9 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/art.jpg"
  },
- "review_message_id": 585
+ "review_message_id": 585,
+ "redo": {
+  "new_saint": false,
+  "note": null
+ }
 }
