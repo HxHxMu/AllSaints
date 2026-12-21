@@ -1,14 +1,14 @@
 {
  "id": "2026-12-28",
  "date": "2026-12-28",
- "status": "redo_requested",
- "updated": "2026-12-21T12:09:56+00:00",
+ "status": "review",
+ "updated": "2026-12-21T12:20:14+00:00",
  "saint": {
   "qid": "Q3620392",
   "name": "Saint Anthony of Lérins",
   "display_name": "St. Anthony of Lérins",
   "dates": "c. 468 – c. 520",
-  "region": "Lérins, France",
+  "region": "Lake Como, Italy",
   "feast": "December 28",
   "martyr": false
  },
@@ -39,97 +39,90 @@
    "name": "Saint Anthony of Lérins",
    "display_name": "St. Anthony of Lérins",
    "dates": "c. 468 – c. 520",
-   "region": "Lérins, France",
+   "region": "Lake Como, Italy",
    "feast": "December 28",
    "martyr": false
   },
-  "portrait": "A gaunt, gentle hermit-monk in a plain undyed hooded tunic and dark scapular with a rope belt, standing and facing the viewer with one hand raised in blessing and the other holding a small wooden cross. Behind him are a bare rock face and a calm lake in the Alps at dawn.",
-  "feast_line": "On the feast of the Holy Innocents, meet a hermit the world forgot.",
+  "feast_line": "On December twenty-eighth, meet a hermit the world forgot.",
+  "portrait": "An elderly bearded monk in a plain dark late-antique habit and hood, standing and facing the viewer, one hand raised in blessing and the other held to his chest. Behind him a bare rock face opens into a narrow cleft, and far off a small island monastery sits on a calm sea.",
   "beats": [
    {
     "role": "hook",
     "text": "A condemned man asked to be his disciple; the hermit saw through him.",
     "visual": "art",
-    "scene": "At the door of a rough stone hermitage on a mountain slope, a hermit in a plain dark robe raises a hand to stop a pleading man in a worn late-Roman tunic. A still lake and pine-covered peaks lie behind them."
+    "scene": "At the mouth of a rocky cave above an Alpine lake, a bearded hermit in a rough dark robe raises a hand to refuse a pleading man in a plain tunic, who holds his hands clasped before him. Late fifth-century mountain landscape, with pines and a distant lake."
    },
    {
     "role": "who",
-    "text": "Saint Anthony, a hermit born in the fifth century, ended his days off Cannes.",
+    "text": "Saint Anthony was a hermit of the fifth century who lived beside Lake Como.",
     "visual": "map",
-    "lat": 43.51,
-    "lon": 7.05,
-    "place": "Lérins · France"
+    "lat": 46.05,
+    "lon": 9.3,
+    "place": "Lake Como · Italy"
    },
    {
     "role": "story",
-    "text": "Born beside the Danube, he lost his father as a boy, and the hermit Severinus raised him.",
+    "text": "According to his Life, Anthony lost his father young, and was raised by Severinus, an ascetic.",
     "visual": "art",
-    "scene": "A bearded ascetic in a simple robe rests a hand on the shoulder of a small boy beside a stone watchtower. Vineyards and the broad Danube stretch behind them in a late-Roman frontier landscape."
+    "scene": "A small boy stands beside an elderly ascetic in a simple robe, outside a Roman-style stone watchtower near vineyards above the Danube. The boy looks up at him with trust."
    },
    {
     "role": "story",
-    "text": "Later, tradition says, he sought silence by Lake Como, near the tomb of the martyr Saint Fidelis.",
+    "text": "Tradition holds the man was a murderer, hoping to escape punishment. Anthony saw the deceit and sent him away.",
     "visual": "art",
-    "scene": "A hermit kneels in prayer at a simple stone tomb in a small Alpine chapel. Through the open doorway are the steep green shores of a mountain lake."
+    "scene": "On a path by a mountain lake, a hermit in a dark robe points the way out to a downcast man in a plain tunic, who turns to leave. A rough stone shelter and a cross stand behind them."
    },
    {
     "role": "story",
-    "text": "According to his old Life, he exposed that false disciple, and his fame spread far.",
+    "text": "His fame spread. According to the Life, he hid for years in a cleft of the rock.",
     "visual": "art",
-    "scene": "A hermit in a dark robe stands before a rocky cave dwelling. A line of pilgrims in early-medieval cloaks climbs the slope toward him, some carrying staffs."
+    "scene": "A hermit sits quietly deep within a narrow cleft in a mountain rock face, hands folded in prayer. Far below on a winding path, tiny figures of visitors climb in search of him."
    },
    {
     "role": "story",
-    "text": "Visitors crowded his solitude, so he went at last to the island monastery of Lérins.",
+    "text": "At last, grown old, he went to the island monastery of Lérins, off the coast of France.",
     "visual": "art",
-    "scene": "A hermit with a staff steps onto a stone landing at a Mediterranean island. Behind him is a small early-medieval monastery of pale stone with a modest church, and monks wait to greet him."
+    "scene": "An aged hermit with a walking staff arrives at a stone island monastery with arched cells and a small church, on a bright Mediterranean shore. Monks in dark habits come to greet him."
    },
    {
     "role": "turn",
-    "text": "There, the Life says, he was gentle with the young, grave with the old, and learned with the learned. He fled praise, and heaven remembered him.",
+    "text": "There he was gentle with the young, grave with the elders, and learned among scholars.",
     "visual": "art",
-    "scene": "In a monastery cloister, an elderly monk speaks kindly to a young novice while older monks and a scholar with a scroll listen nearby. Round arches, pale stone and the sea are visible beyond the arcade."
+    "scene": "Inside a monastery cloister, an elderly monk speaks kindly with a young novice. Nearby, white-bearded elders sit in grave conversation, and a scholar holds a scroll. All are in dark late-antique monastic habits."
    },
    {
     "role": "close",
-    "text": "Saint Anthony, pray for us.",
+    "text": "Holiness knows how to meet each person. Saint Anthony of Lérins, pray for us.",
     "visual": "close"
    }
   ],
   "pronunciations": {
+   "Lérins": "Lay-RAN",
    "Severinus": "Sev-eh-REE-nus",
-   "Lérins": "Lay-RAHN",
-   "Fidelis": "Fi-DEE-lis",
-   "Como": "KOH-moh",
-   "Cannes": "Kan"
+   "Como": "KOH-moh"
   },
-  "caption_hook": "He ran from every crowd that came to praise him. Meet Saint Anthony of Lérins.",
-  "summary": "Saint Anthony of Lérins was a fifth-century hermit from Pannonia who fled from the fame his holiness brought him, and who found a last home at the island monastery of Lérins.",
+  "caption_hook": "He ran from fame for years, and fame kept following him.",
+  "summary": "Anthony of Lérins was a fifth-century hermit who sought silence by Lake Como, saw through a murderer's false piety, and ended his days in the island monastery of Lérins.",
   "youtube_title": "St. Anthony of Lérins: The Hermit Who Fled Fame",
   "hashtags": [
    "#saintanthonyoflerins",
-   "#lerins",
-   "#hermits",
    "#lakecomo",
+   "#lerins",
    "#hermit",
+   "#anchorite",
    "#monk",
-   "#holyinnocents",
-   "#catholic",
-   "#saints",
    "#catholicsaints",
+   "#lesserknownsaints",
    "#allsaints",
-   "#catholicreels"
+   "#saintoftheday",
+   "#catholic",
+   "#december28"
   ],
-  "share_cta": "Know someone named Anthony? Send them their saint.",
+  "share_cta": "Know someone named Anthony? Send them this Anthony.",
   "claims": [
    {
-    "claim": "Anthony of Lérins was a hermit and monk who lived in the fifth and early sixth centuries, from about 468 to about 520.",
-    "source": 0,
-    "kind": "history"
-   },
-   {
-    "claim": "He came from Pannonia, in the Danube region of the old Roman Empire.",
-    "source": 1,
+    "claim": "Anthony was born in Pannonia, in Valeria near the Danube; the exact modern location is uncertain (sources suggest Hungary, Pécs, or Slovenia).",
+    "source": 2,
     "kind": "history"
    },
    {
@@ -138,63 +131,58 @@
     "kind": "tradition"
    },
    {
-    "claim": "Severinus lived as a hermit near the Danube.",
+    "claim": "Severinus died in 482, after which Anthony went to his uncle Constantius, bishop of Lauriacum (modern Lorch).",
     "source": 3,
     "kind": "tradition"
    },
    {
-    "claim": "He lived as a hermit near Lake Como, near the tomb or site of martyrdom of Saint Fidelis.",
-    "source": 0,
-    "kind": "history"
-   },
-   {
-    "claim": "According to the old Life, a man condemned for killing his wife came to him pretending to want to be his disciple; Anthony exposed the pretense and drove him away.",
-    "source": 3,
-    "kind": "tradition"
-   },
-   {
-    "claim": "His reputation drew many visitors, and he moved on to find greater solitude.",
-    "source": 1,
-    "kind": "tradition"
-   },
-   {
-    "claim": "Tradition holds that he lived for several years unrecognized in a cleft in the rock.",
-    "source": 3,
-    "kind": "tradition"
-   },
-   {
-    "claim": "He ended his life at the island monastery of Lérins, off the coast of present-day Cannes.",
+    "claim": "Anthony lived as a hermit near Lake Como, where visitors sought him out because of his reputation.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "He spent about his last two years at Lérins.",
-    "source": 0,
+    "claim": "A man who had killed his wife and been condemned to death came to Anthony pretending to want to be his disciple; Anthony saw through him and drove him away.",
+    "source": 3,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The incident spread his fame, and he withdrew further into the wilds, living unrecognized for several years in a rock cleft.",
+    "source": 3,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Already old, he withdrew to the monastery of Lérins, off the coast of present-day Cannes.",
+    "source": 1,
     "kind": "history"
    },
    {
-    "claim": "At Lérins he was gentle with the young, grave with the old, and learned with the learned.",
+    "claim": "At Lérins he was gentle with the young, grave with the elders and learned with the learned.",
     "source": 2,
-    "kind": "tradition"
+    "kind": "history"
    },
    {
-    "claim": "The Roman Martyrology commemorates him on December 28.",
+    "claim": "His biography was written soon after his death by Ennodius, later bishop of Pavia.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "His Life was written soon after his death by Ennodius, later bishop of Pavia.",
+    "claim": "He is commemorated on 28 December in the Roman Martyrology; Fréjus keeps 30 December.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "Ennodius wrote it at the request of Leontius, abbot at Lérins.",
-    "source": 3,
-    "kind": "tradition"
+    "claim": "He died around 520 (dates given range from c. 520 to c. 526).",
+    "source": 1,
+    "kind": "history"
    },
    {
-    "claim": "He is patron of hermits.",
+    "claim": "Anthony is the patron of hermits.",
     "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Anthony's story is told in a Life that follows the literary patterns of hagiography, so individual wonders are less secure than his profile as a wandering monk and hermit.",
+    "source": 1,
     "kind": "history"
    }
   ],
@@ -202,71 +190,60 @@
    "hermits"
   ],
   "places": [
-   "Lérins",
    "Lake Como",
+   "Lérins",
    "Pannonia",
-   "Cannes"
+   "Lorch"
   ],
   "story": [
-   "Anthony of Lérins belongs to a time when the old Roman world was coming apart. He was born in the second half of the fifth century in Pannonia, the Danube province of the empire. Sources differ on where in the modern map this lay, and one Catholic reference urges caution about naming a single birthplace. Even the exact years of his birth and death are debated, though he is usually placed from about 468 to about 520.",
-   "What we know of him comes mainly from a Life written soon after his death by Ennodius, later bishop of Pavia. One source adds that Ennodius wrote it at the request of Leontius, abbot of the monastery at Lérins. Scholars note that the Life follows the patterns of saintly biography, so the outline of a wandering hermit is firmer than every single wonder it records. We tell the story with that in mind.",
-   "The Life says that Anthony lost his father in childhood. He was entrusted to Severinus of Noricum, an ascetic active among Christian communities struggling to survive along the troubled Danube frontier, and who tradition says lived as a hermit near vineyards by a former watchtower. After Severinus died, traditionally in 482, Anthony is said to have gone to his uncle Constantius, bishop of Lauriacum, today's Lorch. That uncle is the only bishop of Lauriacum known to history, though the details of Anthony's stay with him are less well documented.",
-   "Around the year 488 the Danube lands were shaken, and the tradition places Anthony's journey to Italy in that upheaval. The Life describes him as a man drawn to prayer and silence rather than to public affairs. Later tradition places him in the Alpine valleys around Lake Como. One account says that a priest named Marius wanted him ordained and that Anthony, unwilling, withdrew to the tomb of Saint Fidelis at Samolaco, where two hermits took him in. Another detail names a companion called Bruno. These particulars belong to the biography, and later devotion attached them to specific places.",
-   "One story in the Life stands out. Tradition holds that a man came to Anthony who had killed his wife in jealousy and been condemned to death. He claimed to want to become a disciple, but he really hoped to escape justice. Anthony saw through the pretense and drove him away. The tale is above all about discernment: a holy man who can tell a true conversion from a performance. It made Anthony famous, and the fame was the one thing he did not want.",
-   "Visitors began to seek him out, and so he went deeper into the wilderness. Tradition says he lived for several years unrecognized in a cleft of rock. When the crowds found him there too, he left Italy for the monastery of Lérins, on an island off the coast of present-day Cannes. Founded early in the fifth century, Lérins was by then a renowned school of the ascetic life. Anthony was old by then. The monastery offered what the mountains no longer could: a shared rule, and shelter from admirers.",
-   "At Lérins he was remembered for how he treated people. The Life says he was gentle with the young, grave with the old, and learned with the educated. The Roman Martyrology repeats this and says he fell asleep piously in the Lord. He seems to have lived there about two years. His feast is kept on December 28, and in the diocese of Fréjus-Toulon it is also remembered locally. One German reference calls him Anthony the Wonderful. He is considered a patron of hermits.",
-   "Anthony never founded a famous order or held high office. Again and again he left what praise had begun to build around him. Yet the Church kept his memory for fifteen centuries. The island monastery of Saint-Honorat, where he is said to have died, still stands near Cannes, reached only by boat."
+   "Anthony of Lérins belongs to a fragile age. In the late fifth century the Roman order along the Danube was dissolving, and Christian communities there were struggling to survive. Out of that world came a monk who spent his life looking for quiet, and was never quite left alone.",
+   "The Roman Martyrology says he was born in Valeria, in Pannonia, near the Danube. The sources disagree about where that is today. Some point to Hungary, one even names the city of Pécs, and another says Slovenia. His dates are also uncertain: he was probably born in the middle of the fifth century and died around the year 520, though sources give different years. Almost everything we know comes from a Life written soon after his death by Ennodius, later bishop of Pavia. It is close to the events, but it follows the patterns of ancient saints' lives, so its individual wonders are less secure than the outline of a wandering monk and hermit.",
+   "According to that Life, Anthony lost his father in childhood and was entrusted to Severinus, an ascetic of Noricum, in what is now Austria. Severinus is well known from other writings as a man who held together Christian communities in troubled times. When Severinus died in 482, tradition says, Anthony went to his uncle Constantius, bishop of Lauriacum, the modern town of Lorch. The accounts do not record any ordination or pastoral office for Anthony himself.",
+   "Tradition then carries him to Italy. Later stories place him in the Alpine valleys and around Lake Como, near the tomb of a martyr, and name other figures such as a priest who wanted him ordained. These details vary from one source to another, and they should not be joined into a single neat sequence. What is steady is the picture of a man who wanted silence and prayer, and who was continually found by people drawn to his reputation.",
+   "One story shows why. Tradition holds that a man condemned to death for killing his wife came to Anthony, claiming to want to be his disciple. In truth he wanted only to escape punishment. Anthony saw through the pretense and sent him away. The tale is told to show spiritual discernment, the gift of telling a true change of heart from a false one. It did not bring Anthony the peace he sought. His fame grew, and more visitors came.",
+   "To escape them, the Life says, he went deeper into the wilderness and lived unrecognized for several years in a cleft of the rock. But the visitors found him there too. Anthony never seems to have wanted to found a great community or to hold a public office. In the monastic tradition of his time, running from the praise of others was a sign of humility, and that is how the sources present him.",
+   "In his old age he went to the monastery of Lérins, on an island off the coast of today's Cannes. Founded early in the fifth century, Lérins was a respected school of the ascetic life. Living with a community may have offered what the mountains could not: a shared discipline, and a protection from the crowds. There, the Roman Martyrology says, he was gentle with the young, grave with the elders and learned with the learned. It describes a hermit who had not lost his place among brothers.",
+   "He fell asleep in the Lord at Lérins, probably about two years after arriving, according to one account. The Church remembers him on 28 December, and the diocese of Fréjus keeps 30 December. The monastery on the island of Saint-Honorat can still be reached by boat from Cannes. Anthony is remembered as a patron of hermits, a quiet saint who found that holiness did not need a mountain to hide in."
   ]
  },
  "factcheck": {
   "verdict": "fixed",
   "issues": [
-   "Who beat said 'a hermit of the fifth century', but he died c. 520 (sixth century). Changed to 'born in the fifth century'.",
-   "Turn beat said 'learned with the wise'. The sources say 'docte avec les savants' (learned with the learned). Corrected.",
-   "Fidelis beat stated the Como/tomb setting as plain fact. Santiebeati warns that the later traditions about the sites and the Fidelis/Felix tomb should not be merged. Added 'tradition says'.",
-   "Story: 'Severinus held together Christian communities' overstates the sources, which only place him as an ascetic active in Noricum among struggling communities. Softened.",
-   "Story: 'The best-known story is also the strangest' is not in the sources. Replaced with neutral wording.",
-   "Story: 'an old title' for 'Anthony the Wonderful' is unsupported. The German source only gives the name. Reworded."
+   "Hook said the condemned man 'begged' to be his disciple. The sources say he only pretended to want to follow Anthony, so I changed 'begged' to 'asked'.",
+   "The close had no separate meaning line before the 'pray for us' formula, because the meaning sentence sat inside the turn. I moved 'Holiness knows how to meet each person.' into the close beat. Word count is unchanged at 125.",
+   "The feast_line named the Holy Innocents, which none of the sources mention. I replaced it with the date, 28 December, which the sources do give.",
+   "The 'Lake Como' who and map beats, the 'tradition holds' and 'according to the Life' hedges, and the Lérins details all match the sources. The story paragraphs are supported, hedge the legendary parts, and need no fixes."
   ],
   "confidence": 86,
-  "reviewer_note": "The script has about 122 spoken words. The closing meaning line is carried by 'He fled praise, and heaven remembered him' in the turn beat, so no separate line was added. The hook states the false-disciple episode without a hedge, which is hedged only in a later beat. Death-year sources vary (520 to 526), and the Lérins map pin (43.51, 7.05) is correct for Île Saint-Honorat."
+  "reviewer_note": "Check that 'begged' to 'asked' suits the hook's rhythm. The map pin is mid-Lake Como, and the sources place his hermitage near Samolaco at the lake's northern end, so move it north if you want precision. Sources differ on whether the Fréjus date is 28 or 30 December; the script uses 30."
  },
  "usage": [
-  {
-   "step": "select",
-   "model": "claude-sonnet-5-5",
-   "in": 1471,
-   "cache_write": 0,
-   "cache_read": 0,
-   "out": 1203,
-   "thinking": 999
-  },
   {
    "step": "script",
    "model": "claude-sonnet-5-5",
    "in": 2148,
-   "cache_write": 9668,
+   "cache_write": 9667,
    "cache_read": 0,
-   "out": 9618,
-   "thinking": 6087
+   "out": 11188,
+   "thinking": 7749
   },
   {
    "step": "factcheck",
    "model": "claude-sonnet-5-5",
-   "in": 4241,
+   "in": 4129,
    "cache_write": 0,
-   "cache_read": 9668,
-   "out": 9201,
-   "thinking": 6438
+   "cache_read": 9667,
+   "out": 7457,
+   "thinking": 4924
   },
   {
    "step": "translate_es",
    "model": "claude-haiku-5-5",
-   "in": 1700,
+   "in": 1628,
    "cache_write": 0,
    "cache_read": 0,
-   "out": 2886,
-   "thinking": 916
+   "out": 4444,
+   "thinking": 2617
   }
  ],
  "sources": [
@@ -290,38 +267,38 @@
  "art_credits": [
   "Illustration in the Byzantine style, AI-generated (Google Gemini)"
  ],
- "duration": 56.4,
- "narrator": "elevenlabs",
+ "duration": 54.7,
+ "narrator": "gemini:Riko",
  "es": {
-  "display_name": "San Antonio",
   "name": "San Antonio de Lérins",
-  "region": "Lérins, Francia",
+  "display_name": "San Antonio",
+  "region": "Lago de Como, Italia",
   "dates": "c. 468 – c. 520",
-  "hook": "Huía de todas las multitudes que venían a alabarlo. Conozcan a san Antonio de Lérins.",
-  "summary": "San Antonio de Lérins fue un ermitaño del siglo V, originario de Panonia, que huyó de la fama que su santidad le había traído y que encontró un último hogar en el monasterio insular de Lérins.",
+  "hook": "Huyó de la fama durante años, y la fama siguió persiguiéndolo.",
+  "summary": "Antonio de Lérins fue un ermitaño del siglo V que buscó el silencio junto al lago de Como, reconoció la falsa piedad de un asesino y terminó sus días en el monasterio insular de Lérins.",
   "story": [
-   "Antonio de Lérins pertenece a una época en la que el antiguo mundo romano se desmoronaba. Nació en la segunda mitad del siglo V, en Panonia, la provincia del Danubio del imperio. Las fuentes difieren sobre dónde se encontraba esto en el mapa actual, y una obra de referencia católica aconseja cautela al señalar un único lugar de nacimiento. Incluso los años exactos de su nacimiento y muerte se debaten, aunque generalmente se le sitúa desde alrededor del 468 hasta alrededor del 520.",
-   "Lo que sabemos de él procede principalmente de una Vida escrita poco después de su muerte por Énodio, más tarde obispo de Pavía. Una fuente añade que Énodio la escribió a petición de Leoncio, abad del monasterio de Lérins. Los estudiosos señalan que la Vida sigue los patrones de la biografía de santos, de modo que el perfil de un ermitaño errante es más firme que cada uno de los milagros que relata. Contamos la historia teniendo esto en cuenta.",
-   "La Vida dice que Antonio perdió a su padre en la infancia. Fue encomendado a san Severino de Nórico, un asceta activo entre las comunidades cristianas que luchaban por sobrevivir en la inquieta frontera del Danubio, y que, según la tradición, vivió como ermitaño cerca de unos viñedos junto a una antigua torre de vigía. Tras la muerte de Severino, tradicionalmente en 482, se dice que Antonio fue a ver a su tío Constancio, obispo de Lauriacum, la actual Lorch. Ese tío es el único obispo de Lauriacum que se conoce en la historia, aunque los detalles de la estancia de Antonio junto a él están menos documentados.",
-   "Hacia el año 488 las tierras del Danubio se vieron sacudidas, y la tradición sitúa en esa agitación el viaje de Antonio a Italia. La Vida lo describe como un hombre inclinado a la oración y al silencio más que a los asuntos públicos. Una tradición posterior lo ubica en los valles alpinos alrededor del lago de Como. Un relato dice que un sacerdote llamado Mario quiso que fuera ordenado y que Antonio, no queriendo, se retiró a la tumba de san Fidel en Samolaco, donde dos ermitaños lo acogieron. Otro detalle menciona a un compañero llamado Bruno. Estos datos pertenecen a la biografía, y la devoción posterior los vinculó a lugares concretos.",
-   "Una historia de la Vida destaca sobre las demás. Según la tradición, un hombre acudió a Antonio tras haber matado a su esposa por celos y haber sido condenado a muerte. Afirmó querer hacerse discípulo, pero en realidad esperaba escapar de la justicia. Antonio vio a través de la pretensión y lo alejó. El relato trata sobre todo del discernimiento: un hombre santo que sabe distinguir una conversión verdadera de una simulación. Hizo famoso a Antonio, y la fama era precisamente lo que él no deseaba.",
-   "Los visitantes comenzaron a buscarlo, así que se internó aún más en el desierto. Según la tradición, vivió durante varios años sin ser reconocido en la hendidura de una roca. Cuando las multitudes también lo encontraron allí, dejó Italia rumbo al monasterio de Lérins, en una isla frente a la costa de la actual Cannes. Fundado a comienzos del siglo V, Lérins era ya entonces una escuela renombrada de vida ascética. Antonio era entonces un hombre mayor. El monasterio le ofreció lo que las montañas ya no podían: una regla compartida y refugio frente a los admiradores.",
-   "En Lérins se le recordaba por la forma en que trataba a las personas. La Vida dice que era amable con los jóvenes, grave con los ancianos y erudito con los instruidos. El Martirologio Romano lo repite y afirma que se durmió piadosamente en el Señor. Parece que vivió allí unos dos años. Su fiesta se celebra el 28 de diciembre, y en la diócesis de Fréjus-Toulon también se le recuerda localmente. Una referencia alemana lo llama Antonio el Maravilloso. Es considerado patrono de los ermitaños.",
-   "Antonio nunca fundó una orden famosa ni ocupó cargos importantes. Una y otra vez dejó atrás aquello que la alabanza había comenzado a construir a su alrededor. Sin embargo, la Iglesia conservó su memoria durante quince siglos. El monasterio insular de Saint-Honorat, donde se dice que murió, sigue en pie cerca de Cannes, al que solo se llega en barco."
+   "Antonio de Lérins pertenece a una época frágil. A finales del siglo V, el orden romano a lo largo del Danubio se desmoronaba, y las comunidades cristianas de allí luchaban por sobrevivir. De aquel mundo surgió un monje que pasó su vida buscando el silencio, y que nunca logró del todo quedar a solas.",
+   "El Martirologio Romano dice que nació en Valeria, en Panonia, cerca del Danubio. Las fuentes no coinciden en dónde se encuentra eso hoy. Algunas apuntan a Hungría, una incluso menciona la ciudad de Pécs, y otra dice Eslovenia. Sus fechas también son inciertas: probablemente nació hacia mediados del siglo V y murió alrededor del año 520, aunque las fuentes dan años distintos. Casi todo lo que sabemos procede de una Vida escrita poco después de su muerte por Énnodio, más tarde obispo de Pavía. Está cerca de los hechos, pero sigue los modelos de las vidas de santos antiguas, por lo que sus maravillas particulares son menos seguras que el esquema general de un monje errante y ermitaño.",
+   "Según esa Vida, Antonio perdió a su padre en la infancia y fue confiado a Severino, un asceta de Nórico, en lo que hoy es Austria. Severino es bien conocido por otros escritos como un hombre que mantuvo unidas a las comunidades cristianas en tiempos difíciles. Cuando Severino murió en 482, según la tradición, Antonio fue con su tío Constancio, obispo de Lauriacum, la actual ciudad de Lorch. Los relatos no registran ninguna ordenación ni oficio pastoral para el propio Antonio.",
+   "La tradición lo lleva después a Italia. Historias posteriores lo sitúan en los valles alpinos y alrededor del lago de Como, cerca de la tumba de un mártir, y mencionan a otras figuras, como un sacerdote que quería que fuera ordenado. Estos detalles varían de una fuente a otra, y no deben unirse en una secuencia única y ordenada. Lo que se mantiene constante es la imagen de un hombre que deseaba el silencio y la oración, y que seguía siendo encontrado continuamente por personas atraídas por su fama.",
+   "Una historia muestra por qué. Según la tradición, un hombre condenado a muerte por haber matado a su esposa acudió a Antonio, diciendo que quería ser su discípulo. En realidad, solo quería escapar del castigo. Antonio vio a través de la farsa y lo despidió. El relato se cuenta para mostrar el discernimiento espiritual, el don de distinguir un verdadero cambio de corazón de uno falso. No le dio a Antonio la paz que buscaba. Su fama creció y llegaron más visitantes.",
+   "Para huir de ellos, dice la Vida, se adentró más en el desierto y vivió sin ser reconocido durante varios años en la grieta de una roca. Pero los visitantes también lo encontraron allí. Nunca parece que Antonio quisiera fundar una gran comunidad ni ocupar un cargo público. En la tradición monástica de su tiempo, huir de los elogios de los demás era señal de humildad, y así lo presentan las fuentes.",
+   "En su vejez fue al monasterio de Lérins, en una isla frente a la costa de la actual Cannes. Fundado a comienzos del siglo V, Lérins fue una escuela respetada de vida ascética. Vivir en comunidad pudo ofrecerle lo que las montañas no: una disciplina compartida y protección frente a las multitudes. Allí, dice el Martirologio Romano, era amable con los jóvenes, grave con los ancianos y docto con los sabios. Describe a un ermitaño que no había perdido su lugar entre los hermanos.",
+   "Murió en el Señor en Lérins, probablemente unos dos años después de llegar, según un relato. La Iglesia lo recuerda el 28 de diciembre, y la diócesis de Fréjus celebra el 30 de diciembre. El monasterio de la isla de San Honorato todavía puede visitarse en barco desde Cannes. Antonio es recordado como patrono de los ermitaños, un santo silencioso que comprendió que la santidad no necesita una montaña donde esconderse."
   ],
-  "prayer": "San Antonio, ruega por nosotros.",
+  "prayer": "La santidad sabe llegar a cada persona. San Antonio de Lérins, ruega por nosotros.",
   "patronages": [
    "ermitaños"
   ],
   "places": [
-   "Lérins",
    "Lago de Como",
+   "Lérins",
    "Panonia",
-   "Cannes"
+   "Lorch"
   ]
  },
  "books": [],
- "caption": "He ran from every crowd that came to praise him. Meet Saint Anthony of Lérins.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of the Holy Innocents, meet a hermit the world forgot.\n\nSaint Anthony of Lérins · Feast day: December 28\nSaint Anthony of Lérins was a fifth-century hermit from Pannonia who fled from the fame his holiness brought him, and who found a last home at the island monastery of Lérins.\n\nSaint Anthony, pray for us. 🕯\n\nSave this to pray with again next December 28.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintanthonyoflerins #hermits",
+ "caption": "He ran from fame for years, and fame kept following him.\n✝ A forgotten saint, every morning. Follow along.\n\nOn December twenty-eighth, meet a hermit the world forgot.\n\nSaint Anthony of Lérins · Feast day: December 28\nAnthony of Lérins was a fifth-century hermit who sought silence by Lake Como, saw through a murderer's false piety, and ended his days in the island monastery of Lérins.\n\nHoliness knows how to meet each person. Saint Anthony of Lérins, pray for us. 🕯\n\nSave this to pray with again next December 28.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintanthonyoflerins #lakecomo",
  "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/video.mp4",
@@ -329,9 +306,5 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/art.jpg"
  },
- "review_message_id": 585,
- "redo": {
-  "new_saint": false,
-  "note": null
- }
+ "review_message_id": 590
 }
