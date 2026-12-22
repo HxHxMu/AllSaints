@@ -1,0 +1,277 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "status": "review",
+ "updated": "2026-12-22T10:24:50+00:00",
+ "saint": {
+  "qid": "Q1383483",
+  "name": "Saint Trophimus",
+  "display_name": "St. Trophimus of Arles",
+  "dates": "fl. c. 250",
+  "region": "Arles, France",
+  "feast": "December 29",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q1383483",
+  "name": "Trophimus of Arles",
+  "links": 12,
+  "enwiki": "Trophimus_of_Arles",
+  "images": [
+   "Saint-trophime.jpg",
+   "Statue%20Arles1.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Trophimus of Arles",
+  "birth": 201,
+  "death": 300,
+  "selection_reason": "Trophimus offers a surprising, checkable story (an early bishop of Arles of whom little is known, yet whom Pope Zosimus in 417 honoured as the source from which streams of faith flowed through Gaul, and whose name Arles' great Romanesque church bears), and he breaks the recent run of monks and hermits better than the more vivid Ebrulf, though the script should label legendary links to Saint Paul or Saint Peter as tradition.",
+  "catholic_veneration": "Pre-congregation saint venerated in the Latin Church, commemorated in the Roman Martyrology on December 29 as bishop of Arles."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Trophimus",
+   "display_name": "St. Trophimus of Arles",
+   "dates": "fl. c. 250",
+   "region": "Arles, France",
+   "feast": "December 29",
+   "martyr": false
+  },
+  "portrait": "Saint Trophimus stands facing the viewer in a bishop's simple chasuble and mitre, holding a pastoral staff in one hand and a closed Gospel book in the other. Behind him are the Rhône river and the low stone and tile-roofed buildings of Roman Arles.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A pope takes up his pen and traces Gaul's faith to one man.",
+    "visual": "art",
+    "scene": "An early fifth-century pope sits writing with a reed pen at a wooden desk in a Roman hall with stone columns. Beside him, as a remembered presence, stands Saint Trophimus in bishop's vestments with his staff."
+   },
+   {
+    "role": "who",
+    "text": "Saint Trophimus, of the third century, is honored as first bishop of Arles, France.",
+    "visual": "map",
+    "lat": 43.68,
+    "lon": 4.63,
+    "place": "Arles · France"
+   },
+   {
+    "role": "story",
+    "text": "Little is certain about his life. No letter from his hand survives.",
+    "visual": "art",
+    "scene": "Saint Trophimus stands quietly on the bank of the Rhône at dusk in a third-century tunic and cloak, holding his staff. Behind him the Roman city of Arles fades into soft mist."
+   },
+   {
+    "role": "story",
+    "text": "Gregory of Tours later names him among seven bishops sent from Rome around two hundred fifty.",
+    "visual": "art",
+    "scene": "Seven bishops in third-century Roman tunics and cloaks set out along a paved road from the walls of Rome. Saint Trophimus walks at the front with a staff, looking toward distant hills."
+   },
+   {
+    "role": "story",
+    "text": "According to legend, he hid from persecution in a cave near Arles.",
+    "visual": "art",
+    "scene": "Saint Trophimus kneels in prayer inside a rough limestone cave lit by a small clay lamp. Through the opening lie the marshes and rocky hills of Provence."
+   },
+   {
+    "role": "story",
+    "text": "In four hundred seventeen, Pope Zosimus defended the rank of Arles. He wrote that Trophimus came from Rome, and from him faith spread through Gaul.",
+    "visual": "art",
+    "scene": "Saint Trophimus stands on a rise above Roman Arles, holding the Gospel book, as streams of clear water flow outward from his feet across the landscape of Gaul toward distant towns."
+   },
+   {
+    "role": "turn",
+    "text": "He is remembered as first shepherd of a Church at its beginning. Arles' great church still bears his name. Faithful beginnings can bear fruit we never see.",
+    "visual": "art",
+    "scene": "Saint Trophimus, in bishop's vestments, blesses a small gathering of third-century men, women and children in a plain Roman house in Arles, lit by oil lamps."
+   },
+   {
+    "role": "close",
+    "text": "Saint Trophimus, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Trophimus": "TROFF-ih-mus",
+   "Zosimus": "ZOZ-ih-mus",
+   "Arles": "Arl"
+  },
+  "caption_hook": "We have no letter from him, yet a great church in Provence bears his name.",
+  "summary": "Saint Trophimus, honored as the first bishop of Arles, left few traces, yet Pope Zosimus remembered him as a source from which the faith spread through Gaul.",
+  "youtube_title": "St. Trophimus of Arles: A Pope Traced Gaul's Faith to Him",
+  "hashtags": [
+   "#sainttrophimus",
+   "#arles",
+   "#provence",
+   "#catholicsaints",
+   "#saintoftheday",
+   "#churchhistory",
+   "#france",
+   "#december29",
+   "#allsaints",
+   "#catholic"
+  ],
+  "share_cta": "Share this with someone who suffers from gout, and ask Saint Trophimus to pray for them.",
+  "claims": [
+   {
+    "claim": "Pope Zosimus in 417 recalled Trophimus as founder of the Church of Arles, sent from Rome, and the source from which the faith spread in Gaul, while defending the prerogatives of the see of Arles.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Trophimus is venerated as the first bishop of Arles and commemorated on December 29 in the Roman Martyrology.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "No letters written by Trophimus or contemporary records of his life survive, and biographical information is very scarce.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Gregory of Tours named Trophimus among seven men sent from Rome to Gaul as missionaries around 250.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "According to legend, Trophimus hid during the persecution under Decius in a cave near Arles, today the hermitage of Saint-Pierre at Montmajour.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The Romanesque church of Arles bears his name.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Trophimus is considered protector of those with gout.",
+    "source": 0,
+    "kind": "tradition"
+   }
+  ],
+  "patronages": [
+   "Arles",
+   "people with gout"
+  ],
+  "places": [
+   "Arles",
+   "Montmajour",
+   "Provence",
+   "France"
+  ],
+  "story": [
+   "Saint Trophimus is honored as the first bishop of Arles, a city on the Rhône in what is now southern France. His name holds a high place in the memory of Provence, and the Roman Martyrology remembers him on December 29. Yet very little is known about him. We have no letters from his hand, no records from his own lifetime, and no early biography. We do not know his family, his birthplace or the roads he traveled. His Greek name has suggested to some an origin in the East, but Greek names were used in the West as well.",
+   "The city he is linked with was an important center of trade, joined to the Mediterranean world and, by river, to the interior of Gaul. People and goods moved through it constantly, which helps explain how Christian communities could take root in the region quite early. The Church there was certainly established by the middle of the third century. Around 254, Saint Cyprian of Carthage wrote to Pope Stephen about Marcian, then bishop of Arles, who was accused of taking the harsh side of Novatian and who was refusing reconciliation to some of the faithful. The letter shows a community with its own bishop, known in Lyon, Carthage and Rome. It does not mention Trophimus.",
+   "Gregory of Tours, writing later, placed Trophimus among the missionary bishops who came to Gaul in the time of the emperor Decius, around 250. Tradition names seven of them, sent from Rome to cities such as Tours, Toulouse, Paris and Limoges. A legend adds that when persecution came, Trophimus first hid in a cave near Arles, at the place now known as the hermitage of Saint-Pierre at Montmajour. Some traditions also say that he died a martyr, though this remains uncertain.",
+   "The earliest clear and datable witness to him as founder comes from the year 417. Pope Zosimus was upholding the rights of Patroclus, bishop of Arles, over other sees in southern Gaul. In support, he recalled the antiquity of that Church and the memory of Trophimus, sent from Rome, from whom the faith had spread through Gaul. The letter had a practical purpose in a dispute about authority, and it gives no account of the saint's life. Still, it shows how firmly his name was rooted in the memory of Arles.",
+   "The tradition then grew. Around the middle of the fifth century, bishops of Gaul wrote to Pope Leo the Great that Trophimus had been sent by the Apostle Peter. Others came to identify him with the Trophimus who accompanied Saint Paul. These links are traditions, and historians find no sound proof for them. They do show how much the Christians of Arles treasured their connection with the apostles and with Rome.",
+   "His memory also lived in stone. According to the accounts of his veneration, he was buried in the Alyscamps, the old cemetery of Arles. His relics were carried to the cathedral in 972, returned to the Alyscamps in 1078, and in 1152 brought solemnly into the new church that took his name. That church, built over an ancient crypt, is one of the great monuments of Romanesque art in Provence, and a figure of Trophimus stands in its cloister. Pilgrims bound for Santiago de Compostela often passed through Arles, and through them his name became widely known. He has also been invoked as a protector of those who suffer from gout.",
+   "Much about Trophimus is hidden from us. What remains is the gratitude of a Church that looked back to its beginnings and remembered a shepherd there."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Turn beat: 'His holiness is remembered in a shepherd's work: tending a Church' implied a recorded record of pastoral deeds, which the sources do not give. Changed to the attested memory of him as the first shepherd of the Church of Arles. The spoken script is now about 126 words.",
+   "Share line: the gout wording read as slightly flippant for a reverent series. Reworded as an invitation to pray.",
+   "Website story: Marcian's adherence to Novatian was stated as fact, but the Catholic source says he was accused of it. Fixed with a find/replace."
+  ],
+  "confidence": 92,
+  "reviewer_note": "Gout patronage rests only on Wikipedia. The hook's pen is a visual rendering of Zosimus's letter of 417, which was written to defend the rank of Arles."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 1368,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1200,
+   "thinking": 979
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2045,
+   "cache_write": 7238,
+   "cache_read": 0,
+   "out": 6473,
+   "thinking": 3620
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3652,
+   "cache_write": 0,
+   "cache_read": 7238,
+   "out": 5377,
+   "thinking": 3268
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1600,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 4455,
+   "thinking": 2664
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Trophimus of Arles",
+   "url": "https://en.wikipedia.org/wiki/Trophimus_of_Arles"
+  },
+  {
+   "title": "Santi e Beati: Trophimus of Arles",
+   "url": "https://www.santiebeati.it/dettaglio/83330"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Trophimus of Arles",
+   "url": "https://www.heiligenlexikon.de/BiographienT/Trophimus_von_Arles.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 55.6,
+ "narrator": "elevenlabs",
+ "es": {
+  "display_name": "San Trófimo",
+  "name": "San Trófimo",
+  "region": "Arlés, Francia",
+  "dates": "fl. c. 250",
+  "hook": "No tenemos ninguna carta suya, y sin embargo una gran iglesia de Provenza lleva su nombre.",
+  "summary": "San Trófimo, venerado como primer obispo de Arlés, dejó pocas huellas; sin embargo, el papa Zósimo lo recordó como la fuente desde la que la fe se extendió por la Galia.",
+  "story": [
+   "San Trófimo es venerado como primer obispo de Arlés, ciudad a orillas del Ródano en lo que hoy es el sur de Francia. Su nombre ocupa un lugar destacado en la memoria de Provenza, y el Martirologio Romano lo recuerda el 29 de diciembre. Sin embargo, se sabe muy poco de él. No conservamos cartas de su puño y letra, ni registros de su propia época, ni una biografía antigua. Desconocemos su familia, su lugar de nacimiento y los caminos que recorrió. Su nombre griego ha llevado a algunos a suponer un origen oriental, pero los nombres griegos también se usaban en Occidente.",
+   "La ciudad con la que se le vincula era un importante centro comercial, unido al mundo mediterráneo y, por el río, al interior de la Galia. Personas y mercancías circulaban por ella constantemente, lo que ayuda a explicar cómo las comunidades cristianas pudieron arraigar en la región bastante pronto. La Iglesia de allí estaba sin duda establecida hacia mediados del siglo III. Alrededor del año 254, san Cipriano de Cartago escribió al papa Esteban sobre Marciano, entonces obispo de Arlés, a quien se acusaba de tomar partido por la postura rigorista de Novaciano y de negar la reconciliación a algunos fieles. La carta muestra una comunidad con su propio obispo, conocida en Lyon, Cartago y Roma. No menciona a Trófimo.",
+   "Gregorio de Tours, escribiendo más tarde, incluyó a Trófimo entre los obispos misioneros que llegaron a la Galia en tiempos del emperador Decio, hacia el año 250. La tradición nombra a siete de ellos, enviados desde Roma a ciudades como Tours, Tolosa, París y Limoges. Una leyenda añade que, cuando llegó la persecución, Trófimo se escondió primero en una cueva cerca de Arlés, en el lugar que hoy se conoce como la ermita de Saint-Pierre de Montmajour. Algunas tradiciones dicen también que murió mártir, aunque esto sigue siendo incierto.",
+   "El testimonio más antiguo, claro y datable que lo presenta como fundador procede del año 417. El papa Zósimo defendía los derechos de Patroclo, obispo de Arlés, frente a otras sedes del sur de la Galia. En apoyo de ello, recordó la antigüedad de aquella Iglesia y la memoria de Trófimo, enviado desde Roma, del que la fe se había extendido por la Galia. La carta tenía una finalidad práctica en una disputa sobre la autoridad, y no ofrece relato alguno de la vida del santo. Aun así, muestra cuán firmemente su nombre estaba arraigado en la memoria de Arlés.",
+   "La tradición creció después. Hacia mediados del siglo V, los obispos de la Galia escribieron al papa León Magno que Trófimo había sido enviado por el apóstol Pedro. Otros llegaron a identificarlo con el Trófimo que acompañó a san Pablo. Estos vínculos son tradiciones, y los historiadores no encuentran pruebas sólidas de ellos. Sí muestran cuánto valoraban los cristianos de Arlés su conexión con los apóstoles y con Roma.",
+   "Su memoria también quedó grabada en piedra. Según los relatos de su veneración, fue enterrado en los Alyscamps, el antiguo cementerio de Arlés. Sus reliquias fueron trasladadas a la catedral en 972, devueltas a los Alyscamps en 1078 y, en 1152, llevadas solemnemente a la nueva iglesia que lleva su nombre. Esa iglesia, construida sobre una antigua cripta, es uno de los grandes monumentos del arte románico en Provenza, y en su claustro se encuentra una figura de Trófimo. Los peregrinos que se dirigían a Santiago de Compostela pasaban a menudo por Arlés, y a través de ellos su nombre se difundió ampliamente. También se le invoca como protector de quienes padecen gota.",
+   "Mucho de Trófimo permanece oculto para nosotros. Lo que queda es la gratitud de una Iglesia que miró hacia sus orígenes y recordó allí a un pastor."
+  ],
+  "prayer": "San Trófimo, ruega por nosotros.",
+  "patronages": [
+   "Arlés",
+   "personas que padecen gota"
+  ],
+  "places": [
+   "Arlés",
+   "Montmajour",
+   "Provenza",
+   "Francia"
+  ]
+ },
+ "books": [],
+ "caption": "We have no letter from him, yet a great church in Provence bears his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Trophimus · Feast day: December 29\nSaint Trophimus, honored as the first bishop of Arles, left few traces, yet Pope Zosimus remembered him as a source from which the faith spread through Gaul.\n\nSaint Trophimus, pray for us. 🕯\n\nHad you ever heard of St. Trophimus of Arles before today?\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainttrophimus #arles",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/art.jpg"
+ },
+ "review_message_id": 602
+}
