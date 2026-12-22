@@ -484,9 +484,13 @@
   ],
   "synthetic": true,
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/series-john-of-god/film.mp4",
-  "status": "pending",
+  "status": "posted",
   "note": "16:9, vertical frame centred; YouTube, Facebook and the website (not Instagram or TikTok).",
-  "playlist": "films"
+  "playlist": "films",
+  "posted": {
+   "id": "ptZDiB2zamQ"
+  },
+  "posted_at": "2026-12-22T00:30+00:00"
  },
  {
   "id": "lots-marguerite-teaser-youtube",
