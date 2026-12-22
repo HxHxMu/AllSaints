@@ -749,7 +749,12 @@
   "id": "lots-john-film-facebook",
   "platform": "facebook_video",
   "at": "2026-12-21T19:45:00-05:00",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "1152428971108872",
+   "url": "https://www.facebook.com/reel/1152428971108872/"
+  },
+  "posted_at": "2026-12-22T00:50+00:00"
  },
  {
   "title": "Lives of the Saints · St. Marguerite Bourgeoys · The Full Film (6 parts)",
