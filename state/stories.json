@@ -110,7 +110,15 @@
   "id": "o-antiphons-2026-23",
   "at": "2026-12-23T12:30:00-05:00",
   "image": "https://github.com/HxHxMu/AllSaints/releases/download/stories-o-antiphons-2026/23-emmanuel.jpg",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "media_id": "17964411459296042",
+   "permalink": "https://www.instagram.com/stories/all.holy.saints/4058635093684799905"
+  },
+  "posted_at": "2026-12-23T12:30-05:00",
+  "facebook": {
+   "id": "1733533261686759"
+  }
  },
  {
   "id": "music-2026-11-08",
