@@ -1,8 +1,8 @@
 {
  "id": "2026-12-23",
  "date": "2026-12-23",
- "status": "approved",
- "updated": "2026-12-16T13:40:24+00:00",
+ "status": "published",
+ "updated": "2026-12-23T12:34:36+00:00",
  "saint": {
   "qid": "Q335609",
   "name": "Saint Thorlak",
@@ -342,7 +342,8 @@
    "Islandia",
    "París",
    "Lincoln"
-  ]
+  ],
+  "slug": "torlaco"
  },
  "books": [],
  "caption": "In some cases he would not consecrate a church until the Church was free.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Thorlak · Feast day: December 23\nSaint Thorlak, twelfth-century bishop of Skálholt and patron of Iceland, worked for Church reform and in some cases refused to consecrate churches whose rights were held by private owners.\n\nSaint Thorlak, pray for us. 🕯\n\nHad you ever heard of St. Thorlak before today?\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintthorlak #iceland",
@@ -353,5 +354,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-23/art.jpg"
  },
- "review_message_id": 523
+ "review_message_id": 523,
+ "slug": "thorlak",
+ "published": {
+  "media_id": "17897742261621499",
+  "permalink": "https://www.instagram.com/reel/DhSodqnBMiK/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-23T07:30-05:00",
+ "facebook": {
+  "id": "2128485177808297",
+  "url": "https://www.facebook.com/reel/2128485177808297/",
+  "published_at": "2026-12-23T07:32-05:00"
+ },
+ "threads": {
+  "id": "18175633189475366",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhSouUsCfOT",
+  "published_at": "2026-12-23T07:33-05:00"
+ },
+ "youtube": {
+  "id": "-dJW-5LE1ac",
+  "url": "https://youtube.com/shorts/-dJW-5LE1ac",
+  "privacy": "public",
+  "published_at": "2026-12-23T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7722476725153630222",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-23T07:34-05:00"
+ }
 }
