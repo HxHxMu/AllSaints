@@ -50,7 +50,12 @@
   "platform": "facebook",
   "message": "Christmas Eve. Fifteen centuries ago St. Romanos the Melodist sang these lines in Constantinople, and the Byzantine churches still sing them every Christmas: \"Today the Virgin gives birth to the One beyond all being.\" Sung in Greek, with English on screen. 🕯",
   "link": "https://youtu.be/Evh8c2Td6P8",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "id": "1467770969743786_122125722663533211",
+   "url": "https://www.facebook.com/122099914461533211/posts/122125722663533211"
+  },
+  "posted_at": "2026-12-24T12:50+00:00"
  },
  {
   "id": "the-virgin-today-instagram",
@@ -60,7 +65,14 @@
   "link": "https://youtu.be/Evh8c2Td6P8",
   "video": "https://github.com/HxHxMu/AllSaints/releases/download/sung-the-virgin-today/teaser.mp4",
   "cover": "https://github.com/HxHxMu/AllSaints/releases/download/sung-the-virgin-today/teaser-cover.jpg",
-  "status": "pending"
+  "status": "posted",
+  "posted": {
+   "media_id": "18126118379075345",
+   "permalink": "https://www.instagram.com/reel/DhVPjZithRS/",
+   "location_id": null,
+   "trial": null
+  },
+  "posted_at": "2026-12-24T12:50+00:00"
  },
  {
   "id": "a-prayer-to-jesus-facebook",
