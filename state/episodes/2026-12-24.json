@@ -1,356 +1,393 @@
 {
-  "id": "2026-12-24",
-  "date": "2026-12-24",
-  "status": "approved",
-  "updated": "2026-12-17T10:24:32+00:00",
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "status": "published",
+ "updated": "2026-12-24T12:34:02+00:00",
+ "saint": {
+  "qid": "Q447198",
+  "name": "Saint Paola Elisabetta Cerioli",
+  "display_name": "St. Paola Elisabetta Cerioli",
+  "dates": "1816 – 1865",
+  "region": "Bergamo, Italy",
+  "feast": "December 24",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q447198",
+  "name": "Paola Elisabetta Cerioli",
+  "links": 14,
+  "enwiki": "Paola_Elisabetta_Cerioli",
+  "images": [
+   "Paola%20Elisabetta%20Cerioli.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "birth": 1816,
+  "death": 1865,
+  "lon": 9.717777777,
+  "lat": 45.684722222,
+  "selection_reason": "Paola Elisabetta Cerioli died on 24 December 1865 and is the best-documented story on offer: she was married at 16 to a much older man, lost her children and then her husband, and then adopted poor orphans and founded the Sisters of the Holy Family. She is also the only candidate with Dicastery for the Causes of Saints sources to check against, and her last Christmas Eve gives the Reel a natural close.",
+  "catholic_veneration": "Canonized saint (beatified by Pius XII in 1950, canonized by John Paul II in 2004); venerated in the Roman Catholic Church with a feast on 24 December, and honored in the Roman Martyrology."
+ },
+ "script": {
   "saint": {
-    "qid": "Q447198",
-    "name": "Saint Paola Elisabetta Cerioli",
-    "display_name": "St. Paola Elisabetta Cerioli",
-    "dates": "1816 – 1865",
-    "region": "Bergamo, Italy",
-    "feast": "December 24",
-    "martyr": false
+   "name": "Saint Paola Elisabetta Cerioli",
+   "display_name": "St. Paola Elisabetta Cerioli",
+   "dates": "1816 – 1865",
+   "region": "Bergamo, Italy",
+   "feast": "December 24",
+   "martyr": false
   },
-  "saint_pick": {
-    "qid": "Q447198",
-    "name": "Paola Elisabetta Cerioli",
-    "links": 14,
-    "enwiki": "Paola_Elisabetta_Cerioli",
-    "images": [
-      "Paola%20Elisabetta%20Cerioli.jpg"
-    ],
-    "religions": [
-      "Catholic Church"
-    ],
-    "birth": 1816,
-    "death": 1865,
-    "lon": 9.717777777,
-    "lat": 45.684722222,
-    "selection_reason": "Paola Elisabetta Cerioli died on 24 December 1865 and is the best-documented story on offer: she was married at 16 to a much older man, lost her children and then her husband, and then adopted poor orphans and founded the Sisters of the Holy Family. She is also the only candidate with Dicastery for the Causes of Saints sources to check against, and her last Christmas Eve gives the Reel a natural close.",
-    "catholic_veneration": "Canonized saint (beatified by Pius XII in 1950, canonized by John Paul II in 2004); venerated in the Roman Catholic Church with a feast on 24 December, and honored in the Roman Martyrology."
-  },
-  "script": {
-    "saint": {
-      "name": "Saint Paola Elisabetta Cerioli",
-      "display_name": "St. Paola Elisabetta Cerioli",
-      "dates": "1816 – 1865",
-      "region": "Bergamo, Italy",
-      "feast": "December 24",
-      "martyr": false
-    },
-    "portrait": "A woman in her late forties wears the plain dark habit and veil of a nineteenth-century Italian sister. She holds a small wooden crucifix against her chest, and her face is gentle and tired. Behind her stand a simple Lombard country house with open doors and flat fields under a soft evening sky.",
-    "beats": [
-      {
-        "role": "hook",
-        "text": "A childless widow throws open her country house to orphaned girls.",
-        "visual": "art",
-        "scene": "A nineteenth-century Lombard country house with its wide doors thrown open. A widow in black mourning dress stands on the threshold with her arms extended, welcoming small girls in plain dresses who are coming in from the farm road."
-      },
-      {
-        "role": "who",
-        "text": "Saint Paola Elisabetta Cerioli lived in the nineteenth century, near Bergamo, in Italy.",
-        "visual": "map",
-        "lat": 45.69,
-        "lon": 9.74,
-        "place": "Bergamo · Italy"
-      },
-      {
-        "role": "story",
-        "text": "Born Costanza, she was married at nineteen to a much older widower. Three of her four children died very young.",
-        "visual": "art",
-        "scene": "Inside a Lombard parish church of the 1830s, a young noblewoman in a pale dress and veil kneels at the altar rail beside a much older man in a dark frock coat. A priest blesses them while family members look on from the pews."
-      },
-      {
-        "role": "story",
-        "text": "Her son Carlo died at sixteen. Her husband died the same year. Biographers say Carlo told her God would give her many other children.",
-        "visual": "art",
-        "scene": "A dim bedroom in a nineteenth-century Italian country house. A mother in a dark dress leans close to a sixteen-year-old boy lying in a simple bed, and a crucifix hangs on the wall above them."
-      },
-      {
-        "role": "story",
-        "text": "Tradition recalls she sold her jewels to care for the orphans. Others joined her, and in eighteen fifty-seven she founded the Sisters of the Holy Family.",
-        "visual": "art",
-        "scene": "In a plain farmhouse room at Comonte, a widow in dark dress sets a small casket of jewels on a table. Several women in simple dresses gather around her, and orphaned girls stand by with bread and folded cloth."
-      },
-      {
-        "role": "turn",
-        "text": "She wanted sisters who were teachers and mothers both, never keepers of a cold shelter. Grief offered to God can become a home for others.",
-        "visual": "art",
-        "scene": "A schoolroom in a Lombard country house. A sister in a dark habit and veil sits at a long wooden table teaching a group of orphaned girls to sew and read, with one small child leaning against her side. An image of the Holy Family of Nazareth hangs on the wall."
-      },
-      {
-        "role": "close",
-        "text": "Saint Paola Elisabetta Cerioli, pray for us.",
-        "visual": "close"
-      }
-    ],
-    "pronunciations": {
-      "Paola": "PAH-oh-lah",
-      "Elisabetta": "Eh-lee-zah-BET-tah",
-      "Cerioli": "Cheh-ree-OH-lee",
-      "Costanza": "Co-STAHN-tsah",
-      "Comonte": "Co-MON-teh",
-      "Soncino": "Son-CHEE-no",
-      "Bergamo": "BAIR-gah-mo"
-    },
-    "caption_hook": "She buried her children and her husband. Then she became a mother to many.",
-    "summary": "After losing her children and her husband, Saint Paola Elisabetta Cerioli opened her home to orphans and founded the Sisters of the Holy Family.",
-    "youtube_title": "St. Paola Elisabetta Cerioli: Widow Who Mothered Orphans",
-    "hashtags": [
-      "#saintpaolaelisabettacerioli",
-      "#bergamo",
-      "#sistersoftheholyfamily",
-      "#soncino",
-      "#holyfamily",
-      "#comonte",
-      "#lombardy",
-      "#italy",
-      "#catholicsaints",
-      "#widowsaints",
-      "#orphans",
-      "#saintsoftheday",
-      "#allsaints"
-    ],
-    "share_cta": "Know someone named Paola? Send them their saint.",
-    "claims": [
-      {
-        "claim": "She opened the family's country residence as a home for orphaned girls after her husband's and son's deaths.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She was left without husband or children: all four of her children and her husband died before her.",
-        "source": 2,
-        "kind": "history"
-      },
-      {
-        "claim": "She lived in the nineteenth century (1816-1865) and died at Comonte near Bergamo, Lombardy, Italy.",
-        "source": 2,
-        "kind": "history"
-      },
-      {
-        "claim": "She was born Costanza Cerioli, into a noble family.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "At nineteen, in an arranged marriage in 1835, she married Gaetano Busecchi, a much older widower.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She bore four children, and three of them died very young.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "Her son Carlo died at sixteen of a serious illness in January 1854, and her husband died in 1854 as well.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "Biographical accounts report that the dying Carlo said she would have many other children; the wording comes from biographers' testimony, not a verifiable contemporary record.",
-        "source": 2,
-        "kind": "tradition"
-      },
-      {
-        "claim": "Tradition recalls that she sold her jewels to buy what was needed to care for the children.",
-        "source": 2,
-        "kind": "tradition"
-      },
-      {
-        "claim": "Other women gradually joined her in the daily care and education of the children.",
-        "source": 2,
-        "kind": "history"
-      },
-      {
-        "claim": "She founded the Institute of the Sisters of the Holy Family at Comonte in 1857 and took the name Paola Elisabetta.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She wanted her sisters to be both educators and mother figures, so that care would not become an impersonal shelter.",
-        "source": 2,
-        "kind": "history"
-      },
-      {
-        "claim": "She founded the men's Congregation of the Holy Family in 1863 and opened a second country house for orphaned boys at Villacampagna.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She took a vow of chastity on 25 December 1856, then poverty and obedience on 8 February 1857.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "Her spiritual director was Alessandro Valsecchi, and she was also guided by Bishop Pietro Luigi Speranza of Bergamo.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "At about eleven she was sent to a boarding school run by the Visitation sisters at Alzano, near Bergamo, for almost five years.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "She died at Comonte on 24 December 1865 at the age of forty-nine.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She was beatified by Pius XII on 19 March 1950 and canonized by John Paul II on 16 May 2004.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "John Paul II said in his homily that she understood families remain strong when their bonds are held together by shared faith and a Christian way of life.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "She was baptized at home at birth for fear she would not survive, and the tradition names her the sixteenth child.",
-        "source": 2,
-        "kind": "history"
-      },
-      {
-        "claim": "Her shrine was moved to the parish church of Soncino for her canonization in 2004.",
-        "source": 4,
-        "kind": "history"
-      },
-      {
-        "claim": "Her feast is 24 December in the Roman Martyrology; some particular calendars keep it on 23 January.",
-        "source": 2,
-        "kind": "history"
-      }
-    ],
-    "story": [
-      "Costanza Cerioli was born on 28 January 1816 in Soncino, in Lombardy, to a noble family with farmland. The tradition calls her the sixteenth of the children. She was so frail at birth that she was baptized at home, out of fear for her survival, and the ceremonies were completed days later. She lived with a weak heart for the rest of her life.",
-      "Around the age of eleven she was sent away to a boarding school run by the Visitation sisters at Alzano, near Bergamo. These sisters followed the spirituality of Saint Francis de Sales. She stayed for almost five years. Her biographers remember the separation from home as hard and lonely, though they caution that later accounts of her childhood should not be read as a certain diagnosis. What the sources do say is that in that loneliness she learned early to place herself in God's hands.",
-      "When she came home, a marriage had been arranged. On 30 April 1835, at nineteen, she married Gaetano Busecchi, a landowner from Comonte di Seriate. He was a widower and much older than she was. The marriage lasted about nineteen years and was marked by difficulties, including her husband's poor health and his temperament. She had four children. Three died in earliest infancy. Her son Carlo lived to sixteen and died of a serious illness in January 1854.",
-      "Her husband died the same year, and Costanza was left without husband or children. She had enough wealth to live comfortably, but the crisis that followed was one of the spirit as well as the household. Biographical accounts say that the dying Carlo had told her not to weep, because God would give her many other children. His words come to us through the testimony of biographers rather than a verifiable record made at the time. Yet the Church remembers that she later understood them in a new light.",
-      "She turned toward the sick, the poor and the children without protection. Her help did not stay at the level of alms. She took in orphaned girls and gave them lasting shelter, and she opened the family's country house for them. She was guided by her spiritual director, Alessandro Valsecchi, and later by the bishop of Bergamo, Pietro Luigi Speranza, who helped give a steady shape to what had begun as personal charity. Tradition also recalls that she sold her jewels to pay for what the children needed. More important than any single gift was that she put her private wealth to work in a community that could outlast her.",
-      "On 25 December 1856 she made a vow of chastity. On 8 February 1857, with her confessor's approval, she added poverty and obedience. That year she founded the Institute of the Sisters of the Holy Family at Comonte, and she took the name Paola Elisabetta. The household of Jesus, Mary and Joseph at Nazareth was her pattern: humility, simplicity, poverty and work. She asked her sisters to be teachers and mothers at once, so that the children would not grow up in an impersonal institution. In 1863 she also began the men's congregation of the Holy Family, and she opened a second country house, Villacampagna, for orphaned boys.",
-      "Her work was young when her life ended. Paola Elisabetta died at Comonte on 24 December 1865, at the age of forty-nine, only about a decade after her widowhood. The pope recognised her congregations in 1901. Pope Pius XII beatified her on 19 March 1950, and Pope John Paul II canonized her on 16 May 2004. In his homily he said that she understood that families remain strong when the bonds among their members are held together by shared faith and a Christian way of life. Her shrine was carried to the parish church of her hometown, Soncino, for the canonization. The Roman Martyrology names her on 24 December."
-    ],
-    "patronages": [],
-    "places": [
-      "Comonte",
-      "Soncino",
-      "Bergamo",
-      "Seriate"
-    ]
-  },
-  "factcheck": {
-    "verdict": "fixed",
-    "issues": [
-      "Story paragraph 3: 'Three died in their first days or in earliest infancy' adds 'first days', which no source gives. The sources say 'primissima infanzia' (earliest infancy). Fixed.",
-      "Story paragraph 7: 'The Church recognised her congregations in the years that followed' is vague and misleading. The only source for it (source 4) dates the papal recognition to 1901. Fixed.",
-      "Story paragraph 7: 'Her sisters and brothers of the Holy Family still carry on her work' is not supported by the sources. Removed.",
-      "The spoken beats check out. They total about 126 words. Dates, places and the Saint title are correct. The Carlo words are attributed to biographers, and the jewels are marked as tradition. The map point near Comonte and Seriate, close to Bergamo, is acceptable."
-    ],
-    "confidence": 90,
-    "reviewer_note": "Sources disagree on her birth date (28 vs 16 January) and on the length of her schooling (to 1831 vs 1832). I followed the Dicastery for 28 January and 'almost five years'. The 'weak heart' detail comes only from Wikipedia. Also check that 'cold shelter' is acceptable for the source's 'impersonal shelter'."
-  },
-  "usage": [
-    {
-      "step": "select",
-      "model": "claude-sonnet-5-5",
-      "in": 2002,
-      "cache_write": 0,
-      "cache_read": 0,
-      "out": 788,
-      "thinking": 554
-    },
-    {
-      "step": "script",
-      "model": "claude-sonnet-5-5",
-      "in": 2062,
-      "cache_write": 12552,
-      "cache_read": 0,
-      "out": 10867,
-      "thinking": 6827
-    },
-    {
-      "step": "factcheck",
-      "model": "claude-sonnet-5-5",
-      "in": 4797,
-      "cache_write": 0,
-      "cache_read": 12552,
-      "out": 4541,
-      "thinking": 3929
-    },
-    {
-      "step": "translate_es",
-      "model": "claude-haiku-5-5",
-      "in": 1664,
-      "cache_write": 0,
-      "cache_read": 0,
-      "out": 2953,
-      "thinking": 1047
-    }
+  "portrait": "A woman in her late forties wears the plain dark habit and veil of a nineteenth-century Italian sister. She holds a small wooden crucifix against her chest, and her face is gentle and tired. Behind her stand a simple Lombard country house with open doors and flat fields under a soft evening sky.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A childless widow throws open her country house to orphaned girls.",
+    "visual": "art",
+    "scene": "A nineteenth-century Lombard country house with its wide doors thrown open. A widow in black mourning dress stands on the threshold with her arms extended, welcoming small girls in plain dresses who are coming in from the farm road."
+   },
+   {
+    "role": "who",
+    "text": "Saint Paola Elisabetta Cerioli lived in the nineteenth century, near Bergamo, in Italy.",
+    "visual": "map",
+    "lat": 45.69,
+    "lon": 9.74,
+    "place": "Bergamo · Italy"
+   },
+   {
+    "role": "story",
+    "text": "Born Costanza, she was married at nineteen to a much older widower. Three of her four children died very young.",
+    "visual": "art",
+    "scene": "Inside a Lombard parish church of the 1830s, a young noblewoman in a pale dress and veil kneels at the altar rail beside a much older man in a dark frock coat. A priest blesses them while family members look on from the pews."
+   },
+   {
+    "role": "story",
+    "text": "Her son Carlo died at sixteen. Her husband died the same year. Biographers say Carlo told her God would give her many other children.",
+    "visual": "art",
+    "scene": "A dim bedroom in a nineteenth-century Italian country house. A mother in a dark dress leans close to a sixteen-year-old boy lying in a simple bed, and a crucifix hangs on the wall above them."
+   },
+   {
+    "role": "story",
+    "text": "Tradition recalls she sold her jewels to care for the orphans. Others joined her, and in eighteen fifty-seven she founded the Sisters of the Holy Family.",
+    "visual": "art",
+    "scene": "In a plain farmhouse room at Comonte, a widow in dark dress sets a small casket of jewels on a table. Several women in simple dresses gather around her, and orphaned girls stand by with bread and folded cloth."
+   },
+   {
+    "role": "turn",
+    "text": "She wanted sisters who were teachers and mothers both, never keepers of a cold shelter. Grief offered to God can become a home for others.",
+    "visual": "art",
+    "scene": "A schoolroom in a Lombard country house. A sister in a dark habit and veil sits at a long wooden table teaching a group of orphaned girls to sew and read, with one small child leaning against her side. An image of the Holy Family of Nazareth hangs on the wall."
+   },
+   {
+    "role": "close",
+    "text": "Saint Paola Elisabetta Cerioli, pray for us.",
+    "visual": "close"
+   }
   ],
-  "sources": [
-    {
-      "title": "Wikipedia: Paola Elisabetta Cerioli",
-      "url": "https://en.wikipedia.org/wiki/Paola_Elisabetta_Cerioli"
-    },
-    {
-      "title": "Dicastery for the Causes of Saints: Paola Elisabetta Cerioli",
-      "url": "https://www.causesanti.va/it/santi-e-beati/paola-elisabetta-cerioli.html"
-    },
-    {
-      "title": "Santi e Beati: Paola Elisabetta Cerioli",
-      "url": "https://www.santiebeati.it/dettaglio/91861"
-    },
-    {
-      "title": "Nominis (Église catholique en France): Paola Elisabetta Cerioli",
-      "url": "https://nominis.cef.fr/contenus/saint/9774/Sainte-Paule-Elisabeth.html"
-    },
-    {
-      "title": "Ökumenisches Heiligenlexikon: Paola Elisabetta Cerioli",
-      "url": "https://www.heiligenlexikon.de/BiographienP/Paula_Elisabeth_Cerioli.html"
-    }
-  ],
-  "art_credits": [
-    "Illustration in the Byzantine style, AI-generated (Google Gemini)"
-  ],
-  "duration": 61.5,
-  "narrator": "gemini:Riko",
-  "es": {
-    "name": "Santa Paola Elisabetta Cerioli",
-    "display_name": "Santa Paola Elisabetta",
-    "region": "Bérgamo, Italia",
-    "dates": "1816 – 1865",
-    "hook": "Enterró a sus hijos y a su esposo. Luego se convirtió en madre de muchos.",
-    "summary": "Tras perder a sus hijos y a su esposo, Santa Paola Elisabetta Cerioli abrió su casa a los huérfanos y fundó las Hermanas de la Sagrada Familia.",
-    "story": [
-      "Costanza Cerioli nació el 28 de enero de 1816 en Soncino, en Lombardía, en una familia noble con tierras de cultivo. Según la tradición, era la decimosexta de los hijos. Nació tan frágil que fue bautizada en casa, por temor a que no sobreviviera, y las ceremonias se completaron días después. Vivió con un corazón débil el resto de su vida.",
-      "Alrededor de los once años fue enviada a un internado dirigido por las Hermanas de la Visitación en Alzano, cerca de Bérgamo. Estas religiosas seguían la espiritualidad de San Francisco de Sales. Permaneció allí casi cinco años. Sus biógrafos recuerdan la separación de su hogar como un tiempo difícil y solitario, aunque advierten que los relatos posteriores sobre su infancia no deben leerse como un diagnóstico cierto. Lo que las fuentes sí dicen es que, en esa soledad, aprendió muy pronto a poner su vida en manos de Dios.",
-      "Cuando regresó a casa, ya se había concertado un matrimonio. El 30 de abril de 1835, a los diecinueve años, se casó con Gaetano Busecchi, un terrateniente de Comonte di Seriate. Era viudo y mucho mayor que ella. El matrimonio duró unos diecinueve años y estuvo marcado por dificultades, entre ellas la mala salud y el carácter de su esposo. Tuvieron cuatro hijos. Tres murieron en la primera infancia. Su hijo Carlo vivió hasta los dieciséis años y murió de una enfermedad grave en enero de 1854.",
-      "Su esposo murió ese mismo año, y Costanza quedó sin esposo ni hijos. Tenía suficientes bienes para vivir con holgura, pero la crisis que siguió afectó tanto al espíritu como al hogar. Los relatos biográficos dicen que Carlo, en su lecho de muerte, le pidió que no llorara, porque Dios le daría muchos otros hijos. Estas palabras nos llegan por el testimonio de los biógrafos y no por un registro verificable hecho en su tiempo. Aun así, la Iglesia recuerda que más tarde ella las comprendió con una nueva luz.",
-      "Se volcó hacia los enfermos, los pobres y los niños sin protección. Su ayuda no se quedó en la limosna. Acogió a niñas huérfanas y les dio un refugio duradero, y abrió para ellas la casa de campo de la familia. La guió su director espiritual, Alessandro Valsecchi, y después el obispo de Bérgamo, Pietro Luigi Speranza, quien ayudó a dar una forma estable a lo que había comenzado como una caridad personal. La tradición recuerda también que vendió sus joyas para pagar lo que los niños necesitaban. Más importante que cualquier donativo concreto fue que puso su patrimonio privado al servicio de una comunidad que pudiera sobrevivirla.",
-      "El 25 de diciembre de 1856 hizo voto de castidad. El 8 de febrero de 1857, con la aprobación de su confesor, añadió los votos de pobreza y obediencia. Ese mismo año fundó el Instituto de las Hermanas de la Sagrada Familia en Comonte, y tomó el nombre de Paola Elisabetta. La casa de Jesús, María y José en Nazaret fue su modelo: humildad, sencillez, pobreza y trabajo. Pidió a sus hermanas que fueran al mismo tiempo maestras y madres, para que los niños no crecieran en una institución impersonal. En 1863 también comenzó la congregación masculina de la Sagrada Familia y abrió una segunda casa de campo, Villacampagna, para niños huérfanos.",
-      "Su obra era joven cuando terminó su vida. Paola Elisabetta murió en Comonte el 24 de diciembre de 1865, a los cuarenta y nueve años, apenas una década después de quedar viuda. El papa reconoció sus congregaciones en 1901. El papa Pío XII la beatificó el 19 de marzo de 1950, y el papa Juan Pablo II la canonizó el 16 de mayo de 2004. En su homilía dijo que ella comprendió que las familias permanecen fuertes cuando los lazos entre sus miembros se sostienen en una fe compartida y en un modo de vida cristiano. Para la canonización, su relicario fue llevado a la iglesia parroquial de su pueblo natal, Soncino. El Martirologio Romano la recuerda el 24 de diciembre."
-    ],
-    "prayer": "Santa Paola Elisabetta Cerioli, ruega por nosotros.",
-    "patronages": [],
-    "places": [
-      "Comonte",
-      "Soncino",
-      "Bérgamo",
-      "Seriate"
-    ]
+  "pronunciations": {
+   "Paola": "PAH-oh-lah",
+   "Elisabetta": "Eh-lee-zah-BET-tah",
+   "Cerioli": "Cheh-ree-OH-lee",
+   "Costanza": "Co-STAHN-tsah",
+   "Comonte": "Co-MON-teh",
+   "Soncino": "Son-CHEE-no",
+   "Bergamo": "BAIR-gah-mo"
   },
-  "books": [],
-  "caption": "She buried her children and her husband. Then she became a mother to many.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Paola Elisabetta Cerioli · Feast day: December 24\nAfter losing her children and her husband, Saint Paola Elisabetta Cerioli opened her home to orphans and founded the Sisters of the Holy Family.\n\nSaint Paola Elisabetta Cerioli, pray for us. 🕯\n\nKnow someone named Paola? Send them their saint.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintpaolaelisabettacerioli #bergamo",
-  "attempts": 0,
-  "assets": {
-    "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/video.mp4",
-    "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/cover.jpg",
-    "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/preview.mp4",
-    "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/art.jpg"
+  "caption_hook": "She buried her children and her husband. Then she became a mother to many.",
+  "summary": "After losing her children and her husband, Saint Paola Elisabetta Cerioli opened her home to orphans and founded the Sisters of the Holy Family.",
+  "youtube_title": "St. Paola Elisabetta Cerioli: Widow Who Mothered Orphans",
+  "hashtags": [
+   "#saintpaolaelisabettacerioli",
+   "#bergamo",
+   "#sistersoftheholyfamily",
+   "#soncino",
+   "#holyfamily",
+   "#comonte",
+   "#lombardy",
+   "#italy",
+   "#catholicsaints",
+   "#widowsaints",
+   "#orphans",
+   "#saintsoftheday",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Paola? Send them their saint.",
+  "claims": [
+   {
+    "claim": "She opened the family's country residence as a home for orphaned girls after her husband's and son's deaths.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She was left without husband or children: all four of her children and her husband died before her.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She lived in the nineteenth century (1816-1865) and died at Comonte near Bergamo, Lombardy, Italy.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She was born Costanza Cerioli, into a noble family.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "At nineteen, in an arranged marriage in 1835, she married Gaetano Busecchi, a much older widower.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She bore four children, and three of them died very young.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Her son Carlo died at sixteen of a serious illness in January 1854, and her husband died in 1854 as well.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Biographical accounts report that the dying Carlo said she would have many other children; the wording comes from biographers' testimony, not a verifiable contemporary record.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Tradition recalls that she sold her jewels to buy what was needed to care for the children.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Other women gradually joined her in the daily care and education of the children.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She founded the Institute of the Sisters of the Holy Family at Comonte in 1857 and took the name Paola Elisabetta.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She wanted her sisters to be both educators and mother figures, so that care would not become an impersonal shelter.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She founded the men's Congregation of the Holy Family in 1863 and opened a second country house for orphaned boys at Villacampagna.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She took a vow of chastity on 25 December 1856, then poverty and obedience on 8 February 1857.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her spiritual director was Alessandro Valsecchi, and she was also guided by Bishop Pietro Luigi Speranza of Bergamo.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "At about eleven she was sent to a boarding school run by the Visitation sisters at Alzano, near Bergamo, for almost five years.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She died at Comonte on 24 December 1865 at the age of forty-nine.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She was beatified by Pius XII on 19 March 1950 and canonized by John Paul II on 16 May 2004.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "John Paul II said in his homily that she understood families remain strong when their bonds are held together by shared faith and a Christian way of life.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She was baptized at home at birth for fear she would not survive, and the tradition names her the sixteenth child.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Her shrine was moved to the parish church of Soncino for her canonization in 2004.",
+    "source": 4,
+    "kind": "history"
+   },
+   {
+    "claim": "Her feast is 24 December in the Roman Martyrology; some particular calendars keep it on 23 January.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "Costanza Cerioli was born on 28 January 1816 in Soncino, in Lombardy, to a noble family with farmland. The tradition calls her the sixteenth of the children. She was so frail at birth that she was baptized at home, out of fear for her survival, and the ceremonies were completed days later. She lived with a weak heart for the rest of her life.",
+   "Around the age of eleven she was sent away to a boarding school run by the Visitation sisters at Alzano, near Bergamo. These sisters followed the spirituality of Saint Francis de Sales. She stayed for almost five years. Her biographers remember the separation from home as hard and lonely, though they caution that later accounts of her childhood should not be read as a certain diagnosis. What the sources do say is that in that loneliness she learned early to place herself in God's hands.",
+   "When she came home, a marriage had been arranged. On 30 April 1835, at nineteen, she married Gaetano Busecchi, a landowner from Comonte di Seriate. He was a widower and much older than she was. The marriage lasted about nineteen years and was marked by difficulties, including her husband's poor health and his temperament. She had four children. Three died in earliest infancy. Her son Carlo lived to sixteen and died of a serious illness in January 1854.",
+   "Her husband died the same year, and Costanza was left without husband or children. She had enough wealth to live comfortably, but the crisis that followed was one of the spirit as well as the household. Biographical accounts say that the dying Carlo had told her not to weep, because God would give her many other children. His words come to us through the testimony of biographers rather than a verifiable record made at the time. Yet the Church remembers that she later understood them in a new light.",
+   "She turned toward the sick, the poor and the children without protection. Her help did not stay at the level of alms. She took in orphaned girls and gave them lasting shelter, and she opened the family's country house for them. She was guided by her spiritual director, Alessandro Valsecchi, and later by the bishop of Bergamo, Pietro Luigi Speranza, who helped give a steady shape to what had begun as personal charity. Tradition also recalls that she sold her jewels to pay for what the children needed. More important than any single gift was that she put her private wealth to work in a community that could outlast her.",
+   "On 25 December 1856 she made a vow of chastity. On 8 February 1857, with her confessor's approval, she added poverty and obedience. That year she founded the Institute of the Sisters of the Holy Family at Comonte, and she took the name Paola Elisabetta. The household of Jesus, Mary and Joseph at Nazareth was her pattern: humility, simplicity, poverty and work. She asked her sisters to be teachers and mothers at once, so that the children would not grow up in an impersonal institution. In 1863 she also began the men's congregation of the Holy Family, and she opened a second country house, Villacampagna, for orphaned boys.",
+   "Her work was young when her life ended. Paola Elisabetta died at Comonte on 24 December 1865, at the age of forty-nine, only about a decade after her widowhood. The pope recognised her congregations in 1901. Pope Pius XII beatified her on 19 March 1950, and Pope John Paul II canonized her on 16 May 2004. In his homily he said that she understood that families remain strong when the bonds among their members are held together by shared faith and a Christian way of life. Her shrine was carried to the parish church of her hometown, Soncino, for the canonization. The Roman Martyrology names her on 24 December."
+  ],
+  "patronages": [],
+  "places": [
+   "Comonte",
+   "Soncino",
+   "Bergamo",
+   "Seriate"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story paragraph 3: 'Three died in their first days or in earliest infancy' adds 'first days', which no source gives. The sources say 'primissima infanzia' (earliest infancy). Fixed.",
+   "Story paragraph 7: 'The Church recognised her congregations in the years that followed' is vague and misleading. The only source for it (source 4) dates the papal recognition to 1901. Fixed.",
+   "Story paragraph 7: 'Her sisters and brothers of the Holy Family still carry on her work' is not supported by the sources. Removed.",
+   "The spoken beats check out. They total about 126 words. Dates, places and the Saint title are correct. The Carlo words are attributed to biographers, and the jewels are marked as tradition. The map point near Comonte and Seriate, close to Bergamo, is acceptable."
+  ],
+  "confidence": 90,
+  "reviewer_note": "Sources disagree on her birth date (28 vs 16 January) and on the length of her schooling (to 1831 vs 1832). I followed the Dicastery for 28 January and 'almost five years'. The 'weak heart' detail comes only from Wikipedia. Also check that 'cold shelter' is acceptable for the source's 'impersonal shelter'."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-5",
+   "in": 2002,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 788,
+   "thinking": 554
   },
-  "review_message_id": 533
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-5",
+   "in": 2062,
+   "cache_write": 12552,
+   "cache_read": 0,
+   "out": 10867,
+   "thinking": 6827
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-5",
+   "in": 4797,
+   "cache_write": 0,
+   "cache_read": 12552,
+   "out": 4541,
+   "thinking": 3929
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1664,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2953,
+   "thinking": 1047
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Paola Elisabetta Cerioli",
+   "url": "https://en.wikipedia.org/wiki/Paola_Elisabetta_Cerioli"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Paola Elisabetta Cerioli",
+   "url": "https://www.causesanti.va/it/santi-e-beati/paola-elisabetta-cerioli.html"
+  },
+  {
+   "title": "Santi e Beati: Paola Elisabetta Cerioli",
+   "url": "https://www.santiebeati.it/dettaglio/91861"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Paola Elisabetta Cerioli",
+   "url": "https://nominis.cef.fr/contenus/saint/9774/Sainte-Paule-Elisabeth.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Paola Elisabetta Cerioli",
+   "url": "https://www.heiligenlexikon.de/BiographienP/Paula_Elisabeth_Cerioli.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.5,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Paola Elisabetta Cerioli",
+  "display_name": "Santa Paola Elisabetta",
+  "region": "Bérgamo, Italia",
+  "dates": "1816 – 1865",
+  "hook": "Enterró a sus hijos y a su esposo. Luego se convirtió en madre de muchos.",
+  "summary": "Tras perder a sus hijos y a su esposo, Santa Paola Elisabetta Cerioli abrió su casa a los huérfanos y fundó las Hermanas de la Sagrada Familia.",
+  "story": [
+   "Costanza Cerioli nació el 28 de enero de 1816 en Soncino, en Lombardía, en una familia noble con tierras de cultivo. Según la tradición, era la decimosexta de los hijos. Nació tan frágil que fue bautizada en casa, por temor a que no sobreviviera, y las ceremonias se completaron días después. Vivió con un corazón débil el resto de su vida.",
+   "Alrededor de los once años fue enviada a un internado dirigido por las Hermanas de la Visitación en Alzano, cerca de Bérgamo. Estas religiosas seguían la espiritualidad de San Francisco de Sales. Permaneció allí casi cinco años. Sus biógrafos recuerdan la separación de su hogar como un tiempo difícil y solitario, aunque advierten que los relatos posteriores sobre su infancia no deben leerse como un diagnóstico cierto. Lo que las fuentes sí dicen es que, en esa soledad, aprendió muy pronto a poner su vida en manos de Dios.",
+   "Cuando regresó a casa, ya se había concertado un matrimonio. El 30 de abril de 1835, a los diecinueve años, se casó con Gaetano Busecchi, un terrateniente de Comonte di Seriate. Era viudo y mucho mayor que ella. El matrimonio duró unos diecinueve años y estuvo marcado por dificultades, entre ellas la mala salud y el carácter de su esposo. Tuvieron cuatro hijos. Tres murieron en la primera infancia. Su hijo Carlo vivió hasta los dieciséis años y murió de una enfermedad grave en enero de 1854.",
+   "Su esposo murió ese mismo año, y Costanza quedó sin esposo ni hijos. Tenía suficientes bienes para vivir con holgura, pero la crisis que siguió afectó tanto al espíritu como al hogar. Los relatos biográficos dicen que Carlo, en su lecho de muerte, le pidió que no llorara, porque Dios le daría muchos otros hijos. Estas palabras nos llegan por el testimonio de los biógrafos y no por un registro verificable hecho en su tiempo. Aun así, la Iglesia recuerda que más tarde ella las comprendió con una nueva luz.",
+   "Se volcó hacia los enfermos, los pobres y los niños sin protección. Su ayuda no se quedó en la limosna. Acogió a niñas huérfanas y les dio un refugio duradero, y abrió para ellas la casa de campo de la familia. La guió su director espiritual, Alessandro Valsecchi, y después el obispo de Bérgamo, Pietro Luigi Speranza, quien ayudó a dar una forma estable a lo que había comenzado como una caridad personal. La tradición recuerda también que vendió sus joyas para pagar lo que los niños necesitaban. Más importante que cualquier donativo concreto fue que puso su patrimonio privado al servicio de una comunidad que pudiera sobrevivirla.",
+   "El 25 de diciembre de 1856 hizo voto de castidad. El 8 de febrero de 1857, con la aprobación de su confesor, añadió los votos de pobreza y obediencia. Ese mismo año fundó el Instituto de las Hermanas de la Sagrada Familia en Comonte, y tomó el nombre de Paola Elisabetta. La casa de Jesús, María y José en Nazaret fue su modelo: humildad, sencillez, pobreza y trabajo. Pidió a sus hermanas que fueran al mismo tiempo maestras y madres, para que los niños no crecieran en una institución impersonal. En 1863 también comenzó la congregación masculina de la Sagrada Familia y abrió una segunda casa de campo, Villacampagna, para niños huérfanos.",
+   "Su obra era joven cuando terminó su vida. Paola Elisabetta murió en Comonte el 24 de diciembre de 1865, a los cuarenta y nueve años, apenas una década después de quedar viuda. El papa reconoció sus congregaciones en 1901. El papa Pío XII la beatificó el 19 de marzo de 1950, y el papa Juan Pablo II la canonizó el 16 de mayo de 2004. En su homilía dijo que ella comprendió que las familias permanecen fuertes cuando los lazos entre sus miembros se sostienen en una fe compartida y en un modo de vida cristiano. Para la canonización, su relicario fue llevado a la iglesia parroquial de su pueblo natal, Soncino. El Martirologio Romano la recuerda el 24 de diciembre."
+  ],
+  "prayer": "Santa Paola Elisabetta Cerioli, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Comonte",
+   "Soncino",
+   "Bérgamo",
+   "Seriate"
+  ],
+  "slug": "paola-elisabetta-cerioli"
+ },
+ "books": [],
+ "caption": "She buried her children and her husband. Then she became a mother to many.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Paola Elisabetta Cerioli · Feast day: December 24\nAfter losing her children and her husband, Saint Paola Elisabetta Cerioli opened her home to orphans and founded the Sisters of the Holy Family.\n\nSaint Paola Elisabetta Cerioli, pray for us. 🕯\n\nKnow someone named Paola? Send them their saint.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintpaolaelisabettacerioli #bergamo",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-24/art.jpg"
+ },
+ "review_message_id": 533,
+ "slug": "paola-elisabetta-cerioli",
+ "published": {
+  "media_id": "17903762547654896",
+  "permalink": "https://www.instagram.com/reel/DhVNQXqgbIo/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-24T07:30-05:00",
+ "facebook": {
+  "id": "1010561221734049",
+  "url": "https://www.facebook.com/reel/1010561221734049/",
+  "published_at": "2026-12-24T07:32-05:00"
+ },
+ "threads": {
+  "id": "18103902806388780",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhVNd1QMyqn",
+  "published_at": "2026-12-24T07:33-05:00"
+ },
+ "youtube": {
+  "id": "x_zXTYnS-Z0",
+  "url": "https://youtube.com/shorts/x_zXTYnS-Z0",
+  "privacy": "public",
+  "published_at": "2026-12-24T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7722847667834898446",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-24T07:34-05:00"
+ }
 }
