@@ -1,0 +1,292 @@
+{
+ "id": "2026-12-31",
+ "date": "2026-12-31",
+ "status": "review",
+ "updated": "2026-12-24T10:25:58+00:00",
+ "saint": {
+  "qid": "Q271668",
+  "name": "Saint Melania the Younger",
+  "display_name": "St. Melania the Younger",
+  "dates": "c. 383 – 439",
+  "region": "Rome and Jerusalem",
+  "feast": "December 31",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q271668",
+  "name": "Melania the Younger",
+  "links": 19,
+  "enwiki": "Melania_the_Younger",
+  "images": [
+   "Melania%20the%20Younger%2C%20nun%20of%20Rome%20%28Menologion%20of%20Basil%20II%29.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Melania the Younger",
+  "birth": 383,
+  "death": 439,
+  "lon": 35.234156,
+  "lat": 31.776679,
+  "selection_reason": "Melania the Younger, one of Rome's richest heiresses, gave away a vast fortune, freed thousands of slaves and ended her life as an ascetic in Jerusalem, a surprising story documented in a near-contemporary Life attributed to her chaplain Gerontius, and her 5th-century Roman, African and Holy Land setting contrasts well with recent episodes.",
+  "catholic_veneration": "Commemorated on 31 December in the Roman Martyrology (pre-congregation saint) and also on 31 December in the Byzantine calendar used by Eastern Catholic Churches."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Melania the Younger",
+   "display_name": "St. Melania the Younger",
+   "dates": "c. 383 – 439",
+   "region": "Rome and Jerusalem",
+   "feast": "December 31",
+   "martyr": false
+  },
+  "portrait": "Saint Melania stands facing the viewer as a late Roman ascetic woman, in a coarse, dark, undyed wool tunic and a plain veil, holding a simple wooden cross and a small model of a monastery church. Behind her rise the olive trees of the Mount of Olives and the stone walls of fifth-century Jerusalem.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A Roman heiress gives away her silks and pulls on rough wool.",
+    "visual": "art",
+    "scene": "Young Melania, in a plain coarse wool tunic, lays folded silk robes and gold ornaments into the hands of a cleric beside a church altar. The setting is a late Roman interior with marble columns and oil lamps."
+   },
+   {
+    "role": "who",
+    "text": "Saint Melania the Younger was born in Rome, Italy, late in the fourth century.",
+    "visual": "map",
+    "lat": 41.89,
+    "lon": 12.49,
+    "place": "Rome · Italy"
+   },
+   {
+    "role": "story",
+    "text": "Married young, she lost two little children. Then her husband, Pinian, agreed: they would live as brother and sister, for God.",
+    "visual": "art",
+    "scene": "Melania and Pinian, a young Roman couple in mourning, stand side by side in prayer before a small cross. They are in a quiet courtyard of a late fourth-century Roman house."
+   },
+   {
+    "role": "story",
+    "text": "They began selling vast estates, giving to the poor and the Church. Roman nobles thought they had lost their minds.",
+    "visual": "art",
+    "scene": "Melania, in rough wool, and Pinian, in a simple tunic, hand coins to poor families at the gate of a Roman villa. Richly dressed senators in togas look on in astonishment."
+   },
+   {
+    "role": "story",
+    "text": "As invasions shook Italy, they left for Sicily, then Africa, where she came to know Saint Augustine. At last, Jerusalem.",
+    "visual": "art",
+    "scene": "Melania and Pinian speak with Saint Augustine, vested as a fifth-century African bishop, outside a Roman North African basilica. Dry hills and olive trees lie behind them."
+   },
+   {
+    "role": "turn",
+    "text": "In a hermitage on the Mount of Olives, she lived in prayer and penance. She founded a convent there, but refused to be its superior.",
+    "visual": "art",
+    "scene": "Melania, in a dark wool garment, kneels humbly among the women of her convent at the door of a small stone cell on the Mount of Olives. Fifth-century Jerusalem lies across the valley."
+   },
+   {
+    "role": "close",
+    "text": "What we own can become someone's bread. Saint Melania, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Melania": "meh-LAY-nee-uh",
+   "Pinian": "PIN-ee-un"
+  },
+  "caption_hook": "She was heir to one of Rome's great fortunes. She chose a small cell on the Mount of Olives.",
+  "summary": "Saint Melania the Younger, a Roman heiress, parted with her wealth for the poor and the Church and ended her life in monastic prayer in Jerusalem.",
+  "youtube_title": "St. Melania the Younger: The Heiress Who Gave It All Away",
+  "hashtags": [
+   "#saintmelania",
+   "#mountofolives",
+   "#jerusalem",
+   "#ancientrome",
+   "#catholicsaints",
+   "#catholic",
+   "#saintoftheday",
+   "#womensaints",
+   "#monasticlife",
+   "#saintaugustine",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Melanie? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Melania was born in Rome about 383 into the famous family of the Valerii.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She gave her silk robes as altar cloths, gave up her gold ornaments and wore coarse wool.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "She married Pinianus very young out of obedience to her parents, and their two children died young.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "After the children's death, Pinianus consented to her wish for a celibate life and took a brotherly position toward her.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "They parted little by little with their wealth, giving to Church institutions and the poor.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Roman aristocrats regarded the couple as lunatics.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Because of the Visigothic invasions they left Rome for Sicily, then went to Africa, where she grew well acquainted with Saint Augustine, and later to Palestine.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She lived in a hermitage near the Mount of Olives and founded a convent there, maintaining it while refusing to be its superior.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She died in Jerusalem on 31 December 439.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She went to Bethlehem for Christmas shortly before her death.",
+    "source": 3,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "Melania was born in Rome about 383, into the Valerii, one of the oldest and most distinguished families of the city. Her parents, Publicola and Albina, were Christians. Her relatives had held the highest offices of state, and vast estates stood behind the family name. She was an only child and the heiress to it all. Her father's mother, also called Melania, had already left a great Roman life behind for monastic life in Jerusalem. The two women are often called Melania the Elder and Melania the Younger, and for a long time many people confused them.",
+   "While still very young, Melania was married to her relative Pinianus, a patrician. She longed to give herself wholly to God, but she obeyed her parents. The 5th-century Life of Melania describes how heavily the splendour expected of a Roman matron weighed on her. The couple had two children, and both died young. After this sorrow, Melania's desire for a celibate life returned. Pinianus consented. From then on he stood beside her as a brother, and he shared her search for holiness.",
+   "She put away rich clothing and wore coarse wool. Her silk robes went to the Church as altar cloths. She moved from the city to a country villa, taking with her many poor families and slaves, whom she treated as brothers and sisters. Pilgrims, bishops and priests found a generous welcome there. Then she and Pinianus set about parting with their estates for the sake of the poor and the Church. It was no simple task. The properties were so large that selling them took years, and Roman aristocrats thought the couple had lost their minds. Some relatives hoped to profit, and Melania appealed to the imperial court for help.",
+   "These were frightening years for Italy. In 408, as the Visigoths invaded, Melania and Pinianus left Rome. They spent two years near Messina in Sicily, living in a monastic manner, joined by some former slaves. Alaric took Rome in 410. Her great palace on the Caelian Hill, which no one had been able to buy, was plundered and partly burned. From Sicily the family sailed for Africa. Her biographer Gerontius relates that a storm drove them to an island ravaged by pirates, where Melania paid the ransom of the inhabitants.",
+   "In Africa they settled at Tagaste, in present-day Algeria, and stayed seven years. There they knew Saint Augustine and his friend Bishop Alypius. Melania enriched the poor church of Tagaste and, on the bishops' advice, gave churches and monasteries a regular income. She founded a convent, where women who had once been her slaves lived with her as sisters, and she became its superior. Pinianus led a house for men. Her own life was austere: a little food, rough garments, short rest on the hard ground.",
+   "In 417 Melania, her mother and Pinianus travelled by way of Alexandria to Palestine. In Jerusalem they lodged at first in a hospice for pilgrims, and Melania met Saint Jerome. She visited the monks and hermits of Egypt, then lived for years in a hermitage near the Mount of Olives. There she founded a convent for women, providing for it while refusing to be its superior. After her husband's death she built a house for men, a chapel and later a larger church.",
+   "In 436 she went to Constantinople, where she helped bring her pagan uncle Volusian to the Christian faith and took part in the Church's struggle against the teaching of Nestorius. In 438 the Empress Eudocia journeyed to Jerusalem. Soon afterwards, having kept Christmas at Bethlehem, Melania died in Jerusalem on December 31, 439.",
+   "The Christian East venerated her soon after her death, but in the West she remained little known for centuries. Manuscripts of her Life, published by Cardinal Rampolla in 1905, brought her story back into view. The Roman Martyrology remembers her on December 31, together with her husband, Saint Pinianus, recalling how they left Rome for the Holy City and there embraced religious life."
+  ],
+  "patronages": [],
+  "places": [
+   "Mount of Olives",
+   "Jerusalem",
+   "Rome",
+   "Tagaste",
+   "Messina"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Structure: the line of meaning, 'What we own can become someone's bread.', sat in the turn beat. It was moved to the close beat, before the prayer. No words changed, and the script stays at about 124 words. The facts in the beats and story paragraphs are supported by the sources."
+  ],
+  "confidence": 93,
+  "reviewer_note": "The Catholic Encyclopedia puts the hermitage 'near' the Mount of Olives, while Santi e Beati and Nominis put her cell or seclusion 'on' it, so the spoken 'on' was kept."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 2856,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 482,
+   "thinking": 272
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2032,
+   "cache_write": 10422,
+   "cache_read": 0,
+   "out": 5479,
+   "thinking": 2434
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3863,
+   "cache_write": 0,
+   "cache_read": 10422,
+   "out": 5574,
+   "thinking": 3647
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1795,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2867,
+   "thinking": 822
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Melania the Younger",
+   "url": "https://en.wikipedia.org/wiki/Melania_the_Younger"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Melania the Younger",
+   "url": "https://www.newadvent.org/cathen/10154a.htm"
+  },
+  {
+   "title": "Santi e Beati: Melania the Younger",
+   "url": "https://www.santiebeati.it/dettaglio/83500"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Melania the Younger",
+   "url": "https://nominis.cef.fr/contenus/saint/337/Sainte-Melanie-la-Jeune.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 54.4,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Melania la Joven",
+  "display_name": "Santa Melania",
+  "region": "Roma y Jerusalén",
+  "dates": "c. 383 – 439",
+  "hook": "Era heredera de una de las grandes fortunas de Roma. Eligió una pequeña celda en el Monte de los Olivos.",
+  "summary": "Santa Melania la Joven, noble heredera romana, se desprendió de su riqueza en favor de los pobres y de la Iglesia, y terminó sus días en oración monástica en Jerusalén.",
+  "story": [
+   "Melania nació en Roma hacia el año 383, en la familia de los Valerios, una de las casas más antiguas y distinguidas de la ciudad. Sus padres, Publícola y Albina, eran cristianos. Sus parientes habían ocupado los más altos cargos del Estado, y tras el apellido familiar se extendían vastas propiedades. Era hija única y heredera de todo ello. La madre de su padre, también llamada Melania, había dejado atrás una gran vida romana para entregarse a la vida monástica en Jerusalén. Ambas mujeres suelen llamarse Melania la Mayor y Melania la Joven, y durante mucho tiempo muchas personas las confundieron.",
+   "Siendo todavía muy joven, Melania fue casada con su pariente Piniano, un patricio. Ella anhelaba entregarse por completo a Dios, pero obedeció a sus padres. La Vida de Melania, escrita en el siglo V, describe cuánto pesaba sobre ella el esplendor que se esperaba de una matrona romana. La pareja tuvo dos hijos, y ambos murieron jóvenes. Tras esta pena, volvió en Melania el deseo de una vida célibe. Piniano consintió. Desde entonces se mantuvo a su lado como un hermano y compartió su búsqueda de la santidad.",
+   "Renunció a las vestiduras ricas y vistió lana basta. Sus túnicas de seda pasaron a la Iglesia como manteles de altar. Se trasladó de la ciudad a una villa de campo, llevando consigo a muchas familias pobres y a esclavos, a quienes trataba como hermanos y hermanas. Los peregrinos, los obispos y los sacerdotes hallaban allí una acogida generosa. Entonces ella y Piniano se dispusieron a desprenderse de sus propiedades en favor de los pobres y de la Iglesia. No fue tarea sencilla. Las fincas eran tan extensas que venderlas llevó años, y los aristócratas romanos pensaron que la pareja había perdido el juicio. Algunos parientes esperaban sacar provecho, y Melania recurrió a la corte imperial en busca de ayuda.",
+   "Fueron años de temor para Italia. En el año 408, cuando los visigodos invadieron la península, Melania y Piniano abandonaron Roma. Pasaron dos años cerca de Mesina, en Sicilia, viviendo de manera monástica, acompañados por algunos antiguos esclavos. Alarico tomó Roma en el año 410. Su gran palacio en el Monte Celio, que nadie había podido comprar, fue saqueado y parcialmente incendiado. Desde Sicilia, la familia se embarcó rumbo a África. Su biógrafo Geroncio relata que una tormenta los llevó a una isla asolada por piratas, donde Melania pagó el rescate de sus habitantes.",
+   "En África se establecieron en Tagaste, en la actual Argelia, y allí permanecieron siete años. Allí conocieron a san Agustín y a su amigo, el obispo Alipio. Melania enriqueció la pobre iglesia de Tagaste y, por consejo de los obispos, dotó a iglesias y monasterios de una renta regular. Fundó un convento, donde las mujeres que antes habían sido sus esclavas vivían con ella como hermanas, y ella fue su superiora. Piniano dirigió una casa para hombres. Su propia vida era austera: poco alimento, vestidos toscos y breves descansos sobre el suelo duro.",
+   "En el año 417, Melania, su madre y Piniano viajaron por Alejandría hasta Palestina. En Jerusalén se alojaron al principio en un hospicio para peregrinos, y Melania conoció a san Jerónimo. Visitó a los monjes y eremitas de Egipto y, después, vivió durante años en una ermita cerca del Monte de los Olivos. Allí fundó un convento de mujeres, lo sostuvo económicamente y se negó a ser su superiora. Tras la muerte de su esposo, edificó una casa para hombres, una capilla y, más tarde, una iglesia más grande.",
+   "En el año 436 fue a Constantinopla, donde ayudó a llevar a la fe cristiana a su tío pagano Volusiano y participó en la lucha de la Iglesia contra la doctrina de Nestorio. En el año 438, la emperatriz Eudocia viajó a Jerusalén. Poco después, tras celebrar la Navidad en Belén, Melania murió en Jerusalén el 31 de diciembre del año 439.",
+   "La Iglesia de Oriente la veneró poco después de su muerte, pero en Occidente permaneció poco conocida durante siglos. Los manuscritos de su Vida, publicados por el cardenal Rampolla en 1905, devolvieron su historia a la luz. El Martirologio Romano la recuerda el 31 de diciembre, junto con su esposo, san Piniano, recordando cómo dejaron Roma por la Ciudad Santa y allí abrazaron la vida religiosa."
+  ],
+  "prayer": "Lo que poseemos puede convertirse en el pan de alguien. Santa Melania, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Monte de los Olivos",
+   "Jerusalén",
+   "Roma",
+   "Tagaste",
+   "Mesina"
+  ]
+ },
+ "books": [
+  {
+   "title": "Melania the Younger",
+   "author": "Elizabeth A. Clark",
+   "isbn": "9780190888237",
+   "year": 2021
+  }
+ ],
+ "caption": "She was heir to one of Rome's great fortunes. She chose a small cell on the Mount of Olives.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Melania the Younger · Feast day: December 31\nSaint Melania the Younger, a Roman heiress, parted with her wealth for the poor and the Church and ended her life in monastic prayer in Jerusalem.\n\nWhat we own can become someone's bread. Saint Melania, pray for us. 🕯\n\nSave this to pray with again next December 31.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France)\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintmelania #mountofolives",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/art.jpg"
+ },
+ "review_message_id": 626
+}
