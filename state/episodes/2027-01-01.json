@@ -1,0 +1,297 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "status": "review",
+ "updated": "2026-12-25T10:24:35+00:00",
+ "saint": {
+  "qid": "Q158971",
+  "name": "Saint Zdislava",
+  "display_name": "St. Zdislava of Lemberk",
+  "dates": "c. 1215 – 1252",
+  "region": "Bohemia, Czech Republic",
+  "feast": "January 1",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q158971",
+  "name": "Zdislava of Lemberk",
+  "links": 18,
+  "enwiki": "Zdislava_Berka",
+  "images": [
+   "St.%20Zdislava%20of%20Lemberk%20-%20forensic%20facial%20reconstruction.jpg"
+  ],
+  "religions": [
+   "Catholicism"
+  ],
+  "commonscat": "Zdislava of Lemberk",
+  "birth": 1220,
+  "death": 1252,
+  "lon": 14.78787778,
+  "lat": 50.77743611,
+  "selection_reason": "Zdislava of Lemberk, a Czech noblewoman, wife, mother and early lay Dominican remembered for her care of the poor and sick, offers a moving, lesser-known story with strong Catholic sources, and brings a region and way of life not found among the recent posts.",
+  "catholic_veneration": "Canonized by Pope John Paul II in Olomouc on 21 May 1995; commemorated in the Roman Martyrology on 1 January, with local and Dominican celebrations that may fall on other dates.",
+  "major_feast": "the Solemnity of Mary, Mother of God",
+  "feast_link": ""
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Zdislava",
+   "display_name": "St. Zdislava of Lemberk",
+   "dates": "c. 1215 – 1252",
+   "region": "Bohemia, Czech Republic",
+   "feast": "January 1",
+   "martyr": false
+  },
+  "feast_line": "On this Solemnity of Mary, Mother of God, meet Saint Zdislava, a wife and mother the world forgot.",
+  "portrait": "Saint Zdislava stands facing the viewer in a thirteenth-century Bohemian noblewoman's gown, with a white veil and a black Dominican mantle, holding a small model of her church in one hand and a loaf of bread in the other. Behind her rise a simple stone castle and wooded northern Bohemian hills.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition says a husband, about to evict a sick man, found Christ's figure.",
+    "visual": "art",
+    "scene": "In a thirteenth-century Bohemian castle bedchamber, a nobleman in a long tunic stops in astonishment beside a wooden bed where a figure of the crucified Christ lies. Saint Zdislava, in a veil and simple gown, stands quietly in the arched stone doorway."
+   },
+   {
+    "role": "who",
+    "text": "His wife was Saint Zdislava, a thirteenth-century noblewoman in what is now Czechia.",
+    "visual": "map",
+    "lat": 50.776,
+    "lon": 14.788,
+    "place": "Lemberk · Czech Republic"
+   },
+   {
+    "role": "story",
+    "text": "Her husband, Havel, was lord of Lemberk Castle. Chronicles call him rough, sometimes violent.",
+    "visual": "art",
+    "scene": "Lord Havel, a stern thirteenth-century knight in a mail shirt and surcoat, stands in the stone hall of Lemberk Castle. Saint Zdislava stands beside him, calm and gentle, her hands folded."
+   },
+   {
+    "role": "story",
+    "text": "Yet Zdislava opened their doors to the poor and to people uprooted by invasion.",
+    "visual": "art",
+    "scene": "Saint Zdislava holds open a heavy wooden castle gate and hands bread to weary families in worn medieval cloaks, carrying bundles and children. Forested Bohemian hills lie behind them."
+   },
+   {
+    "role": "story",
+    "text": "Tradition says she gave one fevered refugee their own bed. Havel indignantly prepared to put him out, but found there a figure of Christ crucified.",
+    "visual": "art",
+    "scene": "Saint Zdislava kneels in prayer as her husband Havel, his anger turned to awe, gazes at a figure of the crucified Christ lying on their carved wooden bed. A candle burns in the stone chamber with its small arched window."
+   },
+   {
+    "role": "turn",
+    "text": "In time, her patience and gentleness softened Havel. With his help, she founded Dominican convents, and joined the Dominican family as a laywoman. People called her the mother of the poor.",
+    "visual": "art",
+    "scene": "Saint Zdislava and Havel stand together before a rising early Gothic stone church with wooden scaffolding, greeting Dominican friars in white habits and black cloaks. Poor townspeople gather near her."
+   },
+   {
+    "role": "close",
+    "text": "Holiness can begin at your own front door. Saint Zdislava, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Zdislava": "ZDYIH-slah-vah",
+   "Havel": "HAH-vel",
+   "Lemberk": "LEM-berk"
+  },
+  "caption_hook": "A castle, a difficult marriage, and a door that stayed open to the poor.",
+  "summary": "Saint Zdislava of Lemberk, a wife, mother and lay Dominican in thirteenth-century Bohemia, cared for the poor and sick and was remembered as their mother.",
+  "youtube_title": "St. Zdislava: Mother of the Poor in a Bohemian Castle",
+  "hashtags": [
+   "#saintzdislava",
+   "#bohemia",
+   "#czechrepublic",
+   "#catholicsaints",
+   "#dominicansaints",
+   "#layDominicans",
+   "#catholicmoms",
+   "#catholicmarriage",
+   "#saintoftheday",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Zdislava? Send them their saint.",
+  "claims": [
+   {
+    "claim": "According to one story, she gave their bed to a sick, fevered refugee; Havel, indignant, was ready to eject him but found a figure of the crucified Christ there.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Zdislava lived in the thirteenth century and married Havel, lord of Lemberk Castle, in Bohemia.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Chronicles describe her husband as rough and sometimes violent.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She opened the castle doors to people dispossessed by invasions.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "With patience and gentleness she made her husband's character milder.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "With her husband's help she had convents built for the Dominicans.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She became a Dominican tertiary, a lay member of the Dominican family.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She has been remembered through the centuries as the mother of the poor.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Bohemia",
+   "difficult marriages",
+   "people ridiculed for their piety"
+  ],
+  "places": [
+   "Jablonné v Podještědí",
+   "Lemberk",
+   "Křižanov",
+   "Bohemia",
+   "Moravia"
+  ],
+  "story": [
+   "Saint Zdislava was born in Moravia, in what is now the Czech Republic, in the early thirteenth century, around 1215 by some accounts, though others place her birth nearer 1220. She was the eldest of five children. Her father, Přibyslav of Křižanov, was a nobleman who served the king and came to govern the castle of Brno. Her mother, Sibyl, a noblewoman from Sicily according to the Dicastery for the Causes of Saints, had come north as a lady-in-waiting to Queen Kunigunde. Both parents were devout. They founded religious houses, including the Cistercian abbey of Žďár and a Franciscan convent in Brno.",
+   "Zdislava grew up with a tender heart for the poor and the sick, and with a longing to imitate the holy hermits who lived in prayer and penance. It is told that at seven years old she set out to live alone in a wood near the castle. Her family soon brought her home. Her path to God would not lie in solitude.",
+   "While still young, she was given in marriage to Havel of Lemberk, a powerful knight of northern Bohemia known for his valor in battle. She accepted this as God's will for her. They had four children, one of whom died young. The chronicles describe Havel as a rough man, rather proud and sometimes violent. With patience, sweetness and much sacrifice, Zdislava drew out a gentler character in him. He came to support her works of charity, and showed himself a deeply Christian man.",
+   "Hers was a frontier world, troubled at times by Mongol invasion, and people driven from their homes found the doors of her castle open. She gave alms, food and clothing with her own hands. An old chronicler says she was happy only when she could also wash and kiss the feet of those she helped, as though Christ crucified stood before her. With her husband's support she established a hospice near the castle for the needy who passed by. Tradition tells that she once gave their own bed to a fevered refugee. Havel, indignant, was ready to put the man out, but found there instead a figure of the crucified Christ.",
+   "The Order of Preachers, founded by Saint Dominic, was then in the early years of its expansion, and the friars had only recently arrived in these lands. Zdislava saw how much their preaching could do. With Havel she had two convents built for them, one at Jablonné, with a church dedicated to Saint Lawrence, and another at Turnov. She herself joined the Dominican family as a laywoman, and is counted among its earliest lay members. She remained what she was: a wife and mother, faithful to her household, attentive to the sick, and devoted to prayer.",
+   "She fell ill and died in 1252, still in her thirties. It is reported that she consoled her husband and children by telling them she hoped to help them more from the next world than she had been able to in this one. She was buried, as she wished, at Saint Lawrence in Jablonné. Tradition holds that she later appeared to her grieving husband, clothed in red, and comforted him. Chronicles also recorded many miracles attributed to her intercession, even the raising of the dead.",
+   "Her memory dimmed during times of religious upheaval, then revived strongly at the end of the sixteenth century. Pope Saint Pius the Tenth confirmed her veneration in 1907, and Pope Saint John Paul the Second canonized her at Olomouc on May 21, 1995. He held up her example for families, which should be open to God, to the gift of life and to the needs of the poor.",
+   "Today pilgrims still come to the Basilica of Saint Lawrence and Saint Zdislava to ask for healing and to give thanks. In May 2026, the relic of her skull was stolen from the basilica, and police recovered it. The Church remembers her on January 1, while the Dominicans keep her memory on January 4."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "The hook said the husband 'found Christ', which heightens the story. The sources say he found a figure of the crucified Christ. It now says 'Christ's figure'.",
+   "The hook was 14 words, but the limit is under 14. It is now 13.",
+   "The hook said the husband 'went to evict' the man. The source says he was prepared to eject him, so it now says 'about to evict'.",
+   "'Slowly softened' added a detail about pace. It is now 'In time ... softened'.",
+   "'She built for the Dominicans' was unclear and awkward to hear. It is now 'she founded Dominican convents, and joined the Dominican family'.",
+   "The story credited the 1215 birth date to 'the Vatican's account', but the Dicastery page gives both 1215 and 1220. The attribution was removed."
+  ],
+  "confidence": 91,
+  "reviewer_note": "Use the feast line only for a January 1 post (the Solemnity of Mary is not in the sources); also check the Lemberk map pin and whether to keep the May 2026 skull theft in the web story."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 3580,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 767,
+   "thinking": 575
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2141,
+   "cache_write": 13313,
+   "cache_read": 0,
+   "out": 6579,
+   "thinking": 3528
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3859,
+   "cache_write": 0,
+   "cache_read": 13313,
+   "out": 6093,
+   "thinking": 3844
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1777,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2917,
+   "thinking": 934
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Zdislava Berka",
+   "url": "https://en.wikipedia.org/wiki/Zdislava_Berka"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Zdislava of Lemberk",
+   "url": "https://www.causesanti.va/it/santi-e-beati/zdislava-di-lembert.html"
+  },
+  {
+   "title": "Santi e Beati: Zdislava of Lemberk",
+   "url": "https://www.santiebeati.it/dettaglio/90668"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Zdislava of Lemberk",
+   "url": "https://nominis.cef.fr/contenus/saint/10202/Sainte-Zdislava-de-Lemberk.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Zdislava of Lemberk",
+   "url": "https://www.heiligenlexikon.de/BiographienZ/Zdislawa_Berka.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 56.8,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Zdislava",
+  "display_name": "Santa Zdislava",
+  "region": "Bohemia, República Checa",
+  "dates": "c. 1215 – 1252",
+  "hook": "Un castillo, un matrimonio difícil y una puerta que siempre permaneció abierta a los pobres.",
+  "summary": "Santa Zdislava de Lemberk, esposa, madre y dominica seglar en la Bohemia del siglo XIII, cuidó de los pobres y de los enfermos y fue recordada como su madre.",
+  "story": [
+   "Santa Zdislava nació en Moravia, en lo que hoy es la República Checa, a comienzos del siglo XIII, hacia 1215 según algunas fuentes, aunque otras sitúan su nacimiento más cerca de 1220. Fue la mayor de cinco hijos. Su padre, Přibyslav de Křižanov, era un noble que servía al rey y llegó a gobernar el castillo de Brno. Su madre, Sibila, una noblewoman de Sicilia según el Dicasterio para las Causas de los Santos, había llegado al norte como dama de compañía de la reina Cunegunda. Ambos padres eran devotos. Fundaron casas religiosas, entre ellas la abadía cisterciense de Žďár y un convento franciscano en Brno.",
+   "Zdislava creció con un corazón tierno hacia los pobres y los enfermos, y con el deseo de imitar a los santos ermitaños que vivían en oración y penitencia. Se cuenta que, a los siete años, decidió retirarse a vivir sola en un bosque cerca del castillo. Su familia pronto la trajo de vuelta a casa. Su camino hacia Dios no pasaría por la soledad.",
+   "Siendo aún joven, fue entregada en matrimonio a Havel de Lemberk, un poderoso caballero del norte de Bohemia conocido por su valor en la batalla. Ella aceptó esto como la voluntad de Dios. Tuvieron cuatro hijos, uno de los cuales murió joven. Las crónicas describen a Havel como un hombre rudo, bastante orgulloso y a veces violento. Con paciencia, dulzura y mucho sacrificio, Zdislava fue sacando de él un carácter más amable. Llegó a apoyar sus obras de caridad y se mostró como un hombre profundamente cristiano.",
+   "Su mundo era una frontera, atormentada en ocasiones por la invasión mongola, y las personas expulsadas de sus hogares encontraban abiertas las puertas de su castillo. Daba limosnas, comida y ropa con sus propias manos. Un antiguo cronista dice que solo era feliz cuando también podía lavar y besar los pies de quienes ayudaba, como si Cristo crucificado estuviera ante ella. Con el apoyo de su esposo, estableció cerca del castillo un hospicio para los necesitados que pasaban por allí. Según la tradición, en una ocasión cedió su propia cama a un refugiado con fiebre. Havel, indignado, estuvo a punto de echar al hombre, pero encontró en su lugar una imagen de Cristo crucificado.",
+   "La Orden de Predicadores, fundada por Santo Domingo de Guzmán, se encontraba entonces en los primeros años de su expansión, y los frailes habían llegado hacía poco a estas tierras. Zdislava vio cuánto podía lograr su predicación. Junto con Havel hizo construir para ellos dos conventos, uno en Jablonné, con una iglesia dedicada a San Lorenzo, y otro en Turnov. Ella misma se unió a la familia dominica como laica, y se la cuenta entre sus primeros miembros seglares. Siguió siendo lo que era: esposa y madre, fiel a su hogar, atenta a los enfermos y entregada a la oración.",
+   "Enfermó y murió en 1252, todavía en sus treinta años. Se informa que consoló a su esposo y a sus hijos diciéndoles que esperaba ayudarlos más desde el otro mundo de lo que había podido hacerlo en este. Fue sepultada, como deseaba, en la iglesia de San Lorenzo en Jablonné. Según la tradición, más tarde se apareció a su esposo afligido, vestida de rojo, y lo consoló. Las crónicas también registraron numerosos milagros atribuidos a su intercesión, incluso la resurrección de muertos.",
+   "Su memoria se debilitó durante tiempos de agitación religiosa y revivió con fuerza a finales del siglo XVI. El papa San Pío X confirmó su veneración en 1907, y el papa San Juan Pablo II la canonizó en Olomuc el 21 de mayo de 1995. Él propuso su ejemplo a las familias, que deben estar abiertas a Dios, al don de la vida y a las necesidades de los pobres.",
+   "Hoy los peregrinos siguen acudiendo a la Basílica de San Lorenzo y Santa Zdislava para pedir sanación y dar gracias. En mayo de 2026, la reliquia de su cráneo fue robada de la basílica, y la policía logró recuperarla. La Iglesia la recuerda el 1 de enero, mientras que los dominicos conservan su memoria el 4 de enero."
+  ],
+  "prayer": "La santidad puede comenzar en la puerta de tu propia casa. Santa Zdislava, ruega por nosotros.",
+  "patronages": [
+   "Bohemia",
+   "matrimonios difíciles",
+   "personas ridiculizadas por su piedad"
+  ],
+  "places": [
+   "Jablonné v Podještědí",
+   "Lemberk",
+   "Křižanov",
+   "Bohemia",
+   "Moravia"
+  ]
+ },
+ "books": [],
+ "caption": "A castle, a difficult marriage, and a door that stayed open to the poor.\n✝ A forgotten saint, every morning. Follow along.\n\nOn this Solemnity of Mary, Mother of God, meet Saint Zdislava, a wife and mother the world forgot.\n\nSaint Zdislava · Feast day: January 1\nSaint Zdislava of Lemberk, a wife, mother and lay Dominican in thirteenth-century Bohemia, cared for the poor and sick and was remembered as their mother.\n\nHoliness can begin at your own front door. Saint Zdislava, pray for us. 🕯\n\nHad you ever heard of St. Zdislava of Lemberk before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintzdislava #bohemia",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/art.jpg"
+ },
+ "review_message_id": 639
+}
