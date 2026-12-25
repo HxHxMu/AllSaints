@@ -1,8 +1,8 @@
 {
  "id": "2026-12-25",
  "date": "2026-12-25",
- "status": "approved",
- "updated": "2026-12-18T15:53:54+00:00",
+ "status": "published",
+ "updated": "2026-12-25T12:34:37+00:00",
  "saint": {
   "qid": "Q949461",
   "name": "Saint Eugenia of Rome",
@@ -363,7 +363,8 @@
    "Roma",
    "Vía Latina",
    "Rávena"
-  ]
+  ],
+  "slug": "eugenia-de-roma"
  },
  "books": [],
  "caption": "A false accusation, a torn tunic, and a father who finally knew his child.\n✝ A forgotten saint, every morning. Follow along.\n\nOn Christmas Day, when the Church keeps the Nativity of the Lord, meet Saint Eugenia, whose feast falls on this day and who, tradition says, died on it.\n\nSaint Eugenia of Rome · Feast day: December 25\nAccording to tradition, Saint Eugenia was a governor's daughter who lived as a monk in Egypt, was falsely accused, revealed herself to her father, and was later martyred in Rome.\n\nSaint Eugenia, pray for us. 🕯\n\nSave this to pray with again next December 25.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainteugenia #alexandria",
@@ -374,5 +375,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-25/art.jpg"
  },
- "review_message_id": 558
+ "review_message_id": 558,
+ "slug": "eugenia-of-rome",
+ "published": {
+  "media_id": "18105379529407879",
+  "permalink": "https://www.instagram.com/reel/DhXyKO-SWwf/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-25T07:30-05:00",
+ "facebook": {
+  "id": "2099526397425181",
+  "url": "https://www.facebook.com/reel/2099526397425181/",
+  "published_at": "2026-12-25T07:33-05:00"
+ },
+ "threads": {
+  "id": "18124398977076754",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhXyWi7Cw4t",
+  "published_at": "2026-12-25T07:33-05:00"
+ },
+ "youtube": {
+  "id": "hM_UVxLA2Sc",
+  "url": "https://youtube.com/shorts/hM_UVxLA2Sc",
+  "privacy": "public",
+  "published_at": "2026-12-25T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7723218862224918541",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-25T07:34-05:00"
+ }
 }
