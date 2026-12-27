@@ -71,3 +71,23 @@ def build_fb_caption(ep, page_url=None):
     tags = " ".join([CAP["hashtag_brand"]] + CAP["hashtags_base"])
     cap = f"{hook}\n{saint['name']}{feast}\n\n{prayer} 🕯\n\nArt: AI-generated · {link}\n\n{tags}".strip()
     return cap if len(cap) <= 400 else f"{saint['name']}{feast}\n\n{prayer} 🕯\n\nArt: AI-generated · {link}\n\n{tags}"
+
+
+def build_tt_caption(ep):
+    """TikTok caption, pasted by hand when the inbox draft is posted (docs/engine/tiktok.md); TikTok's API can't carry one.
+
+    TikTok indexes the caption for in-app search, and "saint of the day" is our own query space, so the name and the
+    feast day sit on the second line and the base tags stay. What the Instagram caption carries and TikTok cannot use
+    is dropped: the sources and art-credit block, since no TikTok caption link is clickable and only the first line
+    shows before "more". The follow line moves to the end, where someone who expanded the caption is deciding. The
+    AI-generated toggle is set in the app; the disclosure stays in the text too.
+    """
+    s = ep["script"]
+    saint = s["saint"]
+    prayer = next((b["text"] for b in s["beats"] if b["role"] == "close"), f"{saint['name']}, pray for us.")
+    hook = (ep.get("caption_hook_override") or s.get("caption_hook", "")).strip().split("\n")[0]
+    feast = f" · Feast day: {saint['feast']}" if saint.get("feast") else ""
+    parts = [f"{hook}\n{saint['name']}{feast}".strip(), (s.get("feast_line") or "").strip(),
+             (s.get("summary") or "").strip(), f"{prayer} 🕯", pick_cta(ep), CAP.get("follow_line", ""),
+             "Art: AI-generated · Story and sources at allholysaints.com", " ".join(ig_hashtags(s))]
+    return "\n\n".join(p for p in parts if p)[:2200]

@@ -57,7 +57,10 @@ def build(data, t=None):
     lines.append(f"• Shorts counted: {len(old)} before, {len(new)} new")
 
     # 3. followers per 1,000 views (all-time; the review compares these across months)
-    yt_views = yt.get("views") or sum((e.get("yt") or {}).get("views") or 0 for e in eps)
+    # Every platform counts the daily Shorts only, so the three rates compare. The channel's lifetime viewCount
+    # would also carry the series, music Shorts and sung prayers, which TikTok and Instagram report no equivalent
+    # of (their APIs give followers and post counts, no account-wide views) - YouTube would look worse for having more.
+    yt_views = sum((e.get("yt") or {}).get("views") or 0 for e in eps)
     tt_views = sum((e.get("tt") or {}).get("views") or 0 for e in eps)
     ig_views = sum((e.get("ig") or {}).get("views") or 0 for e in eps)
     lines += ["", "Followers per 1,000 views (all-time)"]

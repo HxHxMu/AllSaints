@@ -158,6 +158,7 @@ def publish_tiktok(ep, video=None):
     """Send the video to the TikTok inbox as a draft once, after it's on Instagram (TikTok won't let our app post publicly),
     then Telegram the caption for Luis to paste when he posts it. Independent, max 3 attempts."""
     import tiktok, storage
+    from captions import build_tt_caption
     if not tiktok.configured():
         return
     res = publish_once(ep, "tiktok", "TikTok draft", lambda: tiktok.upload_draft(
@@ -165,7 +166,12 @@ def publish_tiktok(ep, video=None):
     if res:
         _notify(f"🎵 TikTok draft ready: {ep['saint']['display_name']}\nTap TikTok's notification, paste the caption below, "
                 "tap Edit cover and pick a frame with the saint, turn on \"AI-generated content\" (More options) and post.")
-        _notify(ep["caption"])
+        try:
+            cap = build_tt_caption(ep)
+        except Exception as e:  # the draft is already in the inbox: send something to paste
+            log("TikTok caption fell back to the Instagram one:", str(e)[:160])
+            cap = ep["caption"]
+        _notify(cap)
 
 
 def publish_youtube(ep, video=None):
