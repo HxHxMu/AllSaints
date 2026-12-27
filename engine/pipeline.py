@@ -9,7 +9,7 @@
   python engine/pipeline.py build-calendar
 """
 import argparse, traceback
-from common import WORK, load_episodes, load_episode, load_json, log
+from common import WORK, load_episodes, load_episode, load_json, log, save_episode
 from generate import cmd_backfill_story, cmd_generate
 from costs import cmd_cost
 from publish import publish_due, publish_episode, publish_facebook, publish_threads, publish_tiktok, publish_youtube, youtube_cover, youtube_playlists, cmd_post
@@ -71,6 +71,9 @@ def main():
     sub.add_parser("yt-links-check", help="list Shorts whose description lacks the saint-page link; changes nothing")
     yr = sub.add_parser("yt-retitle", help="re-set the title of uploaded Shorts from the current build_title (fixes)")
     yr.add_argument("episodes", nargs="+")
+    ss = sub.add_parser("set-status", help="set an episode's status the way the bot does (approve, redo…); refuses posted episodes")
+    ss.add_argument("episode")
+    ss.add_argument("status", choices=["review", "approved", "redo_requested"])
     yt_t = sub.add_parser("yt-set-title", help="set any channel video's title: yt-set-title <video_id> <title words…>")
     yt_t.add_argument("video_id")
     yt_t.add_argument("title", nargs="+")
@@ -218,6 +221,20 @@ def main():
         import youtube
         for ep_id in a.episodes:
             youtube.set_title(load_episode(ep_id))
+    elif a.cmd == "set-status":
+        ep = load_episode(a.episode)
+        if not ep:
+            raise SystemExit(f"no episode {a.episode}")
+        if ep["status"] in ("publishing", "published", "generating"):
+            raise SystemExit(f"{a.episode} is {ep['status']}: not changed")
+        if a.status == "approved" and (ep["status"] != "review" or str(ep.get("narrator", "")).startswith("elevenlabs")):
+            raise SystemExit(f"{a.episode} can't be approved: status {ep['status']}, narrator {ep.get('narrator')}")
+        ep["status"] = a.status
+        if a.status == "redo_requested":
+            ep["redo"], ep["attempts"] = {"new_saint": False, "note": None}, 0
+            ep.pop("error", None)
+        save_episode(ep)
+        print(a.episode, "->", a.status)
     elif a.cmd == "yt-set-title":
         import youtube
         youtube.set_video_title(a.video_id, " ".join(a.title))

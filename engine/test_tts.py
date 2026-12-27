@@ -1,3 +1,4 @@
+from pathlib import Path
 import unittest
 
 import tts
@@ -38,3 +39,25 @@ class SpelledNumbers(unittest.TestCase):
         heard = [(w,) for w in "He died in the end.".split()]
         self.assertFalse(tts._spoken_ok(line, heard))
 
+
+
+class DailyQuota(unittest.TestCase):
+    class R:
+        def __init__(self, code, text):
+            self.status_code, self.text = code, text
+
+    def test_per_day_is_daily(self):
+        self.assertTrue(tts._daily_quota(self.R(429, '{"quotaId": "GenerateRequestsPerDayPerProjectPerModel"}')))
+
+    def test_per_minute_is_not(self):
+        self.assertFalse(tts._daily_quota(self.R(429, '{"quotaId": "GenerateRequestsPerMinutePerProjectPerModel"}')))
+
+    def test_no_fallback_on_daily_quota(self):
+        from unittest import mock
+        script = {"beats": [{"text": "Amen.", "role": "close"}]}
+        with mock.patch.dict(tts.BRAND["voice"], {"provider": "gemini"}), \
+             mock.patch.object(tts, "_gemini_beat", side_effect=tts.QuotaExhausted("x")), \
+             mock.patch.object(tts, "_elevenlabs_beat") as eleven:
+            with self.assertRaises(tts.QuotaExhausted):
+                tts.synthesize(script, Path("/nonexistent"))
+            eleven.assert_not_called()

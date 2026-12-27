@@ -121,6 +121,29 @@ def _same_word(said, heard):
     return bool(spelled) and heard.isdigit()
 
 
+class QuotaExhausted(RuntimeError):
+    """Gemini's daily speech quota (GenerateRequestsPerDay…) is used up: wait for tomorrow, don't fall back."""
+
+
+def _daily_quota(r):
+    return r.status_code == 429 and "PerDay" in r.text
+
+
+def gemini_quota_ok():
+    """One tiny request before a generate run spends Claude and image money: False only when the daily quota is gone."""
+    g = BRAND["voice"]["gemini"]
+    body = {"contents": [{"parts": [{"text": "Amen."}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voice"]}}}}}
+    try:
+        r = http.post(GEMINI_API.format(model=g["model"]), json=body, timeout=60,
+                      headers={"x-goog-api-key": env("GEMINI_API_KEY", required=True)})
+    except Exception as e:
+        log("Gemini quota check failed (going ahead):", e)
+        return True
+    return not _daily_quota(r)
+
+
 def _gemini_beat(beat, pron, path):
     g = BRAND["voice"]["gemini"]
     names = "; ".join(f"{k} is pronounced {v}" for k, v in (pron or {}).items())
@@ -143,6 +166,8 @@ def _gemini_beat(beat, pron, path):
                           headers={"x-goog-api-key": env("GEMINI_API_KEY", required=True)})
             if r.status_code != 429:
                 break
+            if _daily_quota(r):
+                raise QuotaExhausted("Gemini TTS daily quota used up")
             log("Gemini TTS rate-limited (429); waiting")
         if not r.ok:
             log("Gemini TTS error", r.status_code, r.text[:300])
@@ -218,6 +243,8 @@ def synthesize(script, outdir: Path):
             per_beat = _pace(per_beat, [outdir / f"beat{i}.mp3" for i in range(len(beats))])
             narrator = f"gemini:{BRAND['voice']['gemini']['voice']}"
             log(f"Narration: Gemini {BRAND['voice']['gemini']['voice']}")
+        except QuotaExhausted:
+            raise  # the backup voice can't be posted anyway (free ElevenLabs audio isn't licensed): wait for the reset
         except Exception as e:
             log("Gemini narration failed, falling back to ElevenLabs:", e)
     if per_beat is None:

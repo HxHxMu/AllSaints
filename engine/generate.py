@@ -174,6 +174,12 @@ def generate_one(date: dt.date, upload=True, usage_start=None):
         log(f"✔ {ep_id} {final['saint']['name']} ready for review")
         return ep
     except Exception as e:
+        if type(e).__name__ == "QuotaExhausted":  # not this episode's fault: it waits, attempts unchanged
+            log(f"{ep_id}: Gemini voice quota used up; back in the queue for the next run")
+            ep["status"] = prev_status if prev_status in ("redo_requested", "failed") else "redo_requested"
+            ep.setdefault("redo", {"new_saint": False, "note": None})
+            save_episode(ep)
+            raise
         traceback.print_exc()
         ep["status"] = "failed"
         ep["attempts"] = 3 if isinstance(e, GiveUp) else ep.get("attempts", 0) + 1
@@ -232,8 +238,25 @@ def cmd_generate(a):
         return
     todo = dates_needing_work()[: (a.max or cfg["max_generate_per_run"])]
     log("To generate:", [d.isoformat() for d in todo])
-    for d in todo:
-        generate_one(d, upload=not a.no_upload)
+    import tts
+    if todo and BRAND["voice"].get("provider") == "gemini" and not tts.gemini_quota_ok():
+        return _quota_wait(todo)  # checked before any Claude or image spend
+    for i, d in enumerate(todo):
+        try:
+            generate_one(d, upload=not a.no_upload)
+        except tts.QuotaExhausted:
+            return _quota_wait(todo[i:])
+
+
+def _quota_wait(dates):
+    msg = ("⏸ Riko's daily voice quota (Gemini) is used up. Waiting for tomorrow's run: "
+           + ", ".join(d.isoformat() for d in dates) + ".")
+    log(msg)
+    try:
+        import telegram
+        telegram.send(msg)
+    except Exception:
+        pass
 
 
 def cmd_backfill_story(arg):

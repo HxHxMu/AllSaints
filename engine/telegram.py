@@ -221,6 +221,16 @@ def process_updates():
                 _posted(cq, ep)
                 continue
             if kind == "approve":
+                # only the latest review card of an episode in review: on 2026-12-27 an older card's tap posted the
+                # backup-voice version while a redo was running
+                why = ("it isn't waiting for review right now" if ep.get("status") != "review" else
+                       "this card is an older version" if cq["message"]["message_id"] != ep.get("review_message_id") else
+                       "it has the backup voice (ElevenLabs free audio isn't licensed for posting); tap 🔁 Redo"
+                       if str(ep.get("narrator", "")).startswith("elevenlabs") else None)
+                if why:
+                    _answer(cq, text="Not approved")
+                    send(f"⚠️ Not approved: {ep['saint']['display_name']} ({ep_id}) – {why}.")
+                    continue
                 ep["status"] = "approved"
                 save_episode(ep)
                 _answer(cq, text="Approved ✅")
