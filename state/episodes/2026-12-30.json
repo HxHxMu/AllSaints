@@ -1,8 +1,8 @@
 {
  "id": "2026-12-30",
  "date": "2026-12-30",
- "status": "failed",
- "updated": "2026-12-27T16:30:02+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-27T16:48:01+00:00",
  "saint": {
   "qid": "Q515156",
   "name": "Saint Egwin",
@@ -259,7 +259,7 @@
   }
  ],
  "caption": "Legend tells of a key in the River Avon, a fish in the Tiber, and a bishop seeking to clear his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Egwin · Feast day: December 30\nSaint Egwin, bishop of Worcester and founder of Evesham Abbey, faced bitter opposition for his firm discipline, and legend tells how a lost key returned to him in Rome.\n\nSaint Egwin, pray for us. 🕯\n\nSave this to pray with again next December 30.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintegwin #evesham",
- "attempts": 1,
+ "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/video.mp4",
   "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/cover.jpg",
@@ -269,7 +269,7 @@
  "review_message_id": 691,
  "redo": {
   "new_saint": false,
-  "note": null
- },
- "error": "HTTPError: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb/with-timestamps?output_format=mp3_44100_128"
+  "note": null,
+  "voice_only": true
+ }
 }

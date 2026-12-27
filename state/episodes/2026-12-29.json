@@ -1,8 +1,8 @@
 {
  "id": "2026-12-29",
  "date": "2026-12-29",
- "status": "failed",
- "updated": "2026-12-27T16:24:30+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-27T16:48:01+00:00",
  "saint": {
   "qid": "Q1383483",
   "name": "Saint Trophimus",
@@ -258,7 +258,7 @@
  },
  "books": [],
  "caption": "Almost nothing is certain about him, yet a great cathedral carries his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Trophimus · Feast day: December 29\nSaint Trophimus, honored as the first bishop of Arles, is a man of whom no writings survive, yet the Church in Provence has kept his memory for many centuries.\n\nSaint Trophimus, pray for us. 🕯\n\nHad you ever heard of St. Trophimus of Arles before today?\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainttrophimus #arles",
- "attempts": 1,
+ "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/video.mp4",
   "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/cover.jpg",
@@ -268,7 +268,7 @@
  "review_message_id": 689,
  "redo": {
   "new_saint": false,
-  "note": null
- },
- "error": "HTTPError: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb/with-timestamps?output_format=mp3_44100_128"
+  "note": null,
+  "voice_only": true
+ }
 }

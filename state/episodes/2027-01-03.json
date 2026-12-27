@@ -1,8 +1,8 @@
 {
  "id": "2027-01-03",
  "date": "2027-01-03",
- "status": "failed",
- "updated": "2026-12-27T16:35:24+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-27T16:48:01+00:00",
  "saint": {
   "qid": "Q786319",
   "name": "Saint Kuriakose Elias Chavara",
@@ -259,7 +259,7 @@
   }
  ],
  "caption": "A priest in Kerala knew that schooling and a full stomach belong together.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Kuriakose Elias Chavara · Feast day: January 3\nSaint Kuriakose Elias Chavara, a Syro-Malabar priest and founder, opened schools across caste lines and encouraged daily gifts of rice to feed the poor.\n\nSaint Kuriakose Elias Chavara, pray for us. 🕯\n\nSave this to pray with again next January 3.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintkuriakoseeliaschavara #kerala",
- "attempts": 1,
+ "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/video.mp4",
   "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/cover.jpg",
@@ -269,7 +269,7 @@
  "review_message_id": 694,
  "redo": {
   "new_saint": false,
-  "note": null
- },
- "error": "HTTPError: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb/with-timestamps?output_format=mp3_44100_128"
+  "note": null,
+  "voice_only": true
+ }
 }
