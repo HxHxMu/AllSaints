@@ -77,7 +77,12 @@ def generate_one(date: dt.date, upload=True, usage_start=None):
         shutil.rmtree(work)
     work.mkdir(parents=True)
     try:
-        if ep.get("saint_pick") and not redo.get("new_saint") and prev_status == "redo_requested":
+        voice_only = bool(redo.get("voice_only") and ep.get("script") and ep.get("saint_pick"))
+        if voice_only:  # same script, fact-check and art: only the narration is made again
+            return _voice_only(ep, date, work, upload, usage_start)
+        # keep the saint on a redo, and on a retry after a failure or a run that died mid-make ("generating": the
+        # generate concurrency group means no other run is making it); only "New saint" or a reject picks again
+        if ep.get("saint_pick") and not redo.get("new_saint") and prev_status in ("redo_requested", "generating", "failed"):
             saint = ep["saint_pick"]
         else:
             saint = research.select_saint(date, exclude=exclude, angle=angle)
@@ -123,15 +128,8 @@ def generate_one(date: dt.date, upload=True, usage_start=None):
             found_books = []
         art_map, credits = build_art(ep_id, saint, final, work)
         icon = art_map.get("cover", {}).get("image")  # clean art (no title) for the website
-        # narration
-        t = tts.synthesize(final, work)
-        bed = music.pick_bed(ep_id)
-        rel = render.stage_assets(ep_id, {"voice": t["voice"], "music": bed, **{f"img_{a['image'].name}": a["image"] for a in art_map.values()}})
-        for k, a in art_map.items():
-            a["image"] = rel[f"img_{a['image'].name}"]
-        props = render.build_props(ep_id, final, t, art_map, rel["music"])
-        props["voice"] = rel["voice"]
-        out = render.render(ep_id, props, work)
+        art_files, art_record = _art_record(art_map)  # kept in the release for a voice-only redo
+        t, out = _narrate_and_render(ep_id, final, art_map, work)
         ep.update({
             "saint": {"qid": saint["qid"], **final["saint"]},
             "saint_pick": {k: v for k, v in saint.items() if k != "intro"},
@@ -149,29 +147,7 @@ def generate_one(date: dt.date, upload=True, usage_start=None):
             ep["angle"] = angle_key
         ep["books"] = found_books
         ep["caption"] = build_caption(ep)
-        ep.pop("redo", None)
-        ep.pop("error", None)
-        ep["attempts"] = 0
-        ep.pop("caption_hook_override", None)
-        ep.pop("review_message_id", None)  # a new version needs its own review; a failed send is retried by the poll
-        ep.pop("review_sends", None)
-        if upload:
-            import storage, telegram
-            urls = storage.upload(f"ep-{ep_id}", {"video.mp4": out["video"], "cover.jpg": out["cover"], "preview.mp4": out["preview"],
-                                                      **({"art.jpg": icon} if icon else {})},
-                                  name=f"{ep_id} · {final['saint']['name']}", body=ep["caption"])
-            ep["assets"] = urls
-            ep["status"] = "review"
-            save_episode(ep)
-            try:
-                ep["review_message_id"] = telegram.send_review(ep)
-            except Exception as e:  # the episode is done and uploaded; the poll re-sends missing reviews
-                log("Telegram review not sent:", e)
-        else:
-            ep["status"] = "review"
-            ep["local"] = {k: str(v) for k, v in out.items()}
-        save_episode(ep)
-        log(f"✔ {ep_id} {final['saint']['name']} ready for review")
+        _finish(ep, final, out, icon, art_files, art_record, upload)
         return ep
     except Exception as e:
         if type(e).__name__ == "QuotaExhausted":  # not this episode's fault: it waits, attempts unchanged
@@ -191,6 +167,80 @@ def generate_one(date: dt.date, upload=True, usage_start=None):
         except Exception:
             pass
         return ep
+
+
+def _narrate_and_render(ep_id, final, art_map, work):
+    import tts, render, music
+    t = tts.synthesize(final, work)
+    bed = music.pick_bed(ep_id)
+    rel = render.stage_assets(ep_id, {"voice": t["voice"], "music": bed, **{f"img_{a['image'].name}": a["image"] for a in art_map.values()}})
+    for k, a in art_map.items():
+        a["image"] = rel[f"img_{a['image'].name}"]
+    props = render.build_props(ep_id, final, t, art_map, rel["music"])
+    props["voice"] = rel["voice"]
+    return t, render.render(ep_id, props, work)
+
+
+def _art_record(art_map):
+    """Before staging: {release asset name: file} and the art map with asset names, saved once uploaded."""
+    files = {f"art-{a['image'].name}": a["image"] for a in art_map.values()}
+    return files, {str(k): {**a, "image": f"art-{a['image'].name}"} for k, a in art_map.items()}
+
+
+def _finish(ep, final, out, icon, art_files, art_record, upload, keep_caption=False):
+    """Upload and send for review (shared by a full make and a voice-only redo)."""
+    ep_id = ep["id"]
+    ep.pop("redo", None)
+    ep.pop("error", None)
+    ep["attempts"] = 0
+    if not keep_caption:
+        ep.pop("caption_hook_override", None)
+    ep.pop("review_message_id", None)  # a new version needs its own review; a failed send is retried by the poll
+    ep.pop("review_sends", None)
+    if upload:
+        import storage, telegram
+        urls = storage.upload(f"ep-{ep_id}", {"video.mp4": out["video"], "cover.jpg": out["cover"], "preview.mp4": out["preview"],
+                                                  **({"art.jpg": icon} if icon else {}), **art_files},
+                              name=f"{ep_id} · {final['saint']['name']}", body=ep["caption"])
+        ep["assets"] = urls
+        ep["art_map"] = art_record
+        ep["status"] = "review"
+        save_episode(ep)
+        try:
+            ep["review_message_id"] = telegram.send_review(ep)
+        except Exception as e:  # the episode is done and uploaded; the poll re-sends missing reviews
+            log("Telegram review not sent:", e)
+    else:
+        ep["status"] = "review"
+        ep["local"] = {k: str(v) for k, v in out.items()}
+    save_episode(ep)
+    log(f"✔ {ep_id} {final['saint']['name']} ready for review")
+
+
+def _voice_only(ep, date, work, upload, usage_start):
+    """Redo only the narration: reuse the approved-for-review script, fact-check, captions and art (no Claude, no painting).
+    Art comes back from the release (art-*.jpg, kept since 2026-12-27); older episodes without it are repainted."""
+    import common, storage
+    ep_id, final = ep["id"], ep["script"]
+    saved = ep.get("art_map") or {}
+    if saved and all(a["image"] in (ep.get("assets") or {}) for a in saved.values()):
+        art_map, files = {}, {}
+        for k, a in saved.items():
+            name = a["image"]
+            if name not in files:
+                files[name] = storage.download(ep["assets"][name], work / name[4:])
+            art_map[int(k) if k.isdigit() else k] = {**a, "image": files[name]}
+        log(f"Voice-only redo: reusing {len(files)} images")
+    else:
+        art_map, ep["art_credits"] = build_art(ep_id, ep["saint_pick"], final, work)
+        log("Voice-only redo: no saved art, repainted")
+    icon = art_map.get("cover", {}).get("image")
+    art_files, art_record = _art_record(art_map)
+    t, out = _narrate_and_render(ep_id, final, art_map, work)
+    ep.update({"duration": round(t["voiceDuration"] + 3.8, 1), "narrator": t["narrator"],
+               "usage": (ep.get("usage") or []) + common.USAGE[usage_start:]})
+    _finish(ep, final, out, icon, art_files, art_record, upload, keep_caption=True)
+    return ep
 
 
 def backfill_story(ep):

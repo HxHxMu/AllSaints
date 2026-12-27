@@ -1,6 +1,6 @@
 """Telegram approval bot (polling, stateless between runs; state lives in state/telegram.json)."""
 import json, re, datetime as dt
-from common import env, http, log, load_config, save_config, load_episodes, load_episode, save_episode, load_json, save_json, today
+from common import WORK, env, http, log, load_config, save_config, load_episodes, load_episode, save_episode, load_json, save_json, today
 
 API = "https://api.telegram.org/bot{token}/{method}"
 
@@ -186,6 +186,25 @@ def _answer(cq, **kw):
         api("answerCallbackQuery", callback_query_id=cq["id"], **kw)
 
 
+CONFIRM = WORK / "confirm-taps.json"  # this run only (not committed): approvals waiting for the state commit
+
+
+def _queue_confirm(item):
+    items = json.loads(CONFIRM.read_text()) if CONFIRM.exists() else []
+    CONFIRM.write_text(json.dumps(items + [item]))
+
+
+def confirm_taps():
+    """After the poll's state commit succeeded: turn each "⏳ Saving" card into "✅ Approved" with Undo."""
+    if not CONFIRM.exists():
+        return
+    for c in json.loads(CONFIRM.read_text()):
+        api("editMessageReplyMarkup", chat_id=c["chat_id"], message_id=c["message_id"],
+            reply_markup={"inline_keyboard": [[{"text": f"✅ Approved – posts {c['date']}", "callback_data": f"noop:{c['ep']}"}],
+                                              [{"text": "↩️ Undo", "callback_data": f"unapprove:{c['ep']}"}]]})
+    CONFIRM.unlink()
+
+
 def process_updates():
     """Handle button presses and messages. Returns list of actions for the pipeline (e.g. 'generate')."""
     st = load_json("telegram.json", {"offset": 0, "pending": None})
@@ -225,7 +244,7 @@ def process_updates():
                 # backup-voice version while a redo was running
                 why = ("it isn't waiting for review right now" if ep.get("status") != "review" else
                        "this card is an older version" if cq["message"]["message_id"] != ep.get("review_message_id") else
-                       "it has the backup voice (ElevenLabs free audio isn't licensed for posting); tap 🔁 Redo"
+                       "it has the backup voice (ElevenLabs free audio isn't licensed for posting); tap 🔁 Redo and send 'voice'"
                        if str(ep.get("narrator", "")).startswith("elevenlabs") else None)
                 if why:
                     _answer(cq, text="Not approved")
@@ -233,10 +252,13 @@ def process_updates():
                     continue
                 ep["status"] = "approved"
                 save_episode(ep)
-                _answer(cq, text="Approved ✅")
-                api("editMessageReplyMarkup", chat_id=cq["message"]["chat"]["id"], message_id=cq["message"]["message_id"],
-                    reply_markup={"inline_keyboard": [[{"text": f"✅ Approved – posts {ep['date']}", "callback_data": f"noop:{ep_id}"}],
-                                                      [{"text": "↩️ Undo", "callback_data": f"unapprove:{ep_id}"}]]})
+                _answer(cq, text="Saving…")
+                # "✅ Approved" only once the state commit has landed (confirm_taps, the poll's step after Save state);
+                # until then the card shows it is saving and has no buttons to tap twice
+                chat, mid = cq["message"]["chat"]["id"], cq["message"]["message_id"]
+                api("editMessageReplyMarkup", chat_id=chat, message_id=mid,
+                    reply_markup={"inline_keyboard": [[{"text": "⏳ Saving the approval…", "callback_data": f"noop:{ep_id}"}]]})
+                _queue_confirm({"chat_id": chat, "message_id": mid, "ep": ep_id, "date": ep["date"]})
             elif kind == "unapprove":
                 ep["status"] = "review"
                 save_episode(ep)
@@ -245,7 +267,8 @@ def process_updates():
             elif kind in ("redo", "caption"):
                 st["pending"] = {"kind": kind, "ep": ep_id}
                 _answer(cq)
-                send("What should change? (e.g. 'stronger hook', 'better art for the second scene', 'slower ending'). Send 'fresh' for a new take."
+                send("What should change? (e.g. 'stronger hook', 'better art for the second scene', 'slower ending'). Send 'fresh' for a new take, "
+                     "or 'voice' to keep the script and art and only record the narration again."
                      if kind == "redo" else "Send the new caption text (I'll keep the sources, credits and hashtags).")
             elif kind == "newsaint":
                 ep["status"] = "redo_requested"
@@ -334,7 +357,9 @@ def process_updates():
                 send("✏️ Caption updated:\n\n" + ep["caption"], reply_markup=buttons(ep["id"]))
             else:
                 ep["status"] = "redo_requested"
-                ep["redo"] = {"new_saint": False, "note": None if text.lower() == "fresh" else text}
+                voice = text.lower().strip(" .!") in ("voice", "voz")  # same script and art, new narration only
+                ep["redo"] = {"new_saint": False, "note": None if text.lower() == "fresh" or voice else text,
+                              **({"voice_only": True} if voice else {})}
                 save_episode(ep)
                 send(f"🔁 Redoing {ep['saint']['display_name']}…")
                 actions.append("generate")

@@ -71,9 +71,11 @@ def main():
     sub.add_parser("yt-links-check", help="list Shorts whose description lacks the saint-page link; changes nothing")
     yr = sub.add_parser("yt-retitle", help="re-set the title of uploaded Shorts from the current build_title (fixes)")
     yr.add_argument("episodes", nargs="+")
+    sub.add_parser("confirm-taps", help="(poll, after Save state) mark approved cards ✅ once the approval is committed")
+    sub.add_parser("keys-check", help="check every service still answers with these keys (Telegram on problems; also runs weekly)")
     ss = sub.add_parser("set-status", help="set an episode's status the way the bot does (approve, redo…); refuses posted episodes")
     ss.add_argument("episode")
-    ss.add_argument("status", choices=["review", "approved", "redo_requested"])
+    ss.add_argument("status", choices=["review", "approved", "redo_requested", "redo_voice"])
     yt_t = sub.add_parser("yt-set-title", help="set any channel video's title: yt-set-title <video_id> <title words…>")
     yt_t.add_argument("video_id")
     yt_t.add_argument("title", nargs="+")
@@ -229,9 +231,10 @@ def main():
             raise SystemExit(f"{a.episode} is {ep['status']}: not changed")
         if a.status == "approved" and (ep["status"] != "review" or str(ep.get("narrator", "")).startswith("elevenlabs")):
             raise SystemExit(f"{a.episode} can't be approved: status {ep['status']}, narrator {ep.get('narrator')}")
-        ep["status"] = a.status
-        if a.status == "redo_requested":
-            ep["redo"], ep["attempts"] = {"new_saint": False, "note": None}, 0
+        voice = a.status == "redo_voice"  # same script and art, new narration only
+        ep["status"] = "redo_requested" if voice else a.status
+        if ep["status"] == "redo_requested":
+            ep["redo"], ep["attempts"] = {"new_saint": False, "note": None, **({"voice_only": True} if voice else {})}, 0
             ep.pop("error", None)
         save_episode(ep)
         print(a.episode, "->", a.status)
@@ -245,6 +248,14 @@ def main():
         instagram.refresh_token()
         if threads.configured():
             threads.keep_alive()
+        import keys_check  # weekly, with the token refresh
+        keys_check.main()
+    elif a.cmd == "confirm-taps":
+        import telegram
+        telegram.confirm_taps()
+    elif a.cmd == "keys-check":
+        import keys_check
+        print("\n".join(keys_check.main()) or "all keys ok")
     elif a.cmd == "build-calendar":
         import calendar_build
         calendar_build.main()
