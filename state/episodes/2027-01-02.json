@@ -1,8 +1,8 @@
 {
  "id": "2027-01-02",
  "date": "2027-01-02",
- "status": "review",
- "updated": "2026-12-26T10:24:21+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-27T13:11:05+00:00",
  "saint": {
   "qid": "Q348198",
   "name": "Saint Adalard",
@@ -301,5 +301,9 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/art.jpg"
  },
- "review_message_id": 648
+ "review_message_id": 648,
+ "redo": {
+  "new_saint": false,
+  "note": null
+ }
 }
