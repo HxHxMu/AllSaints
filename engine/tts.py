@@ -129,9 +129,11 @@ def _gemini_beat(beat, pron, path):
                 f"{g['beats'].get(beat['role'], '')}" + (f"\nPronunciation: {names}." if names else "") +
                 f"\n\n#### TRANSCRIPT\n{text}")
     display = text.split()
-    # Since 2026-12-18 the model sometimes reads any instruction aloud (the notes, even "Say calmly: …"), and it
-    # refuses a system instruction. So: one try with the director's notes, then the bare line (same voice, no notes).
-    for attempt, prompt in enumerate([directed, text, text]):
+    # Since 2026-12-18 the model reads any instruction aloud (the notes, even "Say calmly: …") and refuses a system
+    # instruction; the notes try almost never passed and cost half the 100-a-day quota. So the bare line only (same
+    # voice); set voice.gemini.use_notes in brand.json to try the notes first again if Google fixes the model.
+    prompts = ([directed] if g.get("use_notes") else []) + [text, text]
+    for attempt, prompt in enumerate(prompts):
         body = {"contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voice"]}}}}}
@@ -152,7 +154,7 @@ def _gemini_beat(beat, pron, path):
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *fmt, "-i", str(raw), "-b:a", "192k", str(path)], check=True)
         heard = _whisper_words(path)
         if _spoken_ok(display, heard):
-            if prompt is text:
+            if prompt is text and g.get("use_notes"):
                 log(f"Gemini TTS beat '{beat['role']}': voiced from the bare line (no director's notes)")
             return [(tok, s, e) for tok, (s, e) in zip(display, _align(display, heard))]
         log(f"Gemini TTS beat '{beat['role']}': heard {len(heard)} words for {len(display)}; retrying")
