@@ -1,8 +1,8 @@
 {
  "id": "2027-01-02",
  "date": "2027-01-02",
- "status": "redo_requested",
- "updated": "2026-12-27T13:11:05+00:00",
+ "status": "review",
+ "updated": "2026-12-27T13:22:08+00:00",
  "saint": {
   "qid": "Q348198",
   "name": "Saint Adalard",
@@ -40,49 +40,49 @@
    "feast": "January 2",
    "martyr": false
   },
-  "portrait": "Saint Adalard stands facing the viewer in the dark hooded habit of an early Benedictine abbot, holding a wooden abbot's staff in one hand and a gardener's spade in the other. Behind him lie neat monastery garden beds and a simple Carolingian stone church with rounded arches.",
+  "portrait": "Saint Adalard stands facing the viewer in the dark hooded habit of an early medieval Benedictine abbot, tonsured, holding a gardener's wooden spade in one hand and an abbot's simple crozier in the other. Behind him are a walled monastery garden and a Carolingian stone church with round arches.",
   "beats": [
    {
     "role": "hook",
-    "text": "A king's cousin drives a spade into a monastery's garden soil.",
+    "text": "Charlemagne's own cousin is digging in a monastery garden, by choice.",
     "visual": "art",
-    "scene": "Young Adalard, in a plain dark monk's habit, presses a wooden, iron-edged spade into the earth of a monastery garden. Behind him are herb beds, a wattle fence and Carolingian stone buildings with rounded arches under a northern sky."
+    "scene": "Saint Adalard, a young tonsured monk in a dark, rough habit, digs with a wooden spade in a walled monastery garden. Behind him rise the round arches and timber roofs of an eighth-century Frankish abbey."
    },
    {
     "role": "who",
-    "text": "This is Adalard, an eighth-century nobleman who became a monk in Corbie, France.",
+    "text": "He is Saint Adalard, who became an eighth-century monk at Corbie in France.",
     "visual": "map",
-    "lat": 49.91,
-    "lon": 2.51,
+    "lat": 49.909,
+    "lon": 2.511,
     "place": "Corbie · France"
    },
    {
     "role": "story",
-    "text": "Raised at Charlemagne's court, he recoiled from its vices. At twenty, he left and became a monk gardener.",
+    "text": "Raised at court and made a count, he grew sickened by its vices. At twenty, he left it all.",
     "visual": "art",
-    "scene": "Young Adalard, in a Frankish noble's tunic and cloak, walks away from a torch-lit Carolingian palace hall where richly dressed courtiers feast. Ahead of him a road leads toward a modest monastery."
+    "scene": "The young Adalard, in a Frankish nobleman's tunic and cloak, turns his back on a feasting Carolingian palace hall and walks out through a stone doorway toward a distant abbey."
    },
    {
     "role": "story",
-    "text": "Seeking deeper solitude, he slipped away to Monte Cassino. Charlemagne pressed him to return, and he became abbot.",
+    "text": "Craving silence, he went unrecognized to Monte Cassino. But Charlemagne pressed him home, and he became abbot.",
     "visual": "art",
-    "scene": "At the mountain monastery of Monte Cassino, Adalard in a monk's habit receives a royal messenger in Frankish dress who gestures back toward the north. Early medieval stone cloisters and steep Italian hills surround them."
+    "scene": "At the hillside monastery of Monte Cassino, Adalard in a plain monk's habit receives a sealed summons from a Frankish royal messenger. Italian mountains and simple early medieval stone buildings surround them."
    },
    {
     "role": "story",
-    "text": "Years later, Emperor Louis suspected him of backing a rival, and exiled him to an island. In time, Louis saw his mistake. Adalard returned and helped found Corvey Abbey in Germany.",
+    "text": "Later, Emperor Louis suspected him of siding with a rebellion and banished him to an island. Years passed before Louis saw his mistake. Adalard returned, and helped found Corvey Abbey in Germany.",
     "visual": "art",
-    "scene": "The aged abbot Adalard and his monks stand on a green riverbank in Westphalia, marking out the ground for a new abbey. Masons lay the first stones of a Carolingian church with rounded arches."
+    "scene": "The elderly Abbot Adalard and his brother Wala, both in monks' habits, stand on a Saxon riverbank as workmen raise the stone and timber walls of a new ninth-century abbey."
    },
    {
     "role": "turn",
-    "text": "He built hospitals. At Corbie, he arranged things so everyone had enough, no one had too much, and nothing was wasted.",
+    "text": "As abbot, he saw that everyone had enough, no one had too much, and nothing was wasted. All was given with love, for God's praise. Let enough be enough for you.",
     "visual": "art",
-    "scene": "Abbot Adalard hands out bread and garden vegetables in equal portions to monks and poor visitors at a long wooden table. Baskets are carefully filled in a simple Carolingian stone hall."
+    "scene": "In a plain Carolingian refectory, Abbot Adalard shares out bread in equal portions to his monks, while one brother carefully gathers the remaining pieces into a basket."
    },
    {
     "role": "close",
-    "text": "Today, waste nothing, and share with love. Saint Adalard, pray for us.",
+    "text": "Saint Adalard, pray for us.",
     "visual": "close"
    }
   ],
@@ -91,67 +91,71 @@
    "Corbie": "kor-BEE",
    "Corvey": "KOR-vye"
   },
-  "caption_hook": "He was Charlemagne's cousin, and he chose the monastery garden.",
-  "summary": "Saint Adalard of Corbie left court to become a monk, served as abbot and royal adviser, endured exile, and sought that everyone have enough and nothing be wasted.",
+  "caption_hook": "He was family to an emperor, and he took up a gardener's work.",
+  "summary": "Saint Adalard of Corbie left court for the cloister, served as abbot and royal adviser, endured exile, and ordered his monastery so that everyone had enough.",
   "youtube_title": "St. Adalard: Charlemagne's Cousin Who Became a Gardener",
   "hashtags": [
    "#saintadalard",
    "#corbie",
    "#gardeners",
-   "#allsaints",
-   "#catholicsaints",
-   "#saintoftheday",
-   "#benedictine",
    "#charlemagne",
+   "#catholicsaints",
+   "#benedictine",
    "#monasticlife",
-   "#january2",
-   "#catholic"
+   "#churchhistory",
+   "#catholic",
+   "#allsaints"
   ],
   "share_cta": "Send this to a gardener who could use a patron today.",
   "claims": [
    {
-    "claim": "Adalard was Charlemagne's cousin and was educated at the Palace School of Charlemagne's court.",
+    "claim": "Adalard was a cousin of Charlemagne and a grandson of Charles Martel.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "He was raised at court until twenty and, disgusted by its vices, withdrew to Corbie, where he served as a monk gardener.",
+    "claim": "He worked as a monk gardener at Corbie.",
     "source": 2,
     "kind": "history"
    },
    {
-    "claim": "Seeking greater seclusion, he went to Monte Cassino incognito.",
+    "claim": "He was born c. 751 and became a monk at Corbie in Picardy at twenty.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was educated at court and made Count of the Palace while very young.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He withdrew to Corbie out of disgust at the vices of the court.",
     "source": 2,
     "kind": "history"
    },
    {
-    "claim": "Charlemagne required him to return to Corbie, where he became abbot.",
+    "claim": "He went unrecognized to Monte Cassino, and Charlemagne's pressure brought him back to Corbie, where he became abbot.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Louis suspected him of sympathy with Bernard's bid for power and banished him to the island of Noirmoutier.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "Louis suspected him of sympathy with Bernard's bid for the imperial crown, banished him to Noirmoutier, and later saw his mistake.",
+    "claim": "Louis later saw his mistake and made him a chief adviser.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "In 822 Adalard and his brother Wala founded New Corvey in Westphalia.",
+    "claim": "In 822 Adalard and Wala founded Corvey in Westphalia, Germany.",
     "source": 1,
     "kind": "history"
    },
    {
-    "claim": "He built several hospitals.",
-    "source": 0,
-    "kind": "history"
-   },
-   {
-    "claim": "As abbot of Corbie he arranged things so that all had enough, none had excess and nothing was wasted.",
-    "source": 3,
-    "kind": "history"
-   },
-   {
-    "claim": "Adalard is associated with Corbie in Picardy and lived from about 751 to 827.",
-    "source": 1,
+    "claim": "He arranged things so that all had enough, none had too much, nothing was wasted, and all was given lovingly for God's praise.",
+    "source": 2,
     "kind": "history"
    },
    {
@@ -170,67 +174,58 @@
    "Corbie",
    "Corvey",
    "Noirmoutier",
-   "Huise",
-   "Picardy"
+   "Monte Cassino",
+   "Huise"
   ],
   "story": [
-   "Adalard was born about 751, at Huise, into the ruling family of the Franks. His father Bernard was a son of Charles Martel and half-brother of King Pepin, which made Adalard a cousin of Charlemagne. He received a good education in the Palace School at Charlemagne's court, and while still very young he was made Count of the Palace. He stood close to power.",
-   "At about twenty he left it. One Catholic account says he was disgusted by the vices of the court. Another reference holds that he was protesting Charlemagne's policy against the Lombards. He entered the monastery of Corbie in Picardy, founded in the seventh century by Queen Bathild, and there the king's cousin worked as a gardener. Longing for greater seclusion, he later went unrecognized to Monte Cassino, the cradle of Benedictine life. He could not stay hidden. Charlemagne pressed him to return, and at Corbie he became abbot.",
-   "Adalard gave his community new statutes and became a great reformer of monastic life, grounded in poverty, simplicity and charity. The Roman Martyrology remembers that he arranged everything so that each had enough, no one had too much, and nothing was lost, but all was lovingly given to the praise of God. He saw to the needs of his monks and cared earnestly for their growth in holiness. He also built several hospitals.",
-   "His gifts kept drawing him into public life. Charlemagne made him chief minister to his son Pepin, King of Italy. Adalard was a friend of Alcuin and kept up a lively exchange with Paul the Deacon. In 809 he took part in the synod of Aachen, which considered the Filioque, the words confessing that the Holy Spirit proceeds from the Father and the Son. That year he also went on an embassy to Pope Leo III seeking approval for adding the word to the Creed, which the embassy did not obtain. When Pepin died in 810, Adalard was entrusted with the education of the young Bernard, Pepin's son. So learned and eloquent was Adalard that he was called the Augustine of his age.",
-   "Then came disgrace. Bernard opposed the new emperor, Louis the Pious, and aspired to the imperial crown. Louis suspected Adalard of sharing in the cause and banished him to the island of Noirmoutier, off the western coast of France. Members of his family suffered too. Even from exile, Adalard looked outward. He counselled the man leading Corbie in his place to turn toward the evangelization of the Saxons, and a daughter house was begun at a place called Hethis.",
-   "In time Louis saw his mistake. Adalard was restored and became one of the emperor's chief advisers. In 822 he and his brother Wala established the new monastery at its lasting home in Westphalia. It was called Corvey, or New Corbie. It soon became famous, and Adalard founded a school there to serve the mission to the Saxons.",
-   "Returning from Corvey to Corbie, he fell sick shortly before Christmas. He died at Corbie in the first days of 827, and his feast is kept on January 2. Some references give the year as 826. His brother Wala succeeded him as abbot. Tradition holds that his relics worked many healings, especially of people who were paralyzed or unable to hear or speak. In the eleventh century Pope John XIX ordered his remains to be raised, and their solemn translation was equivalent at that time to canonization.",
-   "Traces of his world remain. The nave and western towers of the old abbey church at Corbie now serve as a parish church. Corvey was named a UNESCO World Heritage Site in 2014. Churches and towns in France and along the lower Rhine honour Adalard as their patron, and gardeners claim him too."
+   "Saint Adalard was born around 751 at Huise, near Oudenaarde, into the ruling family of the Franks. His father Bernard was a son of Charles Martel and a half-brother of King Pepin, which made Adalard a cousin of Charlemagne. He received a good education in the Palatine School at Charlemagne's court, and while still very young he was made Count of the Palace. A path of influence lay open before him.",
+   "At about twenty he turned from it and entered the monastery of Corbie in Picardy, founded in the previous century by Queen Bathild. One Italian account says he was disgusted by the vices of court life. A German reference describes his move as a protest against Charlemagne's policy toward the Lombards. At Corbie the king's cousin was given the work of a gardener. Seeking still greater seclusion, he went unrecognized to the great abbey of Monte Cassino in Italy. It did not last. After about two years, pressure from Charlemagne brought him back to Corbie, where he became abbot.",
+   "As abbot he was a reformer of monastic life, grounded in poverty, simplicity and charity. He wrote statutes for his community and cared closely for the holiness of his monks. The Roman Martyrology remembers him for arranging everything so that each had enough, none had too much, and nothing was lost, but all was given lovingly to the praise of God.",
+   "The cloister did not remove him from the affairs of his age. Charlemagne set him beside his son Pepin, King of Italy, as chief minister. After Pepin's death in 810, Adalard became guardian of the young Bernard, Pepin's son. He was a friend of the scholar Alcuin and corresponded with Paul the Deacon. In 809 he took part in the Synod of Aachen, which discussed the Filioque, the words professing that the Holy Spirit proceeds from the Father and the Son, and he went as an envoy to Pope Leo III to seek approval for adding them to the Creed. The request was not granted at that time. His learning and eloquence led people to call him the Augustine of his time.",
+   "Then came disgrace. Under Emperor Louis the Pious, Adalard was suspected of sympathy with Bernard, who was accused of reaching for power against the emperor. Adalard was banished to the island of Noirmoutier, off the mouth of the Loire. His brother Wala and his sisters Gondrada and Theodrada also suffered for it. Accounts differ on the exact year the exile began and how long it lasted. In time Louis recognized his mistake, recalled Adalard, and made him one of his chief advisers.",
+   "Restored, Adalard helped shape the assembly of Attigny in 822. That same year he and Wala established Corvey, the \"New Corbie,\" at Höxter in Westphalia, moving there a young foundation first begun at a place called Hethis. Corvey became a famous abbey, with a school that served the mission to the Saxons. Today the site is a UNESCO World Heritage property.",
+   "Returning from Corvey to Corbie, Adalard fell ill shortly before Christmas. He died at Corbie on January 2, 827, though some records give the year as 826. His brother Wala succeeded him as abbot. Paschasius Radbertus, who greatly admired him, soon wrote his life.",
+   "Tradition holds that his relics were miraculously discovered and that many were healed through them, especially the paralyzed and the deaf and mute. In the eleventh century Pope John XIX ordered his remains exhumed, and their solemn translation was equivalent, under the law of that time, to canonization. He is honored as patron of many churches and towns in France and along the lower Rhine, and as a patron of gardeners. His feast is January 2."
   ]
  },
  "factcheck": {
   "verdict": "fixed",
   "issues": [
-   "'Take what you need. Let love share the rest.' was unsourced and could sound like a quotation from Adalard. Replaced it with a plain line of meaning in the close beat: 'Today, waste nothing, and share with love.'",
-   "The close beat lacked the required line of meaning before the prayer. Added it there.",
-   "'He left to work as a monk gardener' implied gardening was his reason for leaving. Changed to 'he left and became a monk gardener.' The spoken script is now about 128 words.",
-   "Story: 'Few young men of his time stood closer to power' is an unsupported comparison. Softened it."
+   "The spoken script ran about 133 words, over the 130 limit. It is now 130.",
+   "'Slipped away in secret' heightened the source, which says he went to Monte Cassino incognito. Changed to 'went unrecognized'.",
+   "The website story glossed the Filioque loosely as the Spirit 'proceeding from the Son'. Changed to 'proceeds from the Father and the Son'.",
+   "'The mission did not succeed' could be read as Rome rejecting the doctrine. Clarified that the request to add the words was not granted at that time."
   ],
   "confidence": 90,
-  "reviewer_note": "Sources differ on why he left court (its vices, per Santi e Beati; protest over Lombard policy, per Heiligenlexikon) and on his death year (826 or 827); the script follows the vices account and 827."
+  "reviewer_note": "Check the motive for leaving court (Santi e Beati says court vices; Heiligenlexikon says protest over Lombard policy) and the canonization details (sources give 1024, or 1026 with translation in 1040, though John XIX died before 1040)."
  },
  "usage": [
-  {
-   "step": "select",
-   "model": "claude-sonnet-5-6",
-   "in": 2649,
-   "cache_write": 0,
-   "cache_read": 0,
-   "out": 532,
-   "thinking": 325
-  },
   {
    "step": "script",
    "model": "claude-sonnet-5-6",
    "in": 2031,
-   "cache_write": 9866,
+   "cache_write": 9894,
    "cache_read": 0,
-   "out": 6290,
-   "thinking": 3255
+   "out": 6646,
+   "thinking": 3635
   },
   {
    "step": "factcheck",
    "model": "claude-sonnet-5-6",
-   "in": 3871,
+   "in": 3856,
    "cache_write": 0,
-   "cache_read": 9866,
-   "out": 5755,
-   "thinking": 3598
+   "cache_read": 9894,
+   "out": 5488,
+   "thinking": 3297
   },
   {
    "step": "translate_es",
    "model": "claude-haiku-5-5",
-   "in": 1730,
+   "in": 1717,
    "cache_write": 0,
    "cache_read": 0,
-   "out": 4589,
-   "thinking": 2649
+   "out": 3193,
+   "thinking": 1249
   }
  ],
  "sources": [
@@ -258,26 +253,26 @@
  "art_credits": [
   "Illustration in the Byzantine style, AI-generated (Google Gemini)"
  ],
- "duration": 62.2,
- "narrator": "elevenlabs",
+ "duration": 60.2,
+ "narrator": "gemini:Riko",
  "es": {
-  "name": "San Adalardo de Corbie",
+  "name": "San Adalardo",
   "display_name": "San Adalardo",
   "region": "Corbie, Francia",
   "dates": "c. 751 – 827",
-  "hook": "Era primo de Carlomagno, y eligió el huerto del monasterio.",
-  "summary": "San Adalardo de Corbie dejó la corte para hacerse monje, sirvió como abad y consejero real, sufrió el destierro y procuró que todos tuvieran lo necesario y que nada se desperdiciara.",
+  "hook": "Era pariente de un emperador y aceptó el trabajo de jardinero.",
+  "summary": "San Adalardo de Corbie dejó la corte por el claustro, sirvió como abad y consejero real, sufrió el destierro y organizó su monasterio de modo que todos tuvieran lo necesario.",
   "story": [
-   "Adalardo nació hacia el año 751, en Huise, en el seno de la familia gobernante de los francos. Su padre, Bernardo, era hijo de Carlos Martel y medio hermano del rey Pipino, lo que hacía de Adalardo primo de Carlomagno. Recibió una buena educación en la Escuela Palatina de la corte de Carlomagno y, siendo todavía muy joven, fue nombrado conde del Palacio. Estaba cerca del poder.",
-   "A los veinte años aproximadamente lo abandonó. Un relato católico dice que se sintió asqueado por los vicios de la corte. Otra referencia sostiene que protestaba contra la política de Carlomagno frente a los lombardos. Ingresó en el monasterio de Corbie, en Picardía, fundado en el siglo VII por la reina Batilde, y allí el primo del rey trabajó como jardinero. Anhelando un retiro aún mayor, más tarde fue a Montecasino, cuna de la vida benedictina, sin ser reconocido. No pudo permanecer oculto. Carlomagno le pidió que regresara, y en Corbie llegó a ser abad.",
-   "Adalardo dio nuevos estatutos a su comunidad y se convirtió en un gran reformador de la vida monástica, fundada en la pobreza, la sencillez y la caridad. El Martirologio Romano recuerda que organizó todo de manera que cada uno tuviera lo necesario, nadie tuviera demasiado y nada se perdiera, sino que todo se ofreciera con amor para alabanza de Dios. Atendió las necesidades de sus monjes y cuidó con esmero su crecimiento en la santidad. También construyó varios hospitales.",
-   "Sus dones seguían llevándolo a la vida pública. Carlomagno lo nombró primer ministro de su hijo Pipino, rey de Italia. Adalardo fue amigo de Alcuino y mantuvo un vivo intercambio con Pablo Diácono. En 809 participó en el sínodo de Aquisgrán, que examinó el Filioque, las palabras que confiesan que el Espíritu Santo procede del Padre y del Hijo. Ese mismo año también fue en embajada ante el papa León III para obtener la aprobación de añadir la palabra al Credo, cosa que la embajada no consiguió. Cuando Pipino murió en 810, Adalardo quedó encargado de la educación del joven Bernardo, hijo de Pipino. Tan docto y elocuente era Adalardo que se le llamó el Agustín de su época.",
-   "Después llegó la desgracia. Bernardo se opuso al nuevo emperador, Luis el Piadoso, y aspiró a la corona imperial. Luis sospechó que Adalardo compartía la causa y lo desterró a la isla de Noirmoutier, frente a la costa occidental de Francia. También sufrieron miembros de su familia. Incluso desde el destierro, Adalardo miraba hacia fuera. Aconsejó al hombre que dirigía Corbie en su lugar que se volcara a la evangelización de los sajones, y se inició una casa filial en un lugar llamado Hethis.",
-   "Con el tiempo, Luis reconoció su error. Adalardo fue restituido y se convirtió en uno de los principales consejeros del emperador. En 822 él y su hermano Wala fundaron el nuevo monasterio en su sede definitiva en Westfalia. Se llamó Corvey, o Nueva Corbie. Pronto se hizo famoso, y Adalardo fundó allí una escuela al servicio de la misión entre los sajones.",
-   "Al regresar de Corvey a Corbie, enfermó poco antes de Navidad. Murió en Corbie en los primeros días de 827, y su fiesta se celebra el 2 de enero. Algunas referencias dan como año 826. Su hermano Wala le sucedió como abad. Según la tradición, sus reliquias obraron muchas curaciones, sobre todo de personas paralíticas o incapaces de oír o hablar. En el siglo XI, el papa Juan XIX ordenó elevar sus restos, y su solemne traslación equivalía entonces a una canonización.",
-   "Aún quedan huellas de su mundo. La nave y las torres occidentales de la antigua iglesia abacial de Corbie sirven hoy como iglesia parroquial. Corvey fue declarada Patrimonio de la Humanidad por la UNESCO en 2014. Iglesias y pueblos de Francia y a lo largo del Bajo Rin lo veneran como patrono, y los jardineros también lo reclaman como suyo."
+   "San Adalardo nació hacia el año 751 en Huise, cerca de Oudenaarde, en el seno de la familia gobernante de los francos. Su padre, Bernardo, era hijo de Carlos Martel y medio hermano del rey Pipino, por lo que Adalardo era primo de Carlomagno. Recibió una buena educación en la Escuela Palatina de la corte de Carlomagno y, siendo todavía muy joven, fue nombrado conde de palacio. Se abría ante él un camino de influencia.",
+   "Hacia los veinte años le dio la espalda y entró en el monasterio de Corbie, en Picardía, fundado en el siglo anterior por la reina Batilde. Una fuente italiana afirma que se sintió repugnado por los vicios de la vida cortesana. Una referencia alemana describe su decisión como una protesta contra la política de Carlomagno hacia los lombardos. En Corbie, el primo del rey recibió el trabajo de jardinero. Buscando un retiro aún mayor, fue a la gran abadía de Montecasino, en Italia, sin ser reconocido. Pero no duró mucho: tras unos dos años, las presiones de Carlomagno lo hicieron regresar a Corbie, donde llegó a ser abad.",
+   "Como abad fue un reformador de la vida monástica, fundada en la pobreza, la sencillez y la caridad. Escribió estatutos para su comunidad y cuidó de cerca la santidad de sus monjes. El Martirologio Romano lo recuerda por haber organizado todo de manera que cada uno tuviera lo necesario, que nadie tuviera de más y que nada se perdiera, sino que todo se entregara con amor para alabanza de Dios.",
+   "El claustro no lo apartó de los asuntos de su tiempo. Carlomagno lo puso junto a su hijo Pipino, rey de Italia, como principal ministro. Tras la muerte de Pipino en 810, Adalardo fue tutor del joven Bernardo, hijo de Pipino. Fue amigo del erudito Alcuino y mantuvo correspondencia con Pablo Diácono. En 809 participó en el Sínodo de Aquisgrán, que trató el Filioque, las palabras que profesan que el Espíritu Santo procede del Padre y del Hijo, y fue enviado como legado al papa León III para pedir su aprobación para añadirlas al Credo. La petición no fue concedida en ese momento. Su saber y su elocuencia llevaron a la gente a llamarlo el Agustín de su tiempo.",
+   "Entonces llegó la desgracia. Bajo el emperador Luis el Piadoso, Adalardo fue sospechoso de simpatizar con Bernardo, a quien se acusaba de querer hacerse con el poder frente al emperador. Adalardo fue desterrado a la isla de Noirmoutier, frente a la desembocadura del Loira. Su hermano Wala y sus hermanas Gondrada y Teodrada también sufrieron por ello. Las fuentes no coinciden sobre el año exacto en que comenzó el destierro ni sobre su duración. Con el tiempo, Luis reconoció su error, llamó de vuelta a Adalardo y lo convirtió en uno de sus principales consejeros.",
+   "Restablecido, Adalardo contribuyó a dar forma a la asamblea de Attigny en 822. Ese mismo año, él y Wala fundaron Corvey, la «Nueva Corbie», en Höxter, en Westfalia, trasladando allí una joven fundación que había comenzado antes en un lugar llamado Hethis. Corvey llegó a ser una famosa abadía, con una escuela que sirvió a la misión entre los sajones. Hoy el lugar es un bien del Patrimonio Mundial de la UNESCO.",
+   "Al regresar de Corvey a Corbie, Adalardo enfermó poco antes de Navidad. Murió en Corbie el 2 de enero de 827, aunque algunos registros dan como año 826. Su hermano Wala le sucedió como abad. Pascasio Radberto, que lo admiraba profundamente, escribió poco después su vida.",
+   "Según la tradición, sus reliquias fueron descubiertas milagrosamente y muchas personas recibieron curación a través de ellas, especialmente los paralíticos, los sordos y los mudos. En el siglo XI, el papa Juan XIX ordenó exhumar sus restos, y su solemne traslación equivalía, según el derecho de aquella época, a una canonización. Es venerado como patrono de muchas iglesias y localidades de Francia y a lo largo del Bajo Rin, y como patrono de los jardineros. Su fiesta es el 2 de enero."
   ],
-  "prayer": "Hoy, no desperdicien nada y compartan con amor. San Adalardo, ruega por nosotros.",
+  "prayer": "San Adalardo, ruega por nosotros.",
   "patronages": [
    "jardineros",
    "fiebre",
@@ -288,12 +283,12 @@
    "Corbie",
    "Corvey",
    "Noirmoutier",
-   "Huise",
-   "Picardía"
+   "Montecasino",
+   "Huise"
   ]
  },
  "books": [],
- "caption": "He was Charlemagne's cousin, and he chose the monastery garden.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adalard · Feast day: January 2\nSaint Adalard of Corbie left court to become a monk, served as abbot and royal adviser, endured exile, and sought that everyone have enough and nothing be wasted.\n\nToday, waste nothing, and share with love. Saint Adalard, pray for us. 🕯\n\nSend this to a gardener who could use a patron today.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadalard #corbie",
+ "caption": "He was family to an emperor, and he took up a gardener's work.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adalard · Feast day: January 2\nSaint Adalard of Corbie left court for the cloister, served as abbot and royal adviser, endured exile, and ordered his monastery so that everyone had enough.\n\nSaint Adalard, pray for us. 🕯\n\nSend this to a gardener who could use a patron today.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadalard #corbie",
  "attempts": 0,
  "assets": {
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/video.mp4",
@@ -301,9 +296,5 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/art.jpg"
  },
- "review_message_id": 648,
- "redo": {
-  "new_saint": false,
-  "note": null
- }
+ "review_message_id": 672
 }
