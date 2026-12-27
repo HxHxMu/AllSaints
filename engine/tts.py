@@ -106,7 +106,19 @@ def _spoken_ok(display, heard):
     if not heard or not 0.8 <= len(heard) / len(display) <= 1.25:
         return False
     a, b = [_norm(t) for t in display], [_norm(w[0]) for w in heard]
-    return a[0] == b[0] and a[-1] == b[-1]
+    return _same_word(a[0], b[0]) and _same_word(a[-1], b[-1])
+
+
+_NUM_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                 "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand".split())
+
+
+def _same_word(said, heard):
+    """Whisper writes numbers as digits: the line's "eight forty-two" is heard as "842"."""
+    if said == heard:
+        return True
+    spelled = said and re.fullmatch("(" + "|".join(sorted(_NUM_WORDS, key=len, reverse=True)) + ")+", said)
+    return bool(spelled) and heard.isdigit()
 
 
 def _gemini_beat(beat, pron, path):
