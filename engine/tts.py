@@ -3,7 +3,7 @@
 Provider: Gemini TTS (voice + director's notes in brand.json, timings recovered with Whisper);
 ElevenLabs (returns its own timings) is the silent fallback if Gemini fails.
 """
-import base64, difflib, json, re, subprocess
+import time, base64, difflib, json, re, subprocess
 from pathlib import Path
 from common import BRAND, env, http, log
 
@@ -135,8 +135,13 @@ def _gemini_beat(beat, pron, path):
         body = {"contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g["voice"]}}}}}
-        r = http.post(GEMINI_API.format(model=g["model"]), json=body, timeout=180,
-                      headers={"x-goog-api-key": env("GEMINI_API_KEY", required=True)})
+        for wait in (0, 20, 40, 60):  # 429 is the per-minute limit: wait it out instead of spending an attempt
+            time.sleep(wait)
+            r = http.post(GEMINI_API.format(model=g["model"]), json=body, timeout=180,
+                          headers={"x-goog-api-key": env("GEMINI_API_KEY", required=True)})
+            if r.status_code != 429:
+                break
+            log("Gemini TTS rate-limited (429); waiting")
         if not r.ok:
             log("Gemini TTS error", r.status_code, r.text[:300])
             continue
