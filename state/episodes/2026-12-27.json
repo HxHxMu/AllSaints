@@ -2,7 +2,7 @@
  "id": "2026-12-27",
  "date": "2026-12-27",
  "status": "review",
- "updated": "2026-12-21T10:41:28+00:00",
+ "updated": "2026-12-27T10:30:30+00:00",
  "saint": {
   "qid": "Q7782265",
   "name": "Saint Theophanes the Branded",
@@ -281,5 +281,6 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-27/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-27/art.jpg"
  },
- "review_message_id": 583
+ "review_message_id": 583,
+ "reminded": true
 }
