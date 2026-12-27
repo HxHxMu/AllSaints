@@ -1,8 +1,8 @@
 {
  "id": "2026-12-27",
  "date": "2026-12-27",
- "status": "redo_requested",
- "updated": "2026-12-27T13:18:50+00:00",
+ "status": "published",
+ "updated": "2026-12-27T13:40:00+00:00",
  "saint": {
   "qid": "Q7782265",
   "name": "Saint Theophanes the Branded",
@@ -270,7 +270,8 @@
    "Mar Saba",
    "Nicea",
    "Belén"
-  ]
+  ],
+  "slug": "teofanes-el-marcado"
  },
  "books": [],
  "caption": "He was branded with verses for loving holy images, and answered with hymns.\n✝ A forgotten saint, every morning. Follow along.\n\nOn the feast of Saint John the Apostle, meet a monk and poet the world forgot.\n\nSaint Theophanes the Branded · Feast day: December 27\nSaint Theophanes the Branded, a monk of Mar Saba, suffered for nearly thirty years under the iconoclast emperors for defending icons, and later became Metropolitan of Nicaea and a great writer of hymns.\n\nSaint Theophanes, pray for us. 🕯\n\nHad you ever heard of St. Theophanes the Branded before today?\n\n—\nSources: Wikipedia\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintheophanes #constantinople",
@@ -286,5 +287,41 @@
  "redo": {
   "new_saint": false,
   "note": null
+ },
+ "slug": "theophanes-the-branded",
+ "published": {
+  "media_id": "17975493171076824",
+  "permalink": "https://www.instagram.com/reel/DhdDKWmBNh3/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-27T08:35-05:00",
+ "facebook": {
+  "id": "1590735296414061",
+  "url": "https://www.facebook.com/reel/1590735296414061/",
+  "published_at": "2026-12-27T08:38-05:00"
+ },
+ "threads": {
+  "id": "17945410908406942",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhdDYHzOGW8",
+  "published_at": "2026-12-27T08:39-05:00"
+ },
+ "youtube": {
+  "id": "B9FHeKau44c",
+  "url": "https://youtube.com/shorts/B9FHeKau44c",
+  "privacy": "public",
+  "published_at": "2026-12-27T08:39-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of the Middle East"
+  ],
+  "playlists_done": true
+ },
+ "continent": "the Middle East",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7723977749752596494",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-27T08:40-05:00"
  }
 }
