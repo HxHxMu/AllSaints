@@ -1,8 +1,8 @@
 {
  "id": "2026-12-29",
  "date": "2026-12-29",
- "status": "approved",
- "updated": "2026-12-22T17:23:20+00:00",
+ "status": "redo_requested",
+ "updated": "2026-12-27T13:13:47+00:00",
  "saint": {
   "qid": "Q1383483",
   "name": "Saint Trophimus",
@@ -258,5 +258,9 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-29/art.jpg"
  },
- "review_message_id": 614
+ "review_message_id": 614,
+ "redo": {
+  "new_saint": false,
+  "note": null
+ }
 }
