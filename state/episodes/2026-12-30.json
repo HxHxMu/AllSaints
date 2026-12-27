@@ -1,274 +1,275 @@
 {
-  "id": "2026-12-30",
-  "date": "2026-12-30",
-  "status": "redo_requested",
-  "updated": "2026-12-27T14:34:17+00:00",
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "status": "failed",
+ "updated": "2026-12-27T15:02:41+00:00",
+ "saint": {
+  "qid": "Q515156",
+  "name": "Saint Egwin",
+  "display_name": "St. Egwin",
+  "dates": "d. 717",
+  "region": "Worcester, England",
+  "feast": "December 30",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q515156",
+  "name": "Egwin of Evesham",
+  "links": 13,
+  "enwiki": "Egwin_of_Evesham",
+  "images": [
+   "Evesham%2C%20St%20Lawrence%27s%20church%20window%20%2838248535402%29.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Egwin of Evesham",
+  "birth": 700,
+  "death": 718,
+  "lon": -1.9468,
+  "lat": 52.0913,
+  "selection_reason": "Egwin of Evesham offers the most vivid and surprising one-minute story (by tradition, he locked his own feet in fetters, threw the key into the River Avon, and recovered it from a fish on pilgrimage to Rome), is backed by Catholic references, and brings an early medieval English bishop-abbot after recent French and Italian subjects, though the fish episode should be told as legend.",
+  "catholic_veneration": "Venerated as a pre-congregation saint in the Latin Church, commemorated on 30 December in the Roman Martyrology."
+ },
+ "script": {
   "saint": {
-    "qid": "Q515156",
-    "name": "Saint Egwin",
-    "display_name": "St. Egwin",
-    "dates": "d. 717",
-    "region": "Worcester, England",
-    "feast": "December 30",
-    "martyr": false
+   "name": "Saint Egwin",
+   "display_name": "St. Egwin",
+   "dates": "d. 717",
+   "region": "Worcester, England",
+   "feast": "December 30",
+   "martyr": false
   },
-  "saint_pick": {
-    "qid": "Q515156",
-    "name": "Egwin of Evesham",
-    "links": 13,
-    "enwiki": "Egwin_of_Evesham",
-    "images": [
-      "Evesham%2C%20St%20Lawrence%27s%20church%20window%20%2838248535402%29.jpg"
-    ],
-    "religions": [
-      "Catholic Church"
-    ],
-    "commonscat": "Egwin of Evesham",
-    "birth": 700,
-    "death": 718,
-    "lon": -1.9468,
-    "lat": 52.0913,
-    "selection_reason": "Egwin of Evesham offers the most vivid and surprising one-minute story (by tradition, he locked his own feet in fetters, threw the key into the River Avon, and recovered it from a fish on pilgrimage to Rome), is backed by Catholic references, and brings an early medieval English bishop-abbot after recent French and Italian subjects, though the fish episode should be told as legend.",
-    "catholic_veneration": "Venerated as a pre-congregation saint in the Latin Church, commemorated on 30 December in the Roman Martyrology."
-  },
-  "script": {
-    "saint": {
-      "name": "Saint Egwin",
-      "display_name": "St. Egwin",
-      "dates": "d. 717",
-      "region": "Worcester, England",
-      "feast": "December 30",
-      "martyr": false
-    },
-    "portrait": "Saint Egwin stands facing the viewer as an early Anglo-Saxon monk-bishop, tonsured, in a dark Benedictine habit under a simple full chasuble, holding a plain crozier in one hand and a fish with an iron key in the other. Behind him are a small stone abbey church of the early eighth century, green meadows and the River Avon.",
-    "beats": [
-      {
-        "role": "hook",
-        "text": "Legend says a bishop shackled his feet and flung away the key.",
-        "visual": "art",
-        "scene": "Saint Egwin, an Anglo-Saxon monk-bishop with iron shackles locked on his ankles, stands on the grassy bank of the River Avon and casts a small iron key toward the water. Timber and thatch buildings of early medieval Worcester stand behind him."
-      },
-      {
-        "role": "who",
-        "text": "This is Saint Egwin, bishop of Worcester, England, around the year seven hundred.",
-        "visual": "map",
-        "lat": 52.19,
-        "lon": -2.22,
-        "place": "Worcester · England"
-      },
-      {
-        "role": "story",
-        "text": "He firmly upheld Christian marriage and chaste priests. Resentment grew, and accusations followed.",
-        "visual": "art",
-        "scene": "Saint Egwin stands calmly with his crozier inside a simple Anglo-Saxon stone church, while a group of men in early medieval tunics and cloaks turn away and murmur against him."
-      },
-      {
-        "role": "story",
-        "text": "So he set out for Rome to clear his name. The key, says the legend, lay in the River Avon.",
-        "visual": "art",
-        "scene": "Saint Egwin, in a travelling cloak with shackles on his ankles, walks with a staff and a few companions on a road leading away from a winding English river. The small key rests on the riverbed, seen through the clear water."
-      },
-      {
-        "role": "story",
-        "text": "The legend continues: as he prayed at the Apostles' tomb, a servant brought that very key, found inside a fish from the Tiber. Egwin freed himself, and the pope cleared him.",
-        "visual": "art",
-        "scene": "As tradition tells it, Saint Egwin kneels in shackles before the Apostles' tomb in the old basilica of Saint Peter, with marble columns and hanging lamps. A servant approaches holding a fish and the iron key."
-      },
-      {
-        "role": "turn",
-        "text": "He shielded orphans and widows and judged fairly. He founded Evesham Abbey, where tradition says Our Lady appeared to a shepherd. When doing right costs you friends, stay faithful.",
-        "visual": "art",
-        "scene": "Saint Egwin stands before a small stone abbey church rising in a meadow by the Avon, welcoming a widow and two children in simple Anglo-Saxon dress. A shepherd with his staff stands nearby, gazing toward the church."
-      },
-      {
-        "role": "close",
-        "text": "Saint Egwin, pray for us.",
-        "visual": "close"
-      }
-    ],
-    "pronunciations": {
-      "Evesham": "EEV-shum"
-    },
-    "caption_hook": "Legend tells of a key in the River Avon, a fish in the Tiber, and a bishop seeking to clear his name.",
-    "summary": "Saint Egwin, bishop of Worcester and founder of Evesham Abbey, faced bitter opposition for his firm discipline, and legend tells how a lost key returned to him in Rome.",
-    "youtube_title": "St. Egwin: The Bishop, the Shackles and the Fish",
-    "hashtags": [
-      "#saintegwin",
-      "#evesham",
-      "#worcester",
-      "#catholicsaints",
-      "#englishsaints",
-      "#benedictine",
-      "#catholic",
-      "#saintoftheday",
-      "#december30",
-      "#allsaints"
-    ],
-    "share_cta": "",
-    "claims": [
-      {
-        "claim": "Legend says Egwin locked shackles on his feet and threw the key into the River Avon.",
-        "source": 1,
-        "kind": "tradition"
-      },
-      {
-        "claim": "Egwin was the third bishop of Worcester, from about 692 or later, and died in 717 by the generally accepted date.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "He enforced discipline concerning Christian marriage and priestly chastity, which caused resentment and accusations to his superiors.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "He undertook a pilgrimage to Rome to seek vindication from the pope.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "While he prayed at the tomb of the Apostles, a servant brought the key, found in a fish caught in the Tiber; he freed himself and obtained the pope's release from the accusations.",
-        "source": 1,
-        "kind": "tradition"
-      },
-      {
-        "claim": "He was known as a protector of orphans and widows and a fair judge.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "Egwin founded Evesham Abbey.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "A shepherd reported a vision of the Blessed Virgin asking for a sanctuary at the site.",
-        "source": 1,
-        "kind": "tradition"
-      }
-    ],
-    "patronages": [],
-    "places": [
-      "Evesham",
-      "Worcester",
-      "Rome",
-      "England"
-    ],
-    "story": [
-      "Egwin was born in Worcester to a noble family of the royal blood of Mercia, one of the Anglo-Saxon kingdoms. He had withdrawn from the world to live as a monk, seeking only the quiet of religious life. That quiet did not last. When Oftfor, the second bishop of Worcester, died, in 692 or a little later, Egwin was pressed to take his place. His biographers say that king, clergy and common people all joined in asking for him. He accepted reluctantly.",
-      "The diocese was young. Its people had had less than a century to grow used to the demands of Christian life, and many did not yet grasp the sanctity of Christian marriage. The struggle for chastity in the priesthood had already begun. Large parts of England were also still held by pagans, closely related by blood to their Christian neighbours. Egwin worked with great zeal to bring the Gospel to them, and with equal zeal to uphold discipline among his own flock. He was also known as a protector of orphans and widows and as a fair judge.",
-      "His firmness cost him the popularity that had carried him into office. Resentment grew bitter. Because King Ethelred was his friend, his opponents took their complaints to his ecclesiastical superiors. Egwin resolved to go to Rome and seek vindication from the pope himself.",
-      "Here legend adds its most famous scene. Before setting out, it is said, Egwin locked shackles on his feet and threw the key into the River Avon. Later, as he prayed before the tomb of the Apostles in Rome, one of his servants brought him that very key, found inside a fish just caught in the Tiber. Egwin freed himself, and soon received from the pope a full release from the charges against him. Another account tells that while crossing the Alps his thirsty companions asked him to pray for water, some in mockery and others in faith. He prostrated himself in prayer, and when he rose they saw a pure stream gush from the rock.",
-      "After his return, tradition holds, a shepherd named Eoves came to him with news of a vision: the Blessed Virgin had made known that she wished a new sanctuary dedicated to her. Egwin went to the place, and we are told that he too saw her. King Ethelred granted him the surrounding land, and there rose the Abbey of Evesham, dedicated to Mary. Later monks dated the foundation to 714, though research points to a year before 709. It became one of the great Benedictine houses of medieval England.",
-      "Around 709 Egwin travelled to Rome again, with King Coenred of Mercia and Offa, King of the East Saxons. Pope Constantine then granted remarkable privileges to his abbey. Near the end of his time as bishop, Egwin took part in the first great Council of Clovesho. The Roman Martyrology remembers that he held the see of Worcester not without difficulty, and finally laid it down to die in the monastery he had founded. The generally accepted date of his death is December 30, 717, although the historian Mabillon placed it in 720.",
-      "His body was enshrined at Evesham, and his church became a goal for pilgrims. Monastic writers, among them Byrhtferth of Ramsey and Prior Dominic of Evesham, recorded his life. The abbey church and his tomb were destroyed at the dissolution of the abbey in 1540. His memory remains, and the Church still honours him on December 30."
-    ]
-  },
-  "factcheck": {
-    "verdict": "fixed",
-    "issues": [
-      "Beat 5 told the key-and-fish miracle and the pope clearing him as plain history. The legend marker in the previous beat covered only the key lying in the river. Added 'The legend continues:' (now about 123 spoken words).",
-      "The caption hook presented the key and fish as fact. Added 'Legend tells of'."
-    ],
-    "confidence": 93,
-    "reviewer_note": "Sources differ on the death date (717, or Mabillon's 720, with 20 or 30 December) and on shepherd versus swineherd; the script follows 717, December 30 and the Catholic Encyclopedia's shepherd."
-  },
-  "usage": [
-    {
-      "step": "script",
-      "model": "claude-sonnet-5-6",
-      "in": 2017,
-      "cache_write": 6046,
-      "cache_read": 0,
-      "out": 4957,
-      "thinking": 2176
-    },
-    {
-      "step": "factcheck",
-      "model": "claude-sonnet-5-6",
-      "in": 3561,
-      "cache_write": 0,
-      "cache_read": 6046,
-      "out": 4469,
-      "thinking": 2541
-    },
-    {
-      "step": "translate_es",
-      "model": "claude-haiku-5-5",
-      "in": 1578,
-      "cache_write": 0,
-      "cache_read": 0,
-      "out": 2727,
-      "thinking": 1025
-    }
+  "portrait": "Saint Egwin stands facing the viewer as an early Anglo-Saxon monk-bishop, tonsured, in a dark Benedictine habit under a simple full chasuble, holding a plain crozier in one hand and a fish with an iron key in the other. Behind him are a small stone abbey church of the early eighth century, green meadows and the River Avon.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Legend says a bishop shackled his feet and flung away the key.",
+    "visual": "art",
+    "scene": "Saint Egwin, an Anglo-Saxon monk-bishop with iron shackles locked on his ankles, stands on the grassy bank of the River Avon and casts a small iron key toward the water. Timber and thatch buildings of early medieval Worcester stand behind him."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Egwin, bishop of Worcester, England, around the year seven hundred.",
+    "visual": "map",
+    "lat": 52.19,
+    "lon": -2.22,
+    "place": "Worcester · England"
+   },
+   {
+    "role": "story",
+    "text": "He firmly upheld Christian marriage and chaste priests. Resentment grew, and accusations followed.",
+    "visual": "art",
+    "scene": "Saint Egwin stands calmly with his crozier inside a simple Anglo-Saxon stone church, while a group of men in early medieval tunics and cloaks turn away and murmur against him."
+   },
+   {
+    "role": "story",
+    "text": "So he set out for Rome to clear his name. The key, says the legend, lay in the River Avon.",
+    "visual": "art",
+    "scene": "Saint Egwin, in a travelling cloak with shackles on his ankles, walks with a staff and a few companions on a road leading away from a winding English river. The small key rests on the riverbed, seen through the clear water."
+   },
+   {
+    "role": "story",
+    "text": "The legend continues: as he prayed at the Apostles' tomb, a servant brought that very key, found inside a fish from the Tiber. Egwin freed himself, and the pope cleared him.",
+    "visual": "art",
+    "scene": "As tradition tells it, Saint Egwin kneels in shackles before the Apostles' tomb in the old basilica of Saint Peter, with marble columns and hanging lamps. A servant approaches holding a fish and the iron key."
+   },
+   {
+    "role": "turn",
+    "text": "He shielded orphans and widows and judged fairly. He founded Evesham Abbey, where tradition says Our Lady appeared to a shepherd. When doing right costs you friends, stay faithful.",
+    "visual": "art",
+    "scene": "Saint Egwin stands before a small stone abbey church rising in a meadow by the Avon, welcoming a widow and two children in simple Anglo-Saxon dress. A shepherd with his staff stands nearby, gazing toward the church."
+   },
+   {
+    "role": "close",
+    "text": "Saint Egwin, pray for us.",
+    "visual": "close"
+   }
   ],
-  "sources": [
-    {
-      "title": "Wikipedia: Egwin of Evesham",
-      "url": "https://en.wikipedia.org/wiki/Egwin_of_Evesham"
-    },
-    {
-      "title": "Catholic Encyclopedia (1913): Egwin of Evesham",
-      "url": "https://www.newadvent.org/cathen/05329a.htm"
-    },
-    {
-      "title": "Nominis (Église catholique en France): Egwin of Evesham",
-      "url": "https://nominis.cef.fr/contenus/saint/9799/Saint-Egwin.html"
-    },
-    {
-      "title": "Ökumenisches Heiligenlexikon: Egwin of Evesham",
-      "url": "https://www.heiligenlexikon.de/BiographienE/Egwin_von_Worcester.htm"
-    }
-  ],
-  "art_credits": [
-    "Illustration in the Byzantine style, AI-generated (Google Gemini)"
-  ],
-  "duration": 57.1,
-  "narrator": "elevenlabs",
-  "es": {
-    "name": "San Egwin",
-    "display_name": "San Egwin",
-    "region": "Worcester, Inglaterra",
-    "dates": "m. 717",
-    "hook": "La leyenda narra una llave en el río Avon, un pez en el Tíber y un obispo que busca limpiar su nombre.",
-    "summary": "San Egwin, obispo de Worcester y fundador de la abadía de Evesham, enfrentó una oposición amarga por su firme disciplina, y la leyenda cuenta cómo una llave perdida le fue devuelta en Roma.",
-    "story": [
-      "Egwin nació en Worcester, en una familia noble de la sangre real de Mercia, uno de los reinos anglosajones. Se había apartado del mundo para vivir como monje, buscando únicamente la quietud de la vida religiosa. Esa quietud no duró. Cuando murió Oftfor, el segundo obispo de Worcester, en 692 o poco después, se le insistió para que ocupara su lugar. Sus biógrafos afirman que el rey, el clero y el pueblo llano se unieron para pedirle que aceptara. Él aceptó a regañadientes.",
-      "La diócesis era joven. Sus habitantes habían tenido menos de un siglo para acostumbrarse a las exigencias de la vida cristiana, y muchos aún no comprendían la santidad del matrimonio cristiano. La lucha por la castidad en el sacerdocio ya había comenzado. Grandes zonas de Inglaterra seguían además en manos de paganos, emparentados por sangre con sus vecinos cristianos. Egwin trabajó con gran celo para llevarles el Evangelio, y con igual celo para mantener la disciplina entre su propio rebaño. También era conocido como protector de huérfanos y viudas y como juez justo.",
-      "Su firmeza le costó la popularidad que lo había llevado al cargo. El resentimiento se volvió amargo. Como el rey Etelredo era su amigo, sus adversarios llevaron sus quejas a sus superiores eclesiásticos. Egwin resolvió ir a Roma y buscar la reivindicación del propio papa.",
-      "Aquí la leyenda añade su escena más famosa. Antes de partir, se dice, Egwin cerró con grilletes sus pies y arrojó la llave al río Avon. Más tarde, mientras oraba ante la tumba de los Apóstoles en Roma, uno de sus siervos le trajo esa misma llave, hallada dentro de un pez recién pescado en el Tíber. Egwin se liberó, y pronto recibió del papa la plena absolución de los cargos en su contra. Otro relato cuenta que, al cruzar los Alpes, sus compañeros sedientos le pidieron que orara pidiendo agua, unos con burla y otros con fe. Se postró en oración, y cuando se levantó vieron brotar un manantial puro de la roca.",
-      "Según la tradición, a su regreso un pastor llamado Eoves acudió a él con noticias de una visión: la Santísima Virgen había dado a conocer que deseaba un nuevo santuario dedicado a ella. Egwin fue al lugar, y se nos dice que también él la vio. El rey Etelredo le concedió las tierras circundantes, y allí se levantó la abadía de Evesham, dedicada a María. Monjes posteriores fecharon la fundación en 714, aunque la investigación apunta a un año anterior a 709. Llegó a ser una de las grandes casas benedictinas de la Inglaterra medieval.",
-      "Hacia 709 Egwin viajó nuevamente a Roma, junto con el rey Cenredo de Mercia y Offa, rey de los sajones orientales. El papa Constantino concedió entonces notables privilegios a su abadía. Hacia el final de su episcopado, Egwin participó en el primer gran Concilio de Clovesho. El Martirologio Romano recuerda que ocupó la sede de Worcester no sin dificultades, y que finalmente la dejó para morir en el monasterio que había fundado. La fecha de su muerte generalmente aceptada es el 30 de diciembre de 717, aunque el historiador Mabillon la situó en 720.",
-      "Su cuerpo fue depositado en un relicario en Evesham, y su iglesia se convirtió en meta de peregrinos. Escritores monásticos, entre ellos Byrhtferth de Ramsey y el prior Domingo de Evesham, registraron su vida. La iglesia abacial y su tumba fueron destruidas con la disolución de la abadía en 1540. Su memoria permanece, y la Iglesia aún lo honra el 30 de diciembre."
-    ],
-    "prayer": "San Egwin, ruega por nosotros.",
-    "patronages": [],
-    "places": [
-      "Evesham",
-      "Worcester",
-      "Roma",
-      "Inglaterra"
-    ]
+  "pronunciations": {
+   "Evesham": "EEV-shum"
   },
-  "books": [
-    {
-      "title": "Saint Egwin and His Abbey of Evesham",
-      "author": "Benedictines Stanbrook",
-      "isbn": "9781466319714",
-      "year": 2011
-    }
+  "caption_hook": "Legend tells of a key in the River Avon, a fish in the Tiber, and a bishop seeking to clear his name.",
+  "summary": "Saint Egwin, bishop of Worcester and founder of Evesham Abbey, faced bitter opposition for his firm discipline, and legend tells how a lost key returned to him in Rome.",
+  "youtube_title": "St. Egwin: The Bishop, the Shackles and the Fish",
+  "hashtags": [
+   "#saintegwin",
+   "#evesham",
+   "#worcester",
+   "#catholicsaints",
+   "#englishsaints",
+   "#benedictine",
+   "#catholic",
+   "#saintoftheday",
+   "#december30",
+   "#allsaints"
   ],
-  "caption": "Legend tells of a key in the River Avon, a fish in the Tiber, and a bishop seeking to clear his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Egwin · Feast day: December 30\nSaint Egwin, bishop of Worcester and founder of Evesham Abbey, faced bitter opposition for his firm discipline, and legend tells how a lost key returned to him in Rome.\n\nSaint Egwin, pray for us. 🕯\n\nSave this to pray with again next December 30.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintegwin #evesham",
-  "attempts": 0,
-  "assets": {
-    "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/video.mp4",
-    "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/cover.jpg",
-    "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/preview.mp4",
-    "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art.jpg"
+  "share_cta": "",
+  "claims": [
+   {
+    "claim": "Legend says Egwin locked shackles on his feet and threw the key into the River Avon.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Egwin was the third bishop of Worcester, from about 692 or later, and died in 717 by the generally accepted date.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He enforced discipline concerning Christian marriage and priestly chastity, which caused resentment and accusations to his superiors.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He undertook a pilgrimage to Rome to seek vindication from the pope.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "While he prayed at the tomb of the Apostles, a servant brought the key, found in a fish caught in the Tiber; he freed himself and obtained the pope's release from the accusations.",
+    "source": 1,
+    "kind": "tradition"
+   },
+   {
+    "claim": "He was known as a protector of orphans and widows and a fair judge.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Egwin founded Evesham Abbey.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "A shepherd reported a vision of the Blessed Virgin asking for a sanctuary at the site.",
+    "source": 1,
+    "kind": "tradition"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Evesham",
+   "Worcester",
+   "Rome",
+   "England"
+  ],
+  "story": [
+   "Egwin was born in Worcester to a noble family of the royal blood of Mercia, one of the Anglo-Saxon kingdoms. He had withdrawn from the world to live as a monk, seeking only the quiet of religious life. That quiet did not last. When Oftfor, the second bishop of Worcester, died, in 692 or a little later, Egwin was pressed to take his place. His biographers say that king, clergy and common people all joined in asking for him. He accepted reluctantly.",
+   "The diocese was young. Its people had had less than a century to grow used to the demands of Christian life, and many did not yet grasp the sanctity of Christian marriage. The struggle for chastity in the priesthood had already begun. Large parts of England were also still held by pagans, closely related by blood to their Christian neighbours. Egwin worked with great zeal to bring the Gospel to them, and with equal zeal to uphold discipline among his own flock. He was also known as a protector of orphans and widows and as a fair judge.",
+   "His firmness cost him the popularity that had carried him into office. Resentment grew bitter. Because King Ethelred was his friend, his opponents took their complaints to his ecclesiastical superiors. Egwin resolved to go to Rome and seek vindication from the pope himself.",
+   "Here legend adds its most famous scene. Before setting out, it is said, Egwin locked shackles on his feet and threw the key into the River Avon. Later, as he prayed before the tomb of the Apostles in Rome, one of his servants brought him that very key, found inside a fish just caught in the Tiber. Egwin freed himself, and soon received from the pope a full release from the charges against him. Another account tells that while crossing the Alps his thirsty companions asked him to pray for water, some in mockery and others in faith. He prostrated himself in prayer, and when he rose they saw a pure stream gush from the rock.",
+   "After his return, tradition holds, a shepherd named Eoves came to him with news of a vision: the Blessed Virgin had made known that she wished a new sanctuary dedicated to her. Egwin went to the place, and we are told that he too saw her. King Ethelred granted him the surrounding land, and there rose the Abbey of Evesham, dedicated to Mary. Later monks dated the foundation to 714, though research points to a year before 709. It became one of the great Benedictine houses of medieval England.",
+   "Around 709 Egwin travelled to Rome again, with King Coenred of Mercia and Offa, King of the East Saxons. Pope Constantine then granted remarkable privileges to his abbey. Near the end of his time as bishop, Egwin took part in the first great Council of Clovesho. The Roman Martyrology remembers that he held the see of Worcester not without difficulty, and finally laid it down to die in the monastery he had founded. The generally accepted date of his death is December 30, 717, although the historian Mabillon placed it in 720.",
+   "His body was enshrined at Evesham, and his church became a goal for pilgrims. Monastic writers, among them Byrhtferth of Ramsey and Prior Dominic of Evesham, recorded his life. The abbey church and his tomb were destroyed at the dissolution of the abbey in 1540. His memory remains, and the Church still honours him on December 30."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Beat 5 told the key-and-fish miracle and the pope clearing him as plain history. The legend marker in the previous beat covered only the key lying in the river. Added 'The legend continues:' (now about 123 spoken words).",
+   "The caption hook presented the key and fish as fact. Added 'Legend tells of'."
+  ],
+  "confidence": 93,
+  "reviewer_note": "Sources differ on the death date (717, or Mabillon's 720, with 20 or 30 December) and on shepherd versus swineherd; the script follows 717, December 30 and the Catholic Encyclopedia's shepherd."
+ },
+ "usage": [
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2017,
+   "cache_write": 6046,
+   "cache_read": 0,
+   "out": 4957,
+   "thinking": 2176
   },
-  "review_message_id": 691,
-  "redo": {
-    "new_saint": false,
-    "note": null
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3561,
+   "cache_write": 0,
+   "cache_read": 6046,
+   "out": 4469,
+   "thinking": 2541
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1578,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2727,
+   "thinking": 1025
   }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Egwin of Evesham",
+   "url": "https://en.wikipedia.org/wiki/Egwin_of_Evesham"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Egwin of Evesham",
+   "url": "https://www.newadvent.org/cathen/05329a.htm"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Egwin of Evesham",
+   "url": "https://nominis.cef.fr/contenus/saint/9799/Saint-Egwin.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Egwin of Evesham",
+   "url": "https://www.heiligenlexikon.de/BiographienE/Egwin_von_Worcester.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 57.1,
+ "narrator": "elevenlabs",
+ "es": {
+  "name": "San Egwin",
+  "display_name": "San Egwin",
+  "region": "Worcester, Inglaterra",
+  "dates": "m. 717",
+  "hook": "La leyenda narra una llave en el río Avon, un pez en el Tíber y un obispo que busca limpiar su nombre.",
+  "summary": "San Egwin, obispo de Worcester y fundador de la abadía de Evesham, enfrentó una oposición amarga por su firme disciplina, y la leyenda cuenta cómo una llave perdida le fue devuelta en Roma.",
+  "story": [
+   "Egwin nació en Worcester, en una familia noble de la sangre real de Mercia, uno de los reinos anglosajones. Se había apartado del mundo para vivir como monje, buscando únicamente la quietud de la vida religiosa. Esa quietud no duró. Cuando murió Oftfor, el segundo obispo de Worcester, en 692 o poco después, se le insistió para que ocupara su lugar. Sus biógrafos afirman que el rey, el clero y el pueblo llano se unieron para pedirle que aceptara. Él aceptó a regañadientes.",
+   "La diócesis era joven. Sus habitantes habían tenido menos de un siglo para acostumbrarse a las exigencias de la vida cristiana, y muchos aún no comprendían la santidad del matrimonio cristiano. La lucha por la castidad en el sacerdocio ya había comenzado. Grandes zonas de Inglaterra seguían además en manos de paganos, emparentados por sangre con sus vecinos cristianos. Egwin trabajó con gran celo para llevarles el Evangelio, y con igual celo para mantener la disciplina entre su propio rebaño. También era conocido como protector de huérfanos y viudas y como juez justo.",
+   "Su firmeza le costó la popularidad que lo había llevado al cargo. El resentimiento se volvió amargo. Como el rey Etelredo era su amigo, sus adversarios llevaron sus quejas a sus superiores eclesiásticos. Egwin resolvió ir a Roma y buscar la reivindicación del propio papa.",
+   "Aquí la leyenda añade su escena más famosa. Antes de partir, se dice, Egwin cerró con grilletes sus pies y arrojó la llave al río Avon. Más tarde, mientras oraba ante la tumba de los Apóstoles en Roma, uno de sus siervos le trajo esa misma llave, hallada dentro de un pez recién pescado en el Tíber. Egwin se liberó, y pronto recibió del papa la plena absolución de los cargos en su contra. Otro relato cuenta que, al cruzar los Alpes, sus compañeros sedientos le pidieron que orara pidiendo agua, unos con burla y otros con fe. Se postró en oración, y cuando se levantó vieron brotar un manantial puro de la roca.",
+   "Según la tradición, a su regreso un pastor llamado Eoves acudió a él con noticias de una visión: la Santísima Virgen había dado a conocer que deseaba un nuevo santuario dedicado a ella. Egwin fue al lugar, y se nos dice que también él la vio. El rey Etelredo le concedió las tierras circundantes, y allí se levantó la abadía de Evesham, dedicada a María. Monjes posteriores fecharon la fundación en 714, aunque la investigación apunta a un año anterior a 709. Llegó a ser una de las grandes casas benedictinas de la Inglaterra medieval.",
+   "Hacia 709 Egwin viajó nuevamente a Roma, junto con el rey Cenredo de Mercia y Offa, rey de los sajones orientales. El papa Constantino concedió entonces notables privilegios a su abadía. Hacia el final de su episcopado, Egwin participó en el primer gran Concilio de Clovesho. El Martirologio Romano recuerda que ocupó la sede de Worcester no sin dificultades, y que finalmente la dejó para morir en el monasterio que había fundado. La fecha de su muerte generalmente aceptada es el 30 de diciembre de 717, aunque el historiador Mabillon la situó en 720.",
+   "Su cuerpo fue depositado en un relicario en Evesham, y su iglesia se convirtió en meta de peregrinos. Escritores monásticos, entre ellos Byrhtferth de Ramsey y el prior Domingo de Evesham, registraron su vida. La iglesia abacial y su tumba fueron destruidas con la disolución de la abadía en 1540. Su memoria permanece, y la Iglesia aún lo honra el 30 de diciembre."
+  ],
+  "prayer": "San Egwin, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Evesham",
+   "Worcester",
+   "Roma",
+   "Inglaterra"
+  ]
+ },
+ "books": [
+  {
+   "title": "Saint Egwin and His Abbey of Evesham",
+   "author": "Benedictines Stanbrook",
+   "isbn": "9781466319714",
+   "year": 2011
+  }
+ ],
+ "caption": "Legend tells of a key in the River Avon, a fish in the Tiber, and a bishop seeking to clear his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Egwin · Feast day: December 30\nSaint Egwin, bishop of Worcester and founder of Evesham Abbey, faced bitter opposition for his firm discipline, and legend tells how a lost key returned to him in Rome.\n\nSaint Egwin, pray for us. 🕯\n\nSave this to pray with again next December 30.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintegwin #evesham",
+ "attempts": 1,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art.jpg"
+ },
+ "review_message_id": 691,
+ "redo": {
+  "new_saint": false,
+  "note": null
+ },
+ "error": "HTTPError: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb/with-timestamps?output_format=mp3_44100_128"
 }

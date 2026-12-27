@@ -1,274 +1,275 @@
 {
-  "id": "2027-01-03",
-  "date": "2027-01-03",
-  "status": "redo_requested",
-  "updated": "2026-12-27T14:42:57+00:00",
+ "id": "2027-01-03",
+ "date": "2027-01-03",
+ "status": "failed",
+ "updated": "2026-12-27T15:10:14+00:00",
+ "saint": {
+  "qid": "Q786319",
+  "name": "Saint Kuriakose Elias Chavara",
+  "display_name": "St. Kuriakose Elias Chavara",
+  "dates": "1805 – 1871",
+  "region": "Kerala, India",
+  "feast": "January 3",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q786319",
+  "name": "Saint Kuriakose Elias Chavara",
+  "links": 18,
+  "enwiki": "Kuriakose_Elias_Chavara",
+  "images": [
+   "Kuriakose%20Chavara%20und%20Hl.%20Familie.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Kuriakose Elias Chavara",
+  "birth": 1805,
+  "death": 1871,
+  "lon": 76.2489793,
+  "lat": 10.1099922,
+  "selection_reason": "Saint Kuriakose Elias Chavara, who died on 3 January 1871, is little known outside India and offers a well-documented, surprising story of a Syro-Malabar priest, religious founder and social reformer linked to opening schools to children across caste lines, and he brings a fresh region and era after a run of mostly European and Mediterranean saints.",
+  "catholic_veneration": "Canonized by Pope Francis on 23 November 2014; venerated on 3 January in the Syro-Malabar (Eastern Catholic) calendar and by the Latin Church in India, and commemorated on that date in the Catholic Church's veneration of him as a saint."
+ },
+ "script": {
   "saint": {
-    "qid": "Q786319",
-    "name": "Saint Kuriakose Elias Chavara",
-    "display_name": "St. Kuriakose Elias Chavara",
-    "dates": "1805 – 1871",
-    "region": "Kerala, India",
-    "feast": "January 3",
-    "martyr": false
+   "name": "Saint Kuriakose Elias Chavara",
+   "display_name": "St. Kuriakose Elias Chavara",
+   "dates": "1805 – 1871",
+   "region": "Kerala, India",
+   "feast": "January 3",
+   "martyr": false
   },
-  "saint_pick": {
-    "qid": "Q786319",
-    "name": "Saint Kuriakose Elias Chavara",
-    "links": 18,
-    "enwiki": "Kuriakose_Elias_Chavara",
-    "images": [
-      "Kuriakose%20Chavara%20und%20Hl.%20Familie.jpg"
-    ],
-    "religions": [
-      "Catholic Church"
-    ],
-    "commonscat": "Kuriakose Elias Chavara",
-    "birth": 1805,
-    "death": 1871,
-    "lon": 76.2489793,
-    "lat": 10.1099922,
-    "selection_reason": "Saint Kuriakose Elias Chavara, who died on 3 January 1871, is little known outside India and offers a well-documented, surprising story of a Syro-Malabar priest, religious founder and social reformer linked to opening schools to children across caste lines, and he brings a fresh region and era after a run of mostly European and Mediterranean saints.",
-    "catholic_veneration": "Canonized by Pope Francis on 23 November 2014; venerated on 3 January in the Syro-Malabar (Eastern Catholic) calendar and by the Latin Church in India, and commemorated on that date in the Catholic Church's veneration of him as a saint."
-  },
-  "script": {
-    "saint": {
-      "name": "Saint Kuriakose Elias Chavara",
-      "display_name": "St. Kuriakose Elias Chavara",
-      "dates": "1805 – 1871",
-      "region": "Kerala, India",
-      "feast": "January 3",
-      "martyr": false
-    },
-    "portrait": "Saint Kuriakose Elias Chavara as a nineteenth-century Indian Carmelite priest in a simple dark religious habit, standing and facing the viewer, holding a book in one hand and a rosary in the other. Behind him are a modest whitewashed Kerala monastery with a tiled roof, coconut palms and calm backwaters.",
-    "beats": [
-      {
-        "role": "hook",
-        "text": "A handful of rice drops into a pot, meant for someone else's child.",
-        "visual": "art",
-        "scene": "An icon of a South Indian woman in nineteenth-century Kerala dress letting a handful of rice fall into a clay pot, while Saint Kuriakose Elias Chavara in a dark habit stands at the doorway in blessing. A thatched home and palm trees surround them."
-      },
-      {
-        "role": "who",
-        "text": "This is Saint Kuriakose Elias Chavara, a nineteenth-century priest from Kerala, in India.",
-        "visual": "map",
-        "lat": 9.65,
-        "lon": 76.52,
-        "place": "Mannanam · India"
-      },
-      {
-        "role": "story",
-        "text": "At Mannanam, he helped found a community of priests. There came a Sanskrit school and a printing press.",
-        "visual": "art",
-        "scene": "Saint Kuriakose and two fellow Indian priests in simple cassocks stand on a green hill at Mannanam before a modest monastery with a tiled roof. Nearby a wooden hand printing press sits under a veranda."
-      },
-      {
-        "role": "story",
-        "text": "In a society divided by caste, he welcomed children considered untouchable into school. He even offered them Sanskrit, then forbidden to lower castes.",
-        "visual": "art",
-        "scene": "Saint Kuriakose welcomes barefoot children in simple nineteenth-century Kerala dress into an open-sided school. They sit on woven mats with palm-leaf manuscripts before them."
-      },
-      {
-        "role": "story",
-        "text": "He knew poor students needed a midday meal. So he urged people to set aside a little rice daily, and bring it to church on weekends.",
-        "visual": "art",
-        "scene": "Villagers in nineteenth-century Kerala dress carry small pots of rice to a Syro-Malabar church, where Saint Kuriakose receives them. Beside the church, children sit in a row eating from banana leaves."
-      },
-      {
-        "role": "turn",
-        "text": "He fed souls too, spreading devotion to the rosary and Eucharistic adoration. Small gifts, given faithfully, change lives.",
-        "visual": "art",
-        "scene": "Saint Kuriakose kneels with a rosary before the Blessed Sacrament in a monstrance on a simple altar. Men, women and children of Kerala kneel behind him by the light of brass oil lamps."
-      },
-      {
-        "role": "close",
-        "text": "Saint Kuriakose Elias Chavara, pray for us.",
-        "visual": "close"
-      }
-    ],
-    "pronunciations": {
-      "Kuriakose": "Koo-ree-ah-kohs",
-      "Chavara": "Chah-vah-rah",
-      "Mannanam": "Mahn-nah-nahm"
-    },
-    "caption_hook": "A priest in Kerala knew that schooling and a full stomach belong together.",
-    "summary": "Saint Kuriakose Elias Chavara, a Syro-Malabar priest and founder, opened schools across caste lines and encouraged daily gifts of rice to feed the poor.",
-    "youtube_title": "St. Kuriakose Chavara: A Handful of Rice for the Poor",
-    "hashtags": [
-      "#saintkuriakoseeliaschavara",
-      "#kerala",
-      "#mannanam",
-      "#syromalabar",
-      "#indiansaints",
-      "#carmelites",
-      "#catholicsaints",
-      "#catholic",
-      "#allsaints",
-      "#january3"
-    ],
-    "share_cta": "Know someone named Kuriakose? Send them their saint.",
-    "claims": [
-      {
-        "claim": "He was a nineteenth-century priest from Kerala, India, canonized in 2014.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "He co-founded a religious community of priests, with its first house at Mannanam.",
-        "source": 1,
-        "kind": "history"
-      },
-      {
-        "claim": "He started a Sanskrit institution at Mannanam and St. Joseph's Press in 1846.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "He admitted children considered untouchable to schools and provided them Sanskrit education, which was forbidden to lower castes.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "He knew the schools would succeed if poor students were given midday meals.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "Through Pidiyari, which he started, people set aside a little rice daily and brought it to church at weekends to feed the poor, especially students.",
-        "source": 0,
-        "kind": "history"
-      },
-      {
-        "claim": "He popularised the rosary and Eucharistic adoration.",
-        "source": 0,
-        "kind": "history"
-      }
-    ],
-    "patronages": [],
-    "places": [
-      "Mannanam",
-      "Koonammavu",
-      "Kainakary",
-      "Kerala"
-    ],
-    "story": [
-      "Kuriakose Chavara was born on 10 February 1805 at Kainakary, in Kerala, to Kuriakose Chavara and Mariam Thoppil. His family belonged to the Saint Thomas Christians, who trace their faith to the preaching of the Apostle Thomas. On 8 September of that year the infant was dedicated to the Blessed Virgin at her church in Vechoor. He attended the village school, and a priest, Father Thomas Palackal, saw in the boy the signs of a vocation.",
-      "In 1818 he entered the seminary at Pallipuram, where Father Palackal was rector. He applied himself to the liturgy and to languages, both Eastern and Latin. The road was not smooth. After the deaths of his parents and his brother, his uncles wanted him to give up the priesthood, because his brother's daughter needed to be provided for. He saw to his niece's care and continued his formation. He was ordained on 29 November 1829 and offered his first Holy Qurbana at Arthunkal, praying for a religious institute that he and a few companions had been contemplating.",
-      "That hope soon took shape. With Father Palackal and Father Thomas Porukara, he began a community for men, and the foundation of its first house was laid at Mannanam in 1831. After his two companions died, Father Kuriakose was left to guide it. On 8 December 1855 he made his vows in the Carmelite tradition, taking the name Kuriakose Elias of the Holy Family. Ten priests made their profession with him, and he became the first Prior General. The congregation is known today as the Carmelites of Mary Immaculate.",
-      "His care reached well beyond the monastery walls. In 1846 he started a Sanskrit institution at Mannanam, and also St. Joseph's Press. Plans followed for a chapel and school at Arpookara for converts from the Pulaya caste. In a society marked by strict caste barriers, he admitted children considered untouchable and provided them with Sanskrit learning, which had been forbidden to the lower castes. He saw that poor pupils needed a midday meal. He also encouraged the practice called Pidiyari, a handful of rice: people set some aside each day in a pot and brought it to church at the weekend to feed the poor, especially students.",
-      "He served the Church's inner life with the same energy. He introduced retreats for lay people in Kerala and spread the rosary, the Way of the Cross and Eucharistic adoration. He wrote poetry, prayers, chronicles, letters and Christmas plays in Malayalam. He also longed for convents where women could live a religious life and girls could be taught. In 1866, he and the Italian Carmelite Father Leopold Beccaro helped establish a convent at Koonammavu. The Holy See formally recognizes Mother Eliswa Vakayil as foundress of the community now called the Teresian Carmelites, while the Congregation of the Mother of Carmel continues to honor Chavara's part in its beginnings.",
-      "A painful trial came in 1861, when Bishop Thomas Rocos arrived without authorization from the Holy See, and many parishes left their lawful bishop. Rocos offered to make Father Kuriakose a bishop, and he refused. Named Vicar General for the Syro-Malabar faithful, he wrote to Pope Pius IX, worked to bring the people back, and persuaded Rocos to leave India. The Pope praised his efforts.",
-      "He died at Koonammavu on 3 January 1871, after a short illness. The day before, he had written to his spiritual sons, recalling how his parents taught him to call often on Jesus, Mary and Joseph. He asked them not to be troubled, and urged that perfect charity should reign among them. Pope Saint John Paul II beatified him at Kottayam, and Pope Francis canonized him on 23 November 2014. His remains are venerated at Saint Joseph's Church in Mannanam, beside the first house of his congregation."
-    ]
-  },
-  "factcheck": {
-    "verdict": "fixed",
-    "issues": [
-      "Spoken beat 5: 'So people set aside' left out that Chavara himself started or encouraged the rice collection. It now reads 'So he urged people to set aside...'. The spoken script is about 121 words.",
-      "Story paragraph 3: 'two elder companions' is not supported, since the sources give no ages. Removed 'elder'.",
-      "Story paragraph 5: the 1866 convent sentence named Father Beccaro's help but left Chavara's own role unclear. It now says both helped establish it, which fits the Catholic reference and respects the recognition of Mother Eliswa as foundress."
-    ],
-    "confidence": 91,
-    "reviewer_note": "Sources conflict on birth date (8 or 10 February) and beatification year (1984 in Santi e Beati, 1986 in the German lexicon; the script gives no year), and the caste and midday-meal claims rest on Wikipedia alone."
-  },
-  "usage": [
-    {
-      "step": "script",
-      "model": "claude-sonnet-5-6",
-      "in": 2058,
-      "cache_write": 10673,
-      "cache_read": 0,
-      "out": 5797,
-      "thinking": 2809
-    },
-    {
-      "step": "factcheck",
-      "model": "claude-sonnet-5-6",
-      "in": 3763,
-      "cache_write": 0,
-      "cache_read": 10673,
-      "out": 5058,
-      "thinking": 2924
-    },
-    {
-      "step": "translate_es",
-      "model": "claude-haiku-5-5",
-      "in": 1800,
-      "cache_write": 0,
-      "cache_read": 0,
-      "out": 3513,
-      "thinking": 1532
-    }
+  "portrait": "Saint Kuriakose Elias Chavara as a nineteenth-century Indian Carmelite priest in a simple dark religious habit, standing and facing the viewer, holding a book in one hand and a rosary in the other. Behind him are a modest whitewashed Kerala monastery with a tiled roof, coconut palms and calm backwaters.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A handful of rice drops into a pot, meant for someone else's child.",
+    "visual": "art",
+    "scene": "An icon of a South Indian woman in nineteenth-century Kerala dress letting a handful of rice fall into a clay pot, while Saint Kuriakose Elias Chavara in a dark habit stands at the doorway in blessing. A thatched home and palm trees surround them."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Kuriakose Elias Chavara, a nineteenth-century priest from Kerala, in India.",
+    "visual": "map",
+    "lat": 9.65,
+    "lon": 76.52,
+    "place": "Mannanam · India"
+   },
+   {
+    "role": "story",
+    "text": "At Mannanam, he helped found a community of priests. There came a Sanskrit school and a printing press.",
+    "visual": "art",
+    "scene": "Saint Kuriakose and two fellow Indian priests in simple cassocks stand on a green hill at Mannanam before a modest monastery with a tiled roof. Nearby a wooden hand printing press sits under a veranda."
+   },
+   {
+    "role": "story",
+    "text": "In a society divided by caste, he welcomed children considered untouchable into school. He even offered them Sanskrit, then forbidden to lower castes.",
+    "visual": "art",
+    "scene": "Saint Kuriakose welcomes barefoot children in simple nineteenth-century Kerala dress into an open-sided school. They sit on woven mats with palm-leaf manuscripts before them."
+   },
+   {
+    "role": "story",
+    "text": "He knew poor students needed a midday meal. So he urged people to set aside a little rice daily, and bring it to church on weekends.",
+    "visual": "art",
+    "scene": "Villagers in nineteenth-century Kerala dress carry small pots of rice to a Syro-Malabar church, where Saint Kuriakose receives them. Beside the church, children sit in a row eating from banana leaves."
+   },
+   {
+    "role": "turn",
+    "text": "He fed souls too, spreading devotion to the rosary and Eucharistic adoration. Small gifts, given faithfully, change lives.",
+    "visual": "art",
+    "scene": "Saint Kuriakose kneels with a rosary before the Blessed Sacrament in a monstrance on a simple altar. Men, women and children of Kerala kneel behind him by the light of brass oil lamps."
+   },
+   {
+    "role": "close",
+    "text": "Saint Kuriakose Elias Chavara, pray for us.",
+    "visual": "close"
+   }
   ],
-  "sources": [
-    {
-      "title": "Wikipedia: Kuriakose Elias Chavara",
-      "url": "https://en.wikipedia.org/wiki/Kuriakose_Elias_Chavara"
-    },
-    {
-      "title": "Santi e Beati: Saint Kuriakose Elias Chavara",
-      "url": "https://www.santiebeati.it/dettaglio/90054"
-    },
-    {
-      "title": "Ökumenisches Heiligenlexikon: Saint Kuriakose Elias Chavara",
-      "url": "https://www.heiligenlexikon.de/BiographienK/Kyriakus_Elias_Chavara.html"
-    }
-  ],
-  "art_credits": [
-    "Illustration in the Byzantine style, AI-generated (Google Gemini)"
-  ],
-  "duration": 60.2,
-  "narrator": "elevenlabs",
-  "es": {
-    "name": "San Kuriakose Elías Chavara",
-    "display_name": "San Kuriakose Elías",
-    "region": "Kerala, India",
-    "dates": "1805 – 1871",
-    "hook": "Un sacerdote de Kerala sabía que la escuela y un plato de comida van de la mano.",
-    "summary": "San Kuriakose Elías Chavara, sacerdote siro-malabar y fundador, abrió escuelas al margen de las barreras de casta y alentó la entrega diaria de arroz para alimentar a los pobres.",
-    "story": [
-      "Kuriakose Chavara nació el 10 de febrero de 1805 en Kainakary, en Kerala, hijo de Kuriakose Chavara y Mariam Thoppil. Su familia pertenecía a los cristianos de Santo Tomás, que remontan su fe a la predicación del apóstol Santo Tomás. El 8 de septiembre de ese mismo año, el niño fue consagrado a la Santísima Virgen en su iglesia de Vechoor. Asistió a la escuela de la aldea, y un sacerdote, el padre Thomas Palackal, vio en el muchacho señales de vocación.",
-      "En 1818 ingresó en el seminario de Pallipuram, del que el padre Palackal era rector. Se dedicó a la liturgia y a las lenguas, tanto orientales como latín. El camino no fue fácil. Tras la muerte de sus padres y de su hermano, sus tíos quisieron que renunciara al sacerdocio, porque la hija de su hermano necesitaba sustento. Él se ocupó del cuidado de su sobrina y continuó su formación. Fue ordenado el 29 de noviembre de 1829 y celebró su primera Santa Qurbana en Arthunkal, rezando por un instituto religioso que él y algunos compañeros venían considerando.",
-      "Esa esperanza pronto tomó forma. Junto con el padre Palackal y el padre Thomas Porukara, inició una comunidad de hombres, y en 1831 se puso la primera piedra de su primera casa en Mannanam. Tras la muerte de sus dos compañeros, el padre Kuriakose quedó al frente para guiarla. El 8 de diciembre de 1855 hizo sus votos según la tradición carmelita, tomando el nombre de Kuriakose Elías de la Sagrada Familia. Diez sacerdotes hicieron su profesión con él, y se convirtió en el primer Prior General. La congregación es conocida hoy como Carmelitas de María Inmaculada.",
-      "Su cuidado llegó mucho más allá de los muros del monasterio. En 1846 fundó en Mannanam una institución de sánscrito y también la Imprenta San José. Se hicieron planes para una capilla y una escuela en Arpookara para conversos de la casta Pulaya. En una sociedad marcada por estrictas barreras de casta, admitió a niños considerados intocables y les proporcionó formación en sánscrito, que había estado prohibida a las castas inferiores. Vio que los alumnos pobres necesitaban una comida al mediodía. También alentó la práctica llamada Pidiyari, un puñado de arroz: la gente apartaba cada día una porción en una olla y la llevaba a la iglesia los fines de semana para alimentar a los pobres, especialmente a los estudiantes.",
-      "Sirvió a la vida interior de la Iglesia con la misma energía. Introdujo retiros para laicos en Kerala y difundió el rosario, el Vía Crucis y la adoración eucarística. Escribió poesía, oraciones, crónicas, cartas y obras de teatro navideñas en malayalam. También anhelaba conventos donde las mujeres pudieran vivir la vida religiosa y las niñas pudieran recibir instrucción. En 1866, él y el padre carmelita italiano Leopold Beccaro ayudaron a establecer un convento en Koonammavu. La Santa Sede reconoce formalmente a la madre Eliswa Vakayil como fundadora de la comunidad hoy llamada Carmelitas Teresianas, mientras que la Congregación de la Madre del Carmelo sigue honrando la participación de Chavara en sus comienzos.",
-      "Una dolorosa prueba llegó en 1861, cuando el obispo Thomas Rocos llegó sin autorización de la Santa Sede, y muchas parroquias abandonaron a su legítimo obispo. Rocos ofreció nombrar obispo al padre Kuriakose, y él se negó. Nombrado Vicario General para los fieles siro-malabares, escribió al papa Pío IX, trabajó para devolver a la gente a la unidad y persuadió a Rocos de que abandonara la India. El Papa elogió sus esfuerzos.",
-      "Murió en Koonammavu el 3 de enero de 1871, tras una breve enfermedad. El día anterior había escrito a sus hijos espirituales, recordando cómo sus padres le enseñaron a invocar con frecuencia a Jesús, María y José. Les pidió que no se inquietaran y les exhortó a que reinara entre ellos la caridad perfecta. El papa san Juan Pablo II lo beatificó en Kottayam, y el papa Francisco lo canonizó el 23 de noviembre de 2014. Sus restos son venerados en la iglesia de San José de Mannanam, junto a la primera casa de su congregación."
-    ],
-    "prayer": "San Kuriakose Elías Chavara, ruega por nosotros.",
-    "patronages": [],
-    "places": [
-      "Mannanam",
-      "Koonammavu",
-      "Kainakary",
-      "Kerala"
-    ]
+  "pronunciations": {
+   "Kuriakose": "Koo-ree-ah-kohs",
+   "Chavara": "Chah-vah-rah",
+   "Mannanam": "Mahn-nah-nahm"
   },
-  "books": [
-    {
-      "title": "Saint Kuriakose Elias Chavara",
-      "author": "Jossy Veliyan",
-      "isbn": "9789384964016",
-      "year": 2015
-    },
-    {
-      "title": "Blessed Kuriakose Elias Chavara",
-      "author": "A. Mathias Mundadan",
-      "isbn": "9788189958169",
-      "year": 2008
-    }
+  "caption_hook": "A priest in Kerala knew that schooling and a full stomach belong together.",
+  "summary": "Saint Kuriakose Elias Chavara, a Syro-Malabar priest and founder, opened schools across caste lines and encouraged daily gifts of rice to feed the poor.",
+  "youtube_title": "St. Kuriakose Chavara: A Handful of Rice for the Poor",
+  "hashtags": [
+   "#saintkuriakoseeliaschavara",
+   "#kerala",
+   "#mannanam",
+   "#syromalabar",
+   "#indiansaints",
+   "#carmelites",
+   "#catholicsaints",
+   "#catholic",
+   "#allsaints",
+   "#january3"
   ],
-  "caption": "A priest in Kerala knew that schooling and a full stomach belong together.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Kuriakose Elias Chavara · Feast day: January 3\nSaint Kuriakose Elias Chavara, a Syro-Malabar priest and founder, opened schools across caste lines and encouraged daily gifts of rice to feed the poor.\n\nSaint Kuriakose Elias Chavara, pray for us. 🕯\n\nSave this to pray with again next January 3.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintkuriakoseeliaschavara #kerala",
-  "attempts": 0,
-  "assets": {
-    "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/video.mp4",
-    "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/cover.jpg",
-    "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/preview.mp4",
-    "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/art.jpg"
+  "share_cta": "Know someone named Kuriakose? Send them their saint.",
+  "claims": [
+   {
+    "claim": "He was a nineteenth-century priest from Kerala, India, canonized in 2014.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He co-founded a religious community of priests, with its first house at Mannanam.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He started a Sanskrit institution at Mannanam and St. Joseph's Press in 1846.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He admitted children considered untouchable to schools and provided them Sanskrit education, which was forbidden to lower castes.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He knew the schools would succeed if poor students were given midday meals.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Through Pidiyari, which he started, people set aside a little rice daily and brought it to church at weekends to feed the poor, especially students.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He popularised the rosary and Eucharistic adoration.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Mannanam",
+   "Koonammavu",
+   "Kainakary",
+   "Kerala"
+  ],
+  "story": [
+   "Kuriakose Chavara was born on 10 February 1805 at Kainakary, in Kerala, to Kuriakose Chavara and Mariam Thoppil. His family belonged to the Saint Thomas Christians, who trace their faith to the preaching of the Apostle Thomas. On 8 September of that year the infant was dedicated to the Blessed Virgin at her church in Vechoor. He attended the village school, and a priest, Father Thomas Palackal, saw in the boy the signs of a vocation.",
+   "In 1818 he entered the seminary at Pallipuram, where Father Palackal was rector. He applied himself to the liturgy and to languages, both Eastern and Latin. The road was not smooth. After the deaths of his parents and his brother, his uncles wanted him to give up the priesthood, because his brother's daughter needed to be provided for. He saw to his niece's care and continued his formation. He was ordained on 29 November 1829 and offered his first Holy Qurbana at Arthunkal, praying for a religious institute that he and a few companions had been contemplating.",
+   "That hope soon took shape. With Father Palackal and Father Thomas Porukara, he began a community for men, and the foundation of its first house was laid at Mannanam in 1831. After his two companions died, Father Kuriakose was left to guide it. On 8 December 1855 he made his vows in the Carmelite tradition, taking the name Kuriakose Elias of the Holy Family. Ten priests made their profession with him, and he became the first Prior General. The congregation is known today as the Carmelites of Mary Immaculate.",
+   "His care reached well beyond the monastery walls. In 1846 he started a Sanskrit institution at Mannanam, and also St. Joseph's Press. Plans followed for a chapel and school at Arpookara for converts from the Pulaya caste. In a society marked by strict caste barriers, he admitted children considered untouchable and provided them with Sanskrit learning, which had been forbidden to the lower castes. He saw that poor pupils needed a midday meal. He also encouraged the practice called Pidiyari, a handful of rice: people set some aside each day in a pot and brought it to church at the weekend to feed the poor, especially students.",
+   "He served the Church's inner life with the same energy. He introduced retreats for lay people in Kerala and spread the rosary, the Way of the Cross and Eucharistic adoration. He wrote poetry, prayers, chronicles, letters and Christmas plays in Malayalam. He also longed for convents where women could live a religious life and girls could be taught. In 1866, he and the Italian Carmelite Father Leopold Beccaro helped establish a convent at Koonammavu. The Holy See formally recognizes Mother Eliswa Vakayil as foundress of the community now called the Teresian Carmelites, while the Congregation of the Mother of Carmel continues to honor Chavara's part in its beginnings.",
+   "A painful trial came in 1861, when Bishop Thomas Rocos arrived without authorization from the Holy See, and many parishes left their lawful bishop. Rocos offered to make Father Kuriakose a bishop, and he refused. Named Vicar General for the Syro-Malabar faithful, he wrote to Pope Pius IX, worked to bring the people back, and persuaded Rocos to leave India. The Pope praised his efforts.",
+   "He died at Koonammavu on 3 January 1871, after a short illness. The day before, he had written to his spiritual sons, recalling how his parents taught him to call often on Jesus, Mary and Joseph. He asked them not to be troubled, and urged that perfect charity should reign among them. Pope Saint John Paul II beatified him at Kottayam, and Pope Francis canonized him on 23 November 2014. His remains are venerated at Saint Joseph's Church in Mannanam, beside the first house of his congregation."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Spoken beat 5: 'So people set aside' left out that Chavara himself started or encouraged the rice collection. It now reads 'So he urged people to set aside...'. The spoken script is about 121 words.",
+   "Story paragraph 3: 'two elder companions' is not supported, since the sources give no ages. Removed 'elder'.",
+   "Story paragraph 5: the 1866 convent sentence named Father Beccaro's help but left Chavara's own role unclear. It now says both helped establish it, which fits the Catholic reference and respects the recognition of Mother Eliswa as foundress."
+  ],
+  "confidence": 91,
+  "reviewer_note": "Sources conflict on birth date (8 or 10 February) and beatification year (1984 in Santi e Beati, 1986 in the German lexicon; the script gives no year), and the caste and midday-meal claims rest on Wikipedia alone."
+ },
+ "usage": [
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2058,
+   "cache_write": 10673,
+   "cache_read": 0,
+   "out": 5797,
+   "thinking": 2809
   },
-  "review_message_id": 694,
-  "redo": {
-    "new_saint": false,
-    "note": null
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3763,
+   "cache_write": 0,
+   "cache_read": 10673,
+   "out": 5058,
+   "thinking": 2924
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1800,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 3513,
+   "thinking": 1532
   }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Kuriakose Elias Chavara",
+   "url": "https://en.wikipedia.org/wiki/Kuriakose_Elias_Chavara"
+  },
+  {
+   "title": "Santi e Beati: Saint Kuriakose Elias Chavara",
+   "url": "https://www.santiebeati.it/dettaglio/90054"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Saint Kuriakose Elias Chavara",
+   "url": "https://www.heiligenlexikon.de/BiographienK/Kyriakus_Elias_Chavara.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.2,
+ "narrator": "elevenlabs",
+ "es": {
+  "name": "San Kuriakose Elías Chavara",
+  "display_name": "San Kuriakose Elías",
+  "region": "Kerala, India",
+  "dates": "1805 – 1871",
+  "hook": "Un sacerdote de Kerala sabía que la escuela y un plato de comida van de la mano.",
+  "summary": "San Kuriakose Elías Chavara, sacerdote siro-malabar y fundador, abrió escuelas al margen de las barreras de casta y alentó la entrega diaria de arroz para alimentar a los pobres.",
+  "story": [
+   "Kuriakose Chavara nació el 10 de febrero de 1805 en Kainakary, en Kerala, hijo de Kuriakose Chavara y Mariam Thoppil. Su familia pertenecía a los cristianos de Santo Tomás, que remontan su fe a la predicación del apóstol Santo Tomás. El 8 de septiembre de ese mismo año, el niño fue consagrado a la Santísima Virgen en su iglesia de Vechoor. Asistió a la escuela de la aldea, y un sacerdote, el padre Thomas Palackal, vio en el muchacho señales de vocación.",
+   "En 1818 ingresó en el seminario de Pallipuram, del que el padre Palackal era rector. Se dedicó a la liturgia y a las lenguas, tanto orientales como latín. El camino no fue fácil. Tras la muerte de sus padres y de su hermano, sus tíos quisieron que renunciara al sacerdocio, porque la hija de su hermano necesitaba sustento. Él se ocupó del cuidado de su sobrina y continuó su formación. Fue ordenado el 29 de noviembre de 1829 y celebró su primera Santa Qurbana en Arthunkal, rezando por un instituto religioso que él y algunos compañeros venían considerando.",
+   "Esa esperanza pronto tomó forma. Junto con el padre Palackal y el padre Thomas Porukara, inició una comunidad de hombres, y en 1831 se puso la primera piedra de su primera casa en Mannanam. Tras la muerte de sus dos compañeros, el padre Kuriakose quedó al frente para guiarla. El 8 de diciembre de 1855 hizo sus votos según la tradición carmelita, tomando el nombre de Kuriakose Elías de la Sagrada Familia. Diez sacerdotes hicieron su profesión con él, y se convirtió en el primer Prior General. La congregación es conocida hoy como Carmelitas de María Inmaculada.",
+   "Su cuidado llegó mucho más allá de los muros del monasterio. En 1846 fundó en Mannanam una institución de sánscrito y también la Imprenta San José. Se hicieron planes para una capilla y una escuela en Arpookara para conversos de la casta Pulaya. En una sociedad marcada por estrictas barreras de casta, admitió a niños considerados intocables y les proporcionó formación en sánscrito, que había estado prohibida a las castas inferiores. Vio que los alumnos pobres necesitaban una comida al mediodía. También alentó la práctica llamada Pidiyari, un puñado de arroz: la gente apartaba cada día una porción en una olla y la llevaba a la iglesia los fines de semana para alimentar a los pobres, especialmente a los estudiantes.",
+   "Sirvió a la vida interior de la Iglesia con la misma energía. Introdujo retiros para laicos en Kerala y difundió el rosario, el Vía Crucis y la adoración eucarística. Escribió poesía, oraciones, crónicas, cartas y obras de teatro navideñas en malayalam. También anhelaba conventos donde las mujeres pudieran vivir la vida religiosa y las niñas pudieran recibir instrucción. En 1866, él y el padre carmelita italiano Leopold Beccaro ayudaron a establecer un convento en Koonammavu. La Santa Sede reconoce formalmente a la madre Eliswa Vakayil como fundadora de la comunidad hoy llamada Carmelitas Teresianas, mientras que la Congregación de la Madre del Carmelo sigue honrando la participación de Chavara en sus comienzos.",
+   "Una dolorosa prueba llegó en 1861, cuando el obispo Thomas Rocos llegó sin autorización de la Santa Sede, y muchas parroquias abandonaron a su legítimo obispo. Rocos ofreció nombrar obispo al padre Kuriakose, y él se negó. Nombrado Vicario General para los fieles siro-malabares, escribió al papa Pío IX, trabajó para devolver a la gente a la unidad y persuadió a Rocos de que abandonara la India. El Papa elogió sus esfuerzos.",
+   "Murió en Koonammavu el 3 de enero de 1871, tras una breve enfermedad. El día anterior había escrito a sus hijos espirituales, recordando cómo sus padres le enseñaron a invocar con frecuencia a Jesús, María y José. Les pidió que no se inquietaran y les exhortó a que reinara entre ellos la caridad perfecta. El papa san Juan Pablo II lo beatificó en Kottayam, y el papa Francisco lo canonizó el 23 de noviembre de 2014. Sus restos son venerados en la iglesia de San José de Mannanam, junto a la primera casa de su congregación."
+  ],
+  "prayer": "San Kuriakose Elías Chavara, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Mannanam",
+   "Koonammavu",
+   "Kainakary",
+   "Kerala"
+  ]
+ },
+ "books": [
+  {
+   "title": "Saint Kuriakose Elias Chavara",
+   "author": "Jossy Veliyan",
+   "isbn": "9789384964016",
+   "year": 2015
+  },
+  {
+   "title": "Blessed Kuriakose Elias Chavara",
+   "author": "A. Mathias Mundadan",
+   "isbn": "9788189958169",
+   "year": 2008
+  }
+ ],
+ "caption": "A priest in Kerala knew that schooling and a full stomach belong together.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Kuriakose Elias Chavara · Feast day: January 3\nSaint Kuriakose Elias Chavara, a Syro-Malabar priest and founder, opened schools across caste lines and encouraged daily gifts of rice to feed the poor.\n\nSaint Kuriakose Elias Chavara, pray for us. 🕯\n\nSave this to pray with again next January 3.\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintkuriakoseeliaschavara #kerala",
+ "attempts": 1,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-03/art.jpg"
+ },
+ "review_message_id": 694,
+ "redo": {
+  "new_saint": false,
+  "note": null
+ },
+ "error": "HTTPError: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb/with-timestamps?output_format=mp3_44100_128"
 }
