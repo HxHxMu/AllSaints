@@ -333,5 +333,11 @@
   "at": "2026-12-20T15:00-05:00",
   "status": "skipped",
   "reason": "O Antiphons / Christmas octave"
+ },
+ {
+  "id": "music-2026-12-27",
+  "at": "2026-12-27T15:00-05:00",
+  "status": "skipped",
+  "reason": "O Antiphons / Christmas octave"
  }
 ]
