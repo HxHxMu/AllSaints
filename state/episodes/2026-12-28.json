@@ -1,8 +1,8 @@
 {
  "id": "2026-12-28",
  "date": "2026-12-28",
- "status": "approved",
- "updated": "2026-12-21T12:26:39+00:00",
+ "status": "published",
+ "updated": "2026-12-28T12:34:58+00:00",
  "saint": {
   "qid": "Q3620392",
   "name": "Saint Anthony of Lérins",
@@ -295,7 +295,8 @@
    "Lérins",
    "Panonia",
    "Lorch"
-  ]
+  ],
+  "slug": "antonio-de-lerins"
  },
  "books": [],
  "caption": "He ran from fame for years, and fame kept following him.\n✝ A forgotten saint, every morning. Follow along.\n\nOn December twenty-eighth, meet a hermit the world forgot.\n\nSaint Anthony of Lérins · Feast day: December 28\nAnthony of Lérins was a fifth-century hermit who sought silence by Lake Como, saw through a murderer's false piety, and ended his days in the island monastery of Lérins.\n\nHoliness knows how to meet each person. Saint Anthony of Lérins, pray for us. 🕯\n\nSave this to pray with again next December 28.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintanthonyoflerins #lakecomo",
@@ -306,5 +307,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-28/art.jpg"
  },
- "review_message_id": 590
+ "review_message_id": 590,
+ "slug": "anthony-of-lerins",
+ "published": {
+  "media_id": "18126050540072173",
+  "permalink": "https://www.instagram.com/reel/Dhfghi-BTO2/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-28T07:30-05:00",
+ "facebook": {
+  "id": "1654329343378071",
+  "url": "https://www.facebook.com/reel/1654329343378071/",
+  "published_at": "2026-12-28T07:33-05:00"
+ },
+ "threads": {
+  "id": "18131529122474281",
+  "url": "https://www.threads.com/@all.holy.saints/post/Dhfgv9YKTuo",
+  "published_at": "2026-12-28T07:34-05:00"
+ },
+ "youtube": {
+  "id": "A6yg-Pr4G3U",
+  "url": "https://youtube.com/shorts/A6yg-Pr4G3U",
+  "privacy": "public",
+  "published_at": "2026-12-28T07:34-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7724332123108608014",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-28T07:34-05:00"
+ }
 }
