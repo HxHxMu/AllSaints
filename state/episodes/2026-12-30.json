@@ -1,8 +1,8 @@
 {
  "id": "2026-12-30",
  "date": "2026-12-30",
- "status": "redo_requested",
- "updated": "2026-12-27T16:48:01+00:00",
+ "status": "review",
+ "updated": "2026-12-28T10:27:45+00:00",
  "saint": {
   "qid": "Q515156",
   "name": "Saint Egwin",
@@ -223,8 +223,8 @@
  "art_credits": [
   "Illustration in the Byzantine style, AI-generated (Google Gemini)"
  ],
- "duration": 57.1,
- "narrator": "elevenlabs",
+ "duration": 55.4,
+ "narrator": "gemini:Riko",
  "es": {
   "name": "San Egwin",
   "display_name": "San Egwin",
@@ -264,12 +264,92 @@
   "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/video.mp4",
   "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/cover.jpg",
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/preview.mp4",
-  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art.jpg"
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-icon5.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-30/art-iconcover.jpg"
  },
- "review_message_id": 691,
- "redo": {
-  "new_saint": false,
-  "note": null,
-  "voice_only": true
- }
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 707
 }
