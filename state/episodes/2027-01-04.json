@@ -1,0 +1,403 @@
+{
+ "id": "2027-01-04",
+ "date": "2027-01-04",
+ "status": "review",
+ "updated": "2026-12-28T20:12:09+00:00",
+ "saint": {
+  "qid": "Q240297",
+  "name": "Saint Angela of Foligno",
+  "display_name": "St. Angela of Foligno",
+  "dates": "c. 1248 – 1309",
+  "region": "Umbria, Italy",
+  "feast": "January 4",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q240297",
+  "name": "Angela of Foligno",
+  "links": 31,
+  "enwiki": "Angela_of_Foligno",
+  "images": [
+   "Angela%20of%20Foligno%201.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Angela of Foligno",
+  "birth": 1248,
+  "death": 1309,
+  "lon": 12.70328134,
+  "lat": 42.95576094,
+  "selection_reason": "Angela of Foligno offers the most moving and surprising arc, from a comfortable married life through conversion and the loss of her mother, husband and children to becoming a Franciscan mystic called 'Teacher of Theologians', with strong Catholic sources to check the facts against and no back-to-back repeat of the previous day's region or era.",
+  "catholic_veneration": "Canonized saint of the Latin Church by equipollent canonization under Pope Francis on 9 October 2013, commemorated on 4 January (her death in 1309) in the Roman Martyrology and the Franciscan calendar."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Angela of Foligno",
+   "display_name": "St. Angela of Foligno",
+   "dates": "c. 1248 – 1309",
+   "region": "Umbria, Italy",
+   "feast": "January 4",
+   "martyr": false
+  },
+  "portrait": "Saint Angela stands facing the viewer in the plain, ash-coloured habit and cord of a thirteenth-century Franciscan penitent, with a simple white veil, holding a small wooden crucifix and a book. Behind her are the stone walls and tiled roofs of medieval Foligno beneath green Umbrian hills.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A woman kneels to confess, and shame stops her halfway.",
+    "visual": "art",
+    "scene": "A well-dressed thirteenth-century Italian woman, Angela, kneels before a seated friar in a dim Romanesque church. Her head is bowed and her hand is pressed to her lips as she holds back her words."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Angela, a thirteenth-century wife and mother in Foligno, central Italy.",
+    "visual": "map",
+    "lat": 42.956,
+    "lon": 12.703,
+    "place": "Foligno · Italy"
+   },
+   {
+    "role": "story",
+    "text": "She was wealthy and loved worldly pleasures. Now the fear of hell tormented her.",
+    "visual": "art",
+    "scene": "Angela, in a rich medieval Umbrian gown and jewels, sits troubled and awake by a single oil lamp in a stone townhouse. Through an arched window lie the dark roofs of Foligno."
+   },
+   {
+    "role": "story",
+    "text": "She asked Saint Francis for help. In her account, he assured her she would soon know God's mercy. She returned, and confessed everything.",
+    "visual": "art",
+    "scene": "Angela kneels in prayer as Saint Francis of Assisi, in his brown habit and bearing the stigmata, appears to her in gentle golden light and raises his hand in reassurance. The setting is a plain medieval chamber."
+   },
+   {
+    "role": "story",
+    "text": "Three years later, she lost her mother, her husband, and her children.",
+    "visual": "art",
+    "scene": "Angela, veiled in dark mourning dress, kneels alone before a crucifix in a quiet stone room. Beside her are an empty chair and a small child's garment folded on a wooden chest."
+   },
+   {
+    "role": "story",
+    "text": "She sold her possessions, gave the money to the poor, and became a Franciscan tertiary.",
+    "visual": "art",
+    "scene": "Angela, in a simple penitent's dress, places coins into the hands of poor men, women and children at her doorway on a medieval Foligno street."
+   },
+   {
+    "role": "turn",
+    "text": "She tenderly nursed lepers and the sick, seeing Christ crucified in them. Disciples gathered around her, and she came to be called Teacher of Theologians.",
+    "visual": "art",
+    "scene": "Angela, in her Franciscan penitent's habit, kneels to wash the bandaged hands of a leper in a vaulted medieval hospital. A crucifix hangs on the wall, and a few men and women tertiaries watch and help."
+   },
+   {
+    "role": "close",
+    "text": "No shame is greater than God's mercy. Saint Angela of Foligno, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Foligno": "Foh-LEEN-yoh"
+  },
+  "caption_hook": "Shame once kept her from making a full confession. God's mercy had not finished with her.",
+  "summary": "Saint Angela of Foligno, a wealthy wife and mother, turned back to God, lost her family, and became a Franciscan mystic who served the sick and was called Teacher of Theologians.",
+  "youtube_title": "St. Angela of Foligno: From Shame to Teacher of Theologians",
+  "hashtags": [
+   "#saintangelaoffoligno",
+   "#foligno",
+   "#saintangela",
+   "#catholic",
+   "#catholicsaints",
+   "#franciscan",
+   "#confession",
+   "#divinemercy",
+   "#mystic",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Angela? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Angela was born around 1248 in Foligno to a wealthy family, married, and had several children.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She loved the world and its pleasures before her conversion.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Fear of hell led her toward confession, but shame kept her from confessing fully, and she remained in torment.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "In prayer she received from Saint Francis the assurance that she would soon know God's mercy, then returned to confession and was fully reconciled.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "About three years after her conversion, her mother, husband and children died within a short time.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She sold her goods, gave the proceeds to the poor, and entered the Third Order of Saint Francis in 1291.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She tenderly assisted lepers and the sick, seeing in them the crucified Christ.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Disciples gathered around her as a spiritual guide.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She has been called Teacher of Theologians.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Francis canonized her by equipollent canonization on 9 October 2013.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Foligno",
+   "Assisi",
+   "Umbria"
+  ],
+  "story": [
+   "Angela was born around 1248 in Foligno, a city of Umbria. Her family was well off. She lost her father early, and her mother gave her an education that did little to deepen her faith. Angela was beautiful, intelligent and passionate. While still young she married a man of standing in Foligno, and they had several children. She loved the world and its pleasures. Later, looking back as a converted woman, she judged those years severely.",
+   "Then her sense of security was shaken. A violent earthquake struck in 1279. There was a fierce storm, and a long war with neighbouring Perugia. Angela began to see how fragile life was, and she grew afraid of hell. She wanted the sacrament of penance, yet shame kept her from making a complete confession, and she remained in torment. She prayed to Saint Francis, who had died before she was born. The accounts tell that he assured her she would soon know the mercy of God. Around 1285 she returned to confession and was fully reconciled.",
+   "Conversion did not come all at once. Angela took up penance and meditated on the Passion of Christ, despite the hostility of her family. About three years later her mother, her husband and her children died, one soon after another. Left alone, she gave herself wholly to God. She sold her goods and gave the money to the poor. In 1291 she entered the Third Order of Saint Francis, which allowed lay people to live the Gospel closely while remaining in the life of their city.",
+   "That same year she went on pilgrimage to Assisi. There, in the basilica of Saint Francis, she was so overcome by what she understood as an encounter with God that she cried out. A friar, traditionally identified as Brother Arnold, her relative and fellow townsman, wanted to know why. He was her confessor, and he became her scribe. Angela spoke in her own Umbrian tongue, and he set her words down in Latin. The result, the Memorial, traces her path from fear to a deep union with the Holy Trinity. Franciscan theologians examined it and approved it, as did Cardinal James Colonna.",
+   "Her prayer did not draw her away from people in need. Devoted to prayer and to the Eucharist, she also cared tenderly for lepers and the sick, and saw in them the crucified Christ. Men and women gathered around her as their spiritual mother. The Franciscan family of her day was torn by disputes over how strictly to live poverty, and Angela was caught up in them. She later formed a community of women who served in works of charity without being enclosed. Her teaching returned often to prayer, through which, she taught, we receive divine light.",
+   "Accounts relate that at Christmas 1308 she told her companions she would soon die. She died in early January 1309, surrounded by her spiritual children. Among the last words handed down is this counsel: \"Judge no one, even if you happen to see someone sin mortally.\"",
+   "Her body rests in the church of Saint Francis in Foligno, and many have attributed miracles to her intercession. People called her a saint even in her lifetime, though not officially. Pope Clement XI approved her veneration in 1701. On 9 October 2013, Pope Francis declared her a saint by equipollent canonization, which recognizes a long-standing veneration without the usual judicial process. Her feast is kept on January 4. Writers have honoured her as the Teacher of Theologians, a remarkable title for a woman who once could not bring herself to finish a confession."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Saint Francis's assurance came in a vision Angela herself reported, but the beat stated it as plain fact. Added 'In her account'.",
+   "'Begged' slightly heightened the sources, which say she prayed for or invoked his help. Changed to 'asked'.",
+   "The close beat lacked its line of meaning. Moved 'No shame is greater than God's mercy.' from the turn to the close, with no change in wording. The script is now about 128 words.",
+   "Story: 'only a short way from the Assisi of Saint Francis' states a distance the sources do not give. Removed it.",
+   "Story: 'He became her confessor and scribe' implied Brother Arnold first became her confessor after the Assisi episode. The Dicastery places her under his direction when she joined the Third Order. Reworded."
+  ],
+  "confidence": 92,
+  "reviewer_note": "Sources differ on dates: death on 3 or 4 January, beatification on 7 May or 11 July 1701, and Clement XI or Innocent XII (the script follows the Dicastery). Also confirm that 'Three years later' reads well against the c. 1285 conversion."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 3430,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 742,
+   "thinking": 534
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2031,
+   "cache_write": 14691,
+   "cache_read": 0,
+   "out": 5277,
+   "thinking": 2354
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3741,
+   "cache_write": 0,
+   "cache_read": 14691,
+   "out": 5868,
+   "thinking": 3551
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1600,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 4669,
+   "thinking": 2915
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Angela of Foligno",
+   "url": "https://en.wikipedia.org/wiki/Angela_of_Foligno"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Angela of Foligno",
+   "url": "https://www.newadvent.org/cathen/01482a.htm"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Angela of Foligno",
+   "url": "https://www.causesanti.va/it/santi-e-beati/angela-da-foligno.html"
+  },
+  {
+   "title": "Santi e Beati: Angela of Foligno",
+   "url": "https://www.santiebeati.it/dettaglio/30700"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Angela of Foligno",
+   "url": "https://nominis.cef.fr/contenus/saint/365/Sainte-Angele-de-Foligno.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 59.8,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Ángela de Foligno",
+  "display_name": "Santa Ángela",
+  "region": "Umbría, Italia",
+  "dates": "c. 1248 – 1309",
+  "hook": "La vergüenza le impidió en una ocasión hacer una confesión completa. La misericordia de Dios aún no había terminado con ella.",
+  "summary": "Santa Ángela de Foligno, esposa y madre acomodada, volvió a Dios, perdió a su familia y se convirtió en una mística franciscana que servía a los enfermos y fue llamada Maestra de Teólogos.",
+  "story": [
+   "Ángela nació hacia 1248 en Foligno, una ciudad de Umbría. Su familia era acomodada. Perdió a su padre siendo niña, y su madre le dio una educación que hizo poco por profundizar su fe. Ángela era hermosa, inteligente y apasionada. Siendo todavía joven se casó con un hombre de posición en Foligno, y tuvieron varios hijos. Amaba el mundo y sus placeres. Más tarde, al mirar aquellos años desde su vida como mujer convertida, los juzgó con severidad.",
+   "Entonces su sensación de seguridad se quebró. Un violento terremoto azotó en 1279. Hubo una tormenta feroz y una larga guerra con la vecina Perugia. Ángela comenzó a ver lo frágil que es la vida, y temió al infierno. Deseaba el sacramento de la penitencia, pero la vergüenza le impedía hacer una confesión completa, y permanecía en tormento. Rezó a San Francisco, quien había muerto antes de que ella naciera. Los relatos cuentan que él le aseguró que pronto conocería la misericordia de Dios. Hacia 1285 volvió a confesarse y quedó plenamente reconciliada.",
+   "La conversión no llegó de golpe. Ángela se dedicó a la penitencia y meditó la Pasión de Cristo, a pesar de la hostilidad de su familia. Unos tres años después murieron, uno tras otro, su madre, su esposo y sus hijos. Quedó sola y se entregó por completo a Dios. Vendió sus bienes y dio el dinero a los pobres. En 1291 ingresó en la Tercera Orden de San Francisco, que permitía a los laicos vivir de cerca el Evangelio sin salir de la vida de su ciudad.",
+   "Ese mismo año peregrinó a Asís. Allí, en la basílica de San Francisco, quedó tan sobrecogida por lo que entendió como un encuentro con Dios que gritó. Un fraile, identificado tradicionalmente como fray Arnaldo, pariente suyo y paisano, quiso saber la causa. Era su confesor, y se convirtió en su escriba. Ángela hablaba en su lengua umbra y él escribía sus palabras en latín. El resultado, el Memorial, recorre su camino desde el temor hasta una profunda unión con la Santísima Trinidad. Teólogos franciscanos lo examinaron y lo aprobaron, al igual que el cardenal Jacobo Colonna.",
+   "Su oración no la apartó de los necesitados. Devota de la oración y de la Eucaristía, también cuidaba con ternura a leprosos y enfermos, y en ellos veía a Cristo crucificado. Hombres y mujeres se reunían en torno a ella como a su madre espiritual. La familia franciscana de su tiempo estaba dividida por disputas sobre cuán estrictamente vivir la pobreza, y Ángela se vio envuelta en ellas. Más tarde formó una comunidad de mujeres que servían en obras de caridad sin vivir en clausura. Su enseñanza volvía con frecuencia a la oración, por medio de la cual, enseñaba, recibimos la luz divina.",
+   "Según los relatos, en Navidad de 1308 dijo a sus compañeras que pronto moriría. Murió a comienzos de enero de 1309, rodeada de sus hijos espirituales. Entre las últimas palabras transmitidas está este consejo: \"No juzgues a nadie, aunque llegues a ver que alguien peca mortalmente.\"",
+   "Su cuerpo descansa en la iglesia de San Francisco en Foligno, y muchos han atribuido milagros a su intercesión. Ya en vida la gente la llamaba santa, aunque no oficialmente. El papa Clemente XI aprobó su veneración en 1701. El 9 de octubre de 2013, el papa Francisco la declaró santa mediante canonización por equipolencia, que reconoce una veneración antigua sin el proceso judicial habitual. Su fiesta se celebra el 4 de enero. Los escritores la han honrado como Maestra de Teólogos, un título notable para una mujer que alguna vez no logró terminar una confesión."
+  ],
+  "prayer": "No hay vergüenza mayor que la misericordia de Dios. Santa Ángela de Foligno, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Foligno",
+   "Asís",
+   "Umbría"
+  ]
+ },
+ "books": [
+  {
+   "title": "Angela of Foligno",
+   "author": "Romana Guarnieri",
+   "isbn": "9780809133666",
+   "year": 1993
+  },
+  {
+   "title": "The Visions, Revelations and Teachings of Angela of Foligno",
+   "author": "Angela of Foligno",
+   "isbn": "9781898595335",
+   "year": 2001
+  }
+ ],
+ "caption": "Shame once kept her from making a full confession. God's mercy had not finished with her.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Angela of Foligno · Feast day: January 4\nSaint Angela of Foligno, a wealthy wife and mother, turned back to God, lost her family, and became a Franciscan mystic who served the sick and was called Teacher of Theologians.\n\nNo shame is greater than God's mercy. Saint Angela of Foligno, pray for us. 🕯\n\nHad you ever heard of St. Angela of Foligno before today?\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France)\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintangelaoffoligno #catholic",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon5.jpg",
+  "art-icon6.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-icon6.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-04/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "6": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 720
+}
