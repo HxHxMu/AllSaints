@@ -99,8 +99,10 @@ def _title(base, entries, named):
 def _entry_state(e, now):
     if e.get("status") == "posted":
         return "posted"
-    if e.get("status") in ("skipped", "draft"):
-        return e["status"]
+    if e.get("status") in ("skipped", "cancelled"):
+        return "skipped"
+    if e.get("status") == "draft":
+        return "draft"
     if e.get("attempts", 0) >= 3 or e.get("status") == "failed":
         return "failed"
     return "waiting" if e.get("error") else "pending"
