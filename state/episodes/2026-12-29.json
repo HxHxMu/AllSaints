@@ -1,8 +1,8 @@
 {
  "id": "2026-12-29",
  "date": "2026-12-29",
- "status": "approved",
- "updated": "2026-12-28T14:07:00+00:00",
+ "status": "published",
+ "updated": "2026-12-29T12:34:22+00:00",
  "saint": {
   "qid": "Q1383483",
   "name": "Saint Trophimus",
@@ -254,7 +254,8 @@
    "Arlés",
    "Provenza",
    "Francia"
-  ]
+  ],
+  "slug": "trofimo"
  },
  "books": [],
  "caption": "Almost nothing is certain about him, yet a great cathedral carries his name.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Trophimus · Feast day: December 29\nSaint Trophimus, honored as the first bishop of Arles, is a man of whom no writings survive, yet the Church in Provence has kept his memory for many centuries.\n\nSaint Trophimus, pray for us. 🕯\n\nHad you ever heard of St. Trophimus of Arles before today?\n\n—\nSources: Wikipedia · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #sainttrophimus #arles",
@@ -362,5 +363,41 @@
    "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
   }
  },
- "review_message_id": 705
+ "review_message_id": 705,
+ "slug": "trophimus",
+ "published": {
+  "media_id": "17974845105247860",
+  "permalink": "https://www.instagram.com/reel/DhiFPHGCPxy/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-29T07:30-05:00",
+ "facebook": {
+  "id": "1859621051970605",
+  "url": "https://www.facebook.com/reel/1859621051970605/",
+  "published_at": "2026-12-29T07:32-05:00"
+ },
+ "threads": {
+  "id": "18132904846932404",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhiFdXhOr3X",
+  "published_at": "2026-12-29T07:33-05:00"
+ },
+ "youtube": {
+  "id": "x-cG9tuLgfY",
+  "url": "https://youtube.com/shorts/x-cG9tuLgfY",
+  "privacy": "public",
+  "published_at": "2026-12-29T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7724703132323956749",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-29T07:34-05:00"
+ }
 }
