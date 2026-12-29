@@ -1,0 +1,387 @@
+{
+ "id": "2027-01-05",
+ "date": "2027-01-05",
+ "status": "review",
+ "updated": "2026-12-29T10:23:25+00:00",
+ "saint": {
+  "qid": "Q514923",
+  "name": "Saint Genoveva Torres Morales",
+  "display_name": "St. Genoveva Torres",
+  "dates": "1870 – 1956",
+  "region": "Valencia and Zaragoza, Spain",
+  "feast": "January 5",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q514923",
+  "name": "Genoveva Torres Morales",
+  "links": 14,
+  "enwiki": "Genoveva_Torres_Morales",
+  "images": [
+   "Fiesta%20de%20Santa%20Genoveva%20Torres%20Morales%2002.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Genoveva Torres Morales",
+  "birth": 1870,
+  "death": 1956,
+  "lon": -0.883333333,
+  "lat": 41.65,
+  "selection_reason": "Genoveva Torres Morales, orphaned young, lost a leg to amputation as a girl and went on to found a congregation sheltering women who were alone, a moving and well-documented story backed by the Dicastery for the Causes of Saints, and a fresh modern Spanish contrast to yesterday's medieval Italian mystic.",
+  "catholic_veneration": "Canonized by Pope John Paul II in Madrid on 4 May 2003 after beatification in 1995; venerated in the Latin Church, with her commemoration on 5 January, the day of her death, in the Roman Martyrology."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Genoveva Torres Morales",
+   "display_name": "St. Genoveva Torres",
+   "dates": "1870 – 1956",
+   "region": "Valencia and Zaragoza, Spain",
+   "feast": "January 5",
+   "martyr": false
+  },
+  "portrait": "Saint Genoveva as an older woman in a simple dark religious habit and veil, standing on one leg with two wooden crutches under her arms, a rosary in her hand, her face gentle and welcoming. Behind her is a plain early twentieth-century Spanish convent doorway with warm lamplight inside.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Leaning on two crutches, she opened her door to women left alone.",
+    "visual": "art",
+    "scene": "Genoveva, a woman of about forty in a plain dark dress of early twentieth-century Spain, balances on two wooden crutches as she holds open a wooden door. An elderly woman with a small bundle stands on the stone threshold at dusk in a Valencia street."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Genoveva Torres Morales, born in the nineteenth century at Almenara, Spain.",
+    "visual": "map",
+    "lat": 39.75,
+    "lon": -0.22,
+    "place": "Almenara · Spain"
+   },
+   {
+    "role": "story",
+    "text": "Orphaned at eight, she kept house for her brother, often in solitude.",
+    "visual": "art",
+    "scene": "A young Genoveva, about eight, sweeps alone in a poor whitewashed village house in 1870s Spain. Her older brother, a young man in work clothes, sits silently at a bare table, with fields seen through the doorway."
+   },
+   {
+    "role": "story",
+    "text": "At thirteen, she lost a leg, and walked on two crutches ever after.",
+    "visual": "art",
+    "scene": "Genoveva, a girl of thirteen in a long simple skirt, steps carefully with two wooden crutches across a sunlit village lane in 1880s Spain, her face calm and determined."
+   },
+   {
+    "role": "story",
+    "text": "In a Valencia charity home, she learned to sew. Poor health kept her from joining the sisters there.",
+    "visual": "art",
+    "scene": "In a quiet nineteenth-century Valencian charity house, young Genoveva sits sewing by an arched window, her crutches resting beside her. Carmelite Sisters of Charity in period habits pass along the cloister."
+   },
+   {
+    "role": "story",
+    "text": "So, with two companions, she began a work to shelter lonely women and adore the Eucharist.",
+    "visual": "art",
+    "scene": "Genoveva on her crutches and two young women in modest 1890s Spanish dress pray at night before the Eucharist in a monstrance, in a small candlelit chapel."
+   },
+   {
+    "role": "turn",
+    "text": "Her houses spread across Spain. Despite frail health, she travelled to guide them with mercy. Your loneliness can open a door for someone else.",
+    "visual": "art",
+    "scene": "An older Genoveva in a dark habit, on two crutches, arrives at a house of her congregation in early twentieth-century Spain. Sisters and elderly women come out to greet her warmly."
+   },
+   {
+    "role": "close",
+    "text": "Saint Genoveva, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Genoveva": "heh-noh-VEH-vah",
+   "Almenara": "ahl-meh-NAH-rah"
+  },
+  "caption_hook": "Orphaned young and walking on crutches, she made a home for women who had no one.",
+  "summary": "Saint Genoveva Torres Morales, the Spanish foundress called the Angel of Solitude, turned a life marked by loss into shelter for women who were alone.",
+  "youtube_title": "St. Genoveva Torres: On Crutches, She Sheltered the Lonely",
+  "hashtags": [
+   "#saintgenoveva",
+   "#valencia",
+   "#zaragoza",
+   "#angelofsolitude",
+   "#spain",
+   "#catholicsaints",
+   "#catholic",
+   "#eucharisticadoration",
+   "#womensaints",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Genoveva? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Born in Almenara, Spain, on 3 January 1870",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Orphaned at eight, she took charge of the home and cared for a brother",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She grew accustomed to solitude while living with her eldest brother",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her leg was amputated at thirteen and she always walked with two crutches",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "She lived in a charity home in Valencia run by Carmelite Sisters of Charity",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "The Carmelites taught her to sew",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Her health prevented her from joining the congregation",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "With two companions she founded a society to protect women who were alone and for nocturnal Eucharistic adoration",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Houses opened in several Spanish cities, and she made difficult journeys despite her disability and poor health",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "She was of a kindly and merciful character and guided the work with spiritual wisdom",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "Genoveva Torres Morales was born on 3 January 1870 in Almenara, a small town in the Spanish province of Castellón. She was the youngest of six children in a poor and deeply Christian family. Sorrow came early. By the time she was eight, both of her parents had died, and so had four of her brothers and sisters. Genoveva was left with her eldest brother, José, who was eighteen.",
+   "The child now had a household to look after. The work was beyond her strength, and it kept her from finishing even the modest schooling of the village. José treated her with respect, but he was a quiet and demanding man. Starved of affection and company, Genoveva grew used to solitude. Her faith did not waver, and she found comfort in spiritual reading.",
+   "Then her body was struck too. A disease in her knee led to the amputation of her leg when she was about thirteen. The operation was carried out in a rudimentary way, and for the rest of her life she walked with two crutches. After a long and painful recovery she returned to her housework, until she fell seriously ill again.",
+   "In 1885 she was received into the House of Mercy in Valencia, run by the Carmelite Sisters of Charity. She stayed for about nine years. There she learned to sew, filled the gaps in her education, and grew in prayer. She came to love community life and hoped to join the sisters. Her health stood in the way, and she was not admitted. A priest, Carlos Ferrís, was among those who helped her deepen her spiritual life.",
+   "What looked like a closed door led to another. At about twenty-four, with two companions, she began the Angelic Society, to protect women who were alone and to keep watch before the Eucharist by night. Guided by spiritual directors, especially Jesuits, among them Martín Sánchez, she slowly gave the project its shape. In 1911 a house opened in Valencia for women in need of help. Others soon followed, in places such as Zaragoza, Madrid, Barcelona, Bilbao, Santander and Pamplona.",
+   "Zaragoza became the home of the motherhouse and the novitiate. Genoveva faced great material and moral difficulties: forming the sisters, founding new houses, and making many uncomfortable journeys on crutches and in fragile health. Those who knew her found her friendly, merciful and good-humored. At the center of her life were the Heart of Jesus and the Eucharist, and she had a great devotion to the Virgin Mary, especially through the Rosary. People came to call her the Angel of Solitude.",
+   "Her congregation, the Sisters of the Sacred Heart of Jesus and of the Holy Angels, often called the Angélicas, received papal approval under Pope Pius XII in 1953. In her last years her illnesses worsened and she became completely deaf. She stepped down as Mother General in 1954. Cared for by her sisters, she died in Zaragoza on 5 January 1956.",
+   "Pope John Paul II beatified her in 1995 and canonized her in Madrid on 4 May 2003. In his homily he called her an instrument of God's tenderness toward people who were alone and in need of love, comfort and care in body and spirit. The Church remembers her on 5 January. In Almenara, the house where she was born has been made into a museum."
+  ],
+  "patronages": [],
+  "places": [
+   "Almenara",
+   "Valencia",
+   "Zaragoza",
+   "Spain"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Hook art showed Genoveva as a young woman at a door in Valencia, but the sources date the first Valencia house to 1911, when she was about 41. Changed the scene to show her at about forty. Spoken text is unchanged."
+  ],
+  "confidence": 93,
+  "reviewer_note": "The hook's open door is an illustrative image, not a recorded episode. Sources differ slightly on her age at amputation (12 or 13); the script follows the Dicastery's 13."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 2176,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 933,
+   "thinking": 723
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2035,
+   "cache_write": 9002,
+   "cache_read": 0,
+   "out": 5982,
+   "thinking": 2988
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3654,
+   "cache_write": 0,
+   "cache_read": 9002,
+   "out": 4548,
+   "thinking": 2623
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1543,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2547,
+   "thinking": 896
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Genoveva Torres Morales",
+   "url": "https://en.wikipedia.org/wiki/Genoveva_Torres_Morales"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Genoveva Torres Morales",
+   "url": "https://www.causesanti.va/it/santi-e-beati/genoveva-torres-morales.html"
+  },
+  {
+   "title": "Santi e Beati: Genoveva Torres Morales",
+   "url": "https://www.santiebeati.it/dettaglio/91490"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Genoveva Torres Morales",
+   "url": "https://www.heiligenlexikon.de/BiographienG/Genoveva_Torres_Morales.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 52.0,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "Santa Genoveva Torres Morales",
+  "display_name": "Santa Genoveva",
+  "region": "Valencia y Zaragoza, España",
+  "dates": "1870 – 1956",
+  "hook": "Huérfana desde joven y caminando con muletas, creó un hogar para mujeres que no tenían a nadie.",
+  "summary": "Santa Genoveva Torres Morales, fundadora española conocida como el Ángel de la Soledad, convirtió una vida marcada por la pérdida en refugio para mujeres que estaban solas.",
+  "story": [
+   "Genoveva Torres Morales nació el 3 de enero de 1870 en Almenara, un pequeño pueblo de la provincia española de Castellón. Era la menor de seis hijos de una familia pobre y profundamente cristiana. El dolor llegó pronto. Cuando tenía ocho años, habían muerto sus dos padres, así como cuatro de sus hermanos. Genoveva quedó al cuidado de su hermano mayor, José, que tenía dieciocho años.",
+   "La niña tenía ahora una casa que cuidar. El trabajo superaba sus fuerzas y le impidió terminar incluso la modesta escuela del pueblo. José la trataba con respeto, pero era un hombre callado y exigente. Privada de afecto y de compañía, Genoveva se acostumbró a la soledad. Su fe nunca flaqueó, y encontraba consuelo en la lectura espiritual.",
+   "Luego también su cuerpo fue golpeado. Una enfermedad en la rodilla obligó a amputarle la pierna cuando tenía unos trece años. La operación se realizó de manera rudimentaria, y por el resto de su vida caminó con dos muletas. Tras una larga y dolorosa recuperación volvió a sus quehaceres domésticos, hasta que volvió a enfermar gravemente.",
+   "En 1885 fue recibida en la Casa de la Misericordia de Valencia, dirigida por las Hermanas Carmelitas de la Caridad. Permaneció allí unos nueve años. Allí aprendió a coser, completó su formación y creció en la oración. Llegó a amar la vida comunitaria y deseaba unirse a las hermanas. Su salud se lo impidió, y no fue admitida. Un sacerdote, Carlos Ferrís, fue uno de quienes la ayudaron a profundizar en su vida espiritual.",
+   "Lo que parecía una puerta cerrada condujo a otra. A los veinticuatro años, junto con dos compañeras, comenzó la Sociedad Angélica, para proteger a las mujeres que estaban solas y para velar ante la Eucaristía durante la noche. Guiada por directores espirituales, especialmente jesuitas, entre ellos Martín Sánchez, fue dando forma al proyecto poco a poco. En 1911 se abrió una casa en Valencia para mujeres necesitadas de ayuda. Pronto siguieron otras, en lugares como Zaragoza, Madrid, Barcelona, Bilbao, Santander y Pamplona.",
+   "Zaragoza fue el hogar de la casa madre y del noviciado. Genoveva enfrentó grandes dificultades materiales y morales: formar a las hermanas, fundar nuevas casas y realizar muchos viajes incómodos con muletas y con una salud frágil. Quienes la conocieron la encontraban amable, misericordiosa y de buen humor. En el centro de su vida estaban el Corazón de Jesús y la Eucaristía, y tenía una gran devoción a la Virgen María, especialmente a través del Rosario. La gente llegó a llamarla el Ángel de la Soledad.",
+   "Su congregación, las Hermanas del Sagrado Corazón de Jesús y de los Santos Ángeles, llamadas con frecuencia Angélicas, recibió la aprobación pontificia bajo el Papa Pío XII en 1953. En sus últimos años sus enfermedades empeoraron y quedó completamente sorda. Renunció como Madre General en 1954. Atendida por sus hermanas, murió en Zaragoza el 5 de enero de 1956.",
+   "El Papa Juan Pablo II la beatificó en 1995 y la canonizó en Madrid el 4 de mayo de 2003. En su homilía la llamó instrumento de la ternura de Dios hacia las personas que estaban solas y necesitaban amor, consuelo y cuidado en el cuerpo y en el espíritu. La Iglesia la recuerda el 5 de enero. En Almenara, la casa donde nació se ha convertido en un museo."
+  ],
+  "prayer": "Santa Genoveva, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Almenara",
+   "Valencia",
+   "Zaragoza",
+   "España"
+  ]
+ },
+ "books": [],
+ "caption": "Orphaned young and walking on crutches, she made a home for women who had no one.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Genoveva Torres Morales · Feast day: January 5\nSaint Genoveva Torres Morales, the Spanish foundress called the Angel of Solitude, turned a life marked by loss into shelter for women who were alone.\n\nSaint Genoveva, pray for us. 🕯\n\nKnow someone named Genoveva? Send them their saint.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintgenoveva #valencia",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon5.jpg",
+  "art-icon6.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-icon6.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-05/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "6": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 724
+}
