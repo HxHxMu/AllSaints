@@ -1,0 +1,421 @@
+{
+ "id": "2027-01-06",
+ "date": "2027-01-06",
+ "status": "review",
+ "updated": "2026-12-30T10:23:05+00:00",
+ "saint": {
+  "qid": "Q1733698",
+  "name": "Saint Charles of Sezze",
+  "display_name": "St. Charles of Sezze",
+  "dates": "1613 – 1670",
+  "region": "Lazio, Italy",
+  "feast": "January 6",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q1733698",
+  "name": "Charles of Sezze",
+  "links": 15,
+  "enwiki": "Charles_of_Sezze",
+  "images": [
+   "Antonio%20Sicurezza%20saint%20Charles%20from%20Sezze.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Charles of Sezze",
+  "birth": 1613,
+  "death": 1670,
+  "lon": 12.482777777,
+  "lat": 41.893055555,
+  "selection_reason": "Charles of Sezze is a little-known Franciscan lay brother who worked as a porter and gardener, became a writer whose counsel popes sought, and is said to have had his heart pierced by a ray of light from the Eucharist, which makes a surprising and tender one-minute story with strong Catholic sources for fact-checking (check the heart-wound account against them, as it is not in the candidate summary) and a 17th-century setting that contrasts with recent episodes.",
+  "catholic_veneration": "Canonized by Pope John XXIII on 12 April 1959; venerated in the Latin Church, commemorated in the Roman Martyrology on 6 January, his death day, and honoured by the Franciscan Order."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Charles of Sezze",
+   "display_name": "St. Charles of Sezze",
+   "dates": "1613 – 1670",
+   "region": "Lazio, Italy",
+   "feast": "January 6",
+   "martyr": false
+  },
+  "portrait": "Saint Charles of Sezze stands facing the viewer in the brown hooded habit of a seventeenth-century Franciscan lay brother, with a white cord and sandals, holding a book, with a small radiant wound of light on his chest. Behind him is a simple friary cloister garden with stone arches and the hills of Lazio.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Tradition says light from the raised Host pierced a humble friar's chest.",
+    "visual": "art",
+    "scene": "Inside a seventeenth-century Roman church, a priest in Baroque vestments raises the Host at the altar. A ray of light reaches from it to the chest of Saint Charles, a kneeling Franciscan brother in a brown habit."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Charles of Sezze, a seventeenth-century Franciscan brother born in Italy.",
+    "visual": "map",
+    "lat": 41.5,
+    "lon": 13.06,
+    "place": "Sezze · Italy"
+   },
+   {
+    "role": "story",
+    "text": "A farmer's son and shepherd, he struggled at school. His parents hoped he would become a priest. He chose to serve as a lay brother.",
+    "visual": "art",
+    "scene": "Young Charles in rough seventeenth-century peasant clothes stands among sheep and oxen in the fields below the hill town of Sezze. He gazes toward a small Franciscan friary."
+   },
+   {
+    "role": "story",
+    "text": "He cooked, answered the door, gardened, and begged for alms. Once, he even set a kitchen on fire.",
+    "visual": "art",
+    "scene": "In a stone friary kitchen with an open hearth, Saint Charles in his brown habit hurries with a bucket to put out flames rising from a cooking pot."
+   },
+   {
+    "role": "story",
+    "text": "Though barely schooled, he wrote many spiritual books. Popes sought his counsel.",
+    "visual": "art",
+    "scene": "Saint Charles sits at a plain wooden table in a friar's cell, writing with a quill by candlelight, with a crucifix on the wall and finished volumes beside him."
+   },
+   {
+    "role": "story",
+    "text": "When he died in sixteen seventy, a mark appeared on his chest. A medical commission judged it supernatural.",
+    "visual": "art",
+    "scene": "Saint Charles lies in peaceful repose in his brown habit in a Roman friary, a soft light over his chest. Friars and physicians in seventeenth-century dress stand reverently around him."
+   },
+   {
+    "role": "turn",
+    "text": "His holiness was humble: hidden chores, adoration of the Blessed Sacrament, care for his neighbor. Your quiet work can be holy too.",
+    "visual": "art",
+    "scene": "Saint Charles, as friary porter, hands bread to a poor traveler at a wooden door. Behind him, through an archway, a candlelit altar holds the Blessed Sacrament."
+   },
+   {
+    "role": "close",
+    "text": "Saint Charles of Sezze, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Sezze": "SET-seh"
+  },
+  "caption_hook": "He worked in the friary kitchen and at the door, and popes wanted his advice.",
+  "summary": "Saint Charles of Sezze was a Franciscan lay brother with little schooling who served as cook, porter and gardener, wrote spiritual books, and counseled popes.",
+  "youtube_title": "St. Charles of Sezze: The Friary Cook Popes Consulted",
+  "hashtags": [
+   "#saintcharlesofsezze",
+   "#sezze",
+   "#franciscan",
+   "#catholicsaints",
+   "#catholic",
+   "#saintoftheday",
+   "#eucharist",
+   "#lazio",
+   "#allsaints"
+  ],
+  "share_cta": "Know someone named Charles? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Tradition holds that in October 1648, at the elevation during Mass in Rome, Charles received a wound in his chest from the Host.",
+    "source": 2,
+    "kind": "tradition"
+   },
+   {
+    "claim": "The wound is described as coming through a beam of light from the elevated Host.",
+    "source": 0,
+    "kind": "tradition"
+   },
+   {
+    "claim": "Charles was born in Sezze, Italy, in 1613 and was a Franciscan religious of the seventeenth century.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He was born to farmers and worked as a shepherd and farmer.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was a poor student.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "His parents wanted him to be a priest, but he chose to be a lay brother out of humility.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He served as cook, porter, gardener and alms beggar.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He once set a friary kitchen on fire.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Despite little schooling, he was a prolific spiritual writer.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was a counselor to Popes Alexander VII and Clement IX.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He died in 1670, after which a mark appeared on his chest that a medical commission recognized as supernatural.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He was known for humility and charity toward his neighbor.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He devoted himself to adoration of the Blessed Sacrament.",
+    "source": 2,
+    "kind": "history"
+   }
+  ],
+  "story": [
+   "Saint Charles of Sezze was born Giancarlo Marchionne on October 19, 1613, in Sezze, in the region of Lazio south of Rome. His parents, Ruggero and Antonia, were devout farming people, and he was baptized three days later. His grandmother helped form his faith in childhood. Health troubles interrupted his elementary studies, and he went to work as a shepherd and then in the fields, where he liked to plough with the oxen. He had learned to read and write only poorly.",
+   "At seventeen he made a vow of chastity in honor of the Virgin Mary. A few years later, during a grave illness, he promised to join the Franciscans if he recovered. His parents and relatives hoped he would become a priest. Out of humility, he chose instead to be a lay brother. He received the Franciscan habit at Nazzano on May 18, 1635, and made his profession the following year, after overcoming many difficulties. He longed to serve in the missions in India, but poor health closed that road.",
+   "His life then passed through the friaries of Lazio and Rome, among them Morlupo, Palestrina, Carpineto, San Pietro in Montorio and San Francesco a Ripa. He was cook, porter, gardener, sacristan and beggar of alms. Not every task came easily: he once set a kitchen on fire. As porter, he was once told by his superior to give food at the door only to traveling friars. He obeyed, and the alms coming to the house declined. He persuaded the superior that the two were connected. When help was again given to those who asked, the alms increased. In 1656 he cared for victims of cholera at Carpineto.",
+   "In October 1648, Charles was hearing Mass at the church of San Giuseppe a Capo le Case in Rome. Tradition holds that at the elevation, a wound of love reached his chest from the sacred Host. His devotion to the Blessed Sacrament marked his life, and he joined deep contemplation to tireless, practical charity.",
+   "This brother with so little schooling became a remarkably fruitful writer. At the request of his confessor he wrote the account of his life, The Grandeurs of the Mercies of God, and other spiritual works followed. The Church has recognized in him an extraordinary gift of knowledge and counsel. Lay people, priests, bishops and cardinals sought his help. He advised Popes Alexander VII and Clement IX, and Clement sent him to Montefalco to examine the spirit of a nun who was wrongly thought to be a saint. Tradition also holds that he foretold the election of several popes.",
+   "A story is told of his last visit to Clement IX in December 1669. Charles was ill and had to be carried in a chair. He blessed the dying pope, who asked when they would meet again. Charles answered that it would be on the feast of the Epiphany. Those present took this to mean the pope would recover. Instead, Clement died on December 9. Charles himself died in Rome on January 6, 1670, the Epiphany, and people then understood his words as a meeting in heaven.",
+   "After his death a singular mark appeared on his chest. A medical commission judged it to be of supernatural origin, and it was presented as one of the two miracles for his beatification. Clement XIV declared his virtues heroic in 1772, Leo XIII beatified him in 1882, and Saint John XXIII canonized him on April 12, 1959. Speaking to pilgrims the next day, the pope held up his love of humility, silence and hiddenness. His body rests at San Francesco a Ripa in Rome, and Sezze honors him as a patron."
+  ],
+  "patronages": [
+   "Sezze",
+   "Diocese of Latina-Terracina-Sezze-Priverno"
+  ],
+  "places": [
+   "Sezze",
+   "Rome",
+   "Lazio",
+   "Italy"
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story, porter anecdote: 'limit the food given at the door to traveling friars' could be read as cutting the friars' share. The source's wording is garbled, but its ending (help was resumed to all who asked) indicates food was restricted to traveling friars. Reworded to say so."
+  ],
+  "confidence": 92,
+  "reviewer_note": "The light beam, kitchen fire, porter anecdote and Clement IX farewell rest on Wikipedia (which says 'side', while the Catholic source says 'chest'); 'Saint' John XXIII is correct but not stated in the sources."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 2685,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 1175,
+   "thinking": 929
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2069,
+   "cache_write": 12747,
+   "cache_read": 0,
+   "out": 5724,
+   "thinking": 2477
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3934,
+   "cache_write": 0,
+   "cache_read": 12747,
+   "out": 3228,
+   "thinking": 2959
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1677,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2488,
+   "thinking": 714
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Charles of Sezze",
+   "url": "https://en.wikipedia.org/wiki/Charles_of_Sezze"
+  },
+  {
+   "title": "Dicastery for the Causes of Saints: Charles of Sezze",
+   "url": "https://www.causesanti.va/it/santi-e-beati/carlo-da-sezze.html"
+  },
+  {
+   "title": "Santi e Beati: Charles of Sezze",
+   "url": "https://www.santiebeati.it/dettaglio/36500"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Charles of Sezze",
+   "url": "https://nominis.cef.fr/contenus/saint/379/Saint-Charles-de-Sezze.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Charles of Sezze",
+   "url": "https://www.heiligenlexikon.de/BiographienK/Karl_von_Sezze.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 59.8,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Carlos de Sezze",
+  "display_name": "San Carlos",
+  "region": "Lacio, Italia",
+  "dates": "1613 – 1670",
+  "hook": "Trabajó en la cocina del convento y en la portería, y los papas buscaban su consejo.",
+  "summary": "San Carlos de Sezze fue un hermano lego franciscano con poca instrucción, que sirvió como cocinero, portero y jardinero, escribió libros espirituales y aconsejó a papas.",
+  "story": [
+   "San Carlos de Sezze nació como Giancarlo Marchionne el 19 de octubre de 1613, en Sezze, en la región del Lacio, al sur de Roma. Sus padres, Ruggero y Antonia, eran campesinos devotos, y fue bautizado tres días después. Su abuela contribuyó a formar su fe en la infancia. Problemas de salud interrumpieron sus estudios elementales, y trabajó primero como pastor y luego en los campos, donde le gustaba arar con los bueyes. Había aprendido a leer y escribir solo de manera deficiente.",
+   "A los diecisiete años hizo voto de castidad en honor de la Virgen María. Algunos años después, durante una grave enfermedad, prometió unirse a los franciscanos si se recuperaba. Sus padres y familiares esperaban que llegara a ser sacerdote. Por humildad, eligió en cambio ser hermano lego. Recibió el hábito franciscano en Nazzano el 18 de mayo de 1635, y realizó su profesión al año siguiente, tras superar muchas dificultades. Anhelaba servir en las misiones de la India, pero su mala salud cerró ese camino.",
+   "Su vida transcurrió después por los conventos del Lacio y de Roma, entre ellos Morlupo, Palestrina, Carpineto, San Pietro in Montorio y San Francesco a Ripa. Fue cocinero, portero, jardinero, sacristán y pedidor de limosnas. No todas las tareas le resultaron fáciles: en una ocasión provocó un incendio en la cocina. Como portero, su superior le ordenó dar comida en la puerta solo a los frailes que viajaban. Obedeció, y las limosnas que llegaban al convento disminuyeron. Logró convencer al superior de que ambas cosas estaban relacionadas. Cuando se volvió a ayudar a quienes pedían, las limosnas aumentaron. En 1656 atendió a las víctimas del cólera en Carpineto.",
+   "En octubre de 1648, Carlos asistía a misa en la iglesia de San Giuseppe a Capo le Case, en Roma. Según la tradición, durante la elevación, una herida de amor llegó a su pecho desde la Hostia sagrada. Su devoción al Santísimo Sacramento marcó toda su vida, y unió la profunda contemplación con una caridad incansable y práctica.",
+   "Este hermano de tan escasa instrucción llegó a ser un escritor notablemente fecundo. A petición de su confesor escribió el relato de su vida, Las grandezas de las misericordias de Dios, y siguieron otras obras espirituales. La Iglesia ha reconocido en él un extraordinario don de conocimiento y de consejo. Laicos, sacerdotes, obispos y cardenales buscaban su ayuda. Aconsejó a los papas Alejandro VII y Clemente IX, y Clemente lo envió a Montefalco para examinar el espíritu de una monja que erróneamente se consideraba santa. Según la tradición, también predijo la elección de varios papas.",
+   "Se cuenta su última visita a Clemente IX, en diciembre de 1669. Carlos estaba enfermo y tuvo que ser llevado en una silla. Bendijo al papa moribundo, quien le preguntó cuándo volverían a encontrarse. Carlos respondió que sería en la fiesta de la Epifanía. Los presentes entendieron que el papa se recuperaría. Sin embargo, Clemente murió el 9 de diciembre. El propio Carlos murió en Roma el 6 de enero de 1670, día de la Epifanía, y la gente entendió después sus palabras como un encuentro en el cielo.",
+   "Después de su muerte apareció una marca singular en su pecho. Una comisión médica juzgó que era de origen sobrenatural, y se presentó como uno de los dos milagros para su beatificación. Clemente XIV declaró heroicas sus virtudes en 1772, León XIII lo beatificó en 1882, y san Juan XXIII lo canonizó el 12 de abril de 1959. Al día siguiente, al hablar a los peregrinos, el papa destacó su amor a la humildad, al silencio y a la vida escondida. Su cuerpo descansa en San Francesco a Ripa, en Roma, y Sezze lo honra como patrono."
+  ],
+  "prayer": "San Carlos de Sezze, ruega por nosotros.",
+  "patronages": [
+   "Sezze",
+   "Diócesis de Latina-Terracina-Sezze-Priverno"
+  ],
+  "places": [
+   "Sezze",
+   "Roma",
+   "Lacio",
+   "Italia"
+  ]
+ },
+ "books": [
+  {
+   "title": "St. Charles of Sezze",
+   "author": "Saint 1613-1670 Carlo Da Sezze",
+   "isbn": "9781013981807",
+   "year": 2021
+  },
+  {
+   "title": "Autobiography of St. Charles of Sezze",
+   "author": "St Charles Of Sezze",
+   "isbn": "9780359503520",
+   "year": 2019
+  }
+ ],
+ "caption": "He worked in the friary kitchen and at the door, and popes wanted his advice.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Charles of Sezze · Feast day: January 6\nSaint Charles of Sezze was a Franciscan lay brother with little schooling who served as cook, porter and gardener, wrote spiritual books, and counseled popes.\n\nSaint Charles of Sezze, pray for us. 🕯\n\nSave this to pray with again next January 6.\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintcharlesofsezze #franciscan",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon5.jpg",
+  "art-icon6.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-icon6.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-06/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "6": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 733
+}
