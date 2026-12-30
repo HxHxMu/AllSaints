@@ -1,8 +1,8 @@
 {
  "id": "2026-12-30",
  "date": "2026-12-30",
- "status": "approved",
- "updated": "2026-12-28T14:08:25+00:00",
+ "status": "published",
+ "updated": "2026-12-30T12:33:48+00:00",
  "saint": {
   "qid": "Q515156",
   "name": "Saint Egwin",
@@ -248,7 +248,8 @@
    "Worcester",
    "Roma",
    "Inglaterra"
-  ]
+  ],
+  "slug": "egwin"
  },
  "books": [
   {
@@ -351,5 +352,41 @@
    "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
   }
  },
- "review_message_id": 707
+ "review_message_id": 707,
+ "slug": "egwin",
+ "published": {
+  "media_id": "17914782198602965",
+  "permalink": "https://www.instagram.com/reel/DhkqBSfhTMC/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-30T07:30-05:00",
+ "facebook": {
+  "id": "3014091868947179",
+  "url": "https://www.facebook.com/reel/3014091868947179/",
+  "published_at": "2026-12-30T07:32-05:00"
+ },
+ "threads": {
+  "id": "18137500741704234",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhkqOURxpVh",
+  "published_at": "2026-12-30T07:33-05:00"
+ },
+ "youtube": {
+  "id": "zbtYeKUSb04",
+  "url": "https://youtube.com/shorts/zbtYeKUSb04",
+  "privacy": "public",
+  "published_at": "2026-12-30T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7725074126926268429",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-30T07:33-05:00"
+ }
 }
