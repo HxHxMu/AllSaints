@@ -1,8 +1,8 @@
 {
  "id": "2026-12-31",
  "date": "2026-12-31",
- "status": "approved",
- "updated": "2026-12-24T13:10:27+00:00",
+ "status": "published",
+ "updated": "2026-12-31T12:43:34+00:00",
  "saint": {
   "qid": "Q271668",
   "name": "Saint Melania the Younger",
@@ -270,7 +270,8 @@
    "Roma",
    "Tagaste",
    "Mesina"
-  ]
+  ],
+  "slug": "melania-la-joven"
  },
  "books": [
   {
@@ -288,5 +289,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2026-12-31/art.jpg"
  },
- "review_message_id": 626
+ "review_message_id": 626,
+ "slug": "melania-the-younger",
+ "published": {
+  "media_id": "17967494526011304",
+  "permalink": "https://www.instagram.com/reel/DhnP9KTxTN5/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2026-12-31T07:40-05:00",
+ "facebook": {
+  "id": "1925247635597405",
+  "url": "https://www.facebook.com/reel/1925247635597405/",
+  "published_at": "2026-12-31T07:41-05:00"
+ },
+ "threads": {
+  "id": "18114230252366270",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhnQH2Ft1FD",
+  "published_at": "2026-12-31T07:42-05:00"
+ },
+ "youtube": {
+  "id": "yF39zvs4uZI",
+  "url": "https://youtube.com/shorts/yF39zvs4uZI",
+  "privacy": "public",
+  "published_at": "2026-12-31T07:42-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of December",
+   "Saints of the Middle East"
+  ],
+  "playlists_done": true
+ },
+ "continent": "the Middle East",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7725447634982586382",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-31T07:43-05:00"
+ }
 }
