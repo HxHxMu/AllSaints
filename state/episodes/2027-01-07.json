@@ -1,0 +1,376 @@
+{
+ "id": "2027-01-07",
+ "date": "2027-01-07",
+ "status": "review",
+ "updated": "2026-12-31T10:24:11+00:00",
+ "saint": {
+  "qid": "Q434760",
+  "name": "Saint Canute Lavard",
+  "display_name": "St. Canute Lavard",
+  "dates": "c. 1096 – 1131",
+  "region": "Schleswig and Zealand",
+  "feast": "January 7",
+  "martyr": true
+ },
+ "saint_pick": {
+  "qid": "Q434760",
+  "name": "Canute Lavard",
+  "links": 29,
+  "enwiki": "Canute_Lavard",
+  "images": [
+   "Knut%20Lavard.jpg"
+  ],
+  "religions": [],
+  "commonscat": "Canute of Denmark, Duke of Schleswig",
+  "birth": 1096,
+  "death": 1131,
+  "lon": 11.7936,
+  "lat": 55.4406,
+  "selection_reason": "Canute Lavard offers a vivid, historically attested one-minute drama (a Danish duke lured into a winter wood near Ringsted and killed by his own cousin Magnus during the Christmas season of 1131), and he brings a Nordic, medieval lay ruler to a series whose recent posts have not covered that region.",
+  "catholic_veneration": "Canonized with papal approval by Alexander III (bull of 1169, relics solemnly translated at Ringsted in 1170) and venerated on 7 January; his Roman Martyrology entry for that date should be confirmed during fact-checking."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Canute Lavard",
+   "display_name": "St. Canute Lavard",
+   "dates": "c. 1096 – 1131",
+   "region": "Schleswig and Zealand",
+   "feast": "January 7",
+   "martyr": true
+  },
+  "portrait": "Saint Canute Lavard stands facing the viewer as a twelfth-century Danish duke, in a belted long tunic, a fur-lined cloak and a simple coronet, holding a martyr's palm in one hand and a lance in the other. Behind him are a Romanesque church and a low winter landscape of bare beech woods.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "At Christmastime, a duke's own cousin traps him in a winter forest.",
+    "visual": "art",
+    "scene": "In a bare winter beech forest, Saint Canute, in a fur-lined cloak, stops as his cousin Magnus and armed men in twelfth-century Scandinavian dress step from among the trees around him. No blows and no blood."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Canute Lavard, a twelfth-century duke who guarded Denmark's southern border.",
+    "visual": "map",
+    "lat": 54.52,
+    "lon": 9.56,
+    "place": "Schleswig · Germany"
+   },
+   {
+    "role": "story",
+    "text": "His uncle, King Niels, gave him a dangerous frontier to defend. He built fortifications, encouraged trade, and worked for peace. He judged strictly, but fairly.",
+    "visual": "art",
+    "scene": "Saint Canute sits as judge outside a timber hall in twelfth-century Schleswig, hearing townspeople and merchants. Behind him, workers raise earth and timber defenses beside a narrow inlet with wooden ships."
+   },
+   {
+    "role": "story",
+    "text": "He helped Saint Vicelin bring the Gospel to the Wends, a Slavic people. Germany's ruler, Lothair, recognized him as lord of the western Wends.",
+    "visual": "art",
+    "scene": "Saint Canute stands beside the priest Vicelin, who holds a wooden cross before a gathering of Slavic men, women and children. A small early Romanesque church rises within a timber stronghold by a river."
+   },
+   {
+    "role": "story",
+    "text": "His rising power stirred envy. On January seventh, near Ringsted, his cousin Magnus killed him in Haraldsted forest.",
+    "visual": "art",
+    "scene": "Saint Canute kneels in prayerful stillness in a winter forest, a soft light above him, while Magnus and his men stand in shadow among the bare trees. No weapons striking and no blood."
+   },
+   {
+    "role": "turn",
+    "text": "His holiness looked like daily duty: justice, prudence, and care for the faith. The Church honors him as a martyr.",
+    "visual": "art",
+    "scene": "Saint Canute, holding a martyr's palm, stands before a Romanesque church in Ringsted as townspeople, merchants and monks in black Benedictine habits gather in veneration."
+   },
+   {
+    "role": "close",
+    "text": "Whatever authority you hold, use it justly. Saint Canute, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Canute": "kuh-NOOT",
+   "Lavard": "LAH-vard",
+   "Niels": "NEELS",
+   "Vicelin": "VIT-suh-lin",
+   "Lothair": "loh-TAIR",
+   "Haraldsted": "HAH-rald-sted"
+  },
+  "caption_hook": "He kept the peace on a dangerous border. The danger that took his life came from his own family.",
+  "summary": "Saint Canute Lavard, Duke of Schleswig, governed with justice, supported the mission to the Wends, and was killed by his kin near Ringsted in 1131.",
+  "youtube_title": "St. Canute Lavard: The Just Duke Killed by His Cousin",
+  "hashtags": [
+   "#saintcanutelavard",
+   "#ringsted",
+   "#denmark",
+   "#schleswig",
+   "#catholicsaints",
+   "#saintoftheday",
+   "#martyr",
+   "#medievalhistory",
+   "#allsaints",
+   "#catholic"
+  ],
+  "share_cta": "Know someone named Knud or Canute? Send them this saint.",
+  "claims": [
+   {
+    "claim": "Canute Lavard's own cousin Magnus trapped and killed him in the Haraldsted forest near Ringsted during the Christmas season, on 7 January 1131.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "The royal family had gathered near Ringsted to celebrate Christmas.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "His uncle King Niels made him duke in Schleswig and entrusted him with defending the territory against the Wends.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He built fortifications, promoted trade, worked to pacify the land and was regarded as a strict but just judge.",
+    "source": 3,
+    "kind": "history"
+   },
+   {
+    "claim": "He supported the missionary work of Saint Vicelin, apostle of the Wends, a Slavic people.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "In 1129 Lothair III recognized him as ruler of the western Wends.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "His growing authority stirred envy and alarm.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He governed with justice and prudence, favoured the Catholic faith and is honoured as a martyr.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Alexander III canonized him in 1169.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Many healings of the blind, mute and lame were reported at his tomb.",
+    "source": 3,
+    "kind": "tradition"
+   }
+  ],
+  "patronages": [
+   "Zealand"
+  ],
+  "places": [
+   "Ringsted",
+   "Schleswig",
+   "Roskilde",
+   "Denmark"
+  ],
+  "story": [
+   "Canute Lavard, called Knud in Danish, was born around 1096 in Roskilde. He was a son of King Eric the Good of Denmark and a nephew of the king Saint Canute IV. His parents died while he was still young, on a pilgrimage to the Holy Land. In 1104, still a minor, he was passed over in the election of a new king. He was raised at the court of Saxony, among the knightly customs of medieval Germany. His surname, Lavard, means lord and is related to the English word. It comes to us through the Knytlinga saga.",
+   "In 1115 his uncle, King Niels, placed him over southern Jutland, with his seat at Schleswig. In accepting it, Canute gave up his claim to the crown in favor of his uncle. It was a hard post. This was border country, exposed to attacks from the Slavic peoples to the south, and piracy sorely tested his hopes for peace. He built a stronghold, raised fortifications and encouraged trade. He was known as a strict but fair judge. The Church remembers that he ruled with justice and prudence.",
+   "Canute also cared for the faith. He supported Saint Vicelin, the apostle of the Wends, and the monastery Vicelin led at Neumünster. At Liubice, the old Lübeck, where Canute had a residence, he had a church built. This support for the mission among the Wends later weighed strongly in favor of his canonization.",
+   "In 1129 Lothair III recognized him as ruler of the western Wends. Canute now stood high, a vassal of both the Danish crown and the German realm. At a diet in Schleswig he appeared before his uncle as an equal ruler and did not pay him the customary homage. King Niels and his son Magnus grew alarmed. Powerful Danes apparently questioned where Canute's loyalty lay, and Magnus saw in him a rival for the throne.",
+   "At Christmastime the family gathered near Ringsted. On January 7, 1131, Canute was trapped in the Haraldsted forest and killed. His cousin Magnus is named as his killer. Some accounts also name another cousin, Henry, and some hold King Niels responsible. The Roman Martyrology speaks of enemies who envied his authority.",
+   "His death brought years of civil war, which continued on and off until 1157. Both Magnus and Niels died violently in the struggles that followed. Canute's wife, Ingeborg of Kiev, gave him daughters and a son, Valdemar, born in the year of his father's death. Valdemar at last prevailed and became one of Denmark's great kings.",
+   "Canute was buried at Ringsted. Tradition holds that many were healed at his tomb, among them people who were blind, mute or lame. His family had reasons of its own to seek his canonization, since a saintly ancestor strengthened their claim to rule. Pope Alexander III canonized him in 1169, at the request of King Valdemar and Archbishop Eskil of Lund. The following year, on June 25, his relics were solemnly translated at Ringsted, and Denmark has kept that day in his memory.",
+   "Ringsted became a place of pilgrimage. Merchant guilds took Canute as their namesake, first in Schleswig and later in other towns. Over the centuries his memory faded beside that of his uncle, the other Saint Canute. Yet the ruins of a chapel built where he died were rediscovered in 1883, and in 1902 a tall crucifix was raised near the place. The Church honors him on January 7."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story beat 2: 'Then' implied that Lothair's recognition in 1129 followed the help given to Saint Vicelin, an order the sources do not establish. Removed 'Then' (spoken count is now 129 words).",
+   "Website story, paragraph 4: 'Many Danish nobles questioned' overstated the source, which speaks of powerful princes and magnates who apparently questioned his loyalty. Softened."
+  ],
+  "confidence": 91,
+  "reviewer_note": "Santi e Beati says King Niels had him killed by cousins Magnus and Henry; the Reel names only Magnus (the website story gives the fuller account). Nominis's death year of 1137 conflicts with the other sources, so 1131 is kept."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 2405,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 607,
+   "thinking": 398
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2030,
+   "cache_write": 8198,
+   "cache_read": 0,
+   "out": 6406,
+   "thinking": 3399
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3836,
+   "cache_write": 0,
+   "cache_read": 8198,
+   "out": 5370,
+   "thinking": 3180
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1650,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 4842,
+   "thinking": 3003
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Canute Lavard",
+   "url": "https://en.wikipedia.org/wiki/Canute_Lavard"
+  },
+  {
+   "title": "Santi e Beati: Canute Lavard",
+   "url": "https://www.santiebeati.it/dettaglio/92444"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Canute Lavard",
+   "url": "https://nominis.cef.fr/contenus/saint/384/Saint-Knud-Lavard.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Canute Lavard",
+   "url": "https://www.heiligenlexikon.de/BiographienK/Knud_Lavard.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 60.6,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Canuto Lavard",
+  "display_name": "San Canuto",
+  "region": "Schleswig y Selandia",
+  "dates": "c. 1096 – 1131",
+  "hook": "Mantuvo la paz en una frontera peligrosa. El peligro que le costó la vida vino de su propia familia.",
+  "summary": "San Canuto Lavard, duque de Schleswig, gobernó con justicia, apoyó la misión entre los vendos y fue asesinado por sus parientes cerca de Ringsted en 1131.",
+  "story": [
+   "Canuto Lavard, llamado Knud en danés, nació hacia 1096 en Roskilde. Era hijo del rey Erik el Bueno de Dinamarca y sobrino del rey San Canuto IV. Sus padres murieron cuando él aún era joven, en una peregrinación a Tierra Santa. En 1104, todavía menor de edad, fue dejado de lado en la elección de un nuevo rey. Se crió en la corte de Sajonia, entre las costumbres caballerescas de la Alemania medieval. Su apellido, Lavard, significa señor y está emparentado con la palabra inglesa. Nos llega a través de la saga Knytlinga.",
+   "En 1115 su tío, el rey Niels, lo colocó al frente del sur de Jutlandia, con sede en Schleswig. Al aceptar el cargo, Canuto renunció a su pretensión a la corona en favor de su tío. Fue un puesto difícil. Era tierra fronteriza, expuesta a los ataques de los pueblos eslavos del sur, y la piratería puso a prueba sus esperanzas de paz. Construyó una fortaleza, levantó fortificaciones y fomentó el comercio. Era conocido como un juez severo pero justo. La Iglesia recuerda que gobernó con justicia y prudencia.",
+   "Canuto también se preocupó por la fe. Apoyó a San Vicelino, apóstol de los vendos, y al monasterio que Vicelino dirigía en Neumünster. En Liubice, la antigua Lübeck, donde Canuto tenía una residencia, mandó construir una iglesia. Este apoyo a la misión entre los vendos pesó después con fuerza a favor de su canonización.",
+   "En 1129 Lotario III lo reconoció como gobernante de los vendos occidentales. Canuto se encontraba ahora en una posición elevada, vasallo tanto de la corona danesa como del reino alemán. En una dieta celebrada en Schleswig compareció ante su tío como un gobernante de igual rango y no le rindió el homenaje acostumbrado. El rey Niels y su hijo Magnus se alarmaron. Algunos daneses poderosos se preguntaban, al parecer, dónde estaba la lealtad de Canuto, y Magnus vio en él a un rival por el trono.",
+   "En Navidad la familia se reunió cerca de Ringsted. El 7 de enero de 1131, Canuto fue acorralado en el bosque de Haraldsted y asesinado. Se señala como su asesino a su primo Magnus. Algunos relatos nombran también a otro primo, Enrique, y algunos responsabilizan al rey Niels. El Martirologio Romano habla de enemigos que envidiaban su autoridad.",
+   "Su muerte dio paso a años de guerra civil, que continuó de forma intermitente hasta 1157. Tanto Magnus como Niels murieron violentamente en las luchas que siguieron. La esposa de Canuto, Ingeborg de Kiev, le dio hijas y un hijo, Valdemar, nacido en el año de la muerte de su padre. Valdemar logró imponerse al final y llegó a ser uno de los grandes reyes de Dinamarca.",
+   "Canuto fue sepultado en Ringsted. Según la tradición, muchos fueron sanados junto a su tumba, entre ellos personas ciegas, mudas o cojas. Su familia tenía razones propias para buscar su canonización, pues un antepasado santo reforzaba sus derechos a gobernar. El papa Alejandro III lo canonizó en 1169, a petición del rey Valdemar y del arzobispo Eskil de Lund. Al año siguiente, el 25 de junio, sus reliquias fueron trasladadas solemnemente en Ringsted, y Dinamarca ha conservado ese día en su memoria.",
+   "Ringsted se convirtió en lugar de peregrinación. Los gremios de mercaderes lo tomaron como patrono, primero en Schleswig y después en otras ciudades. Con los siglos su memoria se fue apagando frente a la de su tío, el otro San Canuto. Sin embargo, en 1883 se redescubrieron las ruinas de una capilla construida en el lugar donde murió, y en 1902 se levantó cerca de allí una alta cruz. La Iglesia lo venera el 7 de enero."
+  ],
+  "prayer": "Cualquiera que sea la autoridad que ustedes tengan, ejérzanla con justicia. San Canuto, rueguen por nosotros.",
+  "patronages": [
+   "Selandia"
+  ],
+  "places": [
+   "Ringsted",
+   "Schleswig",
+   "Roskilde",
+   "Dinamarca"
+  ]
+ },
+ "books": [],
+ "caption": "He kept the peace on a dangerous border. The danger that took his life came from his own family.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Canute Lavard · Feast day: January 7\nSaint Canute Lavard, Duke of Schleswig, governed with justice, supported the mission to the Wends, and was killed by his kin near Ringsted in 1131.\n\nWhatever authority you hold, use it justly. Saint Canute, pray for us. 🕯\n\nHad you ever heard of St. Canute Lavard before today?\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintcanutelavard #ringsted",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-icon5.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-07/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 743
+}
