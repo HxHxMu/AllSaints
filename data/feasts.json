@@ -827,7 +827,7 @@
 "name": "Valentin von Rätien",
 "name_es": "Valentín de Passau",
 "desc": "monk and abbot venerated in the Catholic Church",
-"desc_es": "Obispo católico",
+"desc_es": "obispo católico",
 "enwiki": "Valentine of Passau",
 "eswiki": "Valentín de Passau",
 "ref": {
@@ -1257,7 +1257,7 @@
 "name": "Tatiana of Rome",
 "name_es": "Tatiana de Roma",
 "desc": "",
-"desc_es": "",
+"desc_es": "martir y santa",
 "enwiki": "Tatiana of Rome",
 "eswiki": "Tatiana de Roma",
 "ref": {
@@ -1408,7 +1408,7 @@
 "qid": "Q44344",
 "name": "Hilary of Poitiers",
 "name_es": "Hilario de Poitiers",
-"desc": "Bishop of Poitiers (c. 310 – c. 367)",
+"desc": "Bishop of Poitiers",
 "desc_es": "Padre y Doctor de la Iglesia francés, obispo de Poitiers",
 "enwiki": "Hilary of Poitiers",
 "eswiki": "Hilario de Poitiers",
@@ -1914,7 +1914,7 @@
 "desc": "Egyptian Christian monk, hermit, and saint (died 356)",
 "desc_es": "monje cristiano fundador del movimiento eremítico",
 "enwiki": "Anthony the Great",
-"eswiki": "Antonio Abad",
+"eswiki": "Antonio Abad (santo)",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/22300"
@@ -2196,7 +2196,7 @@
 "url": "https://www.santiebeati.it/dettaglio/25800"
 },
 "birth": 255,
-"death": 287
+"death": 288
 },
 {
 "qid": "Q15695689",
@@ -2248,7 +2248,7 @@
 "name": "Richard Rolle",
 "name_es": "Richard Rolle",
 "desc": "English hermit and religious writer",
-"desc_es": "",
+"desc_es": "escritor inglés",
 "enwiki": "Richard Rolle",
 "eswiki": "Richard Rolle",
 "ref": {
@@ -2318,7 +2318,7 @@
 "url": "https://www.santiebeati.it/dettaglio/22350"
 },
 "birth": 291,
-"death": 304
+"death": 305
 },
 {
 "qid": "Q655381",
@@ -2401,7 +2401,7 @@
 "qid": "Q318974",
 "name": "Vincent of Saragossa",
 "name_es": "Vicente de Huesca",
-"desc": "3th-century Hispano-Roman deacon and martyr, Catholic saint, martyred at Valencia during Diocletian’s persecution",
+"desc": "3rd-century Hispano-Roman deacon and martyr, Catholic saint, martyred at Valencia during Diocletian’s persecution",
 "desc_es": "diácono y mártir español",
 "enwiki": "Vincent of Saragossa",
 "eswiki": "Vicente de Huesca",
@@ -5067,7 +5067,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/41100"
 },
-"birth": 995,
+"birth": 1000,
 "death": 1045
 },
 {
@@ -5104,21 +5104,6 @@
 }
 ],
 "02-17": [
-{
-"qid": "Q44170",
-"name": "Ignatius of Antioch",
-"name_es": "Ignacio de Antioquía",
-"desc": "late 1st/early 2nd century Christian author and Patriarch of Antioch",
-"desc_es": "padre apostólico, s. II",
-"enwiki": "Ignatius of Antioch",
-"eswiki": "Ignacio de Antioquía",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/24900"
-},
-"birth": 35,
-"death": 108
-},
 {
 "qid": "Q834510",
 "name": "Bonosus of Trier",
@@ -5582,7 +5567,7 @@
 "name": "Robert Southwell",
 "name_es": "Roberto Southwell",
 "desc": "English Jesuit and poet",
-"desc_es": "",
+"desc_es": "escritor inglés",
 "enwiki": "Robert Southwell (priest)",
 "eswiki": "Roberto Southwell",
 "ref": {
@@ -5886,21 +5871,6 @@
 },
 "birth": 250,
 "death": 326
-},
-{
-"qid": "Q1283669",
-"name": "Porphyry of Gaza",
-"name_es": "Porfirio de Gaza",
-"desc": "bishop of Gaza and Byzantine saint",
-"desc_es": "",
-"enwiki": "Saint Porphyrius",
-"eswiki": "Porfirio de Gaza",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/42900"
-},
-"birth": 347,
-"death": 420
 },
 {
 "qid": "Q591827",
@@ -6293,7 +6263,7 @@
 "qid": "Q61620",
 "name": "Cunigunde of Luxembourg",
 "name_es": "Cunegunda de Luxemburgo",
-"desc": "Luxembourgian noble and saint",
+"desc": "Luxembourgian-German noble, Empress of the Holy Roman Empire and saint",
 "desc_es": "emperatriz y santa",
 "enwiki": "Cunigunde of Luxembourg",
 "eswiki": "Cunegunda de Luxemburgo",
@@ -6309,7 +6279,7 @@
 "name": "Teresa Eustoquio Verzeri",
 "name_es": "Teresa Eustoquio Verzeri",
 "desc": "Italian nun",
-"desc_es": "",
+"desc_es": "escritora italiana",
 "enwiki": "Ignazia Verzeri",
 "eswiki": "Teresa Eustoquio Verzeri",
 "ref": {
@@ -7266,7 +7236,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/92503"
 },
-"birth": 750,
+"birth": 758,
 "death": 828
 },
 {
@@ -8594,6 +8564,21 @@
 ],
 "03-30": [
 {
+"qid": "Q724476",
+"name": "Epaphroditus",
+"name_es": "Epaphroditus",
+"desc": "Biblical figure & saint, venerated by the Catholic Church",
+"desc_es": "Expansión del cristianismo en Asia Menor, siglo I",
+"enwiki": "Epaphroditus",
+"eswiki": "Epafrodito (Nuevo Testamento)",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/46460"
+},
+"birth": 100,
+"death": 69
+},
+{
 "qid": "Q263355",
 "name": "Secundus of Asti",
 "name_es": "Segundo de Asti",
@@ -8946,7 +8931,7 @@
 },
 {
 "qid": "Q315640",
-"name": "Francisco",
+"name": "Francis of Paola",
 "name_es": "Francisco de Paula",
 "desc": "Italian mendicant friar, founder of the Order of Minims",
 "desc_es": "Santo de la iglesia católica, eremita y fundador de la Orden de los Mínimos",
@@ -9687,7 +9672,7 @@
 "name": "Philip of Gortyna",
 "name_es": "Felipe de Gortina",
 "desc": "Bishop of Gortyna",
-"desc_es": "",
+"desc_es": "obispo de Gortina en la isla de Creta",
 "enwiki": "Philip of Gortyna",
 "eswiki": "Felipe de Gortina",
 "ref": {
@@ -10793,7 +10778,7 @@
 "name": "Gregory of Elvira",
 "name_es": "Gregorio de Elvira",
 "desc": "bishop of Elvira",
-"desc_es": "",
+"desc_es": "obispo, teólogo y exegeta, santo y Padre de la Iglesia hispanorromano",
 "enwiki": "Gregory of Elvira",
 "eswiki": "Gregorio de Elvira",
 "ref": {
@@ -11074,7 +11059,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/50850"
 },
-"birth": null,
+"birth": 250,
 "death": 304
 },
 {
@@ -11095,11 +11080,11 @@
 {
 "qid": "Q2948411",
 "name": "Phoebadius of Agen",
-"name_es": "Phébade d'Agen",
+"name_es": "Febadio de Agen",
 "desc": "4th-century Catholic bishop",
-"desc_es": "",
+"desc_es": "obispo católico francés del siglo IV",
 "enwiki": "Phoebadius of Agen",
-"eswiki": null,
+"eswiki": "Febadio de Agen",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/50720"
@@ -13426,9 +13411,9 @@
 "name": "Servatius",
 "name_es": "Servacio de Tongres",
 "desc": "Armenian saint and bishop of Maastricht (Netherlands)",
-"desc_es": "",
+"desc_es": "obispo armenio del siglo IV, venerado como santo por la Iglesia católica, la Iglesia ortodoxa y la Comunión anglicana",
 "enwiki": "Servatius of Tongeren",
-"eswiki": null,
+"eswiki": "Servacio de Tongres",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/92781"
@@ -14083,7 +14068,7 @@
 "name": "Ivo of Kermartin",
 "name_es": "Ivo de Kermartin",
 "desc": "Breton priest and saint",
-"desc_es": "",
+"desc_es": "abogado francés",
 "enwiki": "Ivo of Kermartin",
 "eswiki": "Ivo de Kermartin",
 "ref": {
@@ -14353,26 +14338,11 @@
 "death": 510
 },
 {
-"qid": "Q1010767",
-"name": "Gisela, Abbess of Chelles",
-"name_es": "Gisela, hija de Pipino el Breve",
-"desc": "Roman Catholic nun and abbess",
-"desc_es": "monja y abadesa católica, hija de Pipino el Breve",
-"enwiki": "Gisela, Abbess of Chelles",
-"eswiki": "Gisela, hija de Pipino el Breve",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/92375"
-},
-"birth": 757,
-"death": 810
-},
-{
 "qid": "Q1779020",
 "name": "Godric of Finchale",
 "name_es": "Godric de Finchale",
 "desc": "English merchant and saint",
-"desc_es": "",
+"desc_es": "compositor británico",
 "enwiki": "Godric of Finchale",
 "eswiki": "Godric de Finchale",
 "ref": {
@@ -14417,7 +14387,7 @@
 "name": "Charles-Joseph-Eugene de Mazenod",
 "name_es": "Eugenio de Mazenod",
 "desc": "French Roman Catholic bishop and saint",
-"desc_es": "",
+"desc_es": "político francés",
 "enwiki": "Eugène de Mazenod",
 "eswiki": "Eugenio de Mazenod",
 "ref": {
@@ -14523,15 +14493,15 @@
 "qid": "Q193507",
 "name": "Christopher",
 "name_es": "Cristóbal de Licia",
-"desc": "saint in the Catholic and Orthodox church",
-"desc_es": "santo mártir",
+"desc": "Legendary figure venerated by several Christian denominations as a martyr and saint",
+"desc_es": "Figura legendaria venerada por varias confesiones cristianas como mártir y santo",
 "enwiki": "Saint Christopher",
 "eswiki": "Cristóbal de Licia",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/64200"
 },
-"birth": 300,
+"birth": null,
 "death": 251
 },
 {
@@ -15120,7 +15090,7 @@
 "qid": "Q550505",
 "name": "Germain of Paris",
 "name_es": "Germán de París",
-"desc": "Bishop of Paris",
+"desc": "bishop of Paris",
 "desc_es": "",
 "enwiki": "Germain of Paris",
 "eswiki": "Germán de París",
@@ -15678,7 +15648,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/92503"
 },
-"birth": 750,
+"birth": 758,
 "death": 828
 },
 {
@@ -17139,7 +17109,7 @@
 "name": "John Francis Regis",
 "name_es": "Juan Francisco Régis",
 "desc": "French Jesuit priest",
-"desc_es": "Sacerdote jesuita francés",
+"desc_es": "sacerdote jesuita francés",
 "enwiki": "John Francis Regis",
 "eswiki": "Juan Francisco Régis",
 "ref": {
@@ -17653,6 +17623,21 @@
 },
 "birth": 540,
 "death": 617
+},
+{
+"qid": "Q6534653",
+"name": "Leutfridus",
+"name_es": "Leufredo",
+"desc": "French monk",
+"desc_es": "monje francés del siglo VIII canonizado por la Iglesia católica",
+"enwiki": "Leutfridus of Évreux",
+"eswiki": "Leufredo",
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/1362/Saint-Leufroy.html"
+},
+"birth": 650,
+"death": 738
 },
 {
 "qid": "Q176391",
@@ -18592,7 +18577,7 @@
 "name": "Otto of Bamberg",
 "name_es": "Otón de Bamberg",
 "desc": "12th‑century German bishop and missionary, Catholic saint, mediator during the Investiture Controversy and known as the ‘Apostle of Pomerania‘",
-"desc_es": "",
+"desc_es": "escritor alemán",
 "enwiki": "Otto of Bamberg",
 "eswiki": "Otón de Bamberg",
 "ref": {
@@ -18988,6 +18973,21 @@
 },
 "birth": null,
 "death": 100
+},
+{
+"qid": "Q2026581",
+"name": "Sisoes the Great",
+"name_es": "Sísoes Magno",
+"desc": "early Christian saint",
+"desc_es": "",
+"enwiki": "Sisoes the Great",
+"eswiki": "San Sísoes Magno",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92754"
+},
+"birth": 350,
+"death": 429
 },
 {
 "qid": "Q715209",
@@ -20192,7 +20192,7 @@
 "qid": "Q61620",
 "name": "Cunigunde of Luxembourg",
 "name_es": "Cunegunda de Luxemburgo",
-"desc": "Luxembourgian noble and saint",
+"desc": "Luxembourgian-German noble, Empress of the Holy Roman Empire and saint",
 "desc_es": "emperatriz y santa",
 "enwiki": "Cunigunde of Luxembourg",
 "eswiki": "Cunegunda de Luxemburgo",
@@ -20499,7 +20499,7 @@
 "name": "Bartholomew of Braga",
 "name_es": "Bartolomé de los Mártires",
 "desc": "Portuguese Dominican theologian",
-"desc_es": "",
+"desc_es": "escritor portugués",
 "enwiki": "Bartholomew of Braga",
 "eswiki": "Bartolomé de los Mártires",
 "ref": {
@@ -21219,15 +21219,15 @@
 "qid": "Q193507",
 "name": "Christopher",
 "name_es": "Cristóbal de Licia",
-"desc": "saint in the Catholic and Orthodox church",
-"desc_es": "santo mártir",
+"desc": "Legendary figure venerated by several Christian denominations as a martyr and saint",
+"desc_es": "Figura legendaria venerada por varias confesiones cristianas como mártir y santo",
 "enwiki": "Saint Christopher",
 "eswiki": "Cristóbal de Licia",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/64200"
 },
-"birth": 300,
+"birth": null,
 "death": 251
 },
 {
@@ -21311,15 +21311,15 @@
 "qid": "Q193507",
 "name": "Christopher",
 "name_es": "Cristóbal de Licia",
-"desc": "saint in the Catholic and Orthodox church",
-"desc_es": "santo mártir",
+"desc": "Legendary figure venerated by several Christian denominations as a martyr and saint",
+"desc_es": "Figura legendaria venerada por varias confesiones cristianas como mártir y santo",
 "enwiki": "Saint Christopher",
 "eswiki": "Cristóbal de Licia",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/64200"
 },
-"birth": 300,
+"birth": null,
 "death": 251
 },
 {
@@ -21556,7 +21556,7 @@
 "name": "Titus Brandsma",
 "name_es": "Titus Brandsma",
 "desc": "Dutch Carmelite friar, Catholic priest, professor of philosophy and saint",
-"desc_es": "",
+"desc_es": "profesor universitario neerlandés",
 "enwiki": "Titus Brandsma",
 "eswiki": "Titus Brandsma",
 "ref": {
@@ -22108,7 +22108,7 @@
 "name": "Eusebius of Vercelli",
 "name_es": "Eusebio de Vercelli",
 "desc": "Catholic bishop and saint",
-"desc_es": "obispo católico",
+"desc_es": "obispo católico italiano, venerado como santo por la Iglesia católica",
 "enwiki": "Eusebius of Vercelli",
 "eswiki": "Eusebio de Vercelli",
 "ref": {
@@ -22523,7 +22523,7 @@
 "name": "Donat de Besançon",
 "name_es": "Donato de Besançon",
 "desc": "26th archbishop of Besançon and saint",
-"desc_es": "",
+"desc_es": "escritor francés",
 "enwiki": "Donatus of Besançon",
 "eswiki": "Donato de Besançon",
 "ref": {
@@ -23135,7 +23135,7 @@
 "name": "John Berchmans",
 "name_es": "Juan Berchmans",
 "desc": "Catholic Jesuit saint",
-"desc_es": "",
+"desc_es": "santo jesuita",
 "enwiki": "John Berchmans",
 "eswiki": "Juan Berchmans",
 "ref": {
@@ -23349,7 +23349,7 @@
 "name": "Stanislaus Kostka",
 "name_es": "Estanislao Kostka",
 "desc": "Polish Jesuit, saint, secondary patron of Poland",
-"desc_es": "religioso jesuita polaco. Santo de la Iglesia Católica",
+"desc_es": "religioso jesuita polaco y santo de la Iglesia Católica",
 "enwiki": "Stanislaus Kostka",
 "eswiki": "Estanislao Kostka",
 "ref": {
@@ -24372,21 +24372,6 @@
 ],
 "08-26": [
 {
-"qid": "Q219395",
-"name": "Melchizedek",
-"name_es": "Melquisedec",
-"desc": "biblical person; King of Salem and priest of the Most High (Gen. 14)",
-"desc_es": "personaje de la Biblia",
-"enwiki": "Melchizedek",
-"eswiki": "Melquisedec",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/92445"
-},
-"birth": -1800,
-"death": -1700
-},
-{
 "qid": "Q752046",
 "name": "Orontius of Lecce",
 "name_es": "Orontius of Lecce",
@@ -25014,7 +24999,7 @@
 "name": "Margaret Ward",
 "name_es": "Margaret Ward",
 "desc": "English Catholic martyr",
-"desc_es": "",
+"desc_es": "política inglesa",
 "enwiki": "Margaret Ward",
 "eswiki": "Margarita Ward",
 "ref": {
@@ -25572,7 +25557,7 @@
 "url": "https://www.santiebeati.it/dettaglio/91888"
 },
 "birth": 788,
-"death": 825
+"death": 820
 },
 {
 "qid": "Q254402",
@@ -25912,6 +25897,21 @@
 }
 ],
 "09-08": [
+{
+"qid": "Q365927",
+"name": "Peter of Alexandria",
+"name_es": "Pedro de Alejandría",
+"desc": "Coptic pope of Alexandria",
+"desc_es": "",
+"enwiki": "Peter I of Alexandria",
+"eswiki": "Pedro de Alejandría",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92837"
+},
+"birth": 300,
+"death": 311
+},
 {
 "qid": "Q172480",
 "name": "Isaac of Armenia",
@@ -26563,7 +26563,7 @@
 "name": "Eusebius of Vercelli",
 "name_es": "Eusebio de Vercelli",
 "desc": "Catholic bishop and saint",
-"desc_es": "obispo católico",
+"desc_es": "obispo católico italiano, venerado como santo por la Iglesia católica",
 "enwiki": "Eusebius of Vercelli",
 "eswiki": "Eusebio de Vercelli",
 "ref": {
@@ -28139,7 +28139,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/90886"
 },
-"birth": 1594,
+"birth": 1600,
 "death": 1637
 }
 ],
@@ -28164,7 +28164,7 @@
 "name": "Richard Rolle",
 "name_es": "Richard Rolle",
 "desc": "English hermit and religious writer",
-"desc_es": "",
+"desc_es": "escritor inglés",
 "enwiki": "Richard Rolle",
 "eswiki": "Richard Rolle",
 "ref": {
@@ -28241,7 +28241,7 @@
 "name": "Sophia of Rome",
 "name_es": "Sofía de Roma",
 "desc": "Roman martyr",
-"desc_es": "mártir",
+"desc_es": "mártir cristiana de la Antigua Roma",
 "enwiki": "Sophia of Rome",
 "eswiki": "Sofía de Roma",
 "ref": {
@@ -28346,7 +28346,7 @@
 "name": "Otto of Bamberg",
 "name_es": "Otón de Bamberg",
 "desc": "12th‑century German bishop and missionary, Catholic saint, mediator during the Investiture Controversy and known as the ‘Apostle of Pomerania‘",
-"desc_es": "",
+"desc_es": "escritor alemán",
 "enwiki": "Otto of Bamberg",
 "eswiki": "Otón de Bamberg",
 "ref": {
@@ -29998,7 +29998,7 @@
 "name": "Gall",
 "name_es": "Galo",
 "desc": "Irish disciple and saint",
-"desc_es": "",
+"desc_es": "compositor irlandés",
 "enwiki": "Saint Gall",
 "eswiki": "Galo de Arbona",
 "ref": {
@@ -30043,7 +30043,7 @@
 "name": "Lul",
 "name_es": "Lulo de Hersfeld",
 "desc": "Archbishop of Mainz",
-"desc_es": "",
+"desc_es": "escritor alemán",
 "enwiki": "Lullus",
 "eswiki": "Lulo de Hersfeld",
 "ref": {
@@ -30144,6 +30144,21 @@
 },
 "birth": -100,
 "death": 30
+},
+{
+"qid": "Q44170",
+"name": "Ignatius of Antioch",
+"name_es": "Ignacio de Antioquía",
+"desc": "late 1st/early 2nd century Christian author and Patriarch of Antioch",
+"desc_es": "padre apostólico, s. II",
+"enwiki": "Ignatius of Antioch",
+"eswiki": "Ignacio de Antioquía",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/24900"
+},
+"birth": 35,
+"death": 108
 },
 {
 "qid": "Q3663553",
@@ -30805,7 +30820,7 @@
 "name": "Cordula",
 "name_es": "Córdula de Colonia",
 "desc": "",
-"desc_es": "Mártir cristiana",
+"desc_es": "mártir cristiana",
 "enwiki": "Cordula of Cologne",
 "eswiki": "Córdula de Colonia",
 "ref": {
@@ -30813,7 +30828,7 @@
 "url": "https://www.santiebeati.it/dettaglio/91314"
 },
 "birth": 400,
-"death": 383
+"death": 451
 },
 {
 "qid": "Q389586",
@@ -30850,7 +30865,7 @@
 "name": "Donatus of Fiesole",
 "name_es": "Donato de Fiesole",
 "desc": "Irish teacher, poet, Bishop of Fiesole and saint",
-"desc_es": "",
+"desc_es": "escritor irlandés",
 "enwiki": "Donatus of Fiesole",
 "eswiki": null,
 "ref": {
@@ -31214,11 +31229,11 @@
 {
 "qid": "Q539422",
 "name": "Angilram of Metz",
-"name_es": "Angilramno de Sens",
+"name_es": "Angilram",
 "desc": "German Catholic bishop",
-"desc_es": "",
+"desc_es": "obispo católico alemán",
 "enwiki": "Angilram (bishop of Metz)",
-"eswiki": null,
+"eswiki": "Angilram",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/96997"
@@ -31321,7 +31336,7 @@
 "name": "Robert Southwell",
 "name_es": "Roberto Southwell",
 "desc": "English Jesuit and poet",
-"desc_es": "",
+"desc_es": "escritor inglés",
 "enwiki": "Robert Southwell (priest)",
 "eswiki": "Roberto Southwell",
 "ref": {
@@ -31388,7 +31403,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/93309"
 },
-"birth": 1649,
+"birth": 1630,
 "death": 1679
 },
 {
@@ -31653,21 +31668,6 @@
 "death": 62
 },
 {
-"qid": "Q12871",
-"name": "Simon the Zealot",
-"name_es": "Simón el Zelote",
-"desc": "apostle of Jesus",
-"desc_es": "discípulo de Jesús",
-"enwiki": "Simon the Zealot",
-"eswiki": "Simón (apóstol)",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/21850"
-},
-"birth": 10,
-"death": 107
-},
-{
 "qid": "Q603655",
 "name": "Fidelis of Como",
 "name_es": "Fidel de Como",
@@ -31711,6 +31711,21 @@
 },
 "birth": 550,
 "death": null
+},
+{
+"qid": "Q12871",
+"name": "Simon the Zealot",
+"name_es": "Simón el Zelote",
+"desc": "apostle of Jesus",
+"desc_es": "discípulo de Jesús",
+"enwiki": "Simon the Zealot",
+"eswiki": "Simón (apóstol)",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/21850"
+},
+"birth": 10,
+"death": null
 }
 ],
 "10-29": [
@@ -31749,7 +31764,7 @@
 "name": "Eusebius of Vercelli",
 "name_es": "Eusebio de Vercelli",
 "desc": "Catholic bishop and saint",
-"desc_es": "obispo católico",
+"desc_es": "obispo católico italiano, venerado como santo por la Iglesia católica",
 "enwiki": "Eusebius of Vercelli",
 "eswiki": "Eusebio de Vercelli",
 "ref": {
@@ -32055,7 +32070,7 @@
 "name": "Marcellus of Paris",
 "name_es": "Marcelo de París",
 "desc": "bishop of Paris",
-"desc_es": "",
+"desc_es": "obispo de París y santo cristiano francés",
 "enwiki": "Marcellus of Paris",
 "eswiki": "Marcelo de París",
 "ref": {
@@ -32115,7 +32130,7 @@
 "name": "Nuno Álvares Pereira",
 "name_es": "Nuno Álvares Pereira",
 "desc": "14th to 15th-century Portuguese military commander and Carmelite friar, Catholic saint, Constable of Portugal",
-"desc_es": "",
+"desc_es": "político portugués",
 "enwiki": "Nuno Álvares Pereira",
 "eswiki": "Nuno Álvares Pereira",
 "ref": {
@@ -32239,7 +32254,7 @@
 "name": "Pirmin",
 "name_es": "Pirminius",
 "desc": "German saint",
-"desc_es": "",
+"desc_es": "monje nómada perteneciente a la orden benedictina",
 "enwiki": "Pirmin",
 "eswiki": "Pirmino de Reichenau",
 "ref": {
@@ -32435,7 +32450,7 @@
 "11-05": [
 {
 "qid": "Q937788",
-"name": "Bertila de Chelles",
+"name": "Berthild of Chelles",
 "name_es": "Bertila de Chelles",
 "desc": "Frankish abbesses",
 "desc_es": "",
@@ -32484,7 +32499,7 @@
 "qid": "Q2074676",
 "name": "Severus of Barcelona",
 "name_es": "Severo de Barcelona",
-"desc": "Spanish bishop and saint",
+"desc": "Spanish bishop and saint (died 304)",
 "desc_es": "",
 "enwiki": "Severus of Barcelona",
 "eswiki": "Severo de Barcelona",
@@ -32507,8 +32522,8 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/93162"
 },
-"birth": 401,
-"death": 501
+"birth": 456,
+"death": 530
 },
 {
 "qid": "Q2639031",
@@ -32542,7 +32557,7 @@
 },
 {
 "qid": "Q937788",
-"name": "Bertila de Chelles",
+"name": "Berthild of Chelles",
 "name_es": "Bertila de Chelles",
 "desc": "Frankish abbesses",
 "desc_es": "",
@@ -32575,7 +32590,7 @@
 "name": "Nuno Álvares Pereira",
 "name_es": "Nuno Álvares Pereira",
 "desc": "14th to 15th-century Portuguese military commander and Carmelite friar, Catholic saint, Constable of Portugal",
-"desc_es": "",
+"desc_es": "político portugués",
 "enwiki": "Nuno Álvares Pereira",
 "eswiki": "Nuno Álvares Pereira",
 "ref": {
@@ -33249,14 +33264,14 @@
 "name": "Eugenius III of Toledo",
 "name_es": "Eugenio II de Toledo",
 "desc": "Spanish priest",
-"desc_es": "",
+"desc_es": "obispo, escritor y santo de la Iglesia católica de la Hispania visigoda",
 "enwiki": "Eugenius II of Toledo",
 "eswiki": "Eugenio de Toledo",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/93182"
 },
-"birth": null,
+"birth": 600,
 "death": 657
 },
 {
@@ -33279,7 +33294,7 @@
 "name": "Abbo of Fleury",
 "name_es": "Abón de Fleury",
 "desc": "monk and abbot of Fleury Abbey",
-"desc_es": "",
+"desc_es": "escritor francés",
 "enwiki": "Abbo of Fleury",
 "eswiki": "Abón de Fleury",
 "ref": {
@@ -33519,21 +33534,6 @@
 "death": 1136
 },
 {
-"qid": "Q60059",
-"name": "Albertus Magnus",
-"name_es": "Alberto Magno",
-"desc": "German-Dominican friar and saint",
-"desc_es": "obispo y doctor de la Iglesia, teólogo, filósofo y polímata medieval alemán",
-"enwiki": "Albertus Magnus",
-"eswiki": "Alberto Magno",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/29950"
-},
-"birth": 1200,
-"death": 1280
-},
-{
 "qid": "Q2597582",
 "name": "Alfonso Rodríguez Olmedo",
 "name_es": "Alfonso Rodríguez Olmedo",
@@ -33584,7 +33584,7 @@
 "qid": "Q115719",
 "name": "Othmar",
 "name_es": "Otmaro de San Gallo",
-"desc": "monk and priest",
+"desc": "Monk and priest",
 "desc_es": "",
 "enwiki": "Saint Othmar",
 "eswiki": "Otmaro de San Galo",
@@ -34228,7 +34228,7 @@
 "qid": "Q42887",
 "name": "Clement",
 "name_es": "Clemente de Roma",
-"desc": "4th Pope of the Catholic Church",
+"desc": "4th Pope of Rome",
 "desc_es": "santo cristiano y 4.º papa de la Iglesia Católica",
 "enwiki": "Clement of Rome",
 "eswiki": "Clemente de Roma",
@@ -34334,7 +34334,7 @@
 "name": "Trudo",
 "name_es": "Trudón",
 "desc": "Belgian saint",
-"desc_es": "sacerdote cristiano, fundador de una abadía que lleva su nombre",
+"desc_es": "sacerdote cristiano belga, venerado como santo por diversas confesiones cristianas",
 "enwiki": "Trudo",
 "eswiki": "Trudón de Sarquinium",
 "ref": {
@@ -34647,6 +34647,21 @@
 },
 "birth": 225,
 "death": 251
+},
+{
+"qid": "Q365927",
+"name": "Peter of Alexandria",
+"name_es": "Pedro de Alejandría",
+"desc": "Coptic pope of Alexandria",
+"desc_es": "",
+"enwiki": "Peter I of Alexandria",
+"eswiki": "Pedro de Alejandría",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/92837"
+},
+"birth": 300,
+"death": 311
 }
 ],
 "11-26": [
@@ -34707,7 +34722,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/79200"
 },
-"birth": 900,
+"birth": 907,
 "death": 975
 },
 {
@@ -35190,7 +35205,7 @@
 "name": "Eusebius of Vercelli",
 "name_es": "Eusebio de Vercelli",
 "desc": "Catholic bishop and saint",
-"desc_es": "obispo católico",
+"desc_es": "obispo católico italiano, venerado como santo por la Iglesia católica",
 "enwiki": "Eusebius of Vercelli",
 "eswiki": "Eusebio de Vercelli",
 "ref": {
@@ -35199,21 +35214,6 @@
 },
 "birth": 283,
 "death": 371
-},
-{
-"qid": "Q3271625",
-"name": "Leontius of Fréjus",
-"name_es": "Leoncio de Fréjus",
-"desc": "Bishop of Frejus",
-"desc_es": "",
-"enwiki": "Leontius of Fréjus",
-"eswiki": "Leoncio de Fréjus",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/80010"
-},
-"birth": null,
-"death": 432
 },
 {
 "qid": "Q1281133",
@@ -35250,7 +35250,7 @@
 "name": "Richard Rolle",
 "name_es": "Richard Rolle",
 "desc": "English hermit and religious writer",
-"desc_es": "",
+"desc_es": "escritor inglés",
 "enwiki": "Richard Rolle",
 "eswiki": "Richard Rolle",
 "ref": {
@@ -35319,6 +35319,21 @@
 },
 "birth": 1858,
 "death": 1916
+},
+{
+"qid": "Q3271625",
+"name": "Leontius of Fréjus",
+"name_es": "Leoncio de Fréjus",
+"desc": "Bishop of Frejus",
+"desc_es": "",
+"enwiki": "Leontius of Fréjus",
+"eswiki": "Leoncio de Fréjus",
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/80010"
+},
+"birth": null,
+"death": null
 }
 ],
 "12-02": [
@@ -35441,7 +35456,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/92057"
 },
-"birth": 800,
+"birth": 728,
 "death": 794
 },
 {
@@ -35593,7 +35608,7 @@
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/92057"
 },
-"birth": 800,
+"birth": 728,
 "death": 794
 },
 {
@@ -35755,7 +35770,7 @@
 "name": "Trudo",
 "name_es": "Trudón",
 "desc": "Belgian saint",
-"desc_es": "sacerdote cristiano, fundador de una abadía que lleva su nombre",
+"desc_es": "sacerdote cristiano belga, venerado como santo por diversas confesiones cristianas",
 "enwiki": "Trudo",
 "eswiki": "Trudón de Sarquinium",
 "ref": {
@@ -35888,6 +35903,21 @@
 },
 "birth": 101,
 "death": 300
+},
+{
+"qid": "Q2542733",
+"name": "Romaric",
+"name_es": "Romaric",
+"desc": "Frankish saint",
+"desc_es": "",
+"enwiki": "Romaric",
+"eswiki": null,
+"ref": {
+"title": "Santi e Beati",
+"url": "https://www.santiebeati.it/dettaglio/91901"
+},
+"birth": 501,
+"death": 653
 },
 {
 "qid": "Q262832",
@@ -36044,21 +36074,6 @@
 "death": 314
 },
 {
-"qid": "Q2542733",
-"name": "Romaric",
-"name_es": "Romaric",
-"desc": "Frankish saint",
-"desc_es": "",
-"enwiki": "Romaric",
-"eswiki": null,
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/91901"
-},
-"birth": 501,
-"death": 653
-},
-{
 "qid": "Q3992876",
 "name": "Thomas of Maurienne",
 "name_es": "Thomas of Maurienne",
@@ -36134,6 +36149,21 @@
 },
 "birth": 305,
 "death": 384
+},
+{
+"qid": "Q6592941",
+"name": "Luke the Stylite",
+"name_es": "Luke the Stylite",
+"desc": "",
+"desc_es": "",
+"enwiki": "Luke the Stylite",
+"eswiki": null,
+"ref": {
+"title": "Nominis",
+"url": "https://nominis.cef.fr/contenus/saint/9601/Saint-Luc-le-Nouveau-Stylite.html"
+},
+"birth": 879,
+"death": 979
 },
 {
 "qid": "Q269696",
@@ -36801,7 +36831,7 @@
 "name": "Samthann",
 "name_es": "Samthann",
 "desc": "Irish folk saint",
-"desc_es": "",
+"desc_es": "escritora irlandesa",
 "enwiki": "Samthann",
 "eswiki": "Samthann",
 "ref": {
@@ -36828,21 +36858,6 @@
 }
 ],
 "12-20": [
-{
-"qid": "Q44170",
-"name": "Ignatius of Antioch",
-"name_es": "Ignacio de Antioquía",
-"desc": "late 1st/early 2nd century Christian author and Patriarch of Antioch",
-"desc_es": "padre apostólico, s. II",
-"enwiki": "Ignatius of Antioch",
-"eswiki": "Ignacio de Antioquía",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/24900"
-},
-"birth": 35,
-"death": 108
-},
 {
 "qid": "Q48808820",
 "name": "Liberato",
@@ -36872,21 +36887,6 @@
 },
 "birth": null,
 "death": 324
-},
-{
-"qid": "Q43689",
-"name": "Ambrose",
-"name_es": "Ambrosio de Milán",
-"desc": "Roman theologian and Bishop of Milan",
-"desc_es": "teólogo y obispo de Milán",
-"enwiki": "Ambrose",
-"eswiki": "Ambrosio de Milán",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/25500"
-},
-"birth": 339,
-"death": 397
 },
 {
 "qid": "Q2501466",
@@ -37019,7 +37019,7 @@
 "name": "Thorlak",
 "name_es": "Torlak de Islandia",
 "desc": "Icelandic Roman Catholic prelate and saint",
-"desc_es": "clérigo islandés, sexto obispo de Skálholt, santo de la iglesia católica",
+"desc_es": "Santo islandés",
 "enwiki": "Saint Thorlak",
 "eswiki": "Thorlaco",
 "ref": {
@@ -37066,9 +37066,9 @@
 "name": "Gregory of Spoleto",
 "name_es": "Gregorio de Espoleto",
 "desc": "priest and martyr of the city of Spoleto, Italy",
-"desc_es": "",
+"desc_es": "sacerdote y mártir",
 "enwiki": "Gregory of Spoleto",
-"eswiki": null,
+"eswiki": "Gregorio de Spoleto",
 "ref": {
 "title": "Santi e Beati",
 "url": "https://www.santiebeati.it/dettaglio/83150"
@@ -37081,7 +37081,7 @@
 "name": "Irmina of Oeren",
 "name_es": "Irmina de Oeren",
 "desc": "Frankish noble",
-"desc_es": "noble y santa católica",
+"desc_es": "noble y santa católica del pueblo franco",
 "enwiki": "Irmina of Oeren",
 "eswiki": "Irmina de Oeren",
 "ref": {
@@ -37174,7 +37174,7 @@
 "qid": "Q161775",
 "name": "Stephen",
 "name_es": "Esteban",
-"desc": "Deacon, martyr, and saint",
+"desc": "deacon, martyr, and saint",
 "desc_es": "protomártir y santo cristiano",
 "enwiki": "Saint Stephen",
 "eswiki": "Esteban (mártir)",
@@ -37296,21 +37296,6 @@
 }
 ],
 "12-29": [
-{
-"qid": "Q41370",
-"name": "David",
-"name_es": "David",
-"desc": "king of Israel and Judah",
-"desc_es": "monarca israelita",
-"enwiki": "David",
-"eswiki": "David",
-"ref": {
-"title": "Santi e Beati",
-"url": "https://www.santiebeati.it/dettaglio/83350"
-},
-"birth": -1038,
-"death": -968
-},
 {
 "qid": "Q1383483",
 "name": "Trophimus of Arles",
