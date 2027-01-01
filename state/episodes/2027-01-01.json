@@ -1,8 +1,8 @@
 {
  "id": "2027-01-01",
  "date": "2027-01-01",
- "status": "approved",
- "updated": "2026-12-25T16:27:32+00:00",
+ "status": "published",
+ "updated": "2027-01-01T12:34:13+00:00",
  "saint": {
   "qid": "Q158971",
   "name": "Saint Zdislava",
@@ -282,7 +282,8 @@
    "Křižanov",
    "Bohemia",
    "Moravia"
-  ]
+  ],
+  "slug": "zdislava"
  },
  "books": [],
  "caption": "A castle, a difficult marriage, and a door that stayed open to the poor.\n✝ A forgotten saint, every morning. Follow along.\n\nOn this Solemnity of Mary, Mother of God, meet Saint Zdislava, a wife and mother the world forgot.\n\nSaint Zdislava · Feast day: January 1\nSaint Zdislava of Lemberk, a wife, mother and lay Dominican in thirteenth-century Bohemia, cared for the poor and sick and was remembered as their mother.\n\nHoliness can begin at your own front door. Saint Zdislava, pray for us. 🕯\n\nHad you ever heard of St. Zdislava of Lemberk before today?\n\n—\nSources: Wikipedia · Dicastery for the Causes of Saints · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintzdislava #bohemia",
@@ -293,5 +294,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-01/art.jpg"
  },
- "review_message_id": 639
+ "review_message_id": 639,
+ "slug": "zdislava",
+ "published": {
+  "media_id": "18227259073353863",
+  "permalink": "https://www.instagram.com/reel/DhpznE3vhMX/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2027-01-01T07:30-05:00",
+ "facebook": {
+  "id": "1193635183049394",
+  "url": "https://www.facebook.com/reel/1193635183049394/",
+  "published_at": "2027-01-01T07:32-05:00"
+ },
+ "threads": {
+  "id": "18000679395116052",
+  "url": "https://www.threads.com/@all.holy.saints/post/Dhpz0gENSGz",
+  "published_at": "2027-01-01T07:33-05:00"
+ },
+ "youtube": {
+  "id": "Xc9s-4BL9pU",
+  "url": "https://youtube.com/shorts/Xc9s-4BL9pU",
+  "privacy": "public",
+  "published_at": "2027-01-01T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of January",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7725816329642526733",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2027-01-01T07:34-05:00"
+ }
 }
