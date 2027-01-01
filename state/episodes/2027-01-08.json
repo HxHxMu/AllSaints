@@ -1,0 +1,394 @@
+{
+ "id": "2027-01-08",
+ "date": "2027-01-08",
+ "status": "review",
+ "updated": "2027-01-01T10:22:13+00:00",
+ "saint": {
+  "qid": "Q458643",
+  "name": "Saint Severinus",
+  "display_name": "St. Severinus of Noricum",
+  "dates": "c. 410 – 482",
+  "region": "Noricum, Austria",
+  "feast": "January 8",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q458643",
+  "name": "Severinus of Noricum",
+  "links": 22,
+  "enwiki": "Severinus_of_Noricum",
+  "images": [
+   "Severinaltar%20in%20Neapel%20-%20Severin%20von%20Noricum.jpg"
+  ],
+  "religions": [
+   "Catholic Church"
+  ],
+  "commonscat": "Severin of Noricum",
+  "birth": 410,
+  "death": 482,
+  "lon": 15.5775,
+  "lat": 48.393611,
+  "selection_reason": "Severinus has a vivid, little-known story recorded by his disciple Eugippius: a mysterious holy man who would not reveal his origins, fed and protected frontier towns on the Danube as Roman rule collapsed, and reportedly foretold the rise of a young Odoacer, who later deposed the last western emperor.",
+  "catholic_veneration": "Pre-congregation saint venerated in the Roman Martyrology on January 8, with particular devotion in Austria and in southern Italy, where his relics were taken and now rest at Frattamaggiore near Naples."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Severinus",
+   "display_name": "St. Severinus of Noricum",
+   "dates": "c. 410 – 482",
+   "region": "Noricum, Austria",
+   "feast": "January 8",
+   "martyr": false
+  },
+  "portrait": "Saint Severinus as a lean, barefoot fifth-century monk in a single coarse brown tunic, standing and facing the viewer, holding an abbot's pastoral staff. Behind him are the Danube, a late Roman walled town and a small stone monastery under a winter sky.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "Captured raiders face a barefoot monk, and he sends them home fed.",
+    "visual": "art",
+    "scene": "Saint Severinus, barefoot in a coarse tunic, offers bread to bound raiders while late Roman soldiers look on. Behind them are the timber gate and stone walls of a fifth-century Danube town."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Severinus, a holy monk on the frontier in fifth-century Austria.",
+    "visual": "map",
+    "lat": 48.39,
+    "lon": 15.57,
+    "place": "Mautern · Austria"
+   },
+   {
+    "role": "story",
+    "text": "Rome's rule was collapsing. Asked about his family, he said a preacher of the Gospel has no country but heaven.",
+    "visual": "art",
+    "scene": "Saint Severinus stands barefoot on a snowy road beside the Danube, gently pointing heavenward as townspeople in late Roman cloaks question him. A weathered Roman watchtower rises behind them."
+   },
+   {
+    "role": "story",
+    "text": "When raiders struck one town, he urged its commander to trust God, drive them off, and kill no captives.",
+    "visual": "art",
+    "scene": "Saint Severinus counsels a late Roman garrison commander and his few soldiers at the town gate, one hand raised in restraint. Raiders are seen in the distant fields."
+   },
+   {
+    "role": "story",
+    "text": "He fed the starving and ransomed captives. One chieftain, at his request, freed seventy prisoners.",
+    "visual": "art",
+    "scene": "Saint Severinus stands before an Alamannic chieftain in fifth-century Germanic dress, as freed Roman men, women and children walk toward the saint. A river and wooded hills lie behind."
+   },
+   {
+    "role": "turn",
+    "text": "He walked barefoot even in winter, slept on his chapel floor, and refused to become a bishop. He died singing Psalm one hundred fifty. When your world is crumbling, stay and serve.",
+    "visual": "art",
+    "scene": "The aged Saint Severinus lies in his plain stone monastic cell, his lips open in song, with his monks kneeling around him by lamplight."
+   },
+   {
+    "role": "close",
+    "text": "Saint Severinus, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {
+   "Severinus": "SEV-uh-RYE-nus"
+  },
+  "caption_hook": "As Roman rule crumbled along the Danube, one mysterious monk stayed to feed, ransom and protect.",
+  "summary": "Saint Severinus of Noricum served the frontier towns of fifth-century Austria, feeding the hungry, redeeming captives and showing mercy even to raiders.",
+  "youtube_title": "St. Severinus: The Monk Who Fed His Captured Raiders",
+  "hashtags": [
+   "#saintseverinus",
+   "#austria",
+   "#noricum",
+   "#bavaria",
+   "#danube",
+   "#catholicsaints",
+   "#catholic",
+   "#saintoftheday",
+   "#january8",
+   "#churchhistory"
+  ],
+  "share_cta": "Know someone named Severin? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Captured raiders were brought before Severinus, who rebuked them, had them fed and sent them back to their own lands.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Severinus walked barefoot even in winter.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Severinus was a monk active on the Danube in what is now Austria in the fifth century.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "He came to Noricum after Attila's death, as the Western Empire was falling apart.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Asked about his age and family, he answered that a preacher of the Gospel has no age but eternity and no country but heaven.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "At Favianae he urged the garrison commander to trust God, drive off the raiders and not kill them once beaten.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He procured supplies for the starving and redeemed captives.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Gibuld of the Alamanni agreed at his request to free seventy prisoners.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "He slept on the floor of his oratory.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He never accepted the office of bishop.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "He died in his cell at Favianae while singing Psalm 150.",
+    "source": 0,
+    "kind": "history"
+   }
+  ],
+  "patronages": [
+   "Austria",
+   "Bavaria",
+   "prisoners",
+   "winegrowers",
+   "linen weavers"
+  ],
+  "places": [
+   "Mautern",
+   "Passau",
+   "Austria",
+   "Frattamaggiore",
+   "Naples"
+  ],
+  "story": [
+   "Saint Severinus of Noricum appears in history like a man stepping out of the mist. He was born around 410, and his birthplace is uncertain. Southern Italy and Roman Africa have both been suggested. His manner of speaking and acting suggested a Roman, and he is remembered as a man of noble family. When people asked about his age and family, he replied that a preacher of the Gospel has no age but eternity and no country but heaven. His disciple Eugippius, who wrote his life in 511, tells us that as a young man he had gone to the East, seeking perfection in solitude.",
+   "He came to Noricum, the land between the Danube and the Alps, after the death of Attila. It was a hard time. Roman power in the West was falling apart, Attila's sons fought over his realm, and the people of the frontier towns lived under the threat of raids and hunger. Severinus settled first at Asturis. There, according to Eugippius, he warned that danger was near and urged everyone to close the gates, pray and do penance. Neither the people nor the clergy listened. He left for Comagena, and Asturis was destroyed. At Comagena an old man who had escaped told what had happened, and the people prayed, fasted and gave alms for three days. Tradition holds that an earthquake then threw the besieging barbarians into panic and put them to flight.",
+   "At Favianae, today's Mautern in Austria, he found a warmer welcome. The city was delivered from famine and from barbarian threats, which tradition attributes to his prayers and penance. When bands of raiders appeared, he urged the commander of the small garrison to trust in God and drive them away, but not to kill those he defeated. The prisoners were brought to Severinus. He rebuked them for their plundering, gave them food, and sent them home.",
+   "His care was both spiritual and practical. He gathered supplies for the starving, redeemed captives, organized refuges for the displaced and helped people move to safer places. Gibuld, a leader of the Alamanni who had troubled Passau, was so impressed by him that he agreed to free seventy prisoners. Severinus also founded monasteries, among them one near Favianae and another at Boiotro, across from Passau. Barbarians as well as Romans sought his counsel. Eugippius records that he foretold that Odoacer would become king, and warned that his rule would not last more than fourteen years.",
+   "His own life was severe. He wore a single tunic, went barefoot even in winter and slept on the floor of his oratory. Except on certain feasts, he did not break his fast before sunset. He loved to chant the psalms with his monks and with the people. Tradition holds that once, when the faithful at Iuvao, now Salzburg, had gathered for vespers and there was no fire for the lamps, he prayed, and the light in his hand was kindled. Though he might have preferred the desert, he gave himself to the needs of others, and he never accepted the office of bishop.",
+   "He died on January 8, 482, in his cell at Favianae, while singing Psalm 150. Some years later his monks left the region and carried his body to Italy. It came to the Lucullan estate at Naples, where a monastery grew up to guard it and where Eugippius became abbot. Around the year 900 the relics were moved into the city, and since the early nineteenth century they have rested at Frattamaggiore, near Naples.",
+   "The Roman Martyrology honors him on January 8 as a priest and monk who defended the defenseless, tamed the violent, brought unbelievers to the faith, founded monasteries and taught those who lacked religious instruction. Austria and Bavaria look to him as a patron."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "Story beat 1: the source says Severinus was asked about his age and family, not where he came from. Changed to 'Asked about his family'.",
+   "Story beat 2: the source says he counselled the head of the garrison, not its soldiers. Changed 'soldiers' to 'commander'.",
+   "Website story, paragraph 3: the source does not show that his biographer attributed the city's deliverance to his prayers and penance. Changed to 'which tradition attributes'."
+  ],
+  "confidence": 92,
+  "reviewer_note": "Sources disagree on whether Severinus was a priest: the Roman Martyrology says priest and monk, while the Santi e Beati biography and Heiligenlexikon say he was not a priest. The story follows the Martyrology."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 2688,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 412,
+   "thinking": 212
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2024,
+   "cache_write": 11697,
+   "cache_read": 0,
+   "out": 5709,
+   "thinking": 2654
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3727,
+   "cache_write": 0,
+   "cache_read": 11697,
+   "out": 5191,
+   "thinking": 3173
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1702,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2681,
+   "thinking": 784
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Severinus of Noricum",
+   "url": "https://en.wikipedia.org/wiki/Severinus_of_Noricum"
+  },
+  {
+   "title": "Santi e Beati: Severinus of Noricum",
+   "url": "https://www.santiebeati.it/dettaglio/36600"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Severinus of Noricum",
+   "url": "https://nominis.cef.fr/contenus/saint/393/Saint-Severin-de-Norique.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Severinus of Noricum",
+   "url": "https://www.heiligenlexikon.de/BiographienS/Severin_von_Norikum.htm"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 56.0,
+ "narrator": "gemini:Riko",
+ "es": {
+  "display_name": "San Severino",
+  "name": "San Severino de Nórico",
+  "region": "Nórico, Austria",
+  "dates": "c. 410 – 482",
+  "hook": "Mientras el dominio romano se desmoronaba a lo largo del Danubio, un monje misterioso se quedó para alimentar, rescatar y proteger.",
+  "summary": "San Severino de Nórico sirvió a las ciudades fronterizas de la Austria del siglo V: alimentó a los hambrientos, redimió a los cautivos y mostró misericordia incluso con los saqueadores.",
+  "story": [
+   "San Severino de Nórico aparece en la historia como un hombre que surge de la niebla. Nació hacia el año 410, y su lugar de nacimiento es incierto. Se ha sugerido tanto el sur de Italia como el África romana. Su forma de hablar y de actuar hacía pensar en un romano, y se le recuerda como un hombre de noble linaje. Cuando le preguntaban por su edad y su familia, respondía que un predicador del Evangelio no tiene edad sino la eternidad, ni patria sino el cielo. Su discípulo Eugipio, que escribió su vida en el año 511, nos cuenta que, siendo joven, había ido a Oriente en busca de la perfección en la soledad.",
+   "Llegó a Nórico, la tierra entre el Danubio y los Alpes, después de la muerte de Atila. Eran tiempos difíciles. El poder romano en Occidente se desmoronaba, los hijos de Atila se disputaban su reino y los habitantes de las ciudades fronterizas vivían bajo la amenaza de las incursiones y el hambre. Severino se estableció primero en Asturis. Allí, según Eugipio, advirtió que el peligro estaba cerca y exhortó a todos a cerrar las puertas, orar y hacer penitencia. Ni el pueblo ni el clero le hicieron caso. Él partió hacia Comagena, y Asturis fue destruida. En Comagena, un anciano que había escapado relató lo sucedido, y la gente oró, ayunó y dio limosna durante tres días. Según la tradición, un terremoto sembró entonces el pánico entre los bárbaros que sitiaban la ciudad y los puso en fuga.",
+   "En Favianis, la actual Mautern en Austria, encontró una acogida más cálida. La ciudad fue liberada del hambre y de las amenazas bárbaras, lo que la tradición atribuye a sus oraciones y penitencias. Cuando aparecieron bandas de saqueadores, exhortó al comandante de la pequeña guarnición a confiar en Dios y a expulsarlos, pero sin matar a los que hubiera vencido. Los prisioneros fueron llevados ante Severino. Él los reprendió por sus saqueos, les dio de comer y los envió de regreso a sus hogares.",
+   "Su cuidado fue a la vez espiritual y práctico. Reunía provisiones para los hambrientos, rescataba a los cautivos, organizaba refugios para los desplazados y ayudaba a la gente a trasladarse a lugares más seguros. Gibuldo, un jefe de los alamanes que había causado problemas en Passau, quedó tan impresionado por él que aceptó liberar a setenta prisioneros. Severino fundó además monasterios, entre ellos uno cerca de Favianis y otro en Boiotro, frente a Passau. Tanto bárbaros como romanos buscaban su consejo. Eugipio relata que predijo que Odoacro llegaría a ser rey y advirtió que su reinado no duraría más de catorce años.",
+   "Su propia vida era austera. Vestía una sola túnica, caminaba descalzo incluso en invierno y dormía en el suelo de su oratorio. Salvo en ciertas fiestas, no rompía el ayuno antes de la puesta del sol. Le encantaba cantar los salmos con sus monjes y con el pueblo. Según la tradición, una vez, cuando los fieles de Iuvao, hoy Salzburgo, se habían reunido para las vísperas y no había fuego para las lámparas, él oró, y la luz de su mano se encendió. Aunque quizá habría preferido el desierto, se entregó a las necesidades de los demás y nunca aceptó el oficio de obispo.",
+   "Murió el 8 de enero del año 482 en su celda de Favianis, mientras cantaba el Salmo 150. Años después, sus monjes abandonaron la región y llevaron su cuerpo a Italia. Llegó a la finca luculiana de Nápoles, donde surgió un monasterio para custodiarlo y donde Eugipio llegó a ser abad. Alrededor del año 900 las reliquias fueron trasladadas a la ciudad, y desde comienzos del siglo XIX descansan en Frattamaggiore, cerca de Nápoles.",
+   "El Martirologio Romano lo venera el 8 de enero como sacerdote y monje que defendió a los indefensos, domó a los violentos, llevó la fe a los no creyentes, fundó monasterios y enseñó a quienes carecían de instrucción religiosa. Austria y Baviera lo miran como patrono."
+  ],
+  "prayer": "San Severino, ruega por nosotros.",
+  "patronages": [
+   "Austria",
+   "Baviera",
+   "prisioneros",
+   "viticultores",
+   "tejedores de lino"
+  ],
+  "places": [
+   "Mautern",
+   "Passau",
+   "Austria",
+   "Frattamaggiore",
+   "Nápoles"
+  ]
+ },
+ "books": [
+  {
+   "title": "Life of Saint Severinus",
+   "author": "Eugippius George Washington Robinson",
+   "isbn": "9781015677661",
+   "year": 2022
+  }
+ ],
+ "caption": "As Roman rule crumbled along the Danube, one mysterious monk stayed to feed, ransom and protect.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Severinus · Feast day: January 8\nSaint Severinus of Noricum served the frontier towns of fifth-century Austria, feeding the hungry, redeeming captives and showing mercy even to raiders.\n\nSaint Severinus, pray for us. 🕯\n\nKnow someone named Severin? Send them their saint.\n\n—\nSources: Wikipedia · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintseverinus #austria",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-icon5.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-08/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 752
+}
