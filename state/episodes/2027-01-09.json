@@ -1,0 +1,384 @@
+{
+ "id": "2027-01-09",
+ "date": "2027-01-09",
+ "status": "review",
+ "updated": "2027-01-02T10:24:29+00:00",
+ "saint": {
+  "qid": "Q1274084",
+  "name": "Saint Adrian of Canterbury",
+  "display_name": "St. Adrian of Canterbury",
+  "dates": "c. 634 – 710",
+  "region": "Canterbury, England",
+  "feast": "January 9",
+  "martyr": false
+ },
+ "saint_pick": {
+  "qid": "Q1274084",
+  "name": "Adrian of Canterbury",
+  "links": 16,
+  "enwiki": "Adrian_of_Canterbury",
+  "images": [],
+  "religions": [],
+  "birth": 635,
+  "death": 710,
+  "lon": 1.0775,
+  "lat": 51.278333333,
+  "selection_reason": "Adrian of Canterbury has a surprising and well-documented story from Bede: an African-born abbot who declined the see of Canterbury, proposed Theodore of Tarsus instead, went with him to England and built a renowned school of Latin and Greek learning, which also gives a fresh change of era and type after the recent run (the candidate list shows no image, so visuals will need sourcing).",
+  "catholic_veneration": "Venerated as a saint in the Latin Church as a pre-congregation saint, commemorated on January 9 in the Roman Martyrology."
+ },
+ "script": {
+  "saint": {
+   "name": "Saint Adrian of Canterbury",
+   "display_name": "St. Adrian of Canterbury",
+   "dates": "c. 634 – 710",
+   "region": "Canterbury, England",
+   "feast": "January 9",
+   "martyr": false
+  },
+  "portrait": "Saint Adrian, a North African abbot in a plain dark seventh-century monastic habit with hood, stands facing the viewer, holding an open book without lettering and an abbot's wooden staff. Behind him is a simple early Anglo-Saxon stone church with small round-arched windows under a soft sky.",
+  "beats": [
+   {
+    "role": "hook",
+    "text": "A pope offers him Canterbury, and the African monk steps aside.",
+    "visual": "art",
+    "scene": "In a seventh-century Roman hall with marble columns, Pope Vitalian holds out a bishop's pallium to Adrian, a North African abbot in a dark habit. Adrian bows his head and gently raises his hand in refusal."
+   },
+   {
+    "role": "who",
+    "text": "This is Saint Adrian, a seventh-century African abbot who transformed learning in Canterbury.",
+    "visual": "map",
+    "lat": 51.278,
+    "lon": 1.088,
+    "place": "Canterbury · England"
+   },
+   {
+    "role": "story",
+    "text": "Feeling unworthy, Adrian proposes Theodore, a Greek monk. The Pope agrees, on one condition. Adrian must go too.",
+    "visual": "art",
+    "scene": "Adrian presents Theodore of Tarsus, a Greek monk with a beard and dark robes, to the seated Pope Vitalian. The setting is a seventh-century Roman hall with round arches."
+   },
+   {
+    "role": "story",
+    "text": "In France, a powerful official suspects he is a secret agent. Adrian is held back while Theodore goes ahead.",
+    "visual": "art",
+    "scene": "In a Frankish stone hall, a stern official in a seventh-century cloak with a brooch raises his hand to stop Adrian. Through an arched doorway, Theodore is seen walking on down a road."
+   },
+   {
+    "role": "story",
+    "text": "Finally free, he reaches England. Theodore makes him abbot of a monastery in Canterbury.",
+    "visual": "art",
+    "scene": "Archbishop Theodore hands an abbot's staff to Adrian before a small early Anglo-Saxon stone church in Canterbury. Monks in simple habits stand around them in a green landscape."
+   },
+   {
+    "role": "story",
+    "text": "Under Adrian, its school becomes a beacon. Students study Scripture, Latin, Greek, even astronomy.",
+    "visual": "art",
+    "scene": "Adrian sits teaching young Anglo-Saxon students and monks in a timber-roofed schoolroom, with manuscripts open on wooden desks. A window shows the evening stars."
+   },
+   {
+    "role": "turn",
+    "text": "For thirty-nine years in England, he teaches, advises and serves. Later, pupils of his schools help rekindle faith in France and Germany. You can decline the honor and still give everything.",
+    "visual": "art",
+    "scene": "The elderly Adrian stands at a monastery gate blessing young monks who set out with satchels and books toward the sea. Early Anglo-Saxon buildings rise behind him."
+   },
+   {
+    "role": "close",
+    "text": "Saint Adrian, pray for us.",
+    "visual": "close"
+   }
+  ],
+  "pronunciations": {},
+  "caption_hook": "He was offered one of the Church's great responsibilities, and he recommended another man.",
+  "summary": "Saint Adrian, an African-born abbot, declined the see of Canterbury, went to England beside Archbishop Theodore, and led a school that became the centre of English learning.",
+  "youtube_title": "St. Adrian of Canterbury: He Turned Down an Archbishopric",
+  "hashtags": [
+   "#saintadrian",
+   "#canterbury",
+   "#adrianofcanterbury",
+   "#allsaints",
+   "#catholicsaints",
+   "#africansaints",
+   "#churchhistory",
+   "#anglosaxon",
+   "#january9",
+   "#catholic"
+  ],
+  "share_cta": "Know someone named Adrian? Send them their saint.",
+  "claims": [
+   {
+    "claim": "Adrian was African by birth and became abbot of a monastery near Naples.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Pope Vitalian intended to appoint him Archbishop of Canterbury; Adrian considered himself unworthy and asked that Theodore, a Greek monk, be appointed.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "The Pope agreed on condition that Adrian accompany Theodore to England as adviser.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Ebroin, Mayor of the Palace, detained Adrian in France on suspicion of a secret mission from the Eastern Emperor, while Theodore went on to England.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Once Adrian was allowed to proceed, Theodore appointed him abbot of Saint Peter's monastery in Canterbury.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Under Adrian the School of Canterbury became the centre of English learning.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Students were taught Scripture, Latin and Greek.",
+    "source": 2,
+    "kind": "history"
+   },
+   {
+    "claim": "Bede mentions that Theodore and Adrian taught astronomy.",
+    "source": 0,
+    "kind": "history"
+   },
+   {
+    "claim": "Adrian spent thirty-nine years in England and assisted Theodore with prudent advice.",
+    "source": 1,
+    "kind": "history"
+   },
+   {
+    "claim": "Many saints, scholars and missionaries educated in Adrian's schools later rekindled faith and learning in France and Germany.",
+    "source": 1,
+    "kind": "history"
+   }
+  ],
+  "patronages": [],
+  "places": [
+   "Canterbury",
+   "Naples",
+   "England",
+   "Africa"
+  ],
+  "story": [
+   "Saint Adrian, also spelled Hadrian, was born in Africa in the first half of the seventh century. Saint Bede, the great historian of the English Church, describes him as African by nation. While still very young he became abbot of a monastery near Naples, called Nerida or Niridanum in the old accounts. Some think the name points to the little island of Nisida. He was learned in the Bible, knew both Greek and Latin, and was at home in secular studies as well.",
+   "The Church in England was then in need of a shepherd. Saint Deusdedit, Archbishop of Canterbury, had died in 664. Pope Vitalian turned to Adrian. The abbot considered himself unworthy of so great a dignity. According to Bede's account, he first suggested a monk named Andrew, who declined because of his age. When the offer returned to Adrian, he introduced his friend Theodore of Tarsus, a Greek monk then in Rome. Theodore accepted. The Pope agreed, but on a condition: Adrian was to go with him and help him. Adrian had twice travelled to Gaul and knew the road.",
+   "They left Rome in 668, sailed to Marseille and crossed the country to Arles. They spent the winter apart in northern Gaul. In the spring Theodore was able to continue, and he reached England in 669. Adrian was held back. Ebroin, the Mayor of the Palace, suspected that he carried a secret mission from the Eastern Emperor, Constans II, to the English kings. Only when Ebroin found the suspicion groundless was Adrian allowed to go on.",
+   "In England, Theodore made him abbot of the monastery of Saints Peter and Paul in Canterbury. It had been founded by Saint Augustine, the apostle of England, and later became known as Saint Augustine's. Bede's writings give differing accounts of exactly when Adrian took up the office, and one says that Saint Benedict Biscop held it for about two years first.",
+   "Adrian's work reached well beyond his own cloister. He went with Theodore on visitations across England, and his counsel helped the archbishop bring the customs of the Anglo-Saxon Church into unity with those of Rome. Wherever the two teachers went, students gathered. They taught the truths of the faith, and also poetic metre, astronomy and arithmetic. Bede wrote that some of their pupils still living in his day spoke Latin and Greek as readily as their native tongue.",
+   "Under Adrian's direction, the school at Canterbury became the centre of English learning, and he established other schools in various parts of the country. Saint Aldhelm, one of his pupils and later the first bishop of Sherborne, held that the training at Canterbury was better than any offered in Ireland. In the following century, many saints, scholars and missionaries formed in Adrian's schools helped rekindle faith and learning in France and Germany.",
+   "Adrian long outlived his friend Theodore. After thirty-nine years in England, he died in 710 and was buried in his monastery. In 1091, during building work, his remains were moved. Tradition holds that his body was found incorrupt and fragrant, and that miracles were reported at his tomb. The Roman Martyrology remembers him on January 9 as an abbot from Africa who came to England by way of Naples and taught a great many disciples the knowledge of salvation."
+  ]
+ },
+ "factcheck": {
+  "verdict": "fixed",
+  "issues": [
+   "WHO line was 12 words, below the 13-14 target. Added 'abbot' to make it 13.",
+   "TURN: 'Pupils of his schools help rekindle faith in France and Germany' sounded as if this happened during his thirty-nine years. The source places it in the following century, so 'Later,' was added. The script is now about 125 words.",
+   "Story: 'then famous for its scholarship' (about Ireland) is not in the sources. Removed.",
+   "Story: the incorrupt body and miracles at the tomb are now clearly framed as tradition."
+  ],
+  "confidence": 93,
+  "reviewer_note": "Sources differ on details: Bede's two accounts disagree on when Adrian became abbot, and thirty-nine years (Catholic Encyclopedia) with death in 710 is approximate. The closing line sits inside the turn beat, so check that it lands well before the prayer."
+ },
+ "usage": [
+  {
+   "step": "select",
+   "model": "claude-sonnet-5-6",
+   "in": 3397,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 606,
+   "thinking": 410
+  },
+  {
+   "step": "script",
+   "model": "claude-sonnet-5-6",
+   "in": 2021,
+   "cache_write": 8653,
+   "cache_read": 0,
+   "out": 5259,
+   "thinking": 2292
+  },
+  {
+   "step": "factcheck",
+   "model": "claude-sonnet-5-6",
+   "in": 3783,
+   "cache_write": 0,
+   "cache_read": 8653,
+   "out": 5188,
+   "thinking": 2876
+  },
+  {
+   "step": "translate_es",
+   "model": "claude-haiku-5-5",
+   "in": 1564,
+   "cache_write": 0,
+   "cache_read": 0,
+   "out": 2689,
+   "thinking": 952
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adrian of Canterbury",
+   "url": "https://en.wikipedia.org/wiki/Adrian_of_Canterbury"
+  },
+  {
+   "title": "Catholic Encyclopedia (1913): Adrian of Canterbury",
+   "url": "https://www.newadvent.org/cathen/01160a.htm"
+  },
+  {
+   "title": "Santi e Beati: Adrian of Canterbury",
+   "url": "https://www.santiebeati.it/dettaglio/92880"
+  },
+  {
+   "title": "Nominis (Église catholique en France): Adrian of Canterbury",
+   "url": "https://nominis.cef.fr/contenus/saint/394/Saint-Adrien-de-Cantorbery.html"
+  },
+  {
+   "title": "Ökumenisches Heiligenlexikon: Adrian of Canterbury",
+   "url": "https://www.heiligenlexikon.de/BiographienH/Hadrian_von_Canterbury.html"
+  }
+ ],
+ "art_credits": [
+  "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+ ],
+ "duration": 61.5,
+ "narrator": "gemini:Riko",
+ "es": {
+  "name": "San Adrián de Canterbury",
+  "display_name": "San Adrián",
+  "region": "Canterbury, Inglaterra",
+  "dates": "c. 634 – 710",
+  "hook": "Se le ofreció una de las grandes responsabilidades de la Iglesia, y él recomendó a otro hombre.",
+  "summary": "San Adrián, abad nacido en África, rehusó la sede de Canterbury, viajó a Inglaterra junto al arzobispo Teodoro y dirigió una escuela que se convirtió en el centro del saber inglés.",
+  "story": [
+   "San Adrián, también escrito Hadrian, nació en África en la primera mitad del siglo VII. San Beda, el gran historiador de la Iglesia inglesa, lo describe como africano de nación. Siendo aún muy joven fue abad de un monasterio cerca de Nápoles, llamado Nerida o Niridanum en los antiguos relatos. Algunos piensan que el nombre apunta a la pequeña isla de Nisida. Era docto en la Biblia, conocía el griego y el latín, y también se movía con soltura en los estudios profanos.",
+   "La Iglesia de Inglaterra necesitaba entonces un pastor. San Deusdedit, arzobispo de Canterbury, había muerto en 664. El papa Vitaliano se volvió hacia Adrián. El abad se consideró indigno de una dignidad tan grande. Según el relato de Beda, primero sugirió a un monje llamado Andrés, quien declinó por su edad. Cuando el ofrecimiento volvió a Adrián, presentó a su amigo Teodoro de Tarso, un monje griego que entonces se encontraba en Roma. Teodoro aceptó. El Papa estuvo de acuerdo, pero con una condición: Adrián debía acompañarlo y ayudarlo. Adrián había viajado dos veces a la Galia y conocía el camino.",
+   "Partieron de Roma en 668, navegaron hasta Marsella y cruzaron el país hasta Arlés. Pasaron el invierno separados en el norte de la Galia. En primavera Teodoro pudo continuar, y llegó a Inglaterra en 669. Adrián fue retenido. Ebroín, mayordomo de palacio, sospechó que llevaba una misión secreta del emperador de Oriente, Constante II, para los reyes ingleses. Solo cuando Ebroín comprobó que la sospecha carecía de fundamento se le permitió a Adrián seguir adelante.",
+   "En Inglaterra, Teodoro lo nombró abad del monasterio de los santos Pedro y Pablo en Canterbury. Había sido fundado por San Agustín, apóstol de Inglaterra, y más tarde llegó a conocerse como San Agustín. Los escritos de Beda ofrecen relatos diversos sobre el momento exacto en que Adrián asumió el cargo, y uno de ellos dice que antes lo desempeñó durante unos dos años San Benito Biscop.",
+   "La obra de Adrián llegó mucho más allá de su propio claustro. Acompañó a Teodoro en las visitas por toda Inglaterra, y su consejo ayudó al arzobispo a unir las costumbres de la Iglesia anglosajona con las de Roma. Dondequiera que iban los dos maestros, se reunían estudiantes. Les enseñaban las verdades de la fe, y también la métrica poética, la astronomía y la aritmética. Beda escribió que algunos de sus discípulos, todavía vivos en su tiempo, hablaban el latín y el griego con la misma facilidad que su lengua materna.",
+   "Bajo la dirección de Adrián, la escuela de Canterbury se convirtió en el centro del saber inglés, y él fundó otras escuelas en distintas partes del país. San Aldelmo, uno de sus discípulos y más tarde primer obispo de Sherborne, sostenía que la formación de Canterbury era mejor que cualquiera que se ofreciera en Irlanda. En el siglo siguiente, muchos santos, sabios y misioneros formados en las escuelas de Adrián contribuyeron a reavivar la fe y el saber en Francia y Alemania.",
+   "Adrián sobrevivió largamente a su amigo Teodoro. Tras treinta y nueve años en Inglaterra, murió en 710 y fue sepultado en su monasterio. En 1091, durante unas obras de construcción, sus restos fueron trasladados. Según la tradición, su cuerpo fue hallado incorrupto y fragante, y se informó de milagros en su tumba. El Martirologio Romano lo recuerda el 9 de enero como abad originario de África que llegó a Inglaterra por Nápoles y enseñó a un gran número de discípulos el conocimiento de la salvación."
+  ],
+  "prayer": "San Adrián, ruega por nosotros.",
+  "patronages": [],
+  "places": [
+   "Canterbury",
+   "Nápoles",
+   "Inglaterra",
+   "África"
+  ]
+ },
+ "books": [],
+ "caption": "He was offered one of the Church's great responsibilities, and he recommended another man.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adrian of Canterbury · Feast day: January 9\nSaint Adrian, an African-born abbot, declined the see of Canterbury, went to England beside Archbishop Theodore, and led a school that became the centre of English learning.\n\nSaint Adrian, pray for us. 🕯\n\nSave this to pray with again next January 9.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadrian #allsaints",
+ "attempts": 0,
+ "assets": {
+  "video.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/video.mp4",
+  "cover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/cover.jpg",
+  "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/preview.mp4",
+  "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art.jpg",
+  "art-icon0.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon0.jpg",
+  "art-icon2.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon2.jpg",
+  "art-icon3.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon3.jpg",
+  "art-icon4.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon4.jpg",
+  "art-icon5.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon5.jpg",
+  "art-icon6.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-icon6.jpg",
+  "art-iconcover.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-09/art-iconcover.jpg"
+ },
+ "art_map": {
+  "0": {
+   "image": "art-icon0.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "2": {
+   "image": "art-icon2.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "out",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "3": {
+   "image": "art-icon3.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "up",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "4": {
+   "image": "art-icon4.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "left",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "5": {
+   "image": "art-icon5.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "6": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "cover": {
+   "image": "art-iconcover.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "in",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  },
+  "close": {
+   "image": "art-icon6.jpg",
+   "w": 1080,
+   "h": 1920,
+   "focus": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "move": "down",
+   "credit": "Illustration in the Byzantine style, AI-generated (Google Gemini)"
+  }
+ },
+ "review_message_id": 763
+}
