@@ -1,8 +1,8 @@
 {
  "id": "2027-01-02",
  "date": "2027-01-02",
- "status": "approved",
- "updated": "2026-12-30T16:45:45+00:00",
+ "status": "published",
+ "updated": "2027-01-02T12:34:18+00:00",
  "saint": {
   "qid": "Q348198",
   "name": "Saint Adalard",
@@ -285,7 +285,8 @@
    "Noirmoutier",
    "Montecasino",
    "Huise"
-  ]
+  ],
+  "slug": "adalardo"
  },
  "books": [],
  "caption": "He was family to an emperor, and he took up a gardener's work.\n✝ A forgotten saint, every morning. Follow along.\n\nSaint Adalard · Feast day: January 2\nSaint Adalard of Corbie left court for the cloister, served as abbot and royal adviser, endured exile, and ordered his monastery so that everyone had enough.\n\nSaint Adalard, pray for us. 🕯\n\nSend this to a gardener who could use a patron today.\n\n—\nSources: Wikipedia · Catholic Encyclopedia (1913) · Santi e Beati · Nominis (Église catholique en France) · Ökumenisches Heiligenlexikon\nArt: Illustration in the Byzantine style, AI-generated (Google Gemini)\n\n#AllHolySaints #saintoftheday #catholicsaints #saintadalard #corbie",
@@ -296,5 +297,41 @@
   "preview.mp4": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/preview.mp4",
   "art.jpg": "https://github.com/HxHxMu/AllSaints/releases/download/ep-2027-01-02/art.jpg"
  },
- "review_message_id": 672
+ "review_message_id": 672,
+ "slug": "adalard",
+ "published": {
+  "media_id": "18040796063670269",
+  "permalink": "https://www.instagram.com/reel/DhsYZ1Tta2T/",
+  "location_id": null,
+  "trial": null
+ },
+ "published_at": "2027-01-02T07:30-05:00",
+ "facebook": {
+  "id": "1011024868754496",
+  "url": "https://www.facebook.com/reel/1011024868754496/",
+  "published_at": "2027-01-02T07:32-05:00"
+ },
+ "threads": {
+  "id": "18126112646281520",
+  "url": "https://www.threads.com/@all.holy.saints/post/DhsYoCYhnih",
+  "published_at": "2027-01-02T07:33-05:00"
+ },
+ "youtube": {
+  "id": "oUSyO6LxIAU",
+  "url": "https://youtube.com/shorts/oUSyO6LxIAU",
+  "privacy": "public",
+  "published_at": "2027-01-02T07:33-05:00",
+  "cover": true,
+  "playlists": [
+   "Saints of January",
+   "Saints of Europe"
+  ],
+  "playlists_done": true
+ },
+ "continent": "Europe",
+ "tiktok": {
+  "publish_id": "v_inbox_file~v2.7726187445301037070",
+  "status": "SEND_TO_USER_INBOX",
+  "sent_at": "2027-01-02T07:34-05:00"
+ }
 }
